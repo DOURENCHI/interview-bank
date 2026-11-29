@@ -13,7 +13,7 @@ source_type: nowcoder
 source_ref: 牛客面经（华为·AI 软件·笔试）
 verified_at: 2026-11-10
 tags: [牛客面经, 华为]
-appearances: ["华为·AI 软件"]
+appearances: ["华为·AI 软件", "百度·Agent开发"]
 video_src: ""
 video_bv: ""
 video_page: ""
@@ -49,6 +49,7 @@ A. Reasoning 与 Acting　B. Read 与 Act　C. Recall 与 Activation　D. Real �
 | 日期 | 公司 | 岗位 | 轮次 | 来源 | 可信度 |
 |---|---|---|---|---|---|
 | 2026-11-10 抓取 | 华为 | AI 软件 | 笔试 | https://www.nowcoder.com/discuss/945497946403971072 | 社区经验 |
+| 2026-11-17 发布 | 百度 | Agent开发 | 一面 | [抖音图文](https://www.douyin.com/note/7709076636436655865) | 社区经验 |
 
 ## 关联项目
 

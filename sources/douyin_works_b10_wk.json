@@ -1,0 +1,70 @@
+{
+ "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA_m2uUFVgClGzWURDMx6RDpWMHRJBoif1qeuz6ojAJncac3gs_tzhKIpiHgfff3_L",
+ "works": [
+  {
+   "aweme_id": "7710935328248544970",
+   "desc": "STM32产品如何实现真正的低功耗。#STM32 #嵌入式开发 #低功耗设计 #单片机 #物联网",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8XWFKeAINYLCAfAAgQQBkcA72AtGJA0BeygxO~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=uuy67AJ4awQqrgBcNJcnrv0AeNg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291011277A27BDECE9333463F969",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/og7F2LJzAANeA0BcYWMtAoOKfAQBgACtGXfxIg~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ln0jQd4bMdypQWi55DIcAUOZww8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291011277A27BDECE9333463F969"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8XWFKeAINYLCAfAAgQQBkcA72AtGJA0BeygxO~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=SpAjsa60GurUMKLRMsJGMLR0yN8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291011277A27BDECE9333463F969",
+   "create_time": 1795342036,
+   "date": "2026-11-22",
+   "url": "https://www.douyin.com/note/7710935328248544970"
+  },
+  {
+   "aweme_id": "7710567013869026297",
+   "desc": "STM32如何防止Flash被复制。#STM32 #芯片UID #Flash #防克隆 #嵌入式开发",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8wAAB1IP6qcOEbiAJvOpMABBPiBAoAWvaFlc~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=T1Cb6puF4jWPUlBcRl32v9RBPTE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291011277A27BDECE9333463F969",
+    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8BiqBdoAWAEwB1OiAbdvaBvAvIMO6PPAAFol~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=6Gx%2Bq6VjvCRu92I6icELgch7vr8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291011277A27BDECE9333463F969"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8wAAB1IP6qcOEbiAJvOpMABBPiBAoAWvaFlc~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=%2BP7vuOmsiqG0Qw%2BkKmT0wQ6xElA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291011277A27BDECE9333463F969",
+   "create_time": 1795256281,
+   "date": "2026-11-21",
+   "url": "https://www.douyin.com/note/7710567013869026297"
+  },
+  {
+   "aweme_id": "7710396082471533945",
+   "desc": "STM32栈溢出前，你能发现吗？#STM32 #嵌入式开发 #单片机 #C语言 #栈溢出",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQAAEA7reEbAA9nQPyBfEFpAADec9NIjEmMsxw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=epw7ho3LfevvFfIRNYAppJ%2FGYw0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291011277A27BDECE9333463F969",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okAEP9DuFACbA0AOA9TaAEGAej2EIeAfwrN4oE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=DizYaFDAEGzw%2B8B3wLoE9agCce4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291011277A27BDECE9333463F969"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQAAEA7reEbAA9nQPyBfEFpAADec9NIjEmMsxw~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=vnM68nA24tUwZPy6dB67HRHhzM4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291011277A27BDECE9333463F969",
+   "create_time": 1795216484,
+   "date": "2026-11-21",
+   "url": "https://www.douyin.com/note/7710396082471533945"
+  },
+  {
+   "aweme_id": "7710189731099866725",
+   "desc": "GPS数据这么多，怎样筛出真正有效的定位。#STM32 #NMEA0183 #嵌入式开发 #单片机 #GPS模块",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQVBIDAQQAovuhAAvEMEnniAfIA9wAFxrACJCf~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=VNWwvVIi6LEkltgks11v%2BMz3L%2FU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291011277A27BDECE9333463F969",
+    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osAiIoEDAufEnvfAMrBAAhEQVAFjJ9AAxvCFLw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=dWbOD3pPSGfsDB12bV%2F15QO7Rqo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291011277A27BDECE9333463F969"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQVBIDAQQAovuhAAvEMEnniAfIA9wAFxrACJCf~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=6ZtNn5Jf%2BFOUS2HdXnIgVgpLik0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291011277A27BDECE9333463F969",
+   "create_time": 1795168438,
+   "date": "2026-11-20",
+   "url": "https://www.douyin.com/note/7710189731099866725"
+  },
+  {
+   "aweme_id": "7709808034408100081",
+   "desc": "STM32串口连续收数据，为什么会丢包？#STM32 #串口通信 #环形缓冲区 #DMA #嵌入式开发",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okQA6rHD0KXAeA2XVggAPLITo9GExfAeaesXCg~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=adiNfoZ6x2%2Bjj0NPaAGODKcU7Hg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291011277A27BDECE9333463F969",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4g6XxAfeAQafoPSAG2rXhKweITgLDAHaXAgjV~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ywaIB%2FGjvOcK%2Fwm5iJzoafJSxdE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291011277A27BDECE9333463F969"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okQA6rHD0KXAeA2XVggAPLITo9GExfAeaesXCg~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=o3G0gNvVcdbZWHFHgLd7LBkBukI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291011277A27BDECE9333463F969",
+   "create_time": 1795079568,
+   "date": "2026-11-19",
+   "url": "https://www.douyin.com/note/7709808034408100081"
+  }
+ ]
+}

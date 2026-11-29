@@ -1,0 +1,210 @@
+{
+ "profile": [],
+ "works": [
+  {
+   "aweme_id": "7683859157669755622",
+   "desc": "寒武纪25-45K端侧AI一面问题汇总。寒武纪端侧AI优化工程师一面面经。\n面试官顺着项目连贯提问，嵌入式底层和 LLM 推理优化的知识点穿插考察，一共 14 道问题。 \n💡面试考察重点：\nC++ 基础、Linux 内存 / 多线程、模型量",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/ocABngVaAG7VEfPBFRAFtIQDFARaRAdEaefLDi~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=CONWj1q%2B4qJCmM8oueX2EhaWGU0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o0BAAUPNLIAUqA7tuKjYifA9ugixHCBC1ETeAi~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=E1FtOCPiKwpPg9psusrDp6S5FwE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c001/o0iYBAO1UAduAqPAixtUCejCN8ifIZTAAHvgEB~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=F0HNod9OVaUNz%2FJp%2FYMmF55eeas%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/ocABngVaAG7VEfPBFRAFtIQDFARaRAdEaefLDi~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=cNjXbyV2rKFJVB7Mo2IPgIu5tbE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100910900BEEE7D1F1EC69E382",
+   "create_time": 1789037874,
+   "date": "2026-09-10",
+   "url": "https://www.douyin.com/note/7683859157669755622"
+  },
+  {
+   "aweme_id": "7683110297435134538",
+   "desc": "联发科嵌入式软件三面完整复盘Ι连环追问。嵌入式秋招一手真实面经分享✨\n刚走完联发科嵌入式完整流程，最大感受：这家真的很反感死记硬背八股！ \n不会单纯考你默写概念，面试官喜欢顺着你的回答层层往下追问，看重底层原理、方案权衡和实际工程思维。\n一",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o8cAIBALmQAYJ7AAyCBPOgg8bAyxGefEaD2VYf~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=7FTMozeI%2FisFAqkkSb62a0uvWY4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oQIfQABA75OPAhDVZFEifHIMEQsBYEAAaTeBEX~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=tMjYXFBJ80S%2B1FvRCe81lXjRZMc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oEfTHACB7QZABagfsEIAMODVAGGFEBYeEA0Q5P~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=6rhgakT%2FpdO9D6LYV1uFdUGlg7A%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/ossQIaIZYDAB5MAhAeFsB7VAEBTAHE9PQOfifE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=1OOxmsod56CbkkNMF4gTX2WTnfM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oQI4i7EVNPf5QFTYsKEDBAABaHBfAYZAOQAMEe~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=wOANAPr4Evbw668A7W6chuV4vkI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o8cAIBALmQAYJ7AAyCBPOgg8bAyxGefEaD2VYf~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=2%2F8tMAqfyFrx5wCQNBGOVdMBc%2B8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100910900BEEE7D1F1EC69E382",
+   "create_time": 1788863517,
+   "date": "2026-09-08",
+   "url": "https://www.douyin.com/note/7683110297435134538"
+  },
+  {
+   "aweme_id": "7680879881870583881",
+   "desc": "亲身面试汇川嵌入式｜三面原题+面试心得。谁在冲工业控制、新能源方向的嵌入式！🙋‍♂️\n刚走完汇川嵌入式完整三面，把我遇到的原题和踩坑感受整理出来了。 \n汇川面试不玩偏难怪八股，但**项目会往死里深挖**，背流水线话术很容易被面试官问穿。\n一",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/owEAXqhAcCfAyg9d5SIACiiAv9BkMlAPRfmB4N~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=yY9pay8%2B43Hnvc%2F200kNivbHtLM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813/okf19fBNlCAiSlnEAIhA5AANMRvg4qkdBA9XiC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=dq05Z2TUkibhCT4bq%2B91neuAuzk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o4CAv4BMiAMBl9X6A9roAChAR5SEINAfgqfdni~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=4Co68wZysg%2Fc0U%2BsAJSa1ASMBbc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o49CviAMAdBfC5lR4q66ApNXjAEAIAhSBf9Mig~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=cVSf0ewpG%2BuG3iDEvEkCnSEFjHI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oA4hEqiPAdNBxMOXAABAIvl59Rqg9CCAAfiSfu~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ocecu5B%2FpM%2BHXx5i8XNL8ho2gH4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oYr95liCSARQPXN4AdvB9PgEBfAPiAAMhCAqfI~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=fqyOgeWBIQSi3FFlbssU01kI9OM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/owEAXqhAcCfAyg9d5SIACiiAv9BkMlAPRfmB4N~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=PA9vzY2vwOkXf%2Fpf%2BhZDPGvNCQY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100910900BEEE7D1F1EC69E382",
+   "create_time": 1788344207,
+   "date": "2026-09-02",
+   "url": "https://www.douyin.com/note/7680879881870583881"
+  },
+  {
+   "aweme_id": "7679404664497369970",
+   "desc": "秋招｜华为嵌入式软件面经✨只考工程实力。走完华为嵌入式全套线下三面，最大感受：死背八股真的行不通。\n面试官不会让你默写概念，全部顺着你的项目往底层深挖，看重真实调试、排 bug 的工程思维。\n整理完整三面考点：MCU、RTOS、编译链接、故",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/ogt9vkEC3AVNWSNUAPlFuRgEDfAZFAAfVCAqrI~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=n8ShsVAkgGDbTLlLy%2BYsVUMWqpk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oEQquA7BIBA8oQElAVAAfcUraEWKfcJMXh4Lf9~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=2Vg9gOBpCukR9ZNNc%2B5zQ42WcAw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/okAAfWEIEAgqF4kfPuFNSBCVvUl3OAAVDCr9Av~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=2ac%2FYf0Bg7YWtWn2cBJddOMi%2BZo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o89ClFAXAPFfCvkVUq87AwNSSAEAIAV3DrufEg~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=j76XBM2z5Vs831ee1OI%2FbjHVC30%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/okA3JFEgNoAFxEruCX9fvkfPAlDuACAIVAUqVS~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=SuTlN8G94zPt6F642DuLThGfctA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/ogt9vkEC3AVNWSNUAPlFuRgEDfAZFAAfVCAqrI~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=pW0C9VeWk6fMuqX%2B%2B6c5hnphaoI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100910900BEEE7D1F1EC69E382",
+   "create_time": 1788000732,
+   "date": "2026-08-29",
+   "url": "https://www.douyin.com/note/7679404664497369970"
+  },
+  {
+   "aweme_id": "7677918086763682734",
+   "desc": "海康嵌入式校招面经｜面试官疯狂深挖项目。海康嵌入式校招面经整理好了💻\n两轮技术面，面试官人很好没有压力面，但项目会往死里挖！ \n不喜欢单纯考背诵，特别爱问：\n你这个方案为什么这么选？实际踩过什么坑？怎么保证设备稳定？ \n大量工程实操题：OT",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oYQAmAEwjoOiabvBxIcCHxc7IPAPNAkMqIA1i~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=P5ah6gj7rzPOn4lWI%2FgBVoXHLU4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oc2AAGqQaQUDYCP4g8N3XfEfFAA9EAjik6JcAI~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=z%2Foy5%2BeYieedrB76OSVqs51wNCA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oACv9ADcjCXfGARPNcqQNx8EAeiFEAqJAIgAbU~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ZW5rqGhM7%2BfAntmnVDbeuiTxdvQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/ogDcNbfGAPUXqFAAgPiCA8NfEjIAcEQg9JCAxB~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=U4xW0Bp21aVyg6hfX8HczZEf0%2BM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/ogOAjICQIcoixdEAgHxiPbYPxBIAkv1AbaNqA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=6RMpDFng8%2FAF7K%2Bpz0GqLWMEnjk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oYQAmAEwjoOiabvBxIcCHxc7IPAPNAkMqIA1i~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=b4x9yLaYQJsAyuut%2F8h6neJycjY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100910900BEEE7D1F1EC69E382",
+   "create_time": 1787654610,
+   "date": "2026-08-25",
+   "url": "https://www.douyin.com/note/7677918086763682734"
+  },
+  {
+   "aweme_id": "7677031275086512115",
+   "desc": "地平线Linux嵌入式面经｜纯底层深挖。芯片厂面试是真硬核，不考死记硬背八股，全程深挖底层原理 + 工程排查思路\n一面主攻 Linux 工程实战、C 底层、项目连环追问\n二面高压拷打 Linux 内核、ARM 架构、故障定位\n面试没有水分，",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/owPiDIgaJASB7ogBAgPKEKCkjVpCPoQiAIAAi~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=UD6nVIpbNrM9YfIwqeLy4WXyPa4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oMElKPAPIpjIC7CojQJiDi7gVuBamoAgAAKAS~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=PsDn8a8EnxvI7%2By0zp1bqLT0ugw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oQomSDCAIpPAgBQtCAKVyIi7jaigKJoAESgAP~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=24%2BbN0%2FHnOVduFbffywuabS2%2Bek%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o0AKCA7DgjPPCoYipJgnoVISBAIaQigKBAgAE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=WdLvVwGht%2FvH48TZ2Mz37%2BEsK3Q%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/owPiDIgaJASB7ogBAgPKEKCkjVpCPoQiAIAAi~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=0Dh0tBxYemDfeCWBYZ1LZUpgBaw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100910900BEEE7D1F1EC69E382",
+   "create_time": 1787448133,
+   "date": "2026-08-23",
+   "url": "https://www.douyin.com/note/7677031275086512115"
+  },
+  {
+   "aweme_id": "7668219463276040650",
+   "desc": "小米消费电子嵌入式软件岗完整面经！小米南京消费电子嵌入式软件岗真实面经\n✅一面：C 底层基础 + 项目深挖 + 手撕代码\n✅二面：Linux 工程 + 多线程并发 + 整机可靠性\n面试重点、高频提问、备考思路全部整理好了\n嵌入式 / 通信 ",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oIDIAANoEFA1LaAgQ9QDNyn0vBeAsqqVgAbfCz~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=E%2FMQcN0oslBJAAcP4PnhN5MubnY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o4CtAeBaLFDA1AvAIqEDqzfqQAJsgsnbANVy09~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ienKKvNIEZL7YuW1%2BDPmq1qxN2M%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oMf9IAs1sqyzDAbVB6CSQfn9gAFmAqAva0DNAE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Uje6oVKK4Ndlx1XUw54lLOYyi44%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oQDVANDyQC0anIE0zf9eAIqAzsVuvgBbA1AAFq~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=k5ZRqYZDccJmPAFqVQemTyIL4Y4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oIDIAANoEFA1LaAgQ9QDNyn0vBeAsqqVgAbfCz~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=TZAod1vIb06lC1gBu47kdIBNgdc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100910900BEEE7D1F1EC69E382",
+   "create_time": 1785396473,
+   "date": "2026-07-30",
+   "url": "https://www.douyin.com/note/7668219463276040650"
+  },
+  {
+   "aweme_id": "7667518722971047411",
+   "desc": "蔚来车载嵌入式完整三面面经｜连环追问挖到。蔚来车载嵌入式三面完整现场原题整理✅\n一面夯实 C 语言、Linux、RTOS 基础\n二面重点车载车规场景，大量故障排查开放题\n三面综合沟通，考察职业规划与车规认知\n蔚来嵌入式不考堆砌八股，所有知识",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/owpPbjAsyIAQbAoUA6AVQfIQetBDqEBaeGV70L~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=cQRukqGtZLT9DRd4FZ9zD7l0dzI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oMDIBAB8ILAbS0AAQ7mGapyjPefAtVUQNBoeEb~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=xPsKXCPKlhXdXldgweu3CdSLCl8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/osA9opee7UIhDaBkEyGQjtLPAb80AAVIbQfAQB~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=gvk39g1NafFg6HPlB1XFo6rFTuQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/osA1AefoGBDULAyBpQIfP4Ib0EaQbAjAVT7ttA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=grpsbQHTwAonREvFJ0wToRXTdsc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/ocbjICLTAoapafwQBAGAQt0V7bUAfEDBAPIyet~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=uqxVNnLCAuwPJiCi5ccFxfjaOHo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100910900BEEE7D1F1EC69E382"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/owpPbjAsyIAQbAoUA6AVQfIQetBDqEBaeGV70L~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=NRXrAsrLzEC7YTHDXuz%2F3Rzhxio%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100910900BEEE7D1F1EC69E382",
+   "create_time": 1785233320,
+   "date": "2026-07-28",
+   "url": "https://www.douyin.com/note/7667518722971047411"
+  },
+  {
+   "aweme_id": "7713403790245874980",
+   "desc": "",
+   "type": "video",
+   "images": [],
+   "cover": "",
+   "create_time": 0,
+   "date": "",
+   "url": "https://www.douyin.com/video/7713403790245874980"
+  },
+  {
+   "aweme_id": "7584651104677121338",
+   "desc": "",
+   "type": "video",
+   "images": [],
+   "cover": "",
+   "create_time": 0,
+   "date": "",
+   "url": "https://www.douyin.com/video/7584651104677121338"
+  },
+  {
+   "aweme_id": "7264238537795472696",
+   "desc": "",
+   "type": "video",
+   "images": [],
+   "cover": "",
+   "create_time": 0,
+   "date": "",
+   "url": "https://www.douyin.com/video/7264238537795472696"
+  },
+  {
+   "aweme_id": "7269759571890081061",
+   "desc": "",
+   "type": "video",
+   "images": [],
+   "cover": "",
+   "create_time": 0,
+   "date": "",
+   "url": "https://www.douyin.com/video/7269759571890081061"
+  },
+  {
+   "aweme_id": "7589060017064822266",
+   "desc": "",
+   "type": "video",
+   "images": [],
+   "cover": "",
+   "create_time": 0,
+   "date": "",
+   "url": "https://www.douyin.com/video/7589060017064822266"
+  },
+  {
+   "aweme_id": "7552749865958165818",
+   "desc": "",
+   "type": "video",
+   "images": [],
+   "cover": "",
+   "create_time": 0,
+   "date": "",
+   "url": "https://www.douyin.com/video/7552749865958165818"
+  },
+  {
+   "aweme_id": "7433408601428987193",
+   "desc": "",
+   "type": "video",
+   "images": [],
+   "cover": "",
+   "create_time": 0,
+   "date": "",
+   "url": "https://www.douyin.com/video/7433408601428987193"
+  },
+  {
+   "aweme_id": "7476051737640471819",
+   "desc": "",
+   "type": "video",
+   "images": [],
+   "cover": "",
+   "create_time": 0,
+   "date": "",
+   "url": "https://www.douyin.com/video/7476051737640471819"
+  }
+ ]
+}
