@@ -111,7 +111,7 @@ def find_dup(q: str, bank: list, thr: float):
 GENERIC = re.compile(
     r"是什么|为什么|为啥|怎么|如何|有哪些|哪些|区别|原理|讲讲|谈谈|说说|介绍一下|是否|能否|"
     r"可不可以|请问|简述|需要|实现|方式|方法|作用|特点|场景|流程|步骤|优化|设计|处理|使用|支持|"
-    r"出现|理解|掌握|核心|过程|机制|什么|哪些|以及|并且|以及|和|与|的|吗|呢|它|这|那|个|些|"
+    r"出现|理解|掌握|核心|过程|机制|什么|哪些|以及|并且|以及|和|与|的|吗|它|这|那|个|些|"
     r"问题|情况|内容|部分|地方|时候|时间|东西|方式|目前|现在|一般|具体|主要|相关|不同|一样|"
     r"参数|配置|关键|设置|常见|典型|实际|具体|真正|本质|深入|扩展|进阶")
 TERM_SPLIT = re.compile(r"[\s，。、？！：:（）()\[\]【】/、,.;；|｜]+")
@@ -137,29 +137,53 @@ def _terms(text: str) -> list[str]:
 
 
 PROSE_ASK = re.compile(
-    r"[?？]|什么|为什么|为啥|怎么|如何|有哪些|哪些|区别|原理|吗|呢|"
+    r"[?？]|什么|为什么|为啥|怎么|如何|有哪些|哪些|区别|原理|吗|"
     r"问了|问到|问的|问下|追问|被问|考了我|考了个|考下|手撕|手写|写一个|写个|写[两三几]个|画一下|实现一下|让.{0,6}写")
 PROSE_CLAUSE = re.compile(r"[，。；！？!?,;．、\n]+")
+# 散文体降噪（2026-11-30 按 WorkBuddy 建议）：叙述连接词开头 / 广告片段或悬挂括号 /
+# 只有追问动词没有疑问词 / 句尾疑问词距尾 >7 字（拖叙述尾巴）→ 丢弃。结构化页不受影响。
+PROSE_CONNECTIVE = re.compile(
+    r"^(但|但是|不过|然后|接着|顺带|另外|其实|最后|最终|同时|而且|就是|只是|可是|此外|与此同时|当时|一开始)")
+PROSE_AD = re.compile(r"[）)]$|^(教你|报名|回复|私聊|领取|免费|优惠|点击|加微|课程)")
+PROSE_NUM_HEAD = re.compile(r"^[0-9一二三四五六七八九十]+[.、．)）]\s*")
+ASK_QW = re.compile(
+    r"什么|为什么|为啥|怎么|咋|如何|哪些|哪个|区别|原理|吗|？|\?|怎么办|会不会|能不能|是否")
+# 动作型标记（手撕/手写类）：与疑问词等价，二关放行（2026-11-30 必改：修复手撕真题误杀回归）
+ASK_ACT = re.compile(r"手撕|手写|写一个|写个|写[两三几]个|画一下|实现一下|让.{0,6}写")
+ASK_ENDQ = re.compile(r"(什么|怎么|咋|吗|？|\?|哪些|哪个|区别|不同|原理|怎么办|会不会|能不能|是否)")
 
 
 def prose_mine(text: str) -> list[str]:
     """散文体切题（结构化版式 0 命中的页兜底）：从叙述段落里抽嵌入式问题从句。
 
     比 segments() 的逐行判定宽松（不要求行尾问号/行首 Q）：从句含疑问标记
-    （疑问词/追问动词/手撕手写）且含技术术语（_terms 剥通用词后非空）即列候选。
-    结构化页（≥1 命中）不走这里，行为不变。产出 origin="prose"，必须人工复核。
+    （疑问词/追问动词/手撕手写）且含技术术语（_terms 剥通用词后非空）即列候选；
+    再经降噪：叙述连接词开头、广告片段、悬挂括号、纯追问动词无疑问词、
+    句尾疑问词距尾 >7 字 → 丢弃。结构化页（≥1 命中）不走这里，行为不变。
+    产出 origin="prose"，必须人工复核。
     """
     out, seen = [], set()
     for clause in PROSE_CLAUSE.split(text or ""):
-        c = clause.strip()
+        c = PROSE_NUM_HEAD.sub("", clause).strip()
         if not (6 <= len(c) <= 40):
             continue
         if BAD.search(c):
+            continue
+        if PROSE_CONNECTIVE.match(c):
+            continue
+        if PROSE_AD.search(c):
             continue
         if not PROSE_ASK.search(c):
             continue
         if not _terms(c):
             continue
+        if not (ASK_QW.search(c) or ASK_ACT.search(c)):
+            continue  # 只有追问动词（追问/问了…）没有疑问词也没有动作标记：叙述句，非问题
+        m_end = None
+        for m in ASK_ENDQ.finditer(c):
+            m_end = m
+        if m_end and len(c) - m_end.end() > 7:
+            continue  # 疑问词离句尾太远：后面拖了叙述尾巴
         if any(dice(c, s) >= 0.85 for s in seen):
             continue
         seen.add(c)
