@@ -1,20 +1,25 @@
-# WorkBuddy 协作协议（docs/wb_tasks）
+# WorkBuddy 协作协议（docs/wb_tasks）v2（2026-11-30 用户定稿）
 
-任务单制：**任务单 = 唯一工作范围依据**（单上写什么做什么，2026-11-30 确认，WorkBuddy 补充条款）。
-分工表仅供参考、不构成约束。
+## 分工（v2，取代 v1 的「WorkBuddy 执行」）
 
-## 协议（2026-11-29 立，2026-11-30 修订）
+- **DSH 会话（本对话）**：提出实现路线 + 执行命令，**全部实现工作由 DSH 完成**；git 唯一操作者。
+- **WorkBuddy**：只负责**审阅结果内容、提出修改建议**。
+  - 不直接修改仓库内任何文件，不做任何 git 操作（v1 的 `[wb]` 提交制作废）。
+  - 唯一可写位置：审阅文档 `docs/wb_tasks/reviews/<任务单文件名>.md`（建议逐条编号，写「建议/理由/涉及文件」；也可以只在聊天里报，由 DSH 落档）。
+- **用户**：决策门。**审阅建议经用户同意后才可继续做**（应用建议、回归、push 都算「继续做」）。
 
-1. **一单一锁**：任务单未验收前，对面（DSH 会话）不动单内文件；WorkBuddy 不动对面正在改的文件。
-2. **任务单为准**：范围、文件、验收标准以任务单写明的为准。
-3. **git 纪律**：开工 `git pull --rebase`；commit 前缀 `[wb] <任务单文件名>: 说明`；不 force push、不删 tracked 文件、遇冲突停下报告。
-4. **[wb] 提交仅本地，不 push**（2026-11-30 修订）：验收通过后由对面 push，保远端与 GitHub Pages 干净。
-5. **验收在对面**：WorkBuddy 完工 → 按任务单报告模板汇报 → 对面跑 validate/build/gen_taxonomy/ui_test + diff 复核，全绿才算完。
+## 流程（每张任务单）
 
-## 文件约定
+1. DSH 出任务单（实现路线 + 可复现命令 + 验收标准 + 红线）→ 本目录。
+2. DSH 执行 → 回归全绿 → **本地 commit，不 push** → 结果摘要交 WorkBuddy 审阅。
+3. WorkBuddy 审阅 → 写 `docs/wb_tasks/reviews/<单号>.md`（只读其他一切文件）→ DSH 把建议逐条转呈用户。
+4. 用户裁决（采纳/驳回/部分采纳）→ DSH 应用被采纳建议 → 回归 → **push** → 单关闭。
 
-- 交付物文件名一律写进任务单。
-- 新临时脚本用 `_` 前缀，完工即删（任务单明确要求固化的除外）。
+## 纪律
+
+- **一单一锁**：任务进行中 WorkBuddy 只读；DSH 不依赖 WorkBuddy 产出才能走完第 2 步。
+- git 全部由 DSH 执行；WorkBuddy 未跟踪的审阅文档由 DSH 在 push 时一并提交。
+- 红线沿用任务单各自规定；通用红线：不 force push、不删 tracked 文件、不碰 `_cache/`。
 - 不碰、不提交的探针文件（别的任务产物）：
   `_works_peek.py`、`tools/probe_aweme.py`、`tools/probe_aweme_login.py`、`tools/grab_mascot_covers.py`、
   `sources/_naidou_probe.json`、`sources/_naidou_transcript.jsonl`、`sources/mascot_transcript.jsonl`、`sources/douyin_works_mascot.json`。

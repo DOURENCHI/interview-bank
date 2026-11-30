@@ -1,5 +1,9 @@
 # 任务单：b1 八篇核心公司面经补批（2026-11-30）
 
+> **v2 分工（2026-11-30）**：本单由 **DSH 会话执行**（抽取/OCR/甄别/写卡/挂载/回归/本地 commit）；
+> **WorkBuddy 只走审阅环节**（结果交它审阅 → 建议写 `reviews/2026-11-30-b1-core8-backfill.md` →
+> DSH 转呈用户 → 用户同意后 DSH 应用并 push）。流程详见 `README.md`。
+
 ## 背景
 
 题库 P1 缺口=核心公司真实面经为零（蔚来/小米/地平线/海康/华为/汇川/联发科/寒武纪 目前 0 题）。
@@ -61,8 +65,8 @@ b1（秋招博主）有 8 篇 2026-07~09 的核心公司面经图文，上周周
    `D:\Miniconda\python.exe tools/validate.py`、`D:\Miniconda\python.exe tools/build.py`、
    `D:\Miniconda\python.exe tools/gen_taxonomy.py` 全绿，输出粘进报告。
    （ui_test 由对面验收时跑，你不用跑。）
-6. **收工**：`git add` 只加本单范围内的文件 → `git commit`（前缀
-   `[wb] 2026-11-30-b1-core8-backfill: b1 八篇核心公司面经入库`）→ **不 push**。
+6. **收工**：`git add` 只加本单范围内的文件 → DSH `git commit`
+   （`feat: b1 八篇核心公司面经入库（2026-11-30-b1-core8-backfill）`）→ **不 push**（待审阅）。
 
 ## 红线
 
@@ -75,7 +79,7 @@ b1（秋招博主）有 8 篇 2026-07~09 的核心公司面经图文，上周周
 ## DoD（报告模板，完工贴聊天）
 
 ```
-[wb] b1 core8 完成
+b1 core8 完成（DSH 执行）
 OCR: 8/8（低置信页：无）
 候选: 真新 X / 判重 Y / 疑似同主题 Z
 新卡: Q-xxxx 标题（模块）× N
@@ -85,6 +89,7 @@ OCR: 8/8（低置信页：无）
 commit: <hash>（本地未 push）
 ```
 
-## 验收
+## 验收（v2 流程）
 
-对面执行：validate/build/gen_taxonomy/ui_test + git diff 复核 → 通过后对面 push 并向用户汇报。
+DSH 执行完 + 本地全绿 → 结果交 WorkBuddy 审阅（`reviews/2026-11-30-b1-core8-backfill.md`）→
+DSH 把建议逐条转呈用户 → 用户裁决 → DSH 应用被采纳建议 + ui_test → DSH push 并向用户汇报。
