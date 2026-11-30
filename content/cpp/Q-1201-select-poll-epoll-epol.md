@@ -13,7 +13,7 @@ source_type: nowcoder
 source_ref: 牛客面经（华为·Linux 软件开发·二面）
 verified_at: 2026-11-10
 tags: [牛客面经, 华为]
-appearances: ["华为·Linux 软件开发"]
+appearances: ["华为·Linux 软件开发", "蔚来·车载嵌入式"]
 video_src: ""
 video_bv: ""
 video_page: ""
@@ -56,6 +56,7 @@ nc_url: https://www.nowcoder.com/discuss/947059125291118592
 
 | 日期 | 公司 | 岗位 | 轮次 | 来源 | 可信度 |
 |------|------|------|------|------|------|
+| 2026-07-28 发布 | 蔚来 | 车载嵌入式 | 一面 | [抖音图文](https://www.douyin.com/note/7667518722971047411) | 社区经验 |
 | 2026-11-10 抓取 | 华为 | Linux 软件开发 | 二面 | https://www.nowcoder.com/discuss/947059125291118592 | 社区经验 |
 
 ## 关联项目
