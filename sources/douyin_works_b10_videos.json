@@ -1,0 +1,38 @@
+{
+ "profile_url": "",
+ "sec_user_id": "",
+ "fetched_at": "backfill-2026-11-30",
+ "count": 31,
+ "works": [
+  {
+   "aweme_id": "7700820446832250127",
+   "desc": "两根线搞定芯片通信！带你透彻理解I2C底层逻辑 #嵌入式开发 #嵌入式学习 #大学生求职",
+   "type": "video",
+   "images": [],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-jm8ajry58r/714db5e9be454da880de9c443c27725c~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=eAhybdt92vhDfsrJUXQoMvhE1Rw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291011287A27BDECE9333463F99C",
+   "create_time": 1792986988,
+   "date": "2026-10-26",
+   "url": "https://www.douyin.com/video/7700820446832250127"
+  },
+  {
+   "aweme_id": "7699869537097336251",
+   "desc": "#嵌入式开发 #大学生求职 #嵌入式学习",
+   "type": "video",
+   "images": [],
+   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oojA2hhDIAnqdyoPbtiMAlEDiPtuiAaBbasAB~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=vO1xAryeh8lN3PjJbflmhtk7Uvk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291011287A27BDECE9333463F99C",
+   "create_time": 1792765580,
+   "date": "2026-10-23",
+   "url": "https://www.douyin.com/video/7699869537097336251"
+  },
+  {
+   "aweme_id": "7693130799173063097",
+   "desc": "免费串口监控助手 gitee 地址：https://gitee.com/httpcycom/serialspychuankoujiankongzhu.git\n#codebuddy #单片机开发 #程序员 #ai改变世界 #程序员日常",
+   "type": "video",
+   "images": [],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0GIffIZIF3BQ5hFmGEGeJ67sjALAAvgAKYVQ5~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=ZyJJWSRbEavLE581aNB2yqXnJ6g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=202611291011297A27BDECE9333463F9C6",
+   "create_time": 1791196597,
+   "date": "2026-10-05",
+   "url": "https://www.douyin.com/video/7693130799173063097"
+  }
+ ]
+}

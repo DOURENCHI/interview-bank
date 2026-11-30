@@ -1,0 +1,1247 @@
+[
+ {
+  "title": "第一个项目做什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1832",
+    "第一"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.827,
+  "img": "_cache\\douyin_imgs\\7703209324575248250\\01.jpg",
+  "aweme_id": "7703209324575248250",
+  "url": "https://www.douyin.com/note/7703209324575248250",
+  "desc": "大学生学STM32，第一个项目别选错！#嵌入式开发 #单片机 #项目实战 #嵌入式学习 #27届秋招",
+  "date": "2026-11-02"
+ },
+ {
+  "title": "而且能把单为什么推荐它",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.827,
+  "img": "_cache\\douyin_imgs\\7703209324575248250\\01.jpg",
+  "aweme_id": "7703209324575248250",
+  "url": "https://www.douyin.com/note/7703209324575248250",
+  "desc": "大学生学STM32，第一个项目别选错！#嵌入式开发 #单片机 #项目实战 #嵌入式学习 #27届秋招",
+  "date": "2026-11-02"
+ },
+ {
+  "title": "项目需要实现哪些功能",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0117",
+    "项目"
+   ],
+   [
+    "Q-0139",
+    "项目"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.827,
+  "img": "_cache\\douyin_imgs\\7703209324575248250\\01.jpg",
+  "aweme_id": "7703209324575248250",
+  "url": "https://www.douyin.com/note/7703209324575248250",
+  "desc": "大学生学STM32，第一个项目别选错！#嵌入式开发 #单片机 #项目实战 #嵌入式学习 #27届秋招",
+  "date": "2026-11-02"
+ },
+ {
+  "title": "做这个项目能学到什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.833,
+  "img": "_cache\\douyin_imgs\\7703209324575248250\\02.jpg",
+  "aweme_id": "7703209324575248250",
+  "url": "https://www.douyin.com/note/7703209324575248250",
+  "desc": "大学生学STM32，第一个项目别选错！#嵌入式开发 #单片机 #项目实战 #嵌入式学习 #27届秋招",
+  "date": "2026-11-02"
+ },
+ {
+  "title": "为什么不建议第一个项自就做智能小车",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.833,
+  "img": "_cache\\douyin_imgs\\7703209324575248250\\02.jpg",
+  "aweme_id": "7703209324575248250",
+  "url": "https://www.douyin.com/note/7703209324575248250",
+  "desc": "大学生学STM32，第一个项目别选错！#嵌入式开发 #单片机 #项目实战 #嵌入式学习 #27届秋招",
+  "date": "2026-11-02"
+ },
+ {
+  "title": "你说这个项自是你独立完成的，那你能不看代码，画出整个系统的软件架构吗？考察：你是否真正理解项目，而不是只负责拼接代码。",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0117",
+    "项目"
+   ],
+   [
+    "Q-0139",
+    "项目"
+   ]
+  ],
+  "conf": 0.833,
+  "img": "_cache\\douyin_imgs\\7703135094944917947\\01.jpg",
+  "aweme_id": "7703135094944917947",
+  "url": "https://www.douyin.com/note/7703135094944917947",
+  "desc": "STM32面试官最喜欢问的 7个刁钻问题。#STM32 #嵌入式开发 #嵌入式面试 #单片机 #C语言",
+  "date": "2026-11-01"
+ },
+ {
+  "title": "为什么你的程序第一次读取传感器正常，连续读取几次之后就出现异常？你怎么定位？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0133",
+    "程序第一次读取传感器正常"
+   ],
+   [
+    "Q-0785",
+    "异常"
+   ]
+  ],
+  "conf": 0.833,
+  "img": "_cache\\douyin_imgs\\7703135094944917947\\01.jpg",
+  "aweme_id": "7703135094944917947",
+  "url": "https://www.douyin.com/note/7703135094944917947",
+  "desc": "STM32面试官最喜欢问的 7个刁钻问题。#STM32 #嵌入式开发 #嵌入式面试 #单片机 #C语言",
+  "date": "2026-11-01"
+ },
+ {
+  "title": "你的程序运行一晚上后死机，你准备从哪里开始排查？考察：你是否具备长期运行稳定性和系统级故障排查思维。",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0790",
+    "程序运行一晚上后死机"
+   ],
+   [
+    "Q-1117",
+    "你准备从哪里开始排查"
+   ]
+  ],
+  "conf": 0.816,
+  "img": "_cache\\douyin_imgs\\7703135094944917947\\02.jpg",
+  "aweme_id": "7703135094944917947",
+  "url": "https://www.douyin.com/note/7703135094944917947",
+  "desc": "STM32面试官最喜欢问的 7个刁钻问题。#STM32 #嵌入式开发 #嵌入式面试 #单片机 #C语言",
+  "date": "2026-11-01"
+ },
+ {
+  "title": "如果把STM32换成另一款MCU，你的驱动代码还能直接使用吗？考察：你是否理解硬件抽象、软件分层和代码可移植性。",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0133",
+    "如果把STM32换成另一款MCU"
+   ],
+   [
+    "Q-0711",
+    "如果把STM32换成另一款MCU"
+   ]
+  ],
+  "conf": 0.816,
+  "img": "_cache\\douyin_imgs\\7703135094944917947\\02.jpg",
+  "aweme_id": "7703135094944917947",
+  "url": "https://www.douyin.com/note/7703135094944917947",
+  "desc": "STM32面试官最喜欢问的 7个刁钻问题。#STM32 #嵌入式开发 #嵌入式面试 #单片机 #C语言",
+  "date": "2026-11-01"
+ },
+ {
+  "title": "自我介绍应该怎么说",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.799,
+  "img": "_cache\\douyin_imgs\\7702477907394816633\\01.jpg",
+  "aweme_id": "7702477907394816633",
+  "url": "https://www.douyin.com/note/7702477907394816633",
+  "desc": "嵌入式面试自我介绍，千万别乱说！#嵌入式开发 #嵌入式软件工程师 #STM32 #单片机 #27届秋招",
+  "date": "2026-10-31"
+ },
+ {
+  "title": "为什么：讠让面试官快速了解你的基本情况和求职方向",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-2328",
+    "基本"
+   ],
+   [
+    "Q-4273",
+    "基本"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.799,
+  "img": "_cache\\douyin_imgs\\7702477907394816633\\01.jpg",
+  "aweme_id": "7702477907394816633",
+  "url": "https://www.douyin.com/note/7702477907394816633",
+  "desc": "嵌入式面试自我介绍，千万别乱说！#嵌入式开发 #嵌入式软件工程师 #STM32 #单片机 #27届秋招",
+  "date": "2026-10-31"
+ },
+ {
+  "title": "为什么：用实际荣誉证明学习能力和专业实践能力",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.799,
+  "img": "_cache\\douyin_imgs\\7702477907394816633\\01.jpg",
+  "aweme_id": "7702477907394816633",
+  "url": "https://www.douyin.com/note/7702477907394816633",
+  "desc": "嵌入式面试自我介绍，千万别乱说！#嵌入式开发 #嵌入式软件工程师 #STM32 #单片机 #27届秋招",
+  "date": "2026-10-31"
+ },
+ {
+  "title": "通信协议到为什么：从语言基础",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.828,
+  "img": "_cache\\douyin_imgs\\7702477907394816633\\02.jpg",
+  "aweme_id": "7702477907394816633",
+  "url": "https://www.douyin.com/note/7702477907394816633",
+  "desc": "嵌入式面试自我介绍，千万别乱说！#嵌入式开发 #嵌入式软件工程师 #STM32 #单片机 #27届秋招",
+  "date": "2026-10-31"
+ },
+ {
+  "title": "为什么：用具体项目证明自己能够将所学知识应用到实际开发中",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-7604",
+    "开发中"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.828,
+  "img": "_cache\\douyin_imgs\\7702477907394816633\\02.jpg",
+  "aweme_id": "7702477907394816633",
+  "url": "https://www.douyin.com/note/7702477907394816633",
+  "desc": "嵌入式面试自我介绍，千万别乱说！#嵌入式开发 #嵌入式软件工程师 #STM32 #单片机 #27届秋招",
+  "date": "2026-10-31"
+ },
+ {
+  "title": "为什么：1企业不仅看重编码能力",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.831,
+  "img": "_cache\\douyin_imgs\\7702477907394816633\\03.jpg",
+  "aweme_id": "7702477907394816633",
+  "url": "https://www.douyin.com/note/7702477907394816633",
+  "desc": "嵌入式面试自我介绍，千万别乱说！#嵌入式开发 #嵌入式软件工程师 #STM32 #单片机 #27届秋招",
+  "date": "2026-10-31"
+ },
+ {
+  "title": "为什么：表表达求职意愿和学习态度",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.831,
+  "img": "_cache\\douyin_imgs\\7702477907394816633\\03.jpg",
+  "aweme_id": "7702477907394816633",
+  "url": "https://www.douyin.com/note/7702477907394816633",
+  "desc": "嵌入式面试自我介绍，千万别乱说！#嵌入式开发 #嵌入式软件工程师 #STM32 #单片机 #27届秋招",
+  "date": "2026-10-31"
+ },
+ {
+  "title": "面试官追问时才能回答得上来",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-7104",
+    "面试官追问时才能回答得上来"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.831,
+  "img": "_cache\\douyin_imgs\\7702477907394816633\\03.jpg",
+  "aweme_id": "7702477907394816633",
+  "url": "https://www.douyin.com/note/7702477907394816633",
+  "desc": "嵌入式面试自我介绍，千万别乱说！#嵌入式开发 #嵌入式软件工程师 #STM32 #单片机 #27届秋招",
+  "date": "2026-10-31"
+ },
+ {
+  "title": "为什么还是不会做项目",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.813,
+  "img": "_cache\\douyin_imgs\\7702114149266961009\\01.jpg",
+  "aweme_id": "7702114149266961009",
+  "url": "https://www.douyin.com/note/7702114149266961009",
+  "desc": "学STM32半年了，你真的会做项目吗？#STM32 #单片机 #嵌入式开发 #项目实战 #编程学习",
+  "date": "2026-10-30"
+ },
+ {
+  "title": "只会跟着教程敲代码教程怎么写",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.813,
+  "img": "_cache\\douyin_imgs\\7702114149266961009\\01.jpg",
+  "aweme_id": "7702114149266961009",
+  "url": "https://www.douyin.com/note/7702114149266961009",
+  "desc": "学STM32半年了，你真的会做项目吗？#STM32 #单片机 #嵌入式开发 #项目实战 #编程学习",
+  "date": "2026-10-30"
+ },
+ {
+  "title": "却不知道怎么把它们组合起来",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.813,
+  "img": "_cache\\douyin_imgs\\7702114149266961009\\01.jpg",
+  "aweme_id": "7702114149266961009",
+  "url": "https://www.douyin.com/note/7702114149266961009",
+  "desc": "学STM32半年了，你真的会做项目吗？#STM32 #单片机 #嵌入式开发 #项目实战 #编程学习",
+  "date": "2026-10-30"
+ },
+ {
+  "title": "却不知道为什么程序跑起来了",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0156",
+    "程序跑起来"
+   ],
+   [
+    "Q-4516",
+    "程序跑起来"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.828,
+  "img": "_cache\\douyin_imgs\\7702114149266961009\\02.jpg",
+  "aweme_id": "7702114149266961009",
+  "url": "https://www.douyin.com/note/7702114149266961009",
+  "desc": "学STM32半年了，你真的会做项目吗？#STM32 #单片机 #嵌入式开发 #项目实战 #编程学习",
+  "date": "2026-10-30"
+ },
+ {
+  "title": "但你说不清为什么要分层",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.828,
+  "img": "_cache\\douyin_imgs\\7702114149266961009\\02.jpg",
+  "aweme_id": "7702114149266961009",
+  "url": "https://www.douyin.com/note/7702114149266961009",
+  "desc": "学STM32半年了，你真的会做项目吗？#STM32 #单片机 #嵌入式开发 #项目实战 #编程学习",
+  "date": "2026-10-30"
+ },
+ {
+  "title": "通信失败该怎么排查",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0128",
+    "排查"
+   ],
+   [
+    "Q-0674",
+    "排查"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.828,
+  "img": "_cache\\douyin_imgs\\7702114149266961009\\02.jpg",
+  "aweme_id": "7702114149266961009",
+  "url": "https://www.douyin.com/note/7702114149266961009",
+  "desc": "学STM32半年了，你真的会做项目吗？#STM32 #单片机 #嵌入式开发 #项目实战 #编程学习",
+  "date": "2026-10-30"
+ },
+ {
+  "title": "都问自己三个问题：为什么这样写",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.828,
+  "img": "_cache\\douyin_imgs\\7702114149266961009\\02.jpg",
+  "aweme_id": "7702114149266961009",
+  "url": "https://www.douyin.com/note/7702114149266961009",
+  "desc": "学STM32半年了，你真的会做项目吗？#STM32 #单片机 #嵌入式开发 #项目实战 #编程学习",
+  "date": "2026-10-30"
+ },
+ {
+  "title": "出错了怎么查",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.828,
+  "img": "_cache\\douyin_imgs\\7702114149266961009\\02.jpg",
+  "aweme_id": "7702114149266961009",
+  "url": "https://www.douyin.com/note/7702114149266961009",
+  "desc": "学STM32半年了，你真的会做项目吗？#STM32 #单片机 #嵌入式开发 #项目实战 #编程学习",
+  "date": "2026-10-30"
+ },
+ {
+  "title": "更换硬件要改哪些代码",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.828,
+  "img": "_cache\\douyin_imgs\\7702114149266961009\\02.jpg",
+  "aweme_id": "7702114149266961009",
+  "url": "https://www.douyin.com/note/7702114149266961009",
+  "desc": "学STM32半年了，你真的会做项目吗？#STM32 #单片机 #嵌入式开发 #项目实战 #编程学习",
+  "date": "2026-10-30"
+ },
+ {
+  "title": "简历项目经历到底怎么写",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.817,
+  "img": "_cache\\douyin_imgs\\7702063472213594057\\01.jpg",
+  "aweme_id": "7702063472213594057",
+  "url": "https://www.douyin.com/note/7702063472213594057",
+  "desc": "嵌入式简历别再写成流水账了！#求职面试经验分享 #求职踩坑经验分享 #嵌入式开发 #stm32 #嵌入式简历",
+  "date": "2026-10-29"
+ },
+ {
+  "title": "SPI通信原理",
+  "points": [],
+  "module": "hardware",
+  "sub": "嵌入式软件",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4519",
+    "SPI通信"
+   ],
+   [
+    "Q-4160",
+    "SPI通信"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.82,
+  "img": "_cache\\douyin_imgs\\7701866352360894565\\02.jpg",
+  "aweme_id": "7701866352360894565",
+  "url": "https://www.douyin.com/note/7701866352360894565",
+  "desc": "嵌入式简历专业技能怎么写。#求职简历 #嵌入式开发 #嵌入式秋招 #简历修改 #嵌入式学习",
+  "date": "2026-10-29"
+ },
+ {
+  "title": "超时和通信冲突为什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0870",
+    "超时"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.82,
+  "img": "_cache\\douyin_imgs\\7701866352360894565\\02.jpg",
+  "aweme_id": "7701866352360894565",
+  "url": "https://www.douyin.com/note/7701866352360894565",
+  "desc": "嵌入式简历专业技能怎么写。#求职简历 #嵌入式开发 #嵌入式秋招 #简历修改 #嵌入式学习",
+  "date": "2026-10-29"
+ },
+ {
+  "title": "能够定位复杂并发问题为什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.82,
+  "img": "_cache\\douyin_imgs\\7701866352360894565\\02.jpg",
+  "aweme_id": "7701866352360894565",
+  "url": "https://www.douyin.com/note/7701866352360894565",
+  "desc": "嵌入式简历专业技能怎么写。#求职简历 #嵌入式开发 #嵌入式秋招 #简历修改 #嵌入式学习",
+  "date": "2026-10-29"
+ },
+ {
+  "title": "驱动能力直接体现底层开发的实战水为什么",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.801,
+  "img": "_cache\\douyin_imgs\\7701866352360894565\\03.jpg",
+  "aweme_id": "7701866352360894565",
+  "url": "https://www.douyin.com/note/7701866352360894565",
+  "desc": "嵌入式简历专业技能怎么写。#求职简历 #嵌入式开发 #嵌入式秋招 #简历修改 #嵌入式学习",
+  "date": "2026-10-29"
+ },
+ {
+  "title": "简历到底应该怎么今天先不讲细节",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.797,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\01.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "第三部分：专业技能你掌握哪些技术",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.797,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\01.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "能够经得起面试追问的内容",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.797,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\01.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "担任什么岗位",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.834,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\02.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "主要负责什么工作",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0933",
+    "工作"
+   ],
+   [
+    "Q-1150",
+    "工作"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.834,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\02.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "以及取得了什么成果",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.834,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\02.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "你做过什么项自",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.834,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\02.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "解决过什么技术难题",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.834,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\02.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "用了哪些芯片",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4145",
+    "芯片"
+   ],
+   [
+    "Q-6166",
+    "芯片"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.834,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\02.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "最终实现了什么功能",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6151",
+    "功能"
+   ],
+   [
+    "Q-4759",
+    "功能"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.834,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\02.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "而是让HR快速看懂你能做什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.834,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\02.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "让面试官找到值得深入追问的技术亮点",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-7104",
+    "面试官找到值得"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.834,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\02.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "单片机原理及应用",
+  "points": [],
+  "module": "hardware",
+  "sub": "嵌入式软件",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4508",
+    "单片机"
+   ],
+   [
+    "Q-4203",
+    "单片机"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.849,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\03.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "理解对象树内存回收以及QT中多线程的使用原理掌握Linux操作系统常用命令",
+  "points": [],
+  "module": "cpp",
+  "sub": "并发",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1204",
+    "QT中多线程"
+   ],
+   [
+    "Q-0700",
+    "Linux操作系统常用命令"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.849,
+  "img": "_cache\\douyin_imgs\\7701496017850118330\\03.jpg",
+  "aweme_id": "7701496017850118330",
+  "url": "https://www.douyin.com/note/7701496017850118330",
+  "desc": "简历怎么写，这六部分别搞错了。#求职简历 #应届生简历 #求职干货分享 #嵌入式开发 #嵌入式简历",
+  "date": "2026-10-28"
+ },
+ {
+  "title": "哪些工具和模块",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0154",
+    "工具"
+   ],
+   [
+    "Q-0808",
+    "模块"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.817,
+  "img": "_cache\\douyin_imgs\\7701296841263376378\\01.jpg",
+  "aweme_id": "7701296841263376378",
+  "url": "https://www.douyin.com/note/7701296841263376378",
+  "desc": "单片机入门必须买的工具。#单片机学习 #嵌入式学习 #嵌入式开发 #stm32",
+  "date": "2026-10-27"
+ },
+ {
+  "title": "最后什么都只懂一点",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.839,
+  "img": "_cache\\douyin_imgs\\7700928139920913019\\01.jpg",
+  "aweme_id": "7700928139920913019",
+  "url": "https://www.douyin.com/note/7700928139920913019",
+  "desc": "新手学习单片机的学习方法。#单片机学习 #嵌入式学习 #学习方法分享 #嵌入式工程师",
+  "date": "2026-10-26"
+ },
+ {
+  "title": "而是你能不能理解问题为什么发生",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.839,
+  "img": "_cache\\douyin_imgs\\7700928139920913019\\01.jpg",
+  "aweme_id": "7700928139920913019",
+  "url": "https://www.douyin.com/note/7700928139920913019",
+  "desc": "新手学习单片机的学习方法。#单片机学习 #嵌入式学习 #学习方法分享 #嵌入式工程师",
+  "date": "2026-10-26"
+ },
+ {
+  "title": "比如写一个功能",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6151",
+    "功能"
+   ],
+   [
+    "Q-4759",
+    "功能"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.845,
+  "img": "_cache\\douyin_imgs\\7700928139920913019\\02.jpg",
+  "aweme_id": "7700928139920913019",
+  "url": "https://www.douyin.com/note/7700928139920913019",
+  "desc": "新手学习单片机的学习方法。#单片机学习 #嵌入式学习 #学习方法分享 #嵌入式工程师",
+  "date": "2026-10-26"
+ },
+ {
+  "title": "工作强度大吗",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.728,
+  "img": "_cache\\douyin_imgs\\7700171362157721265\\01.jpg",
+  "aweme_id": "7700171362157721265",
+  "url": "https://www.douyin.com/note/7700171362157721265",
+  "desc": "嵌入式开发的大佬们 你们的薪资究竟有多高。#程序员 #嵌入式开发 #职场薪资交流 #程序员就业前景",
+  "date": "2026-10-24"
+ },
+ {
+  "title": "CBCeattu有年终奖吗",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.728,
+  "img": "_cache\\douyin_imgs\\7700171362157721265\\01.jpg",
+  "aweme_id": "7700171362157721265",
+  "url": "https://www.douyin.com/note/7700171362157721265",
+  "desc": "嵌入式开发的大佬们 你们的薪资究竟有多高。#程序员 #嵌入式开发 #职场薪资交流 #程序员就业前景",
+  "date": "2026-10-24"
+ },
+ {
+  "title": "0.32 A STM32裁入式开发区聊一聊：Linux栗统编程会死吗",
+  "points": [],
+  "module": "hardware",
+  "sub": "嵌入式软件",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0133",
+    "STM32裁入式开发区聊一聊"
+   ],
+   [
+    "Q-0136",
+    "32"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.728,
+  "img": "_cache\\douyin_imgs\\7700171362157721265\\01.jpg",
+  "aweme_id": "7700171362157721265",
+  "url": "https://www.douyin.com/note/7700171362157721265",
+  "desc": "嵌入式开发的大佬们 你们的薪资究竟有多高。#程序员 #嵌入式开发 #职场薪资交流 #程序员就业前景",
+  "date": "2026-10-24"
+ },
+ {
+  "title": "性能调优单片机原理与外设（GPIO",
+  "points": [],
+  "module": "hardware",
+  "sub": "嵌入式软件",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0134",
+    "GPIO"
+   ],
+   [
+    "Q-4153",
+    "GPIO"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.801,
+  "img": "_cache\\douyin_imgs\\7699276506514795250\\01.jpg",
+  "aweme_id": "7699276506514795250",
+  "url": "https://www.douyin.com/note/7699276506514795250",
+  "desc": "理想的发展路线。#嵌入式开发 #工科就业前景 #嵌入式工程师 #技术专业才是王道",
+  "date": "2026-10-22"
+ },
+ {
+  "title": "我迈航再写一谨会被AI取代吗",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.739,
+  "img": "_cache\\douyin_imgs\\7698545361305533881\\01.jpg",
+  "aweme_id": "7698545361305533881",
+  "url": "https://www.douyin.com/note/7698545361305533881",
+  "desc": "嵌入式的黄金时代，结束了吗？以前，学嵌入式的人，总觉得只要技术够硬，就能闯出一片天。 \n啃手册、学 C 语言、画板子、调硬件，为了一个 Bug 熬到深夜……这些经历，曾经是我们的底气。 \n可如今，AI 几分钟就能生成代码，开发门槛越来越低。",
+  "date": "2026-10-20"
+ },
+ {
+  "title": "现在做嵌入式还有前途吗",
+  "points": [],
+  "module": "hardware",
+  "sub": "嵌入式软件",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1564",
+    "做嵌入式还有前途"
+   ],
+   [
+    "Q-6168",
+    "做嵌入式还有前途"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.739,
+  "img": "_cache\\douyin_imgs\\7698545361305533881\\01.jpg",
+  "aweme_id": "7698545361305533881",
+  "url": "https://www.douyin.com/note/7698545361305533881",
+  "desc": "嵌入式的黄金时代，结束了吗？以前，学嵌入式的人，总觉得只要技术够硬，就能闯出一片天。 \n啃手册、学 C 语言、画板子、调硬件，为了一个 Bug 熬到深夜……这些经历，曾经是我们的底气。 \n可如今，AI 几分钟就能生成代码，开发门槛越来越低。",
+  "date": "2026-10-20"
+ },
+ {
+  "title": "要是耽误上线怎么宁可延期",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.768,
+  "img": "_cache\\douyin_imgs\\7692822456008092667\\01.jpg",
+  "aweme_id": "7692822456008092667",
+  "url": "https://www.douyin.com/note/7692822456008092667",
+  "desc": "这样写代码不烧心。#红果短剧 #ai改变生活 #程序员日常",
+  "date": "2026-10-04"
+ },
+ {
+  "title": "但是马上要上线了怎么办",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.768,
+  "img": "_cache\\douyin_imgs\\7692822456008092667\\01.jpg",
+  "aweme_id": "7692822456008092667",
+  "url": "https://www.douyin.com/note/7692822456008092667",
+  "desc": "这样写代码不烧心。#红果短剧 #ai改变生活 #程序员日常",
+  "date": "2026-10-04"
+ },
+ {
+  "title": "你评价下我整//4463初始化体的架构怎么样vRadio_Init（）",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1874",
+    "4463初始化体"
+   ],
+   [
+    "Q-6157",
+    "4463初始化体"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.766,
+  "img": "_cache\\douyin_imgs\\7691266563571440113\\02.jpg",
+  "aweme_id": "7691266563571440113",
+  "url": "https://www.douyin.com/note/7691266563571440113",
+  "desc": "古法编程慢慢落幕，亲眼见证AI改变时代。2022年拉着哥们早起苦学Java，每天从早上6点学到晚上八九点，被黑马那句“零基础学IT 月薪过万就来黑马程序员”打动，一头扎进代码里。\n \n2023年GPT横空出世，当时感触不深，埋头继续学。等到",
+  "date": "2026-09-30"
+ }
+]
