@@ -136,6 +136,37 @@ def _terms(text: str) -> list[str]:
     return out
 
 
+PROSE_ASK = re.compile(
+    r"[?？]|什么|为什么|为啥|怎么|如何|有哪些|哪些|区别|原理|吗|呢|"
+    r"问了|问到|问的|问下|追问|被问|考了我|考了个|考下|手撕|手写|写一个|写个|写[两三几]个|画一下|实现一下|让.{0,6}写")
+PROSE_CLAUSE = re.compile(r"[，。；！？!?,;．、\n]+")
+
+
+def prose_mine(text: str) -> list[str]:
+    """散文体切题（结构化版式 0 命中的页兜底）：从叙述段落里抽嵌入式问题从句。
+
+    比 segments() 的逐行判定宽松（不要求行尾问号/行首 Q）：从句含疑问标记
+    （疑问词/追问动词/手撕手写）且含技术术语（_terms 剥通用词后非空）即列候选。
+    结构化页（≥1 命中）不走这里，行为不变。产出 origin="prose"，必须人工复核。
+    """
+    out, seen = [], set()
+    for clause in PROSE_CLAUSE.split(text or ""):
+        c = clause.strip()
+        if not (6 <= len(c) <= 40):
+            continue
+        if BAD.search(c):
+            continue
+        if not PROSE_ASK.search(c):
+            continue
+        if not _terms(c):
+            continue
+        if any(dice(c, s) >= 0.85 for s in seen):
+            continue
+        seen.add(c)
+        out.append(c)
+    return out
+
+
 def topic_match(q: str, bank: list, limit: int = 2):
     """主题级疑似匹配：用题库自身出现的术语与问题求交集。
 
@@ -193,12 +224,16 @@ def main() -> int:
         rows = rows[:args.limit]
 
     cands, seen_local = [], []
+    silent_pages, prose_pages = [], []
     for r in rows:
         for pi, page in enumerate(r.get("pages", [])):
-            for head, pts in segments(page.get("text", "")):
+            text = page.get("text", "")
+            n_struct = 0
+            for head, pts in segments(text):
                 q, pts2 = split_qa(head, pts)
                 if not usable(q):
                     continue
+                n_struct += 1
                 # 与题库比对（含包含关系，短题干更准）
                 best, bs, how = find_dup(q, bank, args.dup)
                 if bs >= args.dup:
@@ -217,6 +252,29 @@ def main() -> int:
                     "aweme_id": r.get("aweme_id", ""), "url": r.get("url", ""),
                     "desc": r.get("desc", ""), "date": r.get("date", ""),
                 })
+            if n_struct == 0:
+                mined = prose_mine(text)
+                if mined:
+                    prose_pages.append((r.get("aweme_id", ""), str(r.get("desc", ""))[:36], pi, len(mined)))
+                    for q in mined:
+                        best, bs, how = find_dup(q, bank, args.dup)
+                        if bs >= args.dup:
+                            continue
+                        topics = topic_match(q, bank)
+                        if any(dice(q, x["title"]) >= 0.85 for x in seen_local):
+                            continue
+                        seen_local.append({"title": q})
+                        mod, sub = module_of(q)
+                        cands.append({
+                            "title": q, "points": [], "module": mod, "sub": sub,
+                            "priority": "P1", "near": best, "sim": round(bs, 2), "dup_by": how,
+                            "topic_near": topics, "origin": "prose",
+                            "conf": page.get("conf", 0), "img": page.get("img", ""),
+                            "aweme_id": r.get("aweme_id", ""), "url": r.get("url", ""),
+                            "desc": r.get("desc", ""), "date": r.get("date", ""),
+                        })
+                elif text.strip():
+                    silent_pages.append((r.get("aweme_id", ""), str(r.get("desc", ""))[:36], pi, text.strip()[:60]))
 
     Path(args.out).write_text(json.dumps(cands, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"候选 {len(cands)} 道 → {args.out}")
@@ -228,6 +286,14 @@ def main() -> int:
         for c in cands[:12]:
             tp = ("｜同主题:" + ",".join(f"{q}({t})" for q, t in c.get("topic_near", []))) if c.get("topic_near") else ""
             print(f"  [{c['module']}/{c['sub']}] {c['title'][:34]}  (近似 {c['near']} {c['sim']}, conf {c['conf']}){tp}")
+    if prose_pages:
+        print(f"散文体挖掘 {len(prose_pages)} 页（origin=prose，需人工复核）：")
+        for aid, desc, pi, n in prose_pages:
+            print(f"  [{aid}] p{pi} {n} 从句 | {desc}")
+    if silent_pages:
+        print(f"未切题页（0 候选，人工核对原文是否漏题）：{len(silent_pages)}")
+        for aid, desc, pi, prev in silent_pages:
+            print(f"  [{aid}] p{pi} | {desc} | {prev}")
     if args.write:
         print("写卡功能需人工确认题目质量后再开（避免污染题库）；先用 --dry 看清单。")
     return 0
