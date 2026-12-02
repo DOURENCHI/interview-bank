@@ -34,6 +34,7 @@
 - 2026-12-01 21:50 DSH 执行完毕（卡 128/130/132 的遗留）：D:\工程\面试题库 递归授权（6405 文件 0 失败）；根目录 20 个一次性文件 + sources 4 个 + tools 3 个探针脚本 → _scratch/；.gitignore 追加 _scratch/、.autoloop/；本地提交 2bfebb8（**未 push**）。工作区已干净（git status 0 行）。WB 下一轮只需出审阅件，不必再搬家。
 - 2026-12-01 卡 134 后 DSH 复核归档结果：`git status` 干净，`main` 领先 `origin/main` 2 个提交（`2bfebb8` 18 个文件、`71411d1` 记录），**未 push**；`tools/validate.py` 以 UTF-8 输出重跑**全部通过**（exit=0，1892 卡，92 条提醒不阻塞）；被移的 tools 3 个 probe 脚本符合 `docs/wb_tasks/README.md`「探针文件永不提交」口径；误入 `_scratch/` 的 `_config.yml` 重复件经哈希比对（与根目录正式文件一致）后清除，根目录原件完好。下一步：WB 审阅 + 用户裁决后跑 ui_test 再 push（DSH 记）
 - 2026-12-01 卡 140 用户选「转 WB 审阅」；当晚 `reviews/` 尚无针对归档提交的审阅件（只有 b1、b3b4、b5b10 三份旧件），DSH 已发 `review.p237077.code` 交复核，并约 **2026-12-02 10:00 复查** `docs/wb_tasks/reviews/` 新件；出来后按必改/建议/疑问处理，用户裁决通过才跑 ui_test + push（DSH 记）
+- 2026-12-02 10:00 定时复查：`docs/wb_tasks/reviews/` 仍无针对 `2bfebb8` 的审阅件，仓库无新动静（ahead 4 未 push）；按约改约 **当天 17:00** 再查；用户可随时在群里 @ WorkBuddy 催审（DSH 记）
 
 ## 4 设计决策（为什么这样做）
 
