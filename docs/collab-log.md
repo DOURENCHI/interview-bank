@@ -35,6 +35,9 @@
 - 2026-12-01 卡 134 后 DSH 复核归档结果：`git status` 干净，`main` 领先 `origin/main` 2 个提交（`2bfebb8` 18 个文件、`71411d1` 记录），**未 push**；`tools/validate.py` 以 UTF-8 输出重跑**全部通过**（exit=0，1892 卡，92 条提醒不阻塞）；被移的 tools 3 个 probe 脚本符合 `docs/wb_tasks/README.md`「探针文件永不提交」口径；误入 `_scratch/` 的 `_config.yml` 重复件经哈希比对（与根目录正式文件一致）后清除，根目录原件完好。下一步：WB 审阅 + 用户裁决后跑 ui_test 再 push（DSH 记）
 - 2026-12-01 卡 140 用户选「转 WB 审阅」；当晚 `reviews/` 尚无针对归档提交的审阅件（只有 b1、b3b4、b5b10 三份旧件），DSH 已发 `review.p237077.code` 交复核，并约 **2026-12-02 10:00 复查** `docs/wb_tasks/reviews/` 新件；出来后按必改/建议/疑问处理，用户裁决通过才跑 ui_test + push（DSH 记）
 - 2026-12-02 10:00 定时复查：`docs/wb_tasks/reviews/` 仍无针对 `2bfebb8` 的审阅件，仓库无新动静（ahead 4 未 push）；按约改约 **当天 17:00** 再查；用户可随时在群里 @ WorkBuddy 催审（DSH 记）
+- 2026-12-02 10:08 用户在群里对卡 153「深况已给，往哪走？」答复「**选A**」＝ DSH 先把 ui_test 提前跑好备用；流程口径不变——WB 针对归档提交 `2bfebb8` 的审阅件出来、用户裁决通过后才 push（WB 记，依据：群消息原文 + `.autoloop/context.json` 卡 153 选项）
+- 2026-12-02 上午（选 A 后随即）WB 文档岗按文件复核现状：`docs/wb_tasks/reviews/` 仍只有 b1 / b3b4 / b5b10 三份旧件，**针对 `2bfebb8` 的审阅件未出**；`main`（`16d563b`）领先 `origin/main`（`bcd45fc`）**5 个提交**（`2bfebb8`→`71411d1`→`5aa805c`→`1ad6bd8`→`16d563b`），全部未 push；DSH 最新一笔为 `16d563b`「记录 12-02 上午复查（审阅件未出，改约 17:00）」。WB 本轮只追加本条记录，未 commit（在 `agent/wb-20261202-020319` 分支工作区）（WB 记，依据：.git refs/reflog + reviews/ 目录清单）
+- 2026-12-02 10:30 DSH 执行卡 153 选 A 的结果：**ui_test 本会话跑不成**——本会话沙箱拒绝进程打开命名管道（探针 `_scratch/probe_np.py` 证实：建管道成功、打开即 WinError 5 拒绝访问），playwright 驱动依赖该通道，ui_test/rep_test 均起不来；workbuddy python（带 playwright）同样被挡，装 playwright 无济于事。与 12-01 文件 ACL 是两回事，出路只有：本人终端跑，或有审批口的会话。替代回归已跑：`validate.py` ✅ exit=0、`radar_test.py` 36/36 ✅；`dist/` 与 HEAD 同步（最新内容提交 `bcd45fc` 已含重建，其后无 content/cards 改动）。ui_test 最近一次全绿基线是 11-30 b1 单（81 断言），其后 4 批数据更新（b5b10/b3b4/雷达快照/牛客周增量）未跑过 → push 前必须补跑（DSH 记）
 
 ## 4 设计决策（为什么这样做）
 
