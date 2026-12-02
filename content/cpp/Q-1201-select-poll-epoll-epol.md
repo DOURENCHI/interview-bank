@@ -13,7 +13,7 @@ source_type: nowcoder
 source_ref: 牛客面经（华为·Linux 软件开发·二面）
 verified_at: 2026-11-10
 tags: [牛客面经, 华为]
-appearances: ["华为·Linux 软件开发", "蔚来·车载嵌入式"]
+appearances: ["华为·Linux 软件开发", "蔚来·车载嵌入式", "字节跳动·火山引擎"]
 video_src: ""
 video_bv: ""
 video_page: ""
@@ -59,6 +59,7 @@ nc_url: https://www.nowcoder.com/discuss/947059125291118592
 | 2026-07-28 发布 | 蔚来 | 车载嵌入式 | 一面 | [抖音图文](https://www.douyin.com/note/7667518722971047411) | 社区经验 |
 | 2026-11-10 抓取 | 华为 | Linux 软件开发 | 二面 | https://www.nowcoder.com/discuss/947059125291118592 | 社区经验 |
 
+| 2026-10-24 发布 | 字节跳动·火山引擎 | epoll vs select/poll | 一面 | [抖音面经图文](https://www.douyin.com/note/7700197951720897787) | 社区经验 |
 ## 关联项目
 
 - `Linux操作系统速通教程` §网络编程；`华为机考` 无关

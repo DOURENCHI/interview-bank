@@ -12,7 +12,7 @@ status: answered
 source_type: self_doc
 source_ref: 方向与规划/项目/毕设/本科毕设_面试口述稿与专业问答_完整版.pdf
 verified_at: 2026-11-09
-appearances: ["拓竹科技·嵌入式软件"]
+appearances: ["拓竹科技·嵌入式软件", "抖音教学b7·485 抗扰与距离"]
 tags: [项目深挖, 毕设, 图文]
 auto: true
 proj_seed: true
@@ -106,3 +106,5 @@ proj_seed: true
 | 2026-10-22 发布 | 拓竹科技 | 嵌入式软件 | 面经 | [抖音面经图文](https://www.douyin.com/note/7699438306455959784) | 社区经验 |
 | 2026-10-24 发布 | 未注名 | 嵌入式软件 | 面经 | [抖音面经图文](https://www.douyin.com/note/7700175105700088960) | 社区经验 |
 
+
+| 2026-10-26 发布 | 抖音教学b7 | 485 抗扰与距离 | 教学图文 | [抖音图文](https://www.douyin.com/note/7700762009327236223) | 社区经验 |
