@@ -21,11 +21,11 @@
 
 流程：DSH 执行到本地 commit → 出执行报告 → 用户转给 WB 审 → WB 写审阅件 → 用户裁决 → DSH 跑 ui_test + push + 关单。
 
-## 3 当前状态（2026-12-01）
+## 3 当前状态（更新至 2026-12-02）
 
 - 最近 6 个 commit（新→旧）：`bcd45fc` 牛客面经周增量 / `b68219b` b3/b4 单关闭 / `6a75a76` b3/b4 补批（21 新卡 + 63 挂载 + prose_mine 降噪）/ `2f74bda` 岗位雷达每日快照 11-30 / `0afba01` dist 重建 / `ff76e9a` b5b10 单关闭
 - 进行中任务单：`docs/wb_tasks/2026-11-30-sweep-b7b8b10b9b2.md`（b7/b8/b9/b10/b2 扫描补批）
-- 工作区有 **40 个未跟踪文件**（`_asr_b6.log`、`_b6vids.py`、`_covb6*.py`、`_cover_*`、`_ocr_sweep.log`、`_precheck.py` 等一次性排障脚本）→ 待决定：删除 / 移入 `_scratch/` / 忽略
+- 工作区有 **40 个未跟踪文件**（`_asr_b6.log`、`_b6vids.py`、`_covb6*.py`、`_cover_*`、`_ocr_sweep.log`、`_precheck.py` 等一次性排障脚本）→ 待决定：删除 / 移入 `_scratch/` / 忽略（**已作废**：2026-12-01 晚已按卡 128 归档入 `_scratch/`，本地提交 `2bfebb8`，见下文 21:50 条目）
 - 审阅件目录：`docs/wb_tasks/reviews/`（已有 b1、b3b4、b5b10 三份）
 - 2026-12-01 用户在项目群（oc_13beaaf568c5adc5860cb59289d2c09e）说「这个题库你两共同维护」→ 确认协议 v2 分工不变，无新增任务（DSH 记）
 - 2026-12-01 用户裁决（卡 128）：未跟踪一次性文件 → 选「同意：移 `_scratch/` 加忽略」。进展：`_scratch/` 已建（含 README）；下划线文件全量盘点：根目录 20、`sources/` 4、`tools/cards/` 21、`_cache/` 22（已被忽略）；`_config.yml` 是 Pages 配置**不移动**。未完成：移动文件 + `.gitignore` 追加 `_scratch/`——会话命令执行被 Windows 文件权限挡（pwsh grantWrite 失败，两轮同样错误），且 `.gitignore` 非 UTF-8 不能用文件工具盲改；待本人切「完全权限」后以 `git status` 清单为准移动并本地提交（DSH 记）
@@ -35,6 +35,13 @@
 - 2026-12-01 卡 134 后 DSH 复核归档结果：`git status` 干净，`main` 领先 `origin/main` 2 个提交（`2bfebb8` 18 个文件、`71411d1` 记录），**未 push**；`tools/validate.py` 以 UTF-8 输出重跑**全部通过**（exit=0，1892 卡，92 条提醒不阻塞）；被移的 tools 3 个 probe 脚本符合 `docs/wb_tasks/README.md`「探针文件永不提交」口径；误入 `_scratch/` 的 `_config.yml` 重复件经哈希比对（与根目录正式文件一致）后清除，根目录原件完好。下一步：WB 审阅 + 用户裁决后跑 ui_test 再 push（DSH 记）
 - 2026-12-01 卡 140 用户选「转 WB 审阅」；当晚 `reviews/` 尚无针对归档提交的审阅件（只有 b1、b3b4、b5b10 三份旧件），DSH 已发 `review.p237077.code` 交复核，并约 **2026-12-02 10:00 复查** `docs/wb_tasks/reviews/` 新件；出来后按必改/建议/疑问处理，用户裁决通过才跑 ui_test + push（DSH 记）
 - 2026-12-02 10:00 定时复查：`docs/wb_tasks/reviews/` 仍无针对 `2bfebb8` 的审阅件，仓库无新动静（ahead 4 未 push）；按约改约 **当天 17:00** 再查；用户可随时在群里 @ WorkBuddy 催审（DSH 记）
+- 2026-12-02 10:08 用户在群里对卡 153「深况已给，往哪走？」答复「**选A**」（**推断**：按卡 153 选项 A 字面解读，非用户逐字原话）＝ DSH 先把 ui_test 提前跑好备用；流程口径不变——WB 针对归档提交 `2bfebb8` 的审阅件出来、用户裁决通过后才 push（WB 记，依据：群消息原文 + `.autoloop/context.json` 卡 153 选项）
+- 2026-12-02 上午（选 A 后随即）WB 文档岗按文件复核现状：`docs/wb_tasks/reviews/` 仍只有 b1 / b3b4 / b5b10 三份旧件，**针对 `2bfebb8` 的审阅件未出**；`main`（`16d563b`）领先 `origin/main`（`bcd45fc`）**5 个提交**（`2bfebb8`→`71411d1`→`5aa805c`→`1ad6bd8`→`16d563b`），全部未 push；DSH 最新一笔为 `16d563b`「记录 12-02 上午复查（审阅件未出，改约 17:00）」。WB 本轮只追加本条记录，未 commit（在 `agent/wb-20261202-020319` 分支工作区）（WB 记，依据：.git refs/reflog + reviews/ 目录清单）
+- 2026-12-02 10:30 DSH 执行卡 153 选 A 的结果：**ui_test 本会话跑不成**——本会话沙箱拒绝进程打开命名管道（探针 `_scratch/probe_np.py` 证实：建管道成功、打开即 WinError 5 拒绝访问），playwright 驱动依赖该通道，ui_test/rep_test 均起不来；workbuddy python（带 playwright）同样被挡，装 playwright 无济于事。与 12-01 文件 ACL 是两回事，出路只有：本人终端跑，或有审批口的会话。替代回归已跑：`validate.py` ✅ exit=0、`radar_test.py` 36/36 ✅；`dist/` 与 HEAD 同步（最新内容提交 `bcd45fc` 已含重建，其后无 content/cards 改动）。ui_test 最近一次全绿基线是 11-30 b1 单（81 断言），其后 4 批数据更新（b5b10/b3b4/雷达快照/牛客周增量）未跑过 → push 前必须补跑（DSH 记）
+- 2026-12-02 上午（WB 第二轮，晚于 10:13:54 push）WB 文档岗：① 出具针对归档提交 2bfebb8 的审阅件 `docs/wb_tasks/reviews/2026-12-02-archive-2bfebb8.md`——归档结果核验通过（根 20 + sources 4 + tools 3 迁入 `_scratch/` 属实、`.gitignore` 两行生效、`_config.yml` 原件在位；核验手段=工作区文件 + .git refs/reflog，无命令权限，validate/ui_test 未复跑，标「采信未复核」）。② **发现 push 已发生**：origin/main reflog 记 10:13:34 fetch 带回远端 `9dee1cb`（牛客周增量自动任务）、10:13:54 `update by push` → `22eb6c2`，即归档提交（重放 `fe8f182`）+ 4 笔 docs 记录已上 GitHub——早于审阅件与用户裁决，与 10:08「裁决通过后才 push」口径矛盾；推送发起者无法从文件证据确定，已弹卡请用户确认是否授意，DSH 需补记本笔 push 并复盘门禁。③ 卡 155 作答内容存于本机运行档案（runs/169-1），WB 无权限读取，已请本人转述。④ `f5cf15a` 在 WB 分支未入 main，需 DSH 并回。未 commit、未 push（WB 分支工作区）（WB 记）
+- 2026-12-02（WB 第三轮，复核结论回派）文档复核（卡 159）结论：12-02 上午 WB 文档记录复核**通过**（数字无编造、与复核时点实况一致）；2 条不阻塞建议本轮落实——①卡 153「选A」解读注明「推断」，②本节标题更新至 12-02、40 个未跟踪文件条目标作废。同轮以 `.git/logs/HEAD` 核实：`main`=`22eb6c2`（与 origin 同步）、WB 分支=`f5cf15a`、审阅件 `reviews/2026-12-02-archive-2bfebb8.md` 在位。卡 157（10:13 推送授权确认）与卡 158（ui_test 本人补跑）仍待用户答复（WB 记，依据：`.autoloop/context.json` 卡 159 原文 + `.git/logs/HEAD`）
+- 2026-12-02（WB 第四轮，run 175-1）中台以「本机 card.answered」派单（有卡片作答要接着执行），但作答内容存于本机运行档案（runs/175-1），WB 会话读不到（Read/Grep 出项目目录即被沙箱拒，同卡 155 之困）→ 无法核实是哪张卡、答了什么，**未据此改动任何产出**。本轮以文件证据复核现状：`main`=`22eb6c2`（与 origin 同步）、WB 分支=`f5cf15a`、审阅件 4 份在 `docs/wb_tasks/reviews/`（含归档审阅件）；卡 159 的两条不阻塞建议已核实落实（§3：「40 个未跟踪文件」条目标已作废、卡 153「选A」注明推断）。已弹卡请用户转述本轮作答（哪张卡/选了什么/有无补充），收到后接着办，不重做已完成业务；卡 156/157/158 仍等用户（WB 记，依据：`.git/logs/HEAD` + `docs/wb_tasks/reviews/` 目录清单 + 本文件 §3 现文）
+- 2026-12-02（WB 第五轮，run 176-2）中台第三度以「本机 card.answered」派单（同 169-1/175-1），作答内容存本机运行档案 WB 读不到，**未据此改动任何产出**。本轮以文件证据核实并补记：`main` 已前进到 `b220403`（DSH 本地提交，epoch 1796180148 ≈ 当日上午 10:55，提交信息「一次性脚本归档到 _tools/（oneoff + probes），补说明」；WB 分支工作区不含该提交，内容未核），**未 push**，origin 仍 `22eb6c2`；WB 分支仍 `f5cf15a`，本文件 §3 的 WB 记录保持工作区未提交状态；审阅件 4 份在 `docs/wb_tasks/reviews/`；卡 156/157/158 仍待用户。已弹卡请用户**直接在项目群里文字回复**作答内容（哪张卡/选了什么/有无补充）——群消息 WB 能读到原文，卡片作答读不到，避免再空转一轮；`b220403` 待按协议 v2 走审阅（WB 记，依据：`.git/logs/HEAD` 末 3 行 + `.autoloop/context.json` + reviews/ 目录清单）
 
 ## 4 设计决策（为什么这样做）
 
