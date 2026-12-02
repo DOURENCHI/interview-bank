@@ -1330,6 +1330,21 @@
       "extra": []
     },
     {
+      "name": "商米",
+      "tier": "watch",
+      "nc_keywords": [
+        "商米",
+        "商米科技",
+        "SUNMI"
+      ],
+      "roles": [
+        "A",
+        "E"
+      ],
+      "main": "A · SDK / 基础软件",
+      "extra": []
+    },
+    {
       "name": "阿里巴巴",
       "tier": "watch",
       "nc_keywords": [
