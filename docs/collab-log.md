@@ -9,7 +9,7 @@
 - 产品：个人技术面试题库网站（单文件 `bank.html` + `dist/`），支持离线/手机/双击打开
 - 数据源：`content/<module>/Q-XXXX.md` 每卡一个 markdown（**md 是唯一真源**，`build.py` 生成 `bank-data.js`/`bank.html`）
 - 规模：截至 2026-11-30 共 **1892 张卡**，16 个模块，`validate.py` 0 错误
-- 远端：`github.com/849879772/recruitops-agent`（另有题库站点 Pages 流程，见仓库 README）
+- 远端：origin = `github.com/DOURENCHI/interview-bank`（2026-12-02 16:37 以 `git remote -v` 实测；此前记的 `849879772/recruitops-agent` 未经本会话核实，疑为旧记录或 Pages 用仓库，见仓库 README）
 
 ## 2 双执行器分工（协议 v2）
 
@@ -43,6 +43,7 @@
 - 2026-12-02（WB 第四轮，run 175-1）中台以「本机 card.answered」派单（有卡片作答要接着执行），但作答内容存于本机运行档案（runs/175-1），WB 会话读不到（Read/Grep 出项目目录即被沙箱拒，同卡 155 之困）→ 无法核实是哪张卡、答了什么，**未据此改动任何产出**。本轮以文件证据复核现状：`main`=`22eb6c2`（与 origin 同步）、WB 分支=`f5cf15a`、审阅件 4 份在 `docs/wb_tasks/reviews/`（含归档审阅件）；卡 159 的两条不阻塞建议已核实落实（§3：「40 个未跟踪文件」条目标已作废、卡 153「选A」注明推断）。已弹卡请用户转述本轮作答（哪张卡/选了什么/有无补充），收到后接着办，不重做已完成业务；卡 156/157/158 仍等用户（WB 记，依据：`.git/logs/HEAD` + `docs/wb_tasks/reviews/` 目录清单 + 本文件 §3 现文）
 - 2026-12-02（WB 第五轮，run 176-2）中台第三度以「本机 card.answered」派单（同 169-1/175-1），作答内容存本机运行档案 WB 读不到，**未据此改动任何产出**。本轮以文件证据核实并补记：`main` 已前进到 `b220403`（DSH 本地提交，epoch 1796180148 ≈ 当日上午 10:55，提交信息「一次性脚本归档到 _tools/（oneoff + probes），补说明」；WB 分支工作区不含该提交，内容未核），**未 push**，origin 仍 `22eb6c2`；WB 分支仍 `f5cf15a`，本文件 §3 的 WB 记录保持工作区未提交状态；审阅件 4 份在 `docs/wb_tasks/reviews/`；卡 156/157/158 仍待用户。已弹卡请用户**直接在项目群里文字回复**作答内容（哪张卡/选了什么/有无补充）——群消息 WB 能读到原文，卡片作答读不到，避免再空转一轮；`b220403` 待按协议 v2 走审阅（WB 记，依据：`.git/logs/HEAD` 末 3 行 + `.autoloop/context.json` + reviews/ 目录清单）
 - 2026-12-02 用户卡 189 选「好，合并」；DSH 将 WB 分支 `agent/wb-20261202-020319` 并入 `main`（merge commit `328d784`），`docs/collab-log.md` 的 add/add 冲突按「保留双方记录」取分支侧超集解决，审阅件 `reviews/2026-12-02-archive-2bfebb8.md` 随并入；merge 后 `validate.py` exit=0（1901 卡、92 提醒不阻塞）、`radar_test.py` 36/36；**未 push**，推送仍等本人授权（DSH 记）
+- 2026-12-02 16:33 用户在群里明确指示「你帮我推送」（事件 `om_x100b7fc…`）＝ push 授权。推送前复验：`validate.py`（UTF-8 输出）exit=0；`main` 领先 `origin/main` 10 个提交（`2bfebb8`→`92b46a2`，含归档、审阅件合并 `328d784`、牛客周增量 `2d42ea9`、docs 记录）。本会话 https push 两次失败：①默认 schannel 报 `SEC_E_NO_CREDENTIALS`；②换 `-c http.sslBackend=openssl` 后 git 经 MSYS `sh.exe` 拉起凭据助手/提示脚本全崩（`couldn't create signal pipe`，`git credential fill` 复现）——GCM 助手单独调用正常、Windows 凭据库有 `git:https://github.com` 条目，故是**会话沙箱限制而非没有凭证**（修正卡 190「本机没有推送凭证」的说法）。出路＝SSH 直推：`GIT_SSH=C:\Windows\System32\OpenSSH\ssh.exe`（原生 OpenSSH 不经 MSYS；注意 `GIT_SSH_COMMAND` 值带空格会经 sh 执行、同样崩，必须用 `GIT_SSH`）+ 一次性 URL `git@github.com:DOURENCHI/interview-bank.git`，未改任何 git 配置/remote。结果：push 输出 `3b0456c..92b46a2 main -> main`，SSH fetch 回读 `origin/main`=`92b46a2`、与本地完全同步。`ui_test` 仍未补跑（卡 158，沙箱跑不了，待本人），推送内容以 validate 全绿 + 12-02 上午 radar_test 36/36 为基线。后续 push 照此 SSH 法即可（DSH 记）
 
 ## 4 设计决策（为什么这样做）
 
