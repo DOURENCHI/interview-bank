@@ -112,3 +112,5 @@ adar.yml 每日 09:30 跑） | 已建规则「岗位雷达早报」 |
 - 回归：validate 0 错误（1909 卡）、build 通过、gen_taxonomy 1909 题/16 模块、audit 缺来源 0；可疑对 3 组均为存量（新增的 Q-2331/Q-5686 对两卡本批未改动，判定上一报告滞后，见报告 §6.2）。
 - 产物：`docs/wb_tasks/2026-11-30-sweep-b7b8b10b9b2-report.md`；判重留档 `_scratch/decisions_b*.json`（git-ignored）。
 - 待办：WB 审阅（reviews/<单号>.md）→ 用户裁决 → ui_test + push（协议 v2，push 需用户单独决策）。
+
+- 2026-12-03 08:4x DSH（卡 2 与 3 处理）：①**ui_test 已补跑通过**——此前两轮记录称「沙箱跑不了」，实为环境问题：用 `C:\Users\DOUDOU\.workbuddy\binaries\python\envs\default\Scripts\python.exe`（含 playwright）+ `PYTHONIOENCODING=utf-8`（否则 GBK 打印 ✓ 报 UnicodeEncodeError），`tools/ui_test.py` 全项通过，末行 `OK 全部通过`，无 JS 运行时错误。卡 158 可关。②远端同步核查：`HEAD=f97c3fe`、`origin/main=f97c3fe`、未推送 0、工作区 0 改动——12-02 的推送已全部上远端（含雷达快照 `f97c3fe`），无待推提交。③remote 由 https 改为 SSH（`git@github.com:DOURENCHI/interview-bank.git`），`git fetch` exit=0，解决早报里 `SEC_E_NO_CREDENTIALS` 的拉取失败。④「代码定夺/文档定夺」的 emits 已补（只在结论为「要求修改」时回发 `review.<slug>.code`/`review.<slug>.doc`，通过时不发），5 个项目的规则已重建，`agent-autoloop check` = 规则没问题（43 条）（DSH 记）
