@@ -143,6 +143,37 @@ def main() -> int:
         ok.append(("空结果提示", pg.evaluate("getComputedStyle(document.querySelector('#empty')).display !== 'none'")))
         pg.click("#empty_clear"); pg.wait_for_timeout(300)
         ok.append(("清除全部筛选", pg.evaluate("document.querySelector('#q').value === '' && document.querySelectorAll('#list .q').length > 0")))
+        # 多词 AND 搜索（2026-12-04）
+        pg.fill("#q", "kv 量化"); pg.wait_for_timeout(350)
+        n_multi = pg.evaluate("document.querySelectorAll('#list .q').length")
+        ok.append(("多词 AND 搜索", 0 < n_multi < 800))
+        pg.fill("#q", ""); pg.wait_for_timeout(300)
+        # 批量操作：勾选 → 批量自评 3 → 计数与记录
+        pg.evaluate("document.querySelector('#list .qsel').click()")
+        pg.wait_for_timeout(120)
+        ok.append(("批量条出现", pg.evaluate("getComputedStyle(document.querySelector('#batchbar')).display !== 'none' && document.querySelector('#batch_n').textContent === '1'")))
+        bid = pg.evaluate("document.querySelector('#list .qsel').dataset.sel")
+        pg.click("#batchbar [data-b='g3']"); pg.wait_for_timeout(400)
+        ok.append(("批量自评生效", pg.evaluate(f"review['{bid}'] && review['{bid}'].g === 3")))
+        ok.append(("批量条收起", pg.evaluate("getComputedStyle(document.querySelector('#batchbar')).display === 'none'")))
+        # 导出复习单（下载事件）
+        pg.fill("#q", ""); pg.wait_for_timeout(200)
+        dl_name = ""
+        try:
+            with pg.expect_download(timeout=5000) as dl:
+                pg.click("#exp_md")
+            dl_name = dl.value.suggested_filename
+        except Exception as e:
+            dl_name = "ERR:" + str(e)[:60]
+        ok.append(("导出复习单", dl_name.endswith(".md")))
+        # 手机窄屏：筛选抽屉按钮可见、点开能露出 chips（2026-12-04）
+        pg.set_viewport_size({"width": 420, "height": 820})
+        pg.wait_for_timeout(200)
+        vis = pg.evaluate("getComputedStyle(document.querySelector('#mfilter')).display !== 'none'")
+        pg.click("#mfilter"); pg.wait_for_timeout(150)
+        shown = pg.evaluate("getComputedStyle(document.querySelector('#chips')).display !== 'none'")
+        ok.append(("手机筛选抽屉", vis and shown))
+        pg.set_viewport_size({"width": 1366, "height": 900}); pg.wait_for_timeout(150)
         ok.append(("最近记录有内容", pg.evaluate("document.querySelectorAll('#h_hist .hitem').length >= 2")))
 
         # 10. 分析视图（回归）：5 卡 + 8 柱 + 模块行

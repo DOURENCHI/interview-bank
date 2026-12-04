@@ -568,6 +568,13 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .qcard b{display:block;font-size:15px;margin-bottom:3px}
 .qcard small{font-size:12px;color:var(--muted);line-height:1.5;display:block}
 .hgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+/* 批量勾选与批量操作条 */
+.qsel{width:15px;height:15px;margin-top:6px;accent-color:var(--acc);cursor:pointer;flex:0 0 auto}
+#batchbar{display:none;position:sticky;top:0;z-index:6;gap:6px;align-items:center;flex-wrap:wrap;
+  padding:8px 12px;margin:0 0 8px;border-radius:10px;background:var(--card);
+  border:1px solid var(--line);box-shadow:var(--shadow);font-size:13px}
+#batchbar b{color:var(--acc)}
+.only-phone{display:none}
 @media(max-width:900px){.hgrid{grid-template-columns:1fr}}
 .panel{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
 .panel h3{margin:0 0 8px;font-size:14px;color:var(--muted)}
@@ -724,6 +731,14 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .radv{margin:8px 0 0;padding-left:22px;font-size:14px;line-height:1.9}
 .radv li{margin:2px 0}
 .rfoot{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+@media(max-width:720px){
+  .only-phone{display:inline-block}
+  .brow{overflow-x:auto;white-space:nowrap}
+  .chips{display:none}
+  .bar.filters-open .chips{display:flex;flex-wrap:wrap}
+  .bar.filters-open details.moref{display:block}
+  #batchbar{position:fixed;left:8px;right:8px;bottom:8px;top:auto;margin:0}
+}
 @media(max-width:640px){
   h1{font-size:20px}.qt{flex:1 1 100%}.wrap{padding:0 12px 60px}
   .bar{gap:6px}input[type=search]{flex:1 1 100%}
@@ -887,6 +902,8 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
     <button id="rep_tut" class="mini" title="按牛客面试宝典的章节目录刷题（分析视图顶部）">📚 考点地图</button>
     <button id="preset_save" class="mini" title="E1：把当前筛选+chips 组合存为命名预设，随时一键恢复">⭐ 存预设</button>
     <select id="preset_sel" title="应用已存的筛选预设（Alt+点选项 = 删除该预设）" style="max-width:130px"><option value="">预设…</option></select>
+    <button id="exp_md" class="mini" title="把薄弱题与错题导出成 Markdown 复习单（含追问与你的草稿）">📄 导出复习单</button>
+    <button id="mfilter" class="mini only-phone" title="展开/收起筛选">筛选</button>
   </div>
   <div class="tutbanner" id="tutbanner" hidden></div>
   <div class="chips" id="chips">
@@ -961,6 +978,16 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 </div>
 <div class="hint" id="hint"></div>
 
+<div id="batchbar">
+  <span>已选 <b id="batch_n">0</b> 题</span>
+  <button class="mini" data-b="wrong">标错</button>
+  <button class="mini" data-b="unwrong">取消标错</button>
+  <button class="mini" data-b="g1">1 不会</button>
+  <button class="mini" data-b="g2">2 想不起</button>
+  <button class="mini" data-b="g3">3 掌握</button>
+  <button class="mini" data-b="g4">4 牢固</button>
+  <button class="mini" data-b="clear">取消选择</button>
+</div>
 <div id="list"></div>
 <div class="empty" id="empty" style="display:none">
   <div>没有匹配的题目</div>
@@ -1309,6 +1336,20 @@ let LASTHIT = [];            // 最近一次渲染命中的题，供模拟面试
 let tutFilter = null;        // 宝典章节筛选：{ids:Set, label}（点「练这一章」写入）
 let corpFilter = '';         // 企业题库筛选：公司名；不走 TARGETS 下拉，覆盖面经里出现的全部公司
 let tutTab = ((TUT.tutorials || [])[0] || {}).id;
+// 术语同义词：搜一个词也能命中它的常见叫法（够用即可，不求全）
+const SYN = {
+  '显存': ['oom', 'kv', 'vram', 'hbm', 'memory'],
+  'oom': ['显存', 'ooms', 'memory'],
+  'kv': ['kv cache', 'pagedattention', '缓存'],
+  '推理': ['serving', 'inference', 'vllm', '部署'],
+  '并行': ['tp', 'pp', 'ep', 'dp', 'allreduce'],
+  '量化': ['int8', 'fp8', 'awq', 'gptq', 'int4'],
+  '调度': ['batching', 'scheduler', '排队'],
+  '算子': ['kernel', 'cuda', 'triton'],
+  '性能': ['latency', 'throughput', 'mfu', '瓶颈'],
+  '多态': ['virtual', 'vtable', '虚函数'],
+  '智能指针': ['shared_ptr', 'unique_ptr', 'weak_ptr', 'raii'],
+};
 function revState(q){
   const r = review[q.id];
   if (!r) return 'never';
@@ -1395,6 +1436,8 @@ function card(q){
   const stars = '★'.repeat(df) + '☆'.repeat(Math.max(0, 3 - df));
   return `<article class="q" data-id="${q.id}">
     <div class="qh">
+      <input type="checkbox" class="qsel" data-sel="${q.id}" title="选中后可批量操作"
+        ${batchSel.has(q.id) ? 'checked' : ''}>
       <span class="pid">${q.id}</span>
       <span class="pri ${q.priority}">${q.priority}</span>
       <div class="qt">${hl(q.title)}</div>
@@ -1652,10 +1695,12 @@ function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下
     const hay = (q.title + ' ' + q.id + ' ' + q.tags.join(' ') +
                  ' ' + (q.sub || '') + ' ' + (q.appearances || []).join(' ') +
                  ' ' + qText(q));  // qText 已小写
-    if (hay.includes(kw)) return true;
-    if (kwCo && coHit(q, kwCo)) return true;
-    if (kwRl && roleHit(q, kwRl)) return true;
-    return false;
+    // 空格分隔 = AND；每个词再按同义词表扩展（2026-12-04）
+    return kw.split(/\s+/).filter(Boolean).every(term => {
+      const cands = [term, ...(SYN[term] || [])];
+      return cands.some(x => hay.includes(x)) ||
+             (kwCo && coHit(q, kwCo)) || (kwRl && roleHit(q, kwRl));
+    });
   });
 
   // E4 排序（默认保持原有顺序；qsort 选择后重排 LASTHIT 前的 hit）
@@ -1676,6 +1721,7 @@ function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下
   }
 
   list.innerHTML = hit.map(card).join('');
+  syncBatch();
   LASTHIT = hit; fcur = -1;
   $('empty').style.display = hit.length ? 'none' : 'block';
   // 搜索/筛选时自动展开，省一次点击；自测模式下不展开，先自己答
@@ -1828,7 +1874,86 @@ function setGrade(qid, v){
   return fcard;
 }
 
+// ---- 批量操作 ----
+const batchSel = new Set();
+function updateBatchBar(){
+  const bar = $('batchbar');
+  if (!bar) return;
+  bar.style.display = batchSel.size ? 'flex' : 'none';
+  $('batch_n').textContent = batchSel.size;
+}
+function syncBatch(){
+  [...document.querySelectorAll('.qsel')].forEach(cb => {
+    cb.checked = batchSel.has(cb.dataset.sel);
+  });
+  updateBatchBar();
+}
+$('batchbar').addEventListener('click', e => {
+  const btn = e.target.closest('[data-b]'); if (!btn) return;
+  const act = btn.dataset.b;
+  if (act === 'clear') { batchSel.clear(); syncBatch(); return; }
+  const ids = [...batchSel].filter(id => QBY[id]);
+  if (act === 'wrong') {
+    ids.forEach(id => wrong.add(id));
+    lsSet(WRONG_KEY, [...wrong]);
+  } else if (act === 'unwrong') {
+    ids.forEach(id => wrong.delete(id));
+    lsSet(WRONG_KEY, [...wrong]);
+  } else if (act[0] === 'g') {
+    const v = +act.slice(1);
+    ids.forEach(id => setGrade(id, v));
+  }
+  batchSel.clear();
+  render();
+});
+
+// ---- 导出 Markdown 复习单 ----
+function exportReviewMarkdown(){
+  const ids = [...new Set([...wrong, ...Object.keys(review).filter(id => review[id].g <= 2)])]
+    .filter(id => QBY[id]);
+  if (!ids.length) { alert('还没有薄弱题或错题——先在训练卡或题库里自评 1~2 分试试。'); return; }
+  const d = new Date();
+  const pad = n => String(n).padStart(2, '0');
+  const lines = [`# 面试复习单 ${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`,
+    '', `共 ${ids.length} 题（错题本 + 自评≤2）。每题：题目、追问、来源、你的草稿。`, ''];
+  ids.sort().forEach(id => {
+    const q = QBY[id];
+    lines.push(`## ${q.id} ${q.title}`, '');
+    lines.push(`- 模块：${q.moduleName || q.module} ｜ 子方向：${q.sub || '-'} ｜ 优先级：${q.priority}`);
+    if (review[id]) lines.push(`- 上次自评：${review[id].g}`);
+    if (wrong.has(id)) lines.push('- 在错题本中');
+    const fs = followOf(q);
+    if (fs.length) {
+      lines.push('', '**高频追问**');
+      fs.forEach((x, i) => lines.push(`${i + 1}. ${x}`));
+    }
+    const note = (MOCK && MOCK.notes && MOCK.notes[id]) ? MOCK.notes[id] : '';
+    if (note.trim()) lines.push('', '**我的草稿**', '', '```', note.trim(), '```');
+    if (q.sourceRef) lines.push('', `来源：${q.sourceRef}`);
+    lines.push('');
+  });
+  const blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `面试复习单_${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}.md`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+}
+$('exp_md').addEventListener('click', exportReviewMarkdown);
+$('mfilter').addEventListener('click', () => {
+  document.querySelector('.bar').classList.toggle('filters-open');
+});
+
 list.addEventListener('click', e => {
+  // 批量勾选：只切选中态，不触发展开
+  const sel = e.target.closest('.qsel');
+  if (sel) {
+    e.stopPropagation();
+    const id = sel.dataset.sel;
+    sel.checked ? batchSel.add(id) : batchSel.delete(id);
+    updateBatchBar();
+    return;
+  }
   // F1 相关题互链：点击 → 题库搜索定位该题
   const rq = e.target.closest('.rq[data-rq]');
   if (rq) {
