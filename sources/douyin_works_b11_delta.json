@@ -2,454 +2,114 @@
  "profile": [],
  "works": [
   {
-   "aweme_id": "7710890984250346794",
-   "desc": "lingbot具身比赛冠军队伍经验介绍｜直播回放下 很开心邀请到了在具身公司的算法负责人分享经验，学到了很多，经同意后放出直播回放，希望大家能有收获～\n#抖音科研人请集合 #AI新星计划 #硬核玩家计划 #具身智能 #访谈",
+   "aweme_id": "7712867362483047722",
+   "desc": "技术的本质居然是A+B 《技术的本质》是复杂经济学开创者之一布莱恩·阿瑟写的书，观点很干脆：所有技术都是其他技术的组合，一层层往下拆，最底下是对自然现象的利用，说白了就是科研人审稿最看不上的 A 加 B。这期拿电脑和 Transformer",
    "type": "video",
    "images": [],
-   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-dy/dc3b3cc5e94f4da89c935ca17b775f9f~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=IK89LM7sTv4kvO0igTIJpPkdmBM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101143F363F829E15B7CAF541C",
-   "create_time": 1795331720,
-   "date": "2026-11-22",
-   "url": "https://www.douyin.com/video/7710890984250346794"
+   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-dy/282838a402034b64b07263d1852d7ef3~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111727600&x-signature=mcty3qWsdQJsDJjxhLPsyAPpEmY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026120415070571954C5CC5EAB396C696",
+   "create_time": 1795791898,
+   "date": "2026-11-27",
+   "url": "https://www.douyin.com/video/7712867362483047722"
   },
   {
-   "aweme_id": "7710888899052195114",
-   "desc": "lingbot具身比赛冠军队伍经验介绍｜直播回放上 很开心邀请到了具身挑战赛冠军队伍成员分享经验，学到了很多，经同意后放出直播回放，希望大家能有收获～\n#直播回放 #抖音科研人请集合 #AI新星计划 #具身智能",
+   "aweme_id": "7712052141623348514",
+   "desc": "拆解自变量WALL-OSS-1.0具身基础模型 自变量机器人发布新一代具身基础模型 WALL-OSS-1.0：在 312 项自测真机任务中不看示范、不做微调，零样本成功率做到 55.1%。模型把动作提前到预训练阶段和视觉语言从头联合训练，配",
    "type": "video",
    "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/dc5ea782f28a4da6a97290a10e0d32b3~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=K2kP5YVtvCTUYaeKJ1yM5uqqnBQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101143F363F829E15B7CAF541C",
-   "create_time": 1795331236,
-   "date": "2026-11-22",
-   "url": "https://www.douyin.com/video/7710888899052195114"
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/6dddcd40f1e241cd926272d99d0ee848~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111727600&x-signature=8L4%2F3EJEW4tZn6%2Fn%2F06NDbUysI8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026120415070571954C5CC5EAB396C696",
+   "create_time": 1795602145,
+   "date": "2026-11-25",
+   "url": "https://www.douyin.com/video/7712052141623348514"
   },
   {
-   "aweme_id": "7710466963377507610",
-   "desc": "真机部署方法总结（上） 同一份权重，模型不重训，只改两个部署参数，Dream Machines 在一条产线上做双臂插装，成功率就从 53% 到了 93%。这说明了真机部署的重要性；这个系列就给大家总结一下有用的真机部署实用方法，我们上集先从",
+   "aweme_id": "7711355318051163419",
+   "desc": "真机部署方法总结（下） 这一集是真机部署方法总结的下集，讲开训之前和数据这一侧要定下来的事：动作写成相对动作、按分位数归一化、关节做滑窗平均；输入少喂状态、腕部装广角相机、部署时修掉干扰物；采完数据先对齐各路延迟、去掉静止帧，再用八条标准看",
    "type": "video",
    "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/271c568f22d744a2b8c738aeeb471b0d~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=BoSsV1aCbMHGVvK1X4G%2FZj1QFn8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101143F363F829E15B7CAF541C",
-   "create_time": 1795232991,
-   "date": "2026-11-21",
-   "url": "https://www.douyin.com/video/7710466963377507610"
+   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-dy/e763c5b7b46c4f5b82318577d3879ecb~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111727600&x-signature=rl1TdF6arN5xDpKoq%2BvQ%2BOPmtss%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026120415070571954C5CC5EAB396C696",
+   "create_time": 1795439831,
+   "date": "2026-11-23",
+   "url": "https://www.douyin.com/video/7711355318051163419"
   },
   {
-   "aweme_id": "7710248709477694655",
-   "desc": "预约直播。明晚（11 月 21 日周六）9:00 很荣幸邀请了蚂蚁灵波挑战赛第一名TARS战队成员做客直播间来讲讲比赛过程和一些有用的经验，大家感兴趣的可以关注一下明天的直播哦#具身智能 #直播 #机器人",
+   "aweme_id": "7715337938268291658",
+   "desc": "",
    "type": "note",
-   "images": [
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c001/oYAgDEKIBkgcCCTXgifhAXAACibqA1AA04leEA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=i65fr0CGf5oM9ODLvkW9%2Bdveh9E%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129101143F363F829E15B7CAF541C"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oYAgDEKIBkgcCCTXgifhAXAACibqA1AA04leEA~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=tqxiOTegy%2FJxWCY9HLy7k4MXI10%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129101143F363F829E15B7CAF541C",
-   "create_time": 1795182170,
-   "date": "2026-11-20",
-   "url": "https://www.douyin.com/note/7710248709477694655"
-  },
-  {
-   "aweme_id": "7709829820233895208",
-   "desc": "拆解华为云CloudRobo具身世界模型 华为云 11 月 16 日发布的具身世界模型 CloudRobo-WM1.2 同步放出了 50 页技术报告，这期顺着报告把世界动作模型 WAM 的核心思路拆解清楚。WAM 在输出机器人动作的同时会预",
-   "type": "video",
    "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/a947bcc6c79347b284f12cc64cff6bd9~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=1KyoJO%2F8XinDXCm9EOkRgJv8LT4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101143F363F829E15B7CAF541C",
-   "create_time": 1795084649,
-   "date": "2026-11-19",
-   "url": "https://www.douyin.com/video/7709829820233895208"
+   "cover": "",
+   "create_time": 0,
+   "date": "",
+   "url": "https://www.douyin.com/note/7715337938268291658"
   },
   {
-   "aweme_id": "7694499460700835106",
-   "desc": "刷到停不下来。arXiv 每天几百篇新论文，读不完，又怕错过那篇该读的。 \n问题不在论文多，在「判断要不要看」太贵：得点开、读标题、翻到图 1，才知道和自己有没有关系。短视频解决的恰恰是这件事，所以做了 PaperDance，把它搬到论文上",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/4256e71706894025acd54cdb16540013~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Hk63WeFhy%2BoNA358WUISlU%2FRxPQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129101144258B6DFEA38980631847",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/125a6e04cb4343488a1981d22c3ea5d9~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=RU6e8w22cqgvQQGwhoygX2s1Ris%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129101144258B6DFEA38980631847",
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-dy/e8c9b4fbe4d341fabb5f9dd100408078~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=7XnHsXv77UCYEczcVd5lLbXgJcI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129101144258B6DFEA38980631847",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/30bfce7a3a864d4987220988eea37a93~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=IMWWrQZuxt0dzAkjuG6mYhrXAl8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129101144258B6DFEA38980631847",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/2a368c3a42194dc18fc92c393d664b23~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=8P3YYClV%2BST2p3k6unXvUPcMpQU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129101144258B6DFEA38980631847",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/74cf9d39a7de4ac3b72df5e190418482~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=EdYIlv5a4VYkjNCi5kHthPbHWVs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129101144258B6DFEA38980631847",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/fdaf14ac71b9458d96bfa3f638cba0a2~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=o%2BUlR0HVhUcifDo3GbovQQzsLFk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129101144258B6DFEA38980631847"
-   ],
-   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-dy/ce327ec33287433da1a293becc413e18~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=cJCu2Lo3qc7UeO189s3suVhylPM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1791515270,
-   "date": "2026-10-09",
-   "url": "https://www.douyin.com/note/7694499460700835106"
-  },
-  {
-   "aweme_id": "7694287564835949875",
-   "desc": "机器人到底是怎么动的？具身智能底层控制原理 VLA 模型吐出来的是一串数字，这些数字怎么让机器人真的动起来？这期以 Franka 为例，沿着决策、翻译、伺服、电机四层往下走：逆运动学把手的位置换成关节角，伺服根据实际偏差算出力矩，驱动器再把",
-   "type": "video",
-   "images": [],
-   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-dy/5ea40733f74147d5bde147c7a410bd77~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=lNw1jtKpPn4MRaPZwPaw25vxiiM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1791465932,
-   "date": "2026-10-08",
-   "url": "https://www.douyin.com/video/7694287564835949875"
-  },
-  {
-   "aweme_id": "7692779326462299435",
-   "desc": "9-10月自媒体总结 希望能一直坚持，感谢大家的支持\n#自媒体 #AI新星计划 #总结 #科研 #坚持",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/0a0d3a2fccd44468b8229a137ab6a3cb~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=sUwyD1BSpVSHQ69IbDgbpQ66O28%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1791114775,
-   "date": "2026-10-04",
-   "url": "https://www.douyin.com/video/7692779326462299435"
-  },
-  {
-   "aweme_id": "7692027311876558126",
-   "desc": "机器人怎么学会干活？先看它用什么数据 DROID、OXE、AgiBot、LIBERO，机器人论文里常见的数据集，到底各自装了什么？这期从一条示教开始，讲清画面、状态、动作怎么记录，真机、仿真和人类操作数据有什么区别，再看常用数据集和2026",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/5e85fc47a3304a8b96570335af238322~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=6uhZcQ8H%2Fybyvgx%2FFtwsin%2F%2F%2Fis%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1790939682,
-   "date": "2026-10-02",
-   "url": "https://www.douyin.com/video/7692027311876558126"
-  },
-  {
-   "aweme_id": "7691368039417269540",
-   "desc": "2小时16分钟看懂世界模型！ 世界模型四期合集，2小时16分钟，一条线讲完。从2018年的World Models、Dreamer讲起，在模型的梦里训练策略，机器狗真机1小时学会走路；到LeCun的JEPA，在表征空间预测、不生成像素；再到",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/bd7c7108794442d2abbacd242ae19b42~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=2CQArFA%2FndMes09JX0y%2BUSZwbdw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1790809260,
-   "date": "2026-10-01",
-   "url": "https://www.douyin.com/video/7691368039417269540"
-  },
-  {
-   "aweme_id": "7690803875854437632",
-   "desc": "AMD拟收购李飞飞公司，Atlas世界模型到底能做什么？ AMD宣布拟以约82亿美元收购李飞飞创办的World Labs。借这次消息，把之前讲Atlas的视频重新发一遍，内容还是原来的技术讲解。世界模型到底在做什么？重建和生成有什么区别？A",
-   "type": "video",
-   "images": [],
-   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-dy/49099fa8d4c5447fa031d4ee3c884d64~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=un%2F1cfDc10LeXJUw03ZnvNHscak%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1790654824,
-   "date": "2026-09-29",
-   "url": "https://www.douyin.com/video/7690803875854437632"
-  },
-  {
-   "aweme_id": "7690641480163101987",
-   "desc": "实战！一口气看懂具身智能仿真 MuJoCo 每一步在算什么，LIBERO 怎么判机器人成功，π0.5 又怎么接进这个循环？这期从小球落地开始，把碰撞、受力、积分和控制器串起来，再看一局完整的抓碗实验：抓空以后，模型怎么重新看图、调整动作，最",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/2fe306c39fd64870895c16b8377ce3bd~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=iIBR7YzVs36FgFwDBYMc1HVtEHM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1790617019,
-   "date": "2026-09-29",
-   "url": "https://www.douyin.com/video/7690641480163101987"
-  },
-  {
-   "aweme_id": "7689847370904882472",
-   "desc": "一口气看懂VLA 想系统入门VLA，可以从这一个视频开始。从机械臂、关节和动作表示讲起，沿着RT-2、OpenVLA和π系列，一直讲到π0.7。输入输出、网络架构、训练数据、强化学习和世界模型，都放在同一条线上讲清楚。每一代遇到了什么问题，",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/b1a17ea6edea49eda7b05a84e8a3c84b~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=GhnY0mY%2Fp9zsDF8ADy6hBthC2Hc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1790432132,
-   "date": "2026-09-26",
-   "url": "https://www.douyin.com/video/7689847370904882472"
-  },
-  {
-   "aweme_id": "7688973227154017563",
-   "desc": "一个视频看懂World Action Model World Action Model（世界动作模型），预测未来的画面，怎么帮机器人做动作？ \n这期从 UniPi、GR-1、VPP、UWM 讲起，重点拆解 DreamZero、LingBot",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/fd8e746372bd4a1dba354d614f83a62b~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=XE%2BJjuPbmTpXOZiNIc%2FgdBGQfVE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1790228590,
-   "date": "2026-09-24",
-   "url": "https://www.douyin.com/video/7688973227154017563"
-  },
-  {
-   "aweme_id": "7688221805068193070",
-   "desc": "沉默的大模型：JEV TypeSafe AI 9 月 15 日发布的 Jev，前 OpenAI 研究员、InstructGPT 作者做的：不生成文本，你给它一段材料和几道选择题，它给每个选项一个校准过的概率，100 毫秒一次，输出 toke",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/6e984a45b9e2440db528a51ffe14736e~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=DonVGoLGxGwAuFsLSylMaKlEsyo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1790053637,
-   "date": "2026-09-22",
-   "url": "https://www.douyin.com/video/7688221805068193070"
-  },
-  {
-   "aweme_id": "7687158894170246435",
-   "desc": "一个视频看懂视频生成：以H3为例 一个视频看懂视频生成：以H3为例 #视频生成   #抖音前沿科技首发计划     #AI新星计划   #抖音精选app征稿中 #抖音科研人集合",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/126b3d26bd91415e9aa2b7d0d1d9e162~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=13i3d1zqazhtC3jAaxPqQXN1n3E%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1789806161,
-   "date": "2026-09-19",
-   "url": "https://www.douyin.com/video/7687158894170246435"
-  },
-  {
-   "aweme_id": "7686923467937025315",
-   "desc": "Cosmos：视频模型如何学会行动 世界模型系列第三期，聊聊视频生成这条路。从 UniPi、Genie 到 NVIDIA Cosmos，动作一步步走进模型：先从生成的视频里读动作，再把动作和未来画面一起生成。这期重点拆解 Cosmos Po",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/c16c8758425a41e29ef25e349dfc25f7~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=dMIy5hKudfJ8zoMUhkiz9gACsMg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261129101144258B6DFEA38980631847",
-   "create_time": 1789751349,
-   "date": "2026-09-19",
-   "url": "https://www.douyin.com/video/7686923467937025315"
-  },
-  {
-   "aweme_id": "7686179461586259234",
-   "desc": "世界模型02·JEPA：在表征空间预测未来 2022 年 LeCun 那篇 62 页的立场文说，世界模型不该生成像素，应该在表征空间里预测。三年后这条线走到了真机：Meta 的 V-JEPA 2 先在 100 万小时视频上预训练一个 10 ",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/d6854919836945b08d00b3bc3f6e4c4e~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=Smogk%2FEcmgCKPhUQcTfLi%2FGbqJM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1789578131,
-   "date": "2026-09-17",
-   "url": "https://www.douyin.com/video/7686179461586259234"
-  },
-  {
-   "aweme_id": "7686047651741923818",
-   "desc": "大家好，我是可lip；目前在新加坡国立大学做博后，之前也给 AI猎头公司做招聘顾问，平时还喜欢vibe coding一些产品；发表过一作论文10篇；也有可以盈利以及万人使用的免费vibe coding产品。\n目前在做视频生成，具身智能以及a",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/okCAMwDdFAeHqUqvA9BxACnABvMEIDAfgqlpKE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=DN7xWxQv%2FO9KJbOGTr8SFpiMysk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910114556F73EDB7F530A79C5A5"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/okCAMwDdFAeHqUqvA9BxACnABvMEIDAfgqlpKE~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=0GqPVXupBmfJaHww2azK34W88KQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1789547423,
-   "date": "2026-09-16",
-   "url": "https://www.douyin.com/note/7686047651741923818"
-  },
-  {
-   "aweme_id": "7685654523121093903",
-   "desc": "世界模型01·梦的开始：机器狗在梦里学会走路 2018 年 Ha 和 Schmidhuber 的《World Models》第一次把策略放进模型生成的「梦」里训练；五年后的 DayDreamer 把同一条路搬上真机，一台四足机器狗从仰面躺着",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/2e6dbe8962ea46dea05ad0a1a8cee1b1~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=G7S%2BRY1Mw40ngAqXfT3DfjTbsN8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1789455895,
-   "date": "2026-09-15",
-   "url": "https://www.douyin.com/video/7685654523121093903"
-  },
-  {
-   "aweme_id": "7684969884303822126",
-   "desc": "研究生怎么入门一个新领域：我用AI调研VLA的过程 最近很多刚读研、刚读博的同学问我怎么入门一个新领域，这期就以我调研 VLA 的过程为例，把整套做法讲一遍，核心就是让 AI 做你最好的老师。第一步调研：把 research-workflo",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/ee4453cab5d7493eab843e232b423e3f~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=J5ofxh0S6xjc%2B1M81VpTjKW4y9I%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1789296492,
-   "date": "2026-09-13",
-   "url": "https://www.douyin.com/video/7684969884303822126"
-  },
-  {
-   "aweme_id": "7684542581312605481",
-   "desc": "π0.7：一个模型不微调，机器人多种任务直接上手 Physical Intelligence 2026 年 4 月的 π0.7，一个通用机器人模型，不做任何任务专属的微调，零样本追平上期单独练出来的 RL specialist：叠衣服、做浓",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/dfafc7e1ccf645df8ffa11bcf2f23eca~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=cvQjjDNOIZjF%2FE0I%2F4YLzz8HHXI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1789197002,
-   "date": "2026-09-12",
-   "url": "https://www.douyin.com/video/7684542581312605481"
-  },
-  {
-   "aweme_id": "7684195639772663094",
-   "desc": "强化学习进 VLA：π*0.6 让机器人越练越强 Physical Intelligence 2025 年 11 月的 π*0.6，第一次把强化学习完整加进 VLA 的训练流程：人只标每条任务成或败，一个价值函数把它摊到每一帧，再把「这一步",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/c8d4720047c44ffc90ff507953e2f3ec~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=d2385XNQ2tLVngchDj9PKuDp%2B0g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1789116221,
-   "date": "2026-09-11",
-   "url": "https://www.douyin.com/video/7684195639772663094"
-  },
-  {
-   "aweme_id": "7683831263609867546",
-   "desc": "π0.5：机器人怎么进没见过的家干活｜VLA 入门 Physical Intelligence 2025 年 4 月发的 π0.5，是第一个能进训练时没见过的家里、只凭一句指令把厨房或卧室收拾干净的端到端 VLA。这期从数据、架构、训练方式",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/2d5923780f6749ff935e6d2dcb2a9823~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=l7jIhoDUb%2BWr2fpBoC%2Fde5JNdCM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1789031384,
-   "date": "2026-09-10",
-   "url": "https://www.douyin.com/video/7683831263609867546"
-  },
-  {
-   "aweme_id": "7683189704405077274",
-   "desc": "具身智能初探之:12分钟看懂VLA Google 2023 年的 RT-2 第一次让视觉语言模型直接输出机器人动作，做法是把动作当成文字 token 来写；2024 年 Stanford 的 OpenVLA 把这条路开源，7B 打赢了闭源的",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/a3680d0268bd4aecbe7f76fab75d92b1~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=rhj1Ic0Elu9AXGTS3pqPPoCF8LA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1788882017,
-   "date": "2026-09-08",
-   "url": "https://www.douyin.com/video/7683189704405077274"
-  },
-  {
-   "aweme_id": "7682299281054715187",
-   "desc": "在黑箱机制下，数量>质量 今天想和大家探讨一下，做短视频，大家觉得发表数量重要还是质量重要呢？\n其实当然两者都非常重要，最好还是有质有量\n但是对于个人ip来说，我个人觉得数量比较重要，因为质量没办法定义，而且只追求高质量有可能带来很大负反馈",
-   "type": "video",
-   "images": [],
-   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-dy/fa4cc3c31f6941ee8b1030a78d3d5178~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=SMHHywA9qaXWinRLG0cnz2a8iQ4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1788674694,
-   "date": "2026-09-06",
-   "url": "https://www.douyin.com/video/7682299281054715187"
-  },
-  {
-   "aweme_id": "7681687370500068329",
-   "desc": "paperdance 来啦。刷论文刷到停不下来\n#科研 #知识管理工具 #论文",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oMCBAqINCL8lrBZJQVIGQfe0gfZrAykCBG17k7~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=1ZSplmDnkHl0vbyWPMpNNalKyqc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1788532215,
-   "date": "2026-09-04",
-   "url": "https://www.douyin.com/video/7681687370500068329"
-  },
-  {
-   "aweme_id": "7680553199866088713",
-   "desc": "体验不错，继续坚持 做自媒体满一个月：21 条视频，全网 2000 个粉丝。第一期月度总结，以后每月一期。三个收获：科研 80% 是负反馈，利他的内容却总能收到感谢；把知识讲通俗，等于逼自己用费曼学习法把细节学扎实；做视频本身就在强迫深度思",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/7df11d5431964e149545cb53ab713906~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=2eM8uytBTWVNCAMfV80THTzAkt4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1788268154,
-   "date": "2026-09-01",
-   "url": "https://www.douyin.com/video/7680553199866088713"
-  },
-  {
-   "aweme_id": "7680194732974263606",
-   "desc": "跟着H3学视频生成④：位置编码 开源的 H3 里，口型能对上语音、脚步能踩上落地，居然不靠任何对齐模块——秘密全在位置编码：一根 1/40 秒的统一时间轴，让 0.5 秒的画面帧和 0.5 秒的声音格算出同一个坐标 532，注意力天然把它们",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/8cc245f8607441b194a916999c874eec~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=Iobyc%2FKf4uOR%2BZRlRSRx4yGU5YU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1788184696,
-   "date": "2026-08-31",
-   "url": "https://www.douyin.com/video/7680194732974263606"
-  },
-  {
-   "aweme_id": "7678337930959621385",
-   "desc": "跟着H3学视频生成③ AdaLN 开源视频生成模型H3 有个反直觉的数字：33B 参数里，有 13B 集中在 AdaLN 这一个部件上——而它只是 t 的单变量函数，8 步采样的 t 事先已知，推理前一次算完，13B 权重根本不进显存，只留",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/c8381b68b2c44827a580c1c4edb3e3ed~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=TgDOX%2BjXrqCthW1%2B7NPhKGRvuiI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1787752373,
-   "date": "2026-08-26",
-   "url": "https://www.douyin.com/video/7678337930959621385"
-  },
-  {
-   "aweme_id": "7677958937873796392",
-   "desc": "跟着H3学视频生成②：信息流架构 MiniMax 开源的 H3 和 Wan2.2 在\"怎么吃条件\"上走了两条完全不同的路：Wan 给文本架一座单向的 cross-attention 桥，条件帧靠通道拼接焊死在输入里；H3 把文本、参考图、音",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/453f0887dd6c4e0dbe8740140ecee023~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=aMMt0wmykoeecrpGS7BmDIHWGWA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1787664131,
-   "date": "2026-08-25",
-   "url": "https://www.douyin.com/video/7677958937873796392"
-  },
-  {
-   "aweme_id": "7677625153177668874",
-   "desc": "跟着H3学视频生成①：Flow Matching MiniMax 开源的 H3 是目前最强的开源视频生成模型，这个系列把它一块一块拆开，每期讲透一个模块。第一期讲 Flow Matching——SD3、Flux、可灵、Wan 全在用的训练方",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/539c4977cc6f465ca172a4effc2e27a4~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=5sUOV3VnMIBqnQv%2BFHM%2FWY0Ajcw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1787586415,
-   "date": "2026-08-24",
-   "url": "https://www.douyin.com/video/7677625153177668874"
-  },
-  {
-   "aweme_id": "7676114392034987264",
-   "desc": "AI抢人大变天 今天分析一下我做招聘顾问的一些体验\n我发现最近几个月大模型公司抢人的方向从算法变到了infra上，好像今年的算法岗要求更高了；当然薪资也是很高；\n你身边算法和Infra，哪边更卷？\n#招聘 #算法岗 #秋招 #抖音科研人请集",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/0bfaaf2cb55b4027988f3388dd6c6f7d~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=9JJ00zQ3BoLnT7eXsxIezizirTk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1787234662,
-   "date": "2026-08-20",
-   "url": "https://www.douyin.com/video/7676114392034987264"
-  },
-  {
-   "aweme_id": "7675528847215073619",
-   "desc": "西湖大学 再见。当初一个普通的下午，一封临时起意的邮件，让我来到这所之前陌生到学校，原本以为只会在这呆几个月，没想到命运让我在这生活了快一年。\n真的很喜欢这里。安静，自由，纯粹\n是一个适合科研的地方\n在这里遇到了让我敬佩的老师，优秀的同学还",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o4A4A8J4MCIqWA7DfTQy8FQfEIMgzkjAef2LvA~tplv-dy-aweme-images-v2:1920:1440:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=r12VzYwnb%2BkUhyBwF%2BD%2FP0EtC6o%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910114556F73EDB7F530A79C5A5",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/okTjJA1D2gzAfMe8eIQA47MqALoWQCf8IA9vyE~tplv-dy-aweme-images-v2:1920:1440:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=zo74RuiWBVHnO%2FeV77kHWWPq1ao%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910114556F73EDB7F530A79C5A5",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oQ4fTAjS8MAe7QgqIEW8CIAzJymAvsQz2AMeDf~tplv-dy-aweme-images-v2:1920:1440:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=EQNJNuQmnbnhXG65KxLvgxVYGq4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910114556F73EDB7F530A79C5A5",
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813/osMIEt4AI87MHzeiAAA2ff8vDJCWTyQqAQwgjf~tplv-dy-aweme-images-v2:1920:1440:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=6qJj2ezBYrljH9I%2BlH%2FB7DImJz0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910114556F73EDB7F530A79C5A5",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/osEEIACA28OEA9DqZFClfyNedXvDfEAAM4evIZ~tplv-dy-aweme-images-v2:1920:1440:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=bDqCGm8kQzxcs3Wc8QhtV0kI04Y%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910114556F73EDB7F530A79C5A5",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/owfA4JyfAzvD8eMq294ICj7FfQglQAWTAIAE8M~tplv-dy-aweme-images-v2:1920:1440:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=NSXk6gqvwI8sOgtLrDeh8OxyGJk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910114556F73EDB7F530A79C5A5",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o4T4AEMAAgqAWIjvXM8I2zfJfeJey8D7AQC82Q~tplv-dy-aweme-images-v2:1920:1440:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ySAQdmDrwLRDFn2YDFiYd0%2F34%2Fg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910114556F73EDB7F530A79C5A5"
-   ],
-   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813/o4A4A8J4MCIqWA7DfTQy8FQfEIMgzkjAef2LvA~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=aKLxdTyQkK%2F%2FWpsSDRwVd6UwlNI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1787098323,
-   "date": "2026-08-19",
-   "url": "https://www.douyin.com/note/7675528847215073619"
-  },
-  {
-   "aweme_id": "7675337585799056680",
-   "desc": "如果回到过去，我会怎么度过我的研究生涯 说自己计算机ai方向马上要读研，目标就是就业；有些迷茫，有咩有一些建议；所以我这期就给大家讲讲，如果让我我回头重读一遍研究生，我会怎么办～\n#研究生  #职业发展规划 #秋招 #实习 #人工智能",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/ba3cf535f3184cd2aa36975e0f53339b~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111277600&x-signature=qzM76PvJTJwBSIw0fEk7OyoMmYE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026112910114556F73EDB7F530A79C5A5",
-   "create_time": 1787053800,
-   "date": "2026-08-18",
-   "url": "https://www.douyin.com/video/7675337585799056680"
-  },
-  {
-   "aweme_id": "7711397763162887123",
+   "aweme_id": "7620681614053428514",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7711397763162887123"
+   "url": "https://www.douyin.com/video/7620681614053428514"
   },
   {
-   "aweme_id": "7629681104245149681",
+   "aweme_id": "7251868226232094012",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7629681104245149681"
+   "url": "https://www.douyin.com/video/7251868226232094012"
   },
   {
-   "aweme_id": "7350231112574094646",
+   "aweme_id": "7266591767493987584",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7350231112574094646"
+   "url": "https://www.douyin.com/video/7266591767493987584"
   },
   {
-   "aweme_id": "7356014690012515594",
+   "aweme_id": "7563700663612919081",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7356014690012515594"
+   "url": "https://www.douyin.com/video/7563700663612919081"
   },
   {
-   "aweme_id": "7583258389662043441",
+   "aweme_id": "7082719151734705448",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7583258389662043441"
+   "url": "https://www.douyin.com/video/7082719151734705448"
   },
   {
-   "aweme_id": "7321697661059353908",
+   "aweme_id": "7376536079819754767",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7321697661059353908"
+   "url": "https://www.douyin.com/video/7376536079819754767"
   },
   {
-   "aweme_id": "7433364992327453988",
+   "aweme_id": "7289628044451384631",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7433364992327453988"
-  },
-  {
-   "aweme_id": "7124525108953238825",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "",
-   "create_time": 0,
-   "date": "",
-   "url": "https://www.douyin.com/video/7124525108953238825"
+   "url": "https://www.douyin.com/video/7289628044451384631"
   }
  ]
 }

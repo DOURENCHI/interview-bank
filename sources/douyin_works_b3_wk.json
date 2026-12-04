@@ -2,16 +2,31 @@
  "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAWKPpyY2jmBE2eqGOVWCTUkVanGeEmq1YhLnhi27neZm44UhDZ2U5cq49JOf8HK0P",
  "works": [
   {
-   "aweme_id": "7709792589877455680",
-   "desc": "ai时代下嵌入式软件已死 ？嵌入式，真说细分方向有十几二十个，有一些方向，例如裸机开发、上位机、 QT 永远没有以前好找工作了\n至于未来的话，我认为内卷会加剧，但岗位需求不会像Agent一样死得那么快。毕竟生活中所有只要和电子设备相关的都需",
+   "aweme_id": "7712842031379838291",
+   "desc": "嵌软薪资最高的山？70w+算上签字费快到 80， 真的猛的可怕，base甚至比我的具身还高，还是芯片行业，底软 非ic，但他无论是学历和面评，都是非常顶级的。据我所知，往年这家厂最高也就能开到 40K，今年真是太夸张#嵌入式软件 #秋招 #",
    "type": "note",
    "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQQ2e4rAVNmlFBSeDTIDofFHoAAJ8AfnErDAc4~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=aw96M4%2FZ2GclwKvMFNjvgjOvhRU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291009390B389D185E84B8BA082F"
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8sAQmaDAYglfAAAUEeJ4tepPT4gTgfR2hJ2VA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=6AA9kSJbjgVaV4dEQbkKVNsHNgQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041504493E44603C464D4FA7D1D9"
    ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQQ2e4rAVNmlFBSeDTIDofFHoAAJ8AfnErDAc4~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=u6qFLSPOrckBPvyD1F9R1pDw1jM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291009390B389D185E84B8BA082F",
-   "create_time": 1795075971,
-   "date": "2026-11-19",
-   "url": "https://www.douyin.com/note/7709792589877455680"
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8sAQmaDAYglfAAAUEeJ4tepPT4gTgfR2hJ2VA~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=vaCrkypZnuEHfKJDllzk2MSOCEo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041504493E44603C464D4FA7D1D9",
+   "create_time": 1795785975,
+   "date": "2026-11-27",
+   "url": "https://www.douyin.com/note/7712842031379838291"
+  },
+  {
+   "aweme_id": "7711215133615968953",
+   "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osjABAigiEBQm9AA6EAwfLii1DI0eGkEnAUdvC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=cs%2FYEqvAxx5CgkvPCxhd259y8FE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041504493E44603C464D4FA7D1D9",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUAeBiwkEi1ABcAUICDAiniALgFsvEfd9RA26m~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=yCwXoVAm0ZBsOpz%2BJvc4cqAodkQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041504493E44603C464D4FA7D1D9",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogLvUAAG1AEp0ikDC9iiw6BmAgAeH2AIEifBnd~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=aYThdnvY6Ro2V%2FwXHiwap6VTdBI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041504493E44603C464D4FA7D1D9",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAdCABmfADZ1iEA9E6UHeviBwiuAn1ALikguIA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=ApzRvKRiVv8stiNpNHk4SR7uVnI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041504493E44603C464D4FA7D1D9"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osjABAigiEBQm9AA6EAwfLii1DI0eGkEnAUdvC~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=ZKQEi3ef23%2B8UFkLIWaq0Fmg%2Fas%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041504493E44603C464D4FA7D1D9",
+   "create_time": 1795407183,
+   "date": "2026-11-23",
+   "url": "https://www.douyin.com/note/7711215133615968953"
   }
  ]
 }

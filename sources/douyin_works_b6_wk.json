@@ -2,73 +2,110 @@
  "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAxv0UbNtPSjYaCAywP7hqFc06o86gMPE_IwakQyux14VV2LzXVRATWN175y6sygh2",
  "works": [
   {
-   "aweme_id": "7710824836692176808",
-   "desc": "#嵌入式行业 #应届生 #求职 #秋招 #春招",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o4l7NFDz9AANGIATiCEEBpCAWAPglmAfArfL8A~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=4KP1Ew8ENYJ%2B1%2FYIrtuwT5yIxCw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=2026112910102633490E1501153EAD3460",
-   "create_time": 1795316310,
-   "date": "2026-11-22",
-   "url": "https://www.douyin.com/video/7710824836692176808"
-  },
-  {
-   "aweme_id": "7710429147495768319",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogeEn2ssED8ALoXAa4FAwJIE9AgNAYzfAACrAP~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=uNVam7MMN5oK4cob%2FKc6gSmn1C8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=2026112910102633490E1501153EAD3460",
-   "create_time": 1795224181,
-   "date": "2026-11-21",
-   "url": "https://www.douyin.com/video/7710429147495768319"
-  },
-  {
-   "aweme_id": "7710132894748544442",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osAIAeeoGTHrLAhDFfI585IQfKgQusBAwI28oA~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=%2BcI4uSLt3XCT9sb6FYgWP1udT%2Fs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=2026112910102633490E1501153EAD3460",
-   "create_time": 1795155205,
-   "date": "2026-11-20",
-   "url": "https://www.douyin.com/video/7710132894748544442"
-  },
-  {
-   "aweme_id": "7710074258626349049",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owPm61G5LA7ffXffAtDsAVmHaE6QgAAeAXr7RI~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=q%2Fo7wA78qahCylxaXN1Yr921Zrw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=2026112910102633490E1501153EAD3460",
-   "create_time": 1795141552,
-   "date": "2026-11-20",
-   "url": "https://www.douyin.com/video/7710074258626349049"
-  },
-  {
-   "aweme_id": "7709827397785258405",
-   "desc": "嵌入式0基础学习路线。大家期待很久的学习路线整理了一下，给大家一点参考啊#嵌入式 #编程学习 #嵌入式开发板 #嵌入式开发 #0基础",
+   "aweme_id": "7712658466662022843",
+   "desc": "慢慢来吧从小哭包到顶天立地的大人#实习避坑经验分享 #如何找到好实习 #实习经验重要吗 #面试干货 #嵌入式求职",
    "type": "note",
    "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYzzuAA6VHJp7VNeF8FEg7DrBfA7ItAQI5f2Qs~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ukBR%2FzNjcU%2F4YOZ0NmgGoFJ1D%2B4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910102633490E1501153EAD3460",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIQ77QVAsAn5ur8eDJI2VfFHtAAFNgf8EzBAzu~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=XsXN4s17R9JCXfEJ%2BGSQHYaVTn4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910102633490E1501153EAD3460",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4H2GIAbIzrAsUDuQKeArgLAmfejzTeZ5OAt3X~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Dv8tkdFVrSsz9%2FSPJ9QNf03rd00%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910102633490E1501153EAD3460",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oc6DAeZ7sAf2GyAgAb5IAXKgOTfLQtemrs3zAP~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=I3gLSBEO9ajiCFSSNL4PBORdjmw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910102633490E1501153EAD3460",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEgA2EsNVJAuzWr8ADFUH6DfFA7IQQf7uBz5eC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=y7dvP90N7FmhzcSHYsRuwJp4oTc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910102633490E1501153EAD3460",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0OZrTg53AGsAbAXQePDKcm7IgL62fsIcAezeA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=FTbPwUKl5w3HTX3cQWGRmL6QYUE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910102633490E1501153EAD3460"
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooeIfye6JMuEIQuRkkWAgvQQ7A06AN98BAFWAb~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=D3vcc3cm3bHxM8%2FlOhPq96xbldU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAFzAd9ETWAAeBbAQWQM0f8MgA0egvI6JQj9u7~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=D7DaJtp4vA3rb5h3SSE3gMlVKys%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oE6g6eu9AevBb0QW7boFJuI6fQQHIAWRAAAE8M~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=SYmqDOfnERX1f1iUlcpcRIypTUo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQQMWEA0HI9bBFqez6vJNuAAQAQfReAI6g8W7u~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=sBjJPEdJJJcRN14wMnz%2FG6SGLDg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMMRAQA9QFuEIIQqf87uB50JIvVsbge6AeAAWW~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=e8kJ9fHAqSOq0lGRQkhs7wcPwOw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYA7MQgIIeWAuVBfQFRAeQWA6EuiuJ8b0gA6v9~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=EAOm1ZTJQdhvKjFgWoBwh0m4V%2Fg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okAEQI9QMIFvbFuegQ8fA7AAuWe6AWJBJ0w7nR~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=mMexQQGw%2BuPJhSKoFwNNG%2FpFDIQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYAQIdufQe0BQkEF9j3M8Jk7v9AWAAbgAafWg6~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=RkqULI31eZMJkHgn%2BJxBxnL0quU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0Yh8AME0uAJfW7IWee9vAQBgIGRF66QAA0bQu~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=%2B0YC67lUMvtGVIVbFZH8zhZOwUw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27"
    ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYzzuAA6VHJp7VNeF8FEg7DrBfA7ItAQI5f2Qs~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=Mp3uAyLc92IjESwMFhmxXnLDlOE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=2026112910102633490E1501153EAD3460",
-   "create_time": 1795084076,
-   "date": "2026-11-19",
-   "url": "https://www.douyin.com/note/7709827397785258405"
+   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooeIfye6JMuEIQuRkkWAgvQQ7A06AN98BAFWAb~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=51aRBlCsNN57f1%2FcpE%2B4Ap8csi8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041505413D14BF411578E1FC5E27",
+   "create_time": 1795743236,
+   "date": "2026-11-27",
+   "url": "https://www.douyin.com/note/7712658466662022843"
   },
   {
-   "aweme_id": "7709795602783243432",
-   "desc": "允许自己做不到 也要相信 自己在慢慢变好#求职 #相信过程 #嵌入式软件 #秋招 #求职面试经验分享",
+   "aweme_id": "7712284538509143419",
+   "desc": "不要在任何时候怯场，只要有你出现的场合，都说明你有资格#嵌入式开发 #大厂面试 #嵌入式实习 #面试技巧分享 #应届生求职攻略",
    "type": "note",
    "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUfJsrBQfFJFR0QIAQAA4AAFOmGgYVEdDB7eEH~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=lkJYwGzqWCnmcpZKeMvwGRCtcjY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026112910102633490E1501153EAD3460"
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYCrAEwBaFAAtA4AIrED2efyQAoZwncXEoPqt9~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=Va%2FRIhc5w5gA9s649WgYwk4az5M%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEcAEEAFtIA2A9AwtpABwnQ4C0EqDfHCoeBrXP~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=ck1Kdk%2BJD8IUVI%2Fk%2BL0v0F5l2Mg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQoCBgXAA4cD6t2kAAA9eqfnAwEFPEErwI2Qtr~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=pOesw1fXDibbBAdQbzrJRRIycio%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oc4toFDb9AEpiQAqoPEIXnCAEAtwe2AcBrf4wA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=c5GYi53k328Hm%2FnAG56UAyKcV1I%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0eA6f4Ptwq9DgAQAc2EAqCoEEBFIasXrwntAA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=9%2Be%2Be1bXXrR7iJqXAVQW0Ila%2FfM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27"
    ],
-   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUfJsrBQfFJFR0QIAQAA4AAFOmGgYVEdDB7eEH~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=nAchf8VtCq4DJvA1Adv7kX4bkV8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=2026112910102633490E1501153EAD3460",
-   "create_time": 1795076673,
-   "date": "2026-11-19",
-   "url": "https://www.douyin.com/note/7709795602783243432"
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYCrAEwBaFAAtA4AIrED2efyQAoZwncXEoPqt9~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=TYBAf86nB38Gp6tknMOh%2BJiN%2BHk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041505413D14BF411578E1FC5E27",
+   "create_time": 1795656173,
+   "date": "2026-11-26",
+   "url": "https://www.douyin.com/note/7712284538509143419"
+  },
+  {
+   "aweme_id": "7711921365994048997",
+   "desc": "嵌入式从不是敲代码的流水线，AI能生成驱动模板，却替代不了和硬件反复磨合、追着偶发bug排查的耐心，替代不了车规、工控里对安全与可靠的敬畏。\n不必焦虑浪潮来袭，真正的壁垒从来不是打字速度，而是看懂时序、权衡资源、定位疑难问题的工程思维。沉下",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8BfQfEgONAFhEHPA97a2DfPA7DSJFAI2A3WaG~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=XqyVufGsXgNeOt45SVfmm1MZsL8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIZgAiYQRfAfMewIfuffPJgAYYzv44AqaApvAx~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=2xihKGvQoWQgvOoF8XBRe4dFT%2FQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAYfAYYAAgwAuAZv1x4paRfMvzqfffPfAgMMgQ~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=tKexPgAW0ixl7q3VAURr35QFP%2FI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMGPgDDAAIWAFA27TOfF7afu32a9PHBfAEJkEE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=uiavoFlHn3CPdHyqgCKDAY2G71g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIfpAZf4AYTwuMAzQvvUafqYAg9PxfAfRfYZgA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=Q4lrPvpGYtBPxkjKqp15rNg%2BTgg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oI9PJffDOE2772WBaPPmADaHGF3A9E7AFAAfIg~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=%2Bya2qOGVYocT46c0vA2X3Z0h79E%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEfGfagDfAE8I7ACAD7WP3FnPEJOFBA2aHAIS2~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=hlBqk94G5%2BnWiWpIXTbrML5f97Y%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oo8PJffDOE2M72WBaPCoADaHGF3AuE7AFAAfIg~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=K6TfSAvgUpTwCErKmYgodQ9zro8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owMfvzAkQgqfe8AMffwPYYvpYgJfxZA4AARuAa~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=q%2FL9%2FffYwwpy86OR5QDws99fMUo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27"
+   ],
+   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8BfQfEgONAFhEHPA97a2DfPA7DSJFAI2A3WaG~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=rFHhwT4Snk%2F3pcxoXgdFjdDkBFQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041505413D14BF411578E1FC5E27",
+   "create_time": 1795571616,
+   "date": "2026-11-25",
+   "url": "https://www.douyin.com/note/7711921365994048997"
+  },
+  {
+   "aweme_id": "7711549897750034021",
+   "desc": "寒假嵌入式实习全指南｜零经验也能上岸的投递+备战攻略\n“允许自己做不到 也要相信 自己在慢慢变好”\n#寒假实习 #嵌入式求职 #应届生 #就业指导 #实习规划",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocvLIQn9AAHO9ADSEAwFyBcQEf7frBECNA3rEA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=5qAiZkICEOpVsYX1ovlZB5ZCgbs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4EAInWfOcyEfSA9B7Br9AF3RA8DNAwEASrEEC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=vC5pBxfhqFIV6KDeE9gDADfsiqY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogyE9OScrEnAAAEr7CBFxA3EIfDA9EASBwfDcN~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=%2FSZetqXLz%2FS%2B6TE5F9Oe7JZWD%2F8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8AEf7ScE9rAnwBCyEEDfET93BAFAAOwANZrIN~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=H8i5RGzpQ9AC%2FNZw23Hf%2FIZrG%2FU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8AEAcyEF9rIfCZArADOSEBpnB79E3FwAcfAUN~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=7ucyNbBnldNfmIxy5pyy3WMBtRY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIA9DEwfE9rASrAcICEAynFANBVi7EfOrrAH3B~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=GLF8gLk9Ge%2BBjaGlZnbK45Lpwfg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4L3EnW9BDAc7NAGAOFrE9rAAASwyCuBIffREE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=HiXBBvznQsOEPPqogjWg3FQEbuc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUwASEOfrEAF7yBrADCiARvBFA3EnIf9cAN9EY~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=MwQeJdjwfoztZJMsUkELGHP2YJI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQBOcSwMfEAH9ANrAZAGI7EEf3AA0CEnyDr9BF~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=ABIvYRjhpUyJehEi%2BsFLnd5SIKs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocvLIQn9AAHO9ADSEAwFyBcQEf7frBECNA3rEA~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=QMNxBbF9WqHBzaMT1xNwY1OxpBI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041505413D14BF411578E1FC5E27",
+   "create_time": 1795485127,
+   "date": "2026-11-24",
+   "url": "https://www.douyin.com/note/7711549897750034021"
+  },
+  {
+   "aweme_id": "7711280606655506624",
+   "desc": "人生中有些选择，真的比努力重要得多。同样花三年时间，有人在一个没有成长空间的地方重复劳动，有人在一个快速变化的行业里不断积累经验；有人把时间花在无效社交上，有人却利用这些时间学会了一项新技能。努力本身没有问题，但方向错了，越努力可能只是离目",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oofEAFXfAHzWFBA5Ijau781DAEoBaeAc1PB2QA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=8EgwkHvWSzlCM8twRsZ7FSP2uVA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oc1FfRDXIFAjQvEBwAEaA8BAB5fOf7PHWcaAA1~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=Eok7pbdzy%2F7vbxFXhz%2BMMOG2tSQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oEXfaFAePEA91AcWAyANQ8IHfjBA0EBa1D57BF~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=OWymGK6LIKGCTnYl71g94CDNLgo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/ogfPHeXABAEEAFA15ID1aWQaBIAjO876fF0BAc~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=oGLCwCRakGq4qlY5Wz54%2Fj39ThY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c001/oEAffFjwANF7dD51Q2eBX1APAvEBBWgaAAEHIc~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=mAEYJOlWtoJSvNAsEMdu5QgAsu4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oEWBA518QAf4EF1BIXAHhBAQA7Fa5afceAPDjE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=IEMkW67JzjdDKR9I85AJoE6G%2Fiw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c001/o8AffFjvAaF7fD51Q68BX1APAZEBBWCaAAEHIc~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=hyYstK1tsgyqGeVBVBJ0YPoge4o%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oYaB8ffHFA87D1AQAP5EAXEa8BBFIeZcW1j1AA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=FBrqpZtvM1YqNEr56xpVK%2F%2BXiQE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27",
+    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813/oEXGNAxsDASLCrvAQnwfA2eI0cH8QQeADVeAIM~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=RT4EAamwnEycSF5MKxdyxlVJawE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041505413D14BF411578E1FC5E27"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oofEAFXfAHzWFBA5Ijau781DAEoBaeAc1PB2QA~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=vkOFrlgxklcB6qtBs7ADUqcY0ac%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041505413D14BF411578E1FC5E27",
+   "create_time": 1795422428,
+   "date": "2026-11-23",
+   "url": "https://www.douyin.com/note/7711280606655506624"
+  },
+  {
+   "aweme_id": "7711183847434506993",
+   "desc": "",
+   "type": "video",
+   "images": [],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osEDIAEA9ofAAhDrgFAtfO23ADqAYEAwoi6NCi~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=xCeZ6QgwFIYo6VlnAGu8%2BzZF77M%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041505413D14BF411578E1FC5E27",
+   "create_time": 1795399898,
+   "date": "2026-11-23",
+   "url": "https://www.douyin.com/video/7711183847434506993"
   }
  ]
 }

@@ -2,260 +2,111 @@
  "profile": [],
  "works": [
   {
-   "aweme_id": "7709792589877455680",
-   "desc": "ai时代下嵌入式软件已死 ？嵌入式，真说细分方向有十几二十个，有一些方向，例如裸机开发、上位机、 QT 永远没有以前好找工作了\n至于未来的话，我认为内卷会加剧，但岗位需求不会像Agent一样死得那么快。毕竟生活中所有只要和电子设备相关的都需",
+   "aweme_id": "7712842031379838291",
+   "desc": "嵌软薪资最高的山？70w+算上签字费快到 80， 真的猛的可怕，base甚至比我的具身还高，还是芯片行业，底软 非ic，但他无论是学历和面评，都是非常顶级的。据我所知，往年这家厂最高也就能开到 40K，今年真是太夸张#嵌入式软件 #秋招 #",
    "type": "note",
    "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQQ2e4rAVNmlFBSeDTIDofFHoAAJ8AfnErDAc4~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=aw96M4%2FZ2GclwKvMFNjvgjOvhRU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291009390B389D185E84B8BA082F"
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8sAQmaDAYglfAAAUEeJ4tepPT4gTgfR2hJ2VA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=6AA9kSJbjgVaV4dEQbkKVNsHNgQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041504493E44603C464D4FA7D1D9"
    ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQQ2e4rAVNmlFBSeDTIDofFHoAAJ8AfnErDAc4~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=u6qFLSPOrckBPvyD1F9R1pDw1jM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291009390B389D185E84B8BA082F",
-   "create_time": 1795075971,
-   "date": "2026-11-19",
-   "url": "https://www.douyin.com/note/7709792589877455680"
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8sAQmaDAYglfAAAUEeJ4tepPT4gTgfR2hJ2VA~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=vaCrkypZnuEHfKJDllzk2MSOCEo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041504493E44603C464D4FA7D1D9",
+   "create_time": 1795785975,
+   "date": "2026-11-27",
+   "url": "https://www.douyin.com/note/7712842031379838291"
   },
   {
-   "aweme_id": "7691524877475384610",
-   "desc": "大疆嵌入式意向保温电话。时间线\n7月初投递\n7月16发测评\n9月3号空间os一面\n9月15数字管理发笔试\n9月16 空间os二面\n9月30日打保温电话，说10月中旬大概率发意向，让我转发一下内推。大疆还是不错的，有认可度，就是强度太高了，得",
+   "aweme_id": "7711215133615968953",
+   "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
    "type": "note",
    "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oEtqVpkOAAAfA9HVgEFOvyDDlfqs2ScEAACC9I~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=hDLCBIU2C9jLN7TF94Z1G5Av8jY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oYAAcIAl9fqAPmUyqUErCFvA9ASDtgkDOEfC2s~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=hFcKrakQJOU0v2rWxoAVWspo%2BZ0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osjABAigiEBQm9AA6EAwfLii1DI0eGkEnAUdvC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=cs%2FYEqvAxx5CgkvPCxhd259y8FE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041504493E44603C464D4FA7D1D9",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUAeBiwkEi1ABcAUICDAiniALgFsvEfd9RA26m~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=yCwXoVAm0ZBsOpz%2BJvc4cqAodkQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041504493E44603C464D4FA7D1D9",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogLvUAAG1AEp0ikDC9iiw6BmAgAeH2AIEifBnd~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=aYThdnvY6Ro2V%2FwXHiwap6VTdBI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041504493E44603C464D4FA7D1D9",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAdCABmfADZ1iEA9E6UHeviBwiuAn1ALikguIA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=ApzRvKRiVv8stiNpNHk4SR7uVnI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041504493E44603C464D4FA7D1D9"
    ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oEtqVpkOAAAfA9HVgEFOvyDDlfqs2ScEAACC9I~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=TSLUVTx1WRZYA7wwNeTDQGVy7lE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1790822695,
-   "date": "2026-10-01",
-   "url": "https://www.douyin.com/note/7691524877475384610"
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osjABAigiEBQm9AA6EAwfLii1DI0eGkEnAUdvC~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=ZKQEi3ef23%2B8UFkLIWaq0Fmg%2Fas%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041504493E44603C464D4FA7D1D9",
+   "create_time": 1795407183,
+   "date": "2026-11-23",
+   "url": "https://www.douyin.com/note/7711215133615968953"
   },
   {
-   "aweme_id": "7690886479492484392",
-   "desc": "嵌入式软件禾望电气意向 第 11 个oc 相比于其他家来说，禾望电气的面试体验还是非常好。没什么八股，主要是对实习和项目进行深度的拷打；流程推得非常快，HR面后没过多久就发意向了，不知道能开多少，报的 35-40w。国庆就该好好休息，续上中",
+   "aweme_id": "7715244418684534218",
+   "desc": "",
    "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oMAgEIB7zAEbIi97r2zAUIAIjPhU5wACuiAva~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=KnAZ%2FPVzWuRJIr5wJxLfuMxN8G0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/og8AnFFusIDbO7AAS0AgfAEyq3Qz9eRADAR4CC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=KaVJh9wXqIix%2FouXG6Hr3Zm4Nqw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/ogARC4xyDQFRy37SAnFADu9OsCfpqAAIEegAAu~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=E4BeDxpfY%2B8GoO6u8GBeHS9YUyo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/okhAdBargIAjIicAIiE2C8zE9P7AvAu55wAgI~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=mP%2FdBXkXwWozSx7HZBj3LX%2FEbZU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oQjjE2IBIvA7AirwAIhCuAdAaAPm9IE7qigz5~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=iPKhCcK4a0nWBErqzHbPH%2FHCJ3A%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oMAgEIB7zAEbIi97r2zAUIAIjPhU5wACuiAva~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=fYFrRXzyrQ3Gow0ukHgefCQuads%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1790674065,
-   "date": "2026-09-29",
-   "url": "https://www.douyin.com/note/7690886479492484392"
+   "images": [],
+   "cover": "",
+   "create_time": 0,
+   "date": "",
+   "url": "https://www.douyin.com/note/7715244418684534218"
   },
   {
-   "aweme_id": "7690525520353709347",
-   "desc": "卡尔动力嵌软泡出来了，第 10 个oc.真不容易，泡池子泡了好久，最后在 9 月份最后几天开出来了，顺便再分享某个做底层IP接口的一个芯片原厂的面经 ，不知道卡尔能开多少 感觉往年开的还蛮多的#嵌软 #秋招 #offer",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o8vAAoiIHDQGdAIVADAg7e6LeeL4SOBGBGIEA6~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=0BdeBpN127S%2F3icQIq3OVjFde9M%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oYDCuUeACjgDNh3qAAA9EBfxAhAF6PEqgEjIOG~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=kSy4NFXaqH%2FWne2DEe9X9oihFnI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oIEAkfj6OgE9DDAIAg3EABCDPAuFEI9eqhxhAC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ZTEU4sxbxVCGD0oD5%2Fm6T6GV9Us%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o8vAAoiIHDQGdAIVADAg7e6LeeL4SOBGBGIEA6~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=tUlkz3y3%2BAZWTLR0qoAiNnfVuRQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1790590019,
-   "date": "2026-09-28",
-   "url": "https://www.douyin.com/note/7690525520353709347"
-  },
-  {
-   "aweme_id": "7688766556343504168",
-   "desc": "小鹏嵌软 单2硕秋招第 9 个OC.第一志愿给我分配到相机那边，8 月初一面的莫名其妙挂了，后面又分到芯片这边，每一轮都有手撕，问的也比较难，终于泡池子泡出来了。#嵌入式 #秋招  #嵌入式软件",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oIkzGeeBDI9MQIfXmAqALIynIZ2fAATqFCAA7I~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=xiv7G92kI5R4KjyjtutxCD%2BqqaI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oIkzGeeBDI9MQIfXmAqALIynIZ2fAATqFCAA7I~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=jyA28iFJq9TneNavGaCINtUr2%2Bk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1790180481,
-   "date": "2026-09-24",
-   "url": "https://www.douyin.com/note/7688766556343504168"
-  },
-  {
-   "aweme_id": "7688381258522447104",
-   "desc": "经纬恒润嵌入式软件面经 第八个意向，时间线\n一面 8 月 13日 \n二面 8 月 16日 当时就加上了面试官的微信 说很欢迎加入他的团队，报的薪资23k说没啥问题\n8 月 29 日 发了笔试\n9月22日 意向函\n今天和一个双非本硕研一的规划",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o4I94DqApyHN1NeyDAEZasFCWAAC0gfkEnAA7g~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=yfDkU3Dt%2BsrMv2T8B%2FrgeqqfdG4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oIay9pfNqEDAAAAknCsFCC4EI0DAN1AZNgfJg7~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ESerKydAX9w%2FkysL450g8N4UE3g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o8At9Ggfe1iGCDADC6ByM8iUAgtWgAyEG2nAIA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=OA7a2sImKrgOQS6ZBLK3ozR8KOY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o4EAy1MAvCUAzge9y6IACiiA8nB1tWA3GfhGgD~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=S6ENCACFfriPU0Pj71LpDzFt8sU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/owv6IdDeAA1UGCBMAAgitWgtEfn61GiC9A8yyA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=VULJxx%2FwLs%2BLwBWTPv6RTDx6IMU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o4I94DqApyHN1NeyDAEZasFCWAAC0gfkEnAA7g~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=9RRgTIjZKAVn%2FMkOrM6BOL6nIUE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1790090771,
-   "date": "2026-09-22",
-   "url": "https://www.douyin.com/note/7688381258522447104"
-  },
-  {
-   "aweme_id": "7687644037519510818",
-   "desc": "嵌入式软件八股分享-v4l2 子系统。因为项目里面有一些摄像头相关的知识，所以这段时间面试经常被问到这个子系统，说来说去，也就是buffer的使用和V4l2 驱动框架，大概也就是这 4 个问题掌握了，基本上没什么问题了。\n#驱动开发 #嵌入",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oAeIA5qAfu1YKg7fATwyf4gSsPAaVAffiwzYAh~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=GKRciSUyZmJWzmuKjMxdy5K%2Fc9Y%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c001/o0AA6SIgQCAqpWveXfLMfXK5858drDAsGIf2AP~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=9NHXlawsSFU5yrQJrujguZB8JU4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/owAAfgApfPqAAaSfXXIKILvD2C5GsA8MdQeK57~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=5c9BbJrxyw9r0DPLSXVDccqwPVY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/os7fps8IAX2dAgTQ7ILqAfKGAEMZACS5efvD5P~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=bu5xkN7e09ZKltdoplxaTz%2Ff9tQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oAeIA5qAfu1YKg7fATwyf4gSsPAaVAffiwzYAh~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=muRfoGzGcE9WhYfPB1KOiSDKWcE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1789919125,
-   "date": "2026-09-20",
-   "url": "https://www.douyin.com/note/7687644037519510818"
-  },
-  {
-   "aweme_id": "7686888221116058880",
-   "desc": "华测导航嵌入式一面二面面经。没听过这家公司 随便面面，一面和二面都在 1 个小时左右，聊得蛮愉快，但不知道为啥，二面完过几天反手给我挂了…🌚。不过，9 月虽然没 8 月面试多，但面的都是一些有质量的厂，一些目标芯片原厂也开始发面试，拓竹和d",
-   "type": "note",
-   "images": [
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c001/o0vA9iQIAwAtiXI3N8PCCaIU84AqELAg8Bk1k~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=iPheOoPppZRNw%2FsqPNoyxrd9riQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813/oYCA8134IEP18vkO3IaiAtBgCJi8wAqyIAUAQ~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Nay%2BmfGo9Nx0bitIZyKfhIfK1Ek%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o0vA9iQIAwAtiXI3N8PCCaIU84AqELAg8Bk1k~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=ZrhexwA9RxaiDNHxNdZtcpu5aI8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1789743140,
-   "date": "2026-09-18",
-   "url": "https://www.douyin.com/note/7686888221116058880"
-  },
-  {
-   "aweme_id": "7685799549620849972",
-   "desc": "小米嵌软芯片部门面经。小米不想招人可以不用面，二面莫名其妙的，答的还不错，问了几个问题 不到 20 分钟就结束了，过了半小时 然后就挂了，米粉转米黑了#嵌入式 #秋招 #小米",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o8DCVViACLZBuj2SAAAegCfkA9Aipci1gE4IOX~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=yY0gw7ArKIc%2FH6UTC0z5DfZch1U%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oMCeBigZEj1AOWAgICpA9DiAiV5ZcAfL2JAXkC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=mKXu7NnmTaT6WOw7ES90VVSGu6M%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o8DCVViACLZBuj2SAAAegCfkA9Aipci1gE4IOX~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=Ys88V1jhC%2BbELvPiMvWcn4iMb5g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1789489671,
-   "date": "2026-09-16",
-   "url": "https://www.douyin.com/note/7685799549620849972"
-  },
-  {
-   "aweme_id": "7684900061523873039",
-   "desc": "字节跳动嵌入式 一面 二面 面经。os组，整体来说 问得不难 算法题也不难，凉因，acm刷少了，输入输出不会写#嵌入式 #秋招 #bsp",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o8fgAVfeKYYqLIAKQe9UafoGAIGPweAGGpYNgA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=QVw7jMqRQ2I%2B2a5Y9N%2FJ6uDrIfU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oMfqgYtAIfeLVKfAKA2QYYGAaeGpGIAKPe9gow~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=C%2FfHKec5SRVrforLwYS4g2fEDNE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o8fgAVfeKYYqLIAKQe9UafoGAIGPweAGGpYNgA~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=vMxnMX3l73qiWIHmq9eiqFUMNZ0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1789280241,
-   "date": "2026-09-13",
-   "url": "https://www.douyin.com/note/7684900061523873039"
-  },
-  {
-   "aweme_id": "7683546412432329984",
-   "desc": "嵌软秋招第 5 和第 6 个意向。现在大厂都在泡池子，拓竹什么时候能给我推进到hr啊，已经卡了一周多了🥺#嵌入式软件 #秋招 #如何准备秋招",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o4wigY0xAcAEqB6iiAcF2ahoCwIISMPvAAFPY~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=lTQjDyv1NioZ6w9xYUvQ4O%2F6UU0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o844YAAmqFAMZtkCC1FEgDDGAoA9e3AQIEfxDX~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=x6KnqLZNEkcGKYhkPsB9%2B9%2BwnPI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o4wigY0xAcAEqB6iiAcF2ahoCwIISMPvAAFPY~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=Q5id7%2Bn9Xl8AXvBtFKYg7zAukAQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1788965065,
-   "date": "2026-09-09",
-   "url": "https://www.douyin.com/note/7683546412432329984"
-  },
-  {
-   "aweme_id": "7683543835594607906",
-   "desc": "卓驭的嵌入式bsp秋招面经。正好最近蛮多面试，之后就分享一下面经吧\n#如何准备秋招 #秋招 #嵌入式软件",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o4oAECEWPBDA9DgM59AHFoCAftDAFqQA3bI9Of~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=MyFz3hxeOE73xN87ANH92u%2BerjE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/o0Nh9mgofAE0i5C0AD9qnnCDbEADFAAjeWAI6t~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Rzqlnoh5nZ%2FQjoz9LZMBf78n0y8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o4oAECEWPBDA9DgM59AHFoCAftDAFqQA3bI9Of~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=GXvuO7Xsu2ywWVn02PU6e%2FutjWY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1788964479,
-   "date": "2026-09-09",
-   "url": "https://www.douyin.com/note/7683543835594607906"
-  },
-  {
-   "aweme_id": "7682034741566517178",
-   "desc": "50w秋招嵌入式Linux学习路线。当然，学完这些之后，在实习中学了kernel 存储 内存管理相关 性能优化的一些东西，然后我自己的科研方向是搞多智能体，所以还要学一些关于ros 机器人相关的#嵌入式开发 #嵌入式软件",
-   "type": "note",
-   "images": [
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4eMIuFTAqokc0J4EADAQHnj9CqwICEAABEGfW~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=O%2FPr8x6TkAIsnizlGoggmIkJPB8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okAfBFHRAeM9RDj0QsIEkCAGEREAnqiowAC4Iq~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=fMTzudv35WERYuGDqqHkJ8L9n%2F8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261129100940073C6892C0B8515D7F44"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4eMIuFTAqokc0J4EADAQHnj9CqwICEAABEGfW~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=djfCo0oddIok7gdtZPDgv1XfesQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261129100940073C6892C0B8515D7F44",
-   "create_time": 1788613093,
-   "date": "2026-09-05",
-   "url": "https://www.douyin.com/note/7682034741566517178"
-  },
-  {
-   "aweme_id": "7713349465674992937",
+   "aweme_id": "7616717768183778587",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7713349465674992937"
+   "url": "https://www.douyin.com/video/7616717768183778587"
   },
   {
-   "aweme_id": "7611798857000799534",
+   "aweme_id": "7356609780670156058",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7611798857000799534"
+   "url": "https://www.douyin.com/video/7356609780670156058"
   },
   {
-   "aweme_id": "7392234149739760911",
+   "aweme_id": "7354325168157707532",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7392234149739760911"
+   "url": "https://www.douyin.com/video/7354325168157707532"
   },
   {
-   "aweme_id": "7399111448439328010",
+   "aweme_id": "7580696375294631921",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7399111448439328010"
+   "url": "https://www.douyin.com/video/7580696375294631921"
   },
   {
-   "aweme_id": "7306734141922446604",
+   "aweme_id": "7480804824301178163",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7306734141922446604"
+   "url": "https://www.douyin.com/video/7480804824301178163"
   },
   {
-   "aweme_id": "7228333540121857336",
+   "aweme_id": "7415208997176823094",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7228333540121857336"
+   "url": "https://www.douyin.com/video/7415208997176823094"
   },
   {
-   "aweme_id": "7510839842486832410",
+   "aweme_id": "7556493910776974642",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7510839842486832410"
-  },
-  {
-   "aweme_id": "7462320208078753061",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "",
-   "create_time": 0,
-   "date": "",
-   "url": "https://www.douyin.com/video/7462320208078753061"
+   "url": "https://www.douyin.com/video/7556493910776974642"
   }
  ]
 }

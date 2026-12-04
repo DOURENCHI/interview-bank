@@ -2,84 +2,114 @@
  "profile": [],
  "works": [
   {
-   "aweme_id": "7713174075040497819",
+   "aweme_id": "7710933508172090659",
+   "desc": "博流智能面经 #嵌入式 #单片机 #嵌入式面试 #校招 #嵌入式开发",
+   "type": "video",
+   "images": [],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-jm8ajry58r/c3f370c6e0d4405ca17acea39756be90~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=DEJ8Ix5fb4BrOow7XvOJfxVTBbY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261204150504BB831E9717315211E182",
+   "create_time": 1795773600,
+   "date": "2026-11-27",
+   "url": "https://www.douyin.com/video/7710933508172090659"
+  },
+  {
+   "aweme_id": "7710655877883137290",
+   "desc": "瑞芯微面经 #Linux #嵌入式 #嵌入式开发 #嵌入式面试 #校招",
+   "type": "video",
+   "images": [],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-jm8ajry58r/36ee99ae0b1f4ef191e04cee07f826b7~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=iGRx3o1dVT4KkUGE6TMLzpHABqc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261204150504BB831E9717315211E182",
+   "create_time": 1795600800,
+   "date": "2026-11-25",
+   "url": "https://www.douyin.com/video/7710655877883137290"
+  },
+  {
+   "aweme_id": "7710655610311822630",
+   "desc": "乐鑫科技面经 #嵌入式 #单片机 #ESP32 #嵌入式面试 #校招",
+   "type": "video",
+   "images": [],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-jm8ajry58r/c7a27103b862455aa917957f40e80e34~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=mIqrSjdmKRgCB8YZdw%2Fiue7Mn1Y%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261204150504BB831E9717315211E182",
+   "create_time": 1795428000,
+   "date": "2026-11-23",
+   "url": "https://www.douyin.com/video/7710655610311822630"
+  },
+  {
+   "aweme_id": "7715094114529946098",
    "desc": "",
    "type": "note",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/note/7713174075040497819"
+   "url": "https://www.douyin.com/note/7715094114529946098"
   },
   {
-   "aweme_id": "7639983665863480297",
+   "aweme_id": "7607854071583722790",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7639983665863480297"
+   "url": "https://www.douyin.com/video/7607854071583722790"
   },
   {
-   "aweme_id": "7285593237518126390",
+   "aweme_id": "7231839601822993722",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7285593237518126390"
+   "url": "https://www.douyin.com/video/7231839601822993722"
   },
   {
-   "aweme_id": "6816889432554179844",
+   "aweme_id": "7293483712417647898",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/6816889432554179844"
+   "url": "https://www.douyin.com/video/7293483712417647898"
   },
   {
-   "aweme_id": "7589640615681260648",
+   "aweme_id": "7522247957215743267",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7589640615681260648"
+   "url": "https://www.douyin.com/video/7522247957215743267"
   },
   {
-   "aweme_id": "7245490769115548931",
+   "aweme_id": "7291224793964203327",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7245490769115548931"
+   "url": "https://www.douyin.com/video/7291224793964203327"
   },
   {
-   "aweme_id": "7404712531282971904",
+   "aweme_id": "7268243094565424447",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7404712531282971904"
+   "url": "https://www.douyin.com/video/7268243094565424447"
   },
   {
-   "aweme_id": "7356191441439264034",
+   "aweme_id": "7002917217587268868",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7356191441439264034"
+   "url": "https://www.douyin.com/video/7002917217587268868"
   }
  ]
 }
