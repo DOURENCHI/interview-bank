@@ -94,11 +94,13 @@ def main() -> int:
         clock = pg.eval_on_selector("#m_clock", "el => el.textContent")
         src = pg.eval_on_selector("#m_src", "el => el.textContent")
         ok.append(("连环问打开且不限时", running and clock == "不限时" and "项目连环问" in src))
-        # 顺序性：第 1 题应是该项目 ID 最小的
+        # 顺序性：有主线卡时第 1 题是主线卡，否则是该项目 ID 最小的题
         first_ok = pg.evaluate("""() => {
           const sub = MOCK.drill, q = MOCK.list[0];
-          const sorted = [...PROJ[sub]].sort((a,b)=>a.id<b.id?-1:1);
-          return q.id === sorted[0].id;
+          const arr = [...PROJ[sub]];
+          const main = arr.find(x => Array.isArray(x.tags) && x.tags.indexOf('主线叙事') >= 0);
+          const sorted = arr.sort((a,b)=>a.id<b.id?-1:1);
+          return q.id === (main ? main.id : sorted[0].id);
         }""")
         ok.append(("连环问顺序抽题", first_ok))
         # 自评两题 → hist 带 m=1

@@ -2175,11 +2175,17 @@ $('m_close').addEventListener('click', () => {
 
 // ---- 项目连环问：按项目顺序过全部题，不限时（面试官就是这么连环问的） ----
 const PROJ = {};
-DATA.forEach(q => { if (q.module === 'project' && q.sub)
-  (PROJ[q.sub] = PROJ[q.sub] || []).push(q); });
+DATA.forEach(q => {
+  if (q.module === 'project' && q.sub) (PROJ[q.sub] = PROJ[q.sub] || []).push(q);
+  // 车载中控是独立模块（sub 细分到「UDS 诊断」等），连环问按整个项目串成 25 题
+  else if (q.module === 'stm32h747') (PROJ['车载中控'] = PROJ['车载中控'] || []).push(q);
+});
 
 function openDrill(sub){
-  const qs = (PROJ[sub] || []).slice().sort((a, b) => a.id < b.id ? -1 : 1);
+  // 主线优先：带「主线叙事」标签的卡排第一（先讲整体，再钻细节），其余按 ID
+  const isMain = q => Array.isArray(q.tags) && q.tags.indexOf('主线叙事') >= 0;
+  const qs = (PROJ[sub] || []).slice().sort((a, b) =>
+    (isMain(b) ? 1 : 0) - (isMain(a) ? 1 : 0) || (a.id < b.id ? -1 : 1));
   if (!qs.length) return;
   MOCK.list = qs; MOCK.i = 0; MOCK.graded = []; MOCK.notes = {};
   MOCK.secs = 0; MOCK.live = true; MOCK.drill = sub;
