@@ -1485,6 +1485,10 @@ function render(){
 
   // 关键词命中公司名/岗位名时，按那套口径过滤（这样直接搜 "Momenta" 也能用）
   let kwCo = null, kwRl = null, kwPlain = false;
+function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下发，省 4.7MB）
+  if (q._t === undefined) q._t = String(q.html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').toLowerCase();
+  return q._t;
+}
   if (kw) {
     kwCo = TARGETS.companies.find(c =>
       c.name.toLowerCase().includes(kw) ||
@@ -1513,7 +1517,7 @@ function render(){
     if (!kw) return true;
     const hay = (q.title + ' ' + q.id + ' ' + q.tags.join(' ') +
                  ' ' + (q.sub || '') + ' ' + (q.appearances || []).join(' ') +
-                 ' ' + q.plain).toLowerCase();
+                 ' ' + qText(q));  // qText 已小写
     if (hay.includes(kw)) return true;
     if (kwCo && coHit(q, kwCo)) return true;
     if (kwRl && roleHit(q, kwRl)) return true;

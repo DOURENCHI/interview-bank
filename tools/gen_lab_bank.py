@@ -160,7 +160,7 @@ $('q').addEventListener('input', render);
 
 (function init(){
   $('list').innerHTML = DATA.map(q => `
-    <details class="q" data-sub="${esc(q.sub)}" data-k="${esc((q.id+' '+q.title+' '+q.plain).toLowerCase())}">
+    <details class="q" data-sub="${esc(q.sub)}" data-k="${esc((q.id+' '+q.title+' '+q.get('plain','')).toLowerCase())}">
       <summary>
         <span class="qid">${esc(q.id)}</span>
         <span class="qt">${esc(q.title)}<span class="qp">${esc(q.preview)}</span></span>
@@ -242,7 +242,7 @@ def build_page(cfg: dict) -> Path:
     for q in qs:
         data.append({
             "id": q["id"], "title": q["title"], "sub": q["sub"],
-            "priority": q["priority"], "plain": q["plain"][:600],
+            "priority": q["priority"], "plain": (q.get("plain") or __import__("re").sub(r"<[^>]+>"," ",q.get("html","")))[:600],
             "html": card_html(q),
             "preview": preview_of(q, card_html(q)),
             "inLab": cfg["mark"](q),

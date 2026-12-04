@@ -1588,6 +1588,10 @@ function render(){
 
   // 关键词命中公司名/岗位名时，按那套口径过滤（这样直接搜 "Momenta" 也能用）
   let kwCo = null, kwRl = null, kwPlain = false;
+function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下发，省 4.7MB）
+  if (q._t === undefined) q._t = String(q.html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').toLowerCase();
+  return q._t;
+}
   if (kw) {
     kwCo = TARGETS.companies.find(c =>
       c.name.toLowerCase().includes(kw) ||
@@ -1616,7 +1620,7 @@ function render(){
     if (!kw) return true;
     const hay = (q.title + ' ' + q.id + ' ' + q.tags.join(' ') +
                  ' ' + (q.sub || '') + ' ' + (q.appearances || []).join(' ') +
-                 ' ' + q.plain).toLowerCase();
+                 ' ' + qText(q));  // qText 已小写
     if (hay.includes(kw)) return true;
     if (kwCo && coHit(q, kwCo)) return true;
     if (kwRl && roleHit(q, kwRl)) return true;
@@ -4164,7 +4168,9 @@ def main() -> int:
         q.pop("talk", None)
         q.pop("follows", None)
 
-    data = json.dumps(qs, ensure_ascii=False, separators=(",", ":"))
+    # 导出剔除 plain：正文纯文本改由前端从 html 现场去标签生成，省 ~4.7MB 下载
+    shipped = [{k: v for k, v in q.items() if k != "plain"} for q in qs]
+    data = json.dumps(shipped, ensure_ascii=False, separators=(",", ":"))
     # 数据常量进独立 bank-data.js：壳（头部/导航/加载屏）先渲染，12MB 数据单独加载；
     # 慢网络下显示「载入中」加载屏，而不是空白内容区。序列化口径与原内联版一致。
     _pairs = [("DATA", data),
