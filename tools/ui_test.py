@@ -86,7 +86,8 @@ def main() -> int:
         tab("train")
         n_proj = pg.evaluate("Object.keys(PROJ).length")
         cards = pg.evaluate("document.querySelectorAll('#tr_projects .trcard').length")
-        ok.append(("项目连环问卡片", n_proj == 6 and cards == 6))
+        # 项目数量随题库增删变化（2026-12-04 删掉云台项目后为 5），断言「有项目且卡片一一对应」
+        ok.append(("项目连环问卡片", n_proj >= 4 and cards == n_proj))
         pg.click('#tr_projects .trcard')  # 第一个项目（题最多的）
         pg.wait_for_timeout(200)
         running = pg.evaluate("document.getElementById('mockov').style.display === 'block'")
