@@ -53,6 +53,7 @@ Skill 的边界怎么定，什么该进 Skill，什么该留在代码里。,2,qu
 图像一帧数据从 sensor 出来到你处理，中间大概经过哪些环节,2,question,大疆,嵌入式,二面,0.75,一帧图像从 sensor 出来到处理，中间经过哪些环节？,https://www.nowcoder.com/discuss/946697884479594496
 进业务 Pod：状态 → 内部日志 → 下游依赖（数据库是否慢）,2,question,商米,部署,,0.11,双缓冲区的日志库是怎么设计的？,https://www.nowcoder.com/discuss/955564260237508608
 面试官：AI 真的查不到那个原因吗？我们提供什么条件它才能查到？,2,question,商米,部署,,0.16,滑动窗口什么条件下能用？,https://www.nowcoder.com/discuss/955564260237508608
+业务场景是什么？答：稳定性治理相关的，水平方向，不做具体的业务。,2,question,滴滴,,一面,0.13,迭代器是什么？,https://www.nowcoder.com/discuss/958066244794564608
 Agent项目2，对比项目1，在Agent设计层面有什么差异？,2,question,美团,,一面,0.34,项目背景，为什么引入 Agent？,https://www.nowcoder.com/discuss/950796586802479104
 DMA 搬运的时候 CPU 同时访问那块内存会冲突吗，怎么办,2,question,大疆,嵌入式,一面,1.0,DMA 搬运的时候 CPU 同时访问那块内存会冲突吗，怎么办？,https://www.nowcoder.com/discuss/946697884479594496
 一个 Agent 调用另一个 Agent，返回值格式怎么定。,2,question,快手,,,1.0,一个 Agent 调用另一个 Agent，返回值格式怎么定？,https://www.nowcoder.com/discuss/947982288917110784
@@ -116,6 +117,7 @@ Q2：运维偏云端 K8s 还是边缘设备排查？,2,question,商米,部署,,0
 Skill 里模型不按文档走，怎么保证。,2,question,快手,,,0.32,怎么判断一个 Skill 写得好不好？,https://www.nowcoder.com/discuss/947982288917110784
 在设计产品原型时，你通常会使用哪些工具?,2,question,快手,算法,,0.22,【开放题】你在设计PCB layout时通常会遵循哪些原则和规范?,https://www.nowcoder.com/discuss/948612478953332736
 残缺信息无法唯一确定资源，系统如何选择？,2,question,美团,,一面,1.0,残缺信息无法唯一确定资源，系统如何选择？,https://www.nowcoder.com/discuss/950796586802479104
+：能介绍一下业务场景和主要的编程语言吗？,2,question,滴滴,,二面,0.19,LightGBM排序模型，介绍一下？,https://www.nowcoder.com/discuss/958066244794564608
 内存泄漏是怎么产生的 你平时怎么发现的,2,question,华为,Linux,一面,0.48,野指针、悬垂指针、内存泄漏分别是怎么产生的？,https://www.nowcoder.com/discuss/947059125291118592
 怎么判断一个 Skill 写得好不好。,2,question,快手,,,1.0,怎么判断一个 Skill 写得好不好？,https://www.nowcoder.com/discuss/947982288917110784
 指数退避的基数取多少，为什么要有抖动。,2,question,快手,,,1.0,指数退避的基数取多少，为什么要有抖动？,https://www.nowcoder.com/discuss/947982288917110784
@@ -156,6 +158,7 @@ TCP 怎么保证可靠传输的,2,question,华为,Linux,一面,0.73,TCP 靠什�
 #哪些公司喜欢泡池子#,2,question,腾讯,,,0.12,IIC 外设有哪些,https://www.nowcoder.com/discuss/954876220116566016
 如何提高实习转正率？,2,question,汇川技术,,,0.33,单片机如何提高驱动能力,https://www.nowcoder.com/discuss/954451244314042368
 Q3：还需补习什么？,2,question,商米,部署,,0.17,迭代器是什么？,https://www.nowcoder.com/discuss/955564260237508608
+：有什么要问我的吗？,2,question,滴滴,,二面,0.27,队列和栈有什么区别？,https://www.nowcoder.com/discuss/958066244794564608
 请先做个自我介绍？,2,question,百度,后端,,0.2,嵌入式面试自我介绍怎么说？六部分框架与每部分强调什么,https://www.nowcoder.com/discuss/950809669155422208
 你有什么想问的吗,2,question,华为,,,0.27,队列和栈有什么区别？,https://www.nowcoder.com/discuss/949607832196804608
 之间，会不会漏？,2,question,京东,,一面,0.2,螺旋矩阵：边界怎么收缩才不会漏或重？,https://www.nowcoder.com/discuss/949423805343035392
@@ -270,7 +273,7 @@ DMA + 环形缓冲区如何判断满/空？生产速度大于消费速度、DMA 
 使用Redis做缓存。说一个你最可能缓存的具体数据场景，并说明缓存更新的策略，以及如何防止缓存穿透等问题？,1,question,华为,结构,,0.3,一、哪些场景适合用 Redis 做缓存？,https://www.nowcoder.com/discuss/951860139684917248
 在硬实时约束下，中断上下文、可抢占任务与受保护共享数据之间怎样划分职责，才能降低调度抖动并规避优先级反转？,1,question,小鹏,嵌入式,,0.13,中断上下文里为什么不能睡眠？,https://www.nowcoder.com/discuss/952322801585725440
 同一地址空间内的执行流与独立地址空间内的执行流，在创建成本、隔离能力、调度粒度和共享数据方式上应如何取舍？,1,question,小鹏,嵌入式,,0.12,fork 创建子进程时地址空间怎么处理？什么是写时复制？,https://www.nowcoder.com/discuss/952322801585725440
-是否考虑过将两层意图识别合并为一层？为什么最终没有合并？为什么两次模型调用反而可能比一次复杂调用延迟更低？,1,question,快手,算法,,0.15,为什么这里需要 Agent？直接一次调用模型不行吗？,https://www.nowcoder.com/discuss/952744636378882048
+是否考虑过将两层意图识别合并为一层？为什么最终没有合并？为什么两次模型调用反而可能比一次复杂调用延迟更低？,1,question,快手,算法,,0.16,3）单次模型调用不保留应用状态，为什么 Agent loop 能延续之前的信息？,https://www.nowcoder.com/discuss/952744636378882048
 介绍一下 GSoC 的参与流程、奖金机制，以及社区内其他同学的参与情况。你觉得在开源社区最大的收获是什么？,1,question,小红书,,,0.16,介绍一下你的本科毕设，四层链路分别是什么？,https://www.nowcoder.com/discuss/955964419811311616
 同一张卡上跑大模型推理，长 prompt 的预填充阶段与逐 token 的解码阶段，性能瓶颈通常怎样分布？,1,written,华为,推理,,0.27,Prompt 长度加倍，首 token 延迟是否也会加倍？,https://www.nowcoder.com/discuss/957091497742999552
 浮点数和定点数有什么区别？嵌入式控制系统为什么有时使用定点数？定点数扩大 1000 倍后如何恢复真实值？,1,question,大疆,嵌入式,,0.33,浮点和定点的区别，云台控制里为什么有时候要用定点？,https://www.nowcoder.com/discuss/949089979538366464
@@ -331,7 +334,7 @@ static修饰局部变量和全局变量分别有什么影响？未初始化的�
 RAG 项目中的两层意图识别流程是如何设计的？为什么需要两层，第一层和第二层分别解决什么问题？,1,question,快手,算法,,0.25,MTD、UBI、UBIFS 分别解决什么问题？,https://www.nowcoder.com/discuss/952744636378882048
 Embedding 的维度选择（如 1024 维）基于什么逻辑？为什么不选择更高或更低的维度？,1,question,快手,推理,,0.31,Embedding 是什么？余弦相似度和内积有什么区别？,https://www.nowcoder.com/discuss/952744812497653760
 既然引错真实片段也会出问题，Recall@K、首个正确结果排名和整条证据是否齐全，各回答什么？,1,question,快手,,,1.0,既然引错真实片段也会出问题，Recall@K、首个正确结果排名和整条证据是否齐全,https://www.nowcoder.com/discuss/954012052081606656
-1）Python 脚本和 Java 程序怎样运行起来，解释器或 JVM 和业务代码是什么关系？,1,question,腾讯,,,0.27,把 Python 脚本打包成 exe，体积为什么几百兆？,https://www.nowcoder.com/discuss/957956484510289920
+1）Python 脚本和 Java 程序怎样运行起来，解释器或 JVM 和业务代码是什么关系？,1,question,腾讯,,,1.0,1）Python 脚本和 Java 程序怎样运行起来，解释器或 JVM 和业务代,https://www.nowcoder.com/discuss/957956484510289920
 自从面试完之后，官网上就一直卡在面试中。请问各位牛友有没有遇到过类似的情况？是不是就算挂了？,1,question,网易,结构,,0.11,异步工具调用里，哪些操作可以并行？超时后取消协程，是不是操作就一定没有发生？,https://www.nowcoder.com/discuss/944979238002733056
 （2）创建任务的请求超时，但服务端可能已经创建成功，只是响应没收到。怎么确认并更新任务状态？,1,question,商汤科技,部署,,0.12,离线任务的调度流程怎么组织？,https://www.nowcoder.com/discuss/948271943319384064
 你了解快手的商业化变现业务（如广告投放、流量变现）吗？选择该岗位而非C端产品岗的原因是什么？,1,question,快手,算法,,0.17,程序结果全对但慢了十倍，最可能的原因是什么？,https://www.nowcoder.com/discuss/948612478953332736
@@ -411,10 +414,12 @@ Cortex-M7 的 Cache 和 TCM 怎么用，什么时候该把代码搬进 ITCM,1,qu
 把两个张量按元素逐项相加（element-wise add），形状上必须满足什么前提？,1,written,华为,推理,,0.17,依赖管理怎么做？requirements.txt 有什么坑？,https://www.nowcoder.com/discuss/957091497742999552
 同时抛掷三枚质地均匀的硬币，已知其中至少有两枚正面朝上，三枚全部正面朝上的概率是多少？,1,written,华为,算法,,0.08,四环电阻的阻值怎么读？精度是多少？,https://www.nowcoder.com/discuss/957097894950010880
 AUTOSAR 分层大概的三层，问 RTE 具体起什么作用、BSW 里又分哪些模块，。,1,question,比亚迪,结构,二面,0.39,AUTOSAR 是什么？MCAL、BSW、RTE 分别做什么？,https://www.nowcoder.com/discuss/957265501183320064
-传参时为什么有人写 const T&，有人写 T，还有人写 T&&？分别适合什么场景？,1,question,快手,C++,,0.3,张量并行和流水线并行有什么区别？分别适合什么场景？,https://www.nowcoder.com/discuss/957807904994701312
+传参时为什么有人写 const T&，有人写 T，还有人写 T&&？分别适合什么场景？,1,question,快手,C++,,1.0,传参时为什么有人写 const T&，有人写 T，还有人写 T&&？分别适合什么,https://www.nowcoder.com/discuss/957807904994701312
 d.Java中怎么保证信号量时线程安全的？volatile够吗？（不够）提示加入CAS,1,question,快手,C++,,0.4,volatile 能保证线程安全吗？为什么？,https://www.nowcoder.com/discuss/957807904994701312
 你用到的Keepalived 的存活判活机制你是怎么设计？什么情况下，会触发它的故障？,1,question,快手,C++,,0.23,什么情况下会 OOM，怎么提前发现？,https://www.nowcoder.com/discuss/957807904994701312
 之前有想象过这个真实的企业工作场景大概是怎样的，以及说你可能会碰到一些什么样的困难吗？,1,question,快手,C++,,0.13,你的 AI 辅助开发工作流是什么样的？怎么保证效率和质量？,https://www.nowcoder.com/discuss/957807904994701312
+。所以简历不要堆技术名词，项目描述用STAR法则：背景是什么、你的角色、用了什么技术、,1,question,华为,后端,,0.15,const 和 static 各自的作用是什么？,https://www.nowcoder.com/discuss/958300036872351744
+1）AI 项目里 Embedding 向量检索的原理是什么？如何提高和验证检索准确性？,1,question,美团,,,0.34,Embedding 是什么？余弦相似度和内积有什么区别？,https://www.nowcoder.com/discuss/958315267099037696
 C++智能指针了解哪些？shared_ptr和unique_ptr分别适合什么场景？,1,question,vivo,C++,一面,0.37,make_shared 和 shared_ptr(new T) 有什么区别？,https://www.nowcoder.com/discuss/947423015300505600
 尤其是项目里写过的东西，最好能讲清楚为什么这么设计、出过什么问题，以及最后怎么验证。,1,question,vivo,C++,二面,0.24,退出码怎么设计的？为什么这件事重要？,https://www.nowcoder.com/discuss/947423015300505600
 AI-ready 项目知识库：是否 0-1 搭建，多类型文档处理、入库与质量保障方案,1,question,美团,后端,二面,0.14,AI 生成的代码不能直接信，你的质量保障链路是怎么设计的？,https://www.nowcoder.com/discuss/947459858423443456
@@ -424,7 +429,7 @@ AI-ready 项目知识库：是否 0-1 搭建，多类型文档处理、入库与
 调用以后，工具找不到笔记，或者读取服务暂时失败，能统一返回空字符串让模型自己判断吗？,1,question,百度,结构,,1.0,调用以后，工具找不到笔记，或者读取服务暂时失败，能统一返回空字符串让模型自己判断,https://www.nowcoder.com/discuss/948980939399372800
 那 Agent Skills 解决的又是什么问题？它和刚才的工具、执行流程怎么配合？,1,question,百度,结构,,1.0,那 Agent Skills 解决的又是什么问题？它和刚才的工具、执行流程怎么配,https://www.nowcoder.com/discuss/948980939399372800
 任务变多以后，全部交给 gather 就可以了吗？如果其中一个失败，其他任务会怎样？,1,question,百度,结构,,1.0,任务变多以后，全部交给 gather 就可以了吗？如果其中一个失败，其他任务会怎,https://www.nowcoder.com/discuss/948980939399372800
-追问：本地方法栈执行非java的本地方法吗？java运行还嵌入了c/c++的代码吗？,1,question,腾讯,C++,,0.14,为什么java独占区分了两个栈呢？,https://www.nowcoder.com/discuss/949072652134522880
+追问：本地方法栈执行非java的本地方法吗？java运行还嵌入了c/c++的代码吗？,1,question,腾讯,C++,,0.15,1）Python 脚本和 Java 程序怎样运行起来，解释器或 JVM 和业务代,https://www.nowcoder.com/discuss/949072652134522880
 "用户一系列事件,生产环境下如何设计一个可用的接口,随意获取一个用户的某种行为的次数?",1,question,微软,,,1.0,"用户一系列事件,生产环境下如何设计一个可用的接口,随意获取一个用户的某种行为的次",https://www.nowcoder.com/discuss/949321126574841856
 桶有容量上限，令牌按固定速度补进来。请求到了，先算这段时间该补多少，再判断够不够扣。,1,question,腾讯,算法,,0.07,你们用的什么冗余协议？恢复时间多少？有哪几档？,https://www.nowcoder.com/discuss/949979932656988160
 你的项目需要等待模型生成内容。流式输出能解决什么问题？首字延迟和总耗时应该怎么区分？,1,question,百度,,,1.0,你的项目需要等待模型生成内容。流式输出能解决什么问题？首字延迟和总耗时应该怎么区,https://www.nowcoder.com/discuss/950086216752361472
@@ -466,7 +471,7 @@ volatile 和 const 有什么区别？什么场景必须用 volatile？,1,questio
 但是继续问，为什么系统看起来还有一部分空闲内存，却依然出现了分配失败或者OOM？,1,question,vivo,C++,二面,0.19,嵌入式项目怎么系统性地优化内存？除了减少动态分配还有什么办法？,https://www.nowcoder.com/discuss/947423015300505600
 结合这几段实习经历，整体如何自我评价（技术沉淀、业务理解、团队协作与经验教训）？,1,question,拼多多,结构,,0.08,如何评价放大电路的性能?有哪些主要指标？,https://www.nowcoder.com/discuss/948262807051444224
 排序公式用 pCTR × pCVR × price，价格这一项会不会让模型学歪。,1,question,美团,算法,二面,1.0,排序公式用 pCTR × pCVR × price，价格这一项会不会让模型学歪？,https://www.nowcoder.com/discuss/948585871480025088
-你为什么选择产品运营方向的工作？相比内容运营、用户运营，它吸引你的核心点是什么？,1,question,快手,驱动,,0.16,OverlayFS 的工作原理是什么？为什么嵌入式 Linux 离不开它？,https://www.nowcoder.com/discuss/948612140850573312
+你为什么选择产品运营方向的工作？相比内容运营、用户运营，它吸引你的核心点是什么？,1,question,快手,驱动,,0.18,G1和ZGC的核心差别是什么？,https://www.nowcoder.com/discuss/948612140850573312
 过往学习或实践中，你有没有做过需要梳理流程、分析数据或推动方案的工作？请简单描述,1,question,快手,算法,,0.09,mos管的工作原理,https://www.nowcoder.com/discuss/948612478953332736
 如果你入职后需要快速熟悉不同类型App的商业化流量逻辑，你会用什么方法高效学习？,1,question,快手,算法,,0.13,map 的 key 为什么必须可比较？装自定义类型要注意什么？,https://www.nowcoder.com/discuss/948612478953332736
 你如何理解平台产品经理-商业产品在快手提升商业化效率、拓展变现场景中的核心价值？,1,question,快手,算法,,0.15,介绍 LoRA 的原理，如何理解其中的“低秩”？,https://www.nowcoder.com/discuss/948612478953332736
@@ -486,9 +491,9 @@ DAPO 去掉 KL 并使用 Clip-Higher，训练不会跑飞吗？如何解决？,1
 "丧归丧,我也想过一个更根上的问题:这毛病既然这么要命,我为啥拖到第三十场才看见?",1,question,大华股份,,一面,0.09,如何解决模型幻觉的问题？,https://www.nowcoder.com/discuss/955042295202447360
 "能说出""当时为什么不得不这么选""和""代价我认了""，比说一个漂亮的技术方案更可信。",1,question,众诺微电子,嵌入式,,0.16,驱动里等待数据时，为什么不建议一直轮询？,https://www.nowcoder.com/discuss/955785556259045376
 Q9-10：Calico vs Flannel / 为什么大规模选 Calico,1,question,商米,部署,,0.67,Calico vs Flannel 区别？,https://www.nowcoder.com/discuss/955564260237508608
-如果这个项目是10万行左右的代码，在项目迭代你怎么确保质量或者有哪些工程上的手段,1,question,快手,C++,,0.18,显存不够有哪些降显存的手段？各自的代价是什么？,https://www.nowcoder.com/discuss/957807904994701312
+如果这个项目是10万行左右的代码，在项目迭代你怎么确保质量或者有哪些工程上的手段,1,question,快手,C++,,1.0,如果这个项目是10万行左右的代码，在项目迭代你怎么确保质量或者有哪些工程上的手段,https://www.nowcoder.com/discuss/957807904994701312
 讲一下你线程池的参数配置，为什么这样配置？你的拒绝策略为什么选择这个，说说考量？,1,question,快手,C++,,0.24,拒绝策略你选哪个，为什么？,https://www.nowcoder.com/discuss/957807904994701312
-3）单次模型调用不保留应用状态，为什么 Agent loop 能延续之前的信息？,1,question,腾讯,,,0.29,为什么这里需要 Agent？直接一次调用模型不行吗？,https://www.nowcoder.com/discuss/957956484510289920
+3）单次模型调用不保留应用状态，为什么 Agent loop 能延续之前的信息？,1,question,腾讯,,,1.0,3）单次模型调用不保留应用状态，为什么 Agent loop 能延续之前的信息？,https://www.nowcoder.com/discuss/957956484510289920
 SocketCAN 中用户空间怎么收发 CAN 报文？CAN 过滤器怎么设置？,1,question,地平线,嵌入式,,0.85,SocketCAN 在用户空间怎么收发 CAN 报文？过滤器怎么设？,https://www.nowcoder.com/discuss/945100814861815808
 讲一下从复位到 main 的启动过程，你项目里 Boot 和应用是怎么衔接的？,1,question,奇瑞集团,嵌入式,,1.0,讲一下从复位到 main 的启动过程，你项目里 Boot 和应用是怎么衔接的？,https://www.nowcoder.com/discuss/945246824707739648
 如何你现在归档了一个长期记忆，其中的字段是随时间衰减的，那么衰减的策略是什么呢,1,question,百度,后端,,0.19,短期、长期记忆各存什么？,https://www.nowcoder.com/discuss/945429221868904448
@@ -515,7 +520,7 @@ SPI 外挂 Flash 存储数据，如何保障存储数据的准确性？会用到
 项目中使用了工厂、代理、策略模式。结合场景，说明你是如何应用它并带来什么好处？,1,question,华为,结构,,0.22,什么情况下用工厂模式？什么情况下用策略模式？,https://www.nowcoder.com/discuss/951860139684917248
 聊对RL的认知，对训练阶段的认知，mid trian、sft、RL分别有什么用,1,question,百度,算法,,1.0,聊对RL的认知，对训练阶段的认知，mid trian、sft、RL分别有什么用？,https://www.nowcoder.com/discuss/952267085965533184
 视频 / 音频算法优化过程中会存在少量 Bad Case，你会如何分析并优化？,1,question,快手,算法,,0.12,ADC 指标？,https://www.nowcoder.com/discuss/952744636378882048
-HashMap 有哪几种实现方式；除了将链表转化为红黑树，还能如何提升查询效率,1,question,拼多多,结构,一面,0.21,内存映射（mmap）的方式有哪几种？分别用在哪里？,https://www.nowcoder.com/discuss/952883217525219328
+HashMap 有哪几种实现方式；除了将链表转化为红黑树，还能如何提升查询效率,1,question,拼多多,结构,一面,0.26,讲一下红黑树的性质，为什么适合hashmap，为什么别的树不行？,https://www.nowcoder.com/discuss/952883217525219328
 题5：代码仓中的代码文件及其庞大，远远超出上下文限制，现有一个需求，如何处理？,1,question,华为,,,1.0,题5：代码仓中的代码文件及其庞大，远远超出上下文限制，现有一个需求，如何处理？,https://www.nowcoder.com/discuss/952889528929329152
 你能不能具体举一个例子，比如 string1 是什么、string2 是什么？,1,question,百度,,,0.25,为什么 C++ 里优先用 std::string 而不是 char*？,https://www.nowcoder.com/discuss/952603605389910016
 候选有几十段时，BM25 为什么不会让重复说十遍“杯子”的长片段一直排在第一？,1,question,快手,,,1.0,候选有几十段时，BM25 为什么不会让重复说十遍“杯子”的长片段一直排在第一？,https://www.nowcoder.com/discuss/954012052081606656
@@ -523,11 +528,13 @@ HashMap 有哪几种实现方式；除了将链表转化为红黑树，还能如
 隐藏：子类函数和父类函数同名，不管参数是否一致，父类同名函数被隐藏，静态绑定。,1,question,OPPO,C++,,0.14,函数调用的参数是按什么顺序压栈的？,https://www.nowcoder.com/discuss/954685006931034112
 队列、信号量、互斥量在 FreeRTOS 里分别什么场景用？内部实现有区别吗？,1,question,乐鑫,嵌入式,二面,0.57,FreeRTOS 里队列、信号量、事件组分别适合什么场景？,https://www.nowcoder.com/discuss/955778324515586048
 一个飞控系统上跑着采集、姿态解算、控制好几个任务，你怎么安排它们的优先级和周期,1,question,大疆,固件,三面,0.25,多个任务抢 CPU，采集/控制/图像处理优先级怎么排？,https://www.nowcoder.com/discuss/956883949593055232
-C 风格的泛型指针和 C++ 的类型擦除思路有什么差别？什么时候还会见到前者？,1,question,快手,C++,,0.24,C++ 的四种 cast 和 C 风格强制转换有什么区别？,https://www.nowcoder.com/discuss/957807904994701312
+C 风格的泛型指针和 C++ 的类型擦除思路有什么差别？什么时候还会见到前者？,1,question,快手,C++,,1.0,C 风格的泛型指针和 C++ 的类型擦除思路有什么差别？什么时候还会见到前者？,https://www.nowcoder.com/discuss/957807904994701312
 这个数据量直接查数据库是可以扛得住的，为什么还要用布隆过滤器呢？是为了用而用？,1,question,快手,C++,,0.19,布隆过滤器怎么实现的？,https://www.nowcoder.com/discuss/957807904994701312
 redis分布式锁不是百分百可靠的，除去分布式锁以外，防重复提交还有哪些方案？,1,question,快手,C++,,0.27,分布式锁用 Redis 怎么实现，会有什么问题？,https://www.nowcoder.com/discuss/957807904994701312
 Skill / 工具数量很多的时候如何做优化？你现在的方案，后续打算如何重构？,1,question,快手,C++,,0.23,为什么要把skill/工具执行流程封装成CLI，这种方案有什么好处？,https://www.nowcoder.com/discuss/957807904994701312
 j.熟悉RocketMQ吗？消息队列核心解决什么问题、有什么优势？怎么持久化？,1,question,快手,C++,,0.32,Kafka 和 RocketMQ 有什么区别？各自适合什么场景？,https://www.nowcoder.com/discuss/957807904994701312
+一个进程访问一个未被分配过的大块内存，从发出访问到数据真正可用，会经历哪些环节,1,question,小红书,后端,,0.14,一个进程的内存一直涨，怎么定位是哪里泄漏？说完整流程。,https://www.nowcoder.com/discuss/958061228901830656
+4）对话记忆需要保存全部数据吗？超出上下文上限怎么办？Prompt 会改变吗？,1,question,美团,,,0.2,业务规则怎么融进模型？写进 prompt 还是写进 reward？,https://www.nowcoder.com/discuss/958315267099037696
 Linux 中的互斥锁主要解决什么问题？它与自旋锁相比有什么区别？获取不到锁,1,question,地平线,嵌入式,,0.47,互斥锁和自旋锁有什么区别？获取不到锁时各自会怎样？,https://www.nowcoder.com/discuss/945100596145553408
 2️⃣ 追问：“虚拟线程一定比平台线程好吗？什么场景下用虚拟线程反而更慢？”,1,question,快手,,,0.31,多线程适合什么场景？CPU 密集为什么加了线程反而更慢？,https://www.nowcoder.com/discuss/944996286334255104
 你们现在面试Java后端或者大模型应用开发岗位，有被追问过Agent项目吗？,1,question,字节跳动,后端,,0.21,介绍一个 AI 应用项目，怎么说明它确实是 Agent？,https://www.nowcoder.com/discuss/945001410880442368
@@ -571,7 +578,7 @@ CAN 中断处理为什么分上半部和下半部？中断里为什么不能使�
 忽略容量限制、假设所有请求都能并行：第 6 组会输出 14，正确是 50。,1,written,华为,推理,,0.09,这段 C++ 代码输出什么？（03 类型 · 第 6 题）,https://www.nowcoder.com/discuss/948632550891593728
 了一下之前工作的项目内容、在实习过程中主要学习到了什么、以及自己的个人情况,1,question,华为,,,0.14,中断是怎么工作的，从触发到进 ISR 中间发生了什么？,https://www.nowcoder.com/discuss/949607832196804608
 如何让一个线程绑定在一个CPU核心上，使得这个CPU核心一直运行某个线程？,1,question,网易,结构,,1.0,如何让一个线程绑定在一个CPU核心上，使得这个CPU核心一直运行某个线程？,https://www.nowcoder.com/discuss/944979238002733056
-如果在执行某项任务过程中，AI会调用一些工具，但是我不想调用它，该怎么做？,1,question,网易,结构,,0.13,不想让编译器做字节对齐，该怎么办？,https://www.nowcoder.com/discuss/944979238002733056
+如果在执行某项任务过程中，AI会调用一些工具，但是我不想调用它，该怎么做？,1,question,网易,结构,,0.15,2）外部工具在哪里执行，大模型怎样知道有哪些工具可调用？,https://www.nowcoder.com/discuss/944979238002733056
 是否会在规划阶段使用能力较强的模型，在执行阶段使用成本较低的模型？为什么？,1,question,小红书,,,0.17,什么是 VLA 模型？为什么说它给大模型装上了手,https://www.nowcoder.com/discuss/945056130978394112
 select 和 epoll 的区别？epoll 水平触发和边缘触发差异？,1,question,网易,C++,,0.49,select、poll、epoll 有什么区别？epoll 为什么高效？,https://www.nowcoder.com/discuss/946067334249164800
 "(这一问让我明白，参数不能只说""经验值""。你得说得出往两边偏会付出什么。)",1,question,小米汽车,算法,二面,0.13,为什么不能用 int 存时间戳？会出什么问题？,https://www.nowcoder.com/discuss/946881373397082112
@@ -633,7 +640,7 @@ AUTOSAR 了解吗，AP 和 CP 的区别，自动驾驶为什么多用 AP,1,quest
 volatile 什么场景必须加，车身 ECU 里读传感器状态为什么要加,1,question,比亚迪,结构,一面,0.38,volatile 能保证线程安全吗？为什么？,https://www.nowcoder.com/discuss/957265501183320064
 CAN 和 CAN FD 的区别，为什么现在车上越来越多用 CAN FD,1,question,比亚迪,结构,二面,0.38,CAN和CAN FD的区别？CANopen了解吗，PDO和SDO的差别？,https://www.nowcoder.com/discuss/957265501183320064
 多个 ECU 之间怎么协同，网络管理是怎么回事，什么时候休眠什么时候唤醒,1,question,比亚迪,结构,三面,0.21,CAN 网络管理怎么做睡眠唤醒？总线负载怎么控制？,https://www.nowcoder.com/discuss/957265501183320064
-为什么项目里面要加LiteFlow规则引擎，不会觉得这样设计有点重了吗？,1,question,快手,C++,,0.17,项目里的 MCU 怎么选型？为什么选这款？,https://www.nowcoder.com/discuss/957807904994701312
+为什么项目里面要加LiteFlow规则引擎，不会觉得这样设计有点重了吗？,1,question,快手,C++,,1.0,为什么项目里面要加LiteFlow规则引擎，不会觉得这样设计有点重了吗？,https://www.nowcoder.com/discuss/957807904994701312
 a. Java异常体系中的编译时异常和运行时异常有什么区别？（哈哈忘了）,1,question,快手,C++,,0.26,中断和异常有什么区别？两者和睡眠模式什么关系？,https://www.nowcoder.com/discuss/957807904994701312
 你如何看待“实习期间做的全是 CRUD”这件事？进阶的关注点应该是什么？,1,question,快手,C++,,0.18,在 AI 产品实习期间，你做的 AG-UI 事件流主要是干什么的？,https://www.nowcoder.com/discuss/957807904994701312
 在实习过程中如何使用 AI 提效？（编写 API 测试脚本、前置脚本等）,1,question,快手,C++,,0.21,逻辑分析仪的作用是什么？在硬件测试中如何使用它？,https://www.nowcoder.com/discuss/957807904994701312
@@ -726,7 +733,7 @@ PS:上来就让我做算法题，担心会不会是KPI，然后本周星期四�
 你通常会写一些什么脚本在你的项目当中或者说实践当中，能举几个例子吗？,1,question,快手,C++,,0.17,Function Calling 的完整流程是什么？在你的项目里怎么用？,https://www.nowcoder.com/discuss/957807904994701312
 追问：如果我要建立只读映射，mmap() 函数的参数应该传递什么？,1,question,网易,结构,,0.48,mmap 建立只读映射时参数应该怎么传？常见错误是什么？,https://www.nowcoder.com/discuss/944979238002733056
 CAN 总线仲裁怎么工作？如果节点一直发高优先级报文会有什么影响？,1,question,奇瑞集团,嵌入式,,1.0,CAN 总线仲裁怎么工作？如果节点一直发高优先级报文会有什么影响？,https://www.nowcoder.com/discuss/945246824707739648
-1️⃣ ZGC的颜色指针为什么只用42位？剩下的22位用来做什么？,1,question,阿里巴巴,,,0.2,环形链表：快慢指针为什么一定相遇？,https://www.nowcoder.com/discuss/945724989339111424
+1️⃣ ZGC的颜色指针为什么只用42位？剩下的22位用来做什么？,1,question,阿里巴巴,,,0.2,G1和ZGC的核心差别是什么？,https://www.nowcoder.com/discuss/945724989339111424
 Modbus RTU的通信过程是什么？怎么判断收到的数据是否正确？,1,question,理想汽车,嵌入式,二面,0.51,Modbus RTU 的一帧长什么样？怎么判断一帧结束？,https://www.nowcoder.com/discuss/946697948182646784
 如果MCU偶发HardFault，而且没有正常日志，应该怎么定位？,1,question,理想汽车,嵌入式,二面,0.37,程序跑进 HardFault 怎么定位？四步法从寄存器现场到肇事代码,https://www.nowcoder.com/discuss/946697948182646784
 Agent 的自进化机制，核心逻辑是什么？算不算模型自主迭代训练？,1,question,吉利汽车,算法,一面,0.28,AI Agent 的上下文工程和记忆管理是什么关系？,https://www.nowcoder.com/discuss/946799856226476032
@@ -739,7 +746,7 @@ OOM是什么？Linux在什么情况下可能触发OOM Killer？,1,question,vivo,
 物品塔和用户塔的输出做内积，为什么不是 concat 过 MLP。,1,question,美团,算法,一面,1.0,物品塔和用户塔的输出做内积，为什么不是 concat 过 MLP？,https://www.nowcoder.com/discuss/948585871480025088
 位置偏差怎么处理，训练时去掉位置特征，线上再加，这样做的问题在哪。,1,question,美团,算法,二面,1.0,位置偏差怎么处理，训练时去掉位置特征，线上再加，这样做的问题在哪？,https://www.nowcoder.com/discuss/948585871480025088
 你从业务角度分析一下你的实习经历，包括你接到需求如何处理，如何设计,1,question,快手,驱动,,0.17,如何设计测试用例？,https://www.nowcoder.com/discuss/948612140850573312
-你对快手的核心产品有什么了解？你觉得快手产品运营的核心价值是什么？,1,question,快手,驱动,,0.18,RAII 的核心思想是什么？它怎么保证异常安全？,https://www.nowcoder.com/discuss/948612140850573312
+你对快手的核心产品有什么了解？你觉得快手产品运营的核心价值是什么？,1,question,快手,驱动,,0.21,G1和ZGC的核心差别是什么？,https://www.nowcoder.com/discuss/948612140850573312
 面对不断变化的市场和用户需求，你如何保持自己的运营策略持续有效 ?,1,question,快手,算法,,0.09,为什么 FreeRTOS 需要自己的一块堆？,https://www.nowcoder.com/discuss/948612478953332736
 有没有遇到过需要快速学习新技能以完成任务的情况?你是如何处理的 ?,1,question,快手,算法,,0.14,外部环境、参数变化，会不会导致相同测试任务执行结果不一样？如何处理？,https://www.nowcoder.com/discuss/948612478953332736
 面对紧急情况下的热点事件，你会如何快速响应并将其融入到产品运营中？,1,question,快手,,,0.12,设计一个校园网环境下的即时通讯软件，你会怎么做？,https://www.nowcoder.com/discuss/948736231557361664
@@ -886,7 +893,7 @@ FreeRTOS 任务调度怎么调的？同优先级的任务之间怎么切？,1,qu
 在内容类产品实习期间学到了什么？讲讲你在项目中提出的功能建议?,1,question,小红书,,,0.23,在 AI 产品实习期间，你做的 AG-UI 事件流主要是干什么的？,https://www.nowcoder.com/discuss/955964419811311616
 "7:迈瑞的实习是做的什么,是偏软件的吗,详细介绍一下他们的业务",1,question,迈瑞医疗,机械,,0.2,介绍一下二维云台这个项目：硬件、软件栈、做到什么程度？,https://www.nowcoder.com/discuss/956165778439446528
 AUTOSAR 里 CP 和 AP 的区别，车身控制一般用哪个,1,question,比亚迪,结构,二面,0.47,AUTOSAR 了解吗，AP 和 CP 的区别，自动驾驶为什么多用 AP？,https://www.nowcoder.com/discuss/957265501183320064
-讲一下红黑树的性质，为什么适合hashmap，为什么别的树不行,1,question,快手,C++,,0.28,HashMap 的底层结构是什么，JDK 8 做了哪些优化？,https://www.nowcoder.com/discuss/957807904994701312
+讲一下红黑树的性质，为什么适合hashmap，为什么别的树不行,1,question,快手,C++,,1.0,讲一下红黑树的性质，为什么适合hashmap，为什么别的树不行？,https://www.nowcoder.com/discuss/957807904994701312
 网络层 IO 和本地盘/远程存储的 IO 瓶颈和优化点是什么？,1,question,快手,C++,,0.18,堆内存、栈内存、静态存储区分别怎么申请？各自特点是什么？,https://www.nowcoder.com/discuss/957807904994701312
 触发熔断后，流量全部切到备用服务商吗？服务恢复后流量怎么切回？,1,question,快手,C++,,0.12,用户态和内核态怎么切换？,https://www.nowcoder.com/discuss/957807904994701312
 底层深挖：不同隔离级别在底层 MVCC 的执行逻辑有什么区别？,1,question,快手,C++,,0.29,脏读、幻读、不可重复读有什么区别？分别对应哪个隔离级别？,https://www.nowcoder.com/discuss/957807904994701312
@@ -953,7 +960,7 @@ SFT和GRPO的区别是什么，做完SFT为什么还要做GRPO,1,question,科大
 请计算完成该任务所需的最小总行驶距离。若任务无法完成，就输出,1,written,华为,,,0.08,PWM 输出和输入捕获有什么区别？如何计算 PSC 和 ARR？,https://www.nowcoder.com/discuss/957091049053093888
 LIN 总线了解吗，车身里什么场景用 LIN 而不用 CAN,1,question,比亚迪,结构,二面,1.0,LIN 总线了解吗，车身里什么场景用 LIN 而不用 CAN？,https://www.nowcoder.com/discuss/957265501183320064
 bootloader 是干嘛的，讲讲一个 ECU 的启动流程,1,question,比亚迪,结构,二面,0.38,STM32 的 Bootloader 是什么？为什么需要它、跳转怎么做？,https://www.nowcoder.com/discuss/957265501183320064
-如果只是提高并发度，合在一个池里增大核心线程数，有什么区别？,1,question,快手,C++,,0.29,进程和线程有什么区别？,https://www.nowcoder.com/discuss/957807904994701312
+如果只是提高并发度，合在一个池里增大核心线程数，有什么区别？,1,question,快手,C++,,1.0,如果只是提高并发度，合在一个池里增大核心线程数，有什么区别？,https://www.nowcoder.com/discuss/957807904994701312
 你这个上下文裁切的依据是什么？是不是越短越好？怎么评估效果？,1,question,快手,C++,,0.24,模型选型的依据是什么？列几个硬指标？,https://www.nowcoder.com/discuss/957807904994701312
 你如何证明 / 测试你的 Agent 项目解决了对应的问题？,1,question,快手,C++,,0.28,项目背景，为什么引入 Agent？,https://www.nowcoder.com/discuss/957807904994701312
 上下文压缩循环过后仍然超限，你是怎么处理的，为什么这么设计？,1,question,快手,C++,,0.34,退出码怎么设计的？为什么这件事重要？,https://www.nowcoder.com/discuss/957807904994701312
@@ -1098,7 +1105,10 @@ MQ 消费失败自动重试一般怎么设计？指数退避思路是什么？,1
 Exception有哪些？都举例子，把你知道的都讲解一下,1,question,快手,C++,,0.31,自定义异常该继承什么？为什么不该继承 BaseException？,https://www.nowcoder.com/discuss/957807904994701312
 Atomic 包下的原子类底层是怎么解决并发安全问题的？,1,question,快手,C++,,0.21,TCP 粘包是怎么产生的？怎么解决？,https://www.nowcoder.com/discuss/957807904994701312
 MySQL 有哪四种事务隔离级别？分别解决了哪三个问题？,1,question,快手,C++,,0.35,MySQL 四个隔离级别各解决什么问题？MVCC 是怎么实现的？,https://www.nowcoder.com/discuss/957807904994701312
-2）外部工具在哪里执行，大模型怎样知道有哪些工具可调用？,1,question,腾讯,,,0.17,BUCK 电源有哪些工作模式,https://www.nowcoder.com/discuss/957956484510289920
+2）外部工具在哪里执行，大模型怎样知道有哪些工具可调用？,1,question,腾讯,,,1.0,2）外部工具在哪里执行，大模型怎样知道有哪些工具可调用？,https://www.nowcoder.com/discuss/957956484510289920
+后端系统和 Agent 系统在如何保障可靠性上有什么差别,1,question,小红书,后端,,0.27,Agent 系统里，怎么量化评估模型回答的效果？,https://www.nowcoder.com/discuss/958061228901830656
+MySQL 主从复制是如何工作的；主从延迟主要来自哪一步,1,question,小红书,后端,,0.22,MySQL的SQL优化怎么做？,https://www.nowcoder.com/discuss/958061228901830656
+2）Function Calling 如何理解用户意图？,1,question,美团,,,0.5,Function Calling 的完整流程是什么？在你的项目里怎么用？,https://www.nowcoder.com/discuss/958315267099037696
 "下列激活函数中，值域为开区间 (0,1) 的是哪一个？",1,written,华为,推理,,1.0,"下列激活函数中，值域为开区间 (0,1) 的是哪一个？",https://www.nowcoder.com/discuss/945497946403971072
 平时怎么推进测试工作、怎么看加班的 、遇到问题如何解决,1,question,华为,,,0.31,缓存一致性问题如何解决？,https://www.nowcoder.com/discuss/949607832196804608
 .epoll 的边缘触发和水平触发你在项目里怎么选的？,1,question,字节跳动,后端,一面,0.27,epoll 的 LT 和 ET 有什么区别？,https://www.nowcoder.com/discuss/999999999999999999
@@ -1220,7 +1230,7 @@ FreeRTOS 任务有哪几种状态？调度模式有哪些？,1,question,迈瑞�
 GPIO 推挽输出和开漏输出区别，各自适用什么场景？,1,question,迈瑞医疗,嵌入式,,0.38,指针和引用有什么区别？各自适合什么场景？,https://www.nowcoder.com/discuss/951410681079787520
 2．接手时项目已有版本吗？你负责的模块是否从零开始？,1,question,阿里巴巴,,,0.15,如果给你一个全新项目，从零开始用 AI 把它做出来，你的完整路径是什么？,https://www.nowcoder.com/discuss/951790484211421184
 AI Agent 的上下文工程和记忆管理是什么关系？,1,question,腾讯,,,1.0,AI Agent 的上下文工程和记忆管理是什么关系？,https://www.nowcoder.com/discuss/952515386052784128
-半夜没流量，核心线程会被回收吗？想让它回收能做到吗？,1,question,滴滴,机器人,二面,0.1,滑动窗口最大值：单调队列为什么能做到 O(n)？,https://www.nowcoder.com/discuss/952696051016716288
+半夜没流量，核心线程会被回收吗？想让它回收能做到吗？,1,question,滴滴,机器人,二面,0.13,如果只是提高并发度，合在一个池里增大核心线程数，有什么区别？,https://www.nowcoder.com/discuss/952696051016716288
 一次扣多张怎么保证原子性？MySQL 失败怎么回滚？,1,question,滴滴,机器人,二面,0.31,MySQL的SQL优化怎么做？,https://www.nowcoder.com/discuss/952696051016716288
 "RAG 与传统的""检索 + 模型生成""流程有何不同？",1,question,快手,推理,,0.2,RAG 检索质量很低，先查什么？,https://www.nowcoder.com/discuss/952744812497653760
 互斥锁、自旋锁、信号量有什么区别？各自适用什么场景？,1,question,小鹏,嵌入式,,0.68,自旋锁和互斥锁有什么区别？各自适合什么场景？,https://www.nowcoder.com/discuss/953037233840246784
@@ -1252,6 +1262,7 @@ BLE 的广播和连接是怎么回事？主从设备怎么配对的？,1,questio
 怎么用 Redis 实现点赞排行榜？怎么按时间排序？,1,question,快手,C++,,0.36,分布式锁用 Redis 怎么实现，会有什么问题？,https://www.nowcoder.com/discuss/957807904994701312
 为什么直接用 i++ 不行？底层会发生什么导致记错？,1,question,快手,C++,,0.24,构造函数或析构函数抛异常会发生什么？,https://www.nowcoder.com/discuss/957807904994701312
 除了 CAS，原子类底层还有使用其他的操作或机制吗？,1,question,快手,C++,,0.14,PPO 和 GRPO 的差异，除了 critic 还有什么？,https://www.nowcoder.com/discuss/957807904994701312
+从底层逻辑出发，skill 和 RAG 的区别是什么,1,question,小红书,后端,,0.3,你们组那个 Skill 是什么，和 workflow 有什么区别？,https://www.nowcoder.com/discuss/958061228901830656
 驱动出现 Kernel Panic，一般怎么定位？,1,question,地平线,嵌入式,,0.68,CAN 驱动突然 Kernel Panic，你怎么定位？,https://www.nowcoder.com/discuss/945100814861815808
 输出一个整数，即全部请求处理完毕所需的总时间步数。,1,written,华为,推理,,0.22,KV 缓存批处理调度：怎么按接纳规则模拟出总时间步数？,https://www.nowcoder.com/discuss/948632550891593728
 测试流程、测试用例设计、测试时间来不及、如何去沟通,1,question,华为,,,0.46,如何设计测试用例？,https://www.nowcoder.com/discuss/949607832196804608
@@ -1312,13 +1323,14 @@ AI 工具使用情况 + 怎么用 AI 排障（深挖）,1,question,商米,部署
 追问：双实例重复上传/网络重传，数据一致性怎么保证,1,question,商米,部署,,0.67,双实例重复上传、网络重传导致同一笔数据产生两条记录，一致性怎么保证？,https://www.nowcoder.com/discuss/955564260237508608
 重复请求在分布式系统里是必然，幂等是标配而不是优化,1,question,商米,部署,,0.13,删除有序数组中的重复项：为什么返回长度而不是新数组？,https://www.nowcoder.com/discuss/955564260237508608
 假如你这个项目要推广到公司的全业务线架构上怎么设计,1,question,快手,C++,,0.2,确定性工作流和自主 Agent 应该怎么选？你这个项目怎么划分？,https://www.nowcoder.com/discuss/957807904994701312
-你提到的 N+1 和串行调用，N+1 指的是什么？,1,question,快手,C++,,0.22,cout << a << b 为什么能连续调用？返回的是什么？,https://www.nowcoder.com/discuss/957807904994701312
+你提到的 N+1 和串行调用，N+1 指的是什么？,1,question,快手,C++,,1.0,你提到的 N+1 和串行调用，N+1 指的是什么？,https://www.nowcoder.com/discuss/957807904994701312
 MQ 消费幂等一般怎么实现？（你项目里是怎么做的）,1,question,快手,C++,,0.37,讲一下你项目里电机控制是怎么做的？串级 PID 实现思路？,https://www.nowcoder.com/discuss/957807904994701312
 MySQL的索引是什么，除了B+，还有B树是什么？,1,question,快手,C++,,0.34,MySQL的SQL优化怎么做？,https://www.nowcoder.com/discuss/957807904994701312
 有哪些依赖注入的方式，以及有什么区别，推荐用哪一个,1,question,快手,C++,,0.27,队列和栈有什么区别？,https://www.nowcoder.com/discuss/957807904994701312
 你的项目是课题的项目，还是？讲讲你第一个项目的架构,1,question,快手,C++,,0.15,讲讲你对 ddd 的理解？,https://www.nowcoder.com/discuss/957807904994701312
 怎么排查和解决项目中 Redis 大Key问题的？,1,question,快手,C++,,0.31,Redis 6 的 I/O 多线程解决了什么问题？,https://www.nowcoder.com/discuss/957807904994701312
 为什么 MySQL 索引底层用 B+树不用 B树？,1,question,快手,C++,,0.34,哪些情况会让 MySQL 索引失效？你怎么验证？,https://www.nowcoder.com/discuss/957807904994701312
+讲下这个项目是干什么的？RAG的完整流程怎么做的？,1,question,滴滴,,二面,0.31,Function Calling 的完整流程是什么？在你的项目里怎么用？,https://www.nowcoder.com/discuss/958066244794564608
 发出调用之前，先检查参数类型和取值范围是否说得通,1,written,华为,推理,,0.11,函数调用的参数是按什么顺序压栈的？,https://www.nowcoder.com/discuss/945497946403971072
 ：请求到达系统的时刻（时间步从 0 开始编号）；,1,written,华为,推理,,0.13,传统推荐系统的整体架构是什么？,https://www.nowcoder.com/discuss/948632550891593728
 06 Tool调用超时、失败或者重复执行怎么办？,1,question,字节跳动,后端,,0.29,并发聚合中某服务失败或超时怎么办？,https://www.nowcoder.com/discuss/945001410880442368
@@ -1391,10 +1403,11 @@ CAN 是怎么做总线仲裁的，两个节点同时发会怎样,1,question,比�
 CAN 报文丢了或者出错，有什么机制能发现和恢复,1,question,比亚迪,结构,二面,0.2,CAN 总线仲裁怎么工作？如果节点一直发高优先级报文会有什么影响？,https://www.nowcoder.com/discuss/957265501183320064
 RAG 知识库递归切分的过程是什么，有什么好处？,1,question,快手,,,0.27,C 语言的位域是什么？有什么坑？,https://www.nowcoder.com/discuss/957592878191054848
 跨团队证据题：对方不认账，怎么用工具证明故障存在,1,question,商米,部署,,1.0,跨团队证据题：对方不认账，怎么用工具证明故障存在？,https://www.nowcoder.com/discuss/955564260237508608
-查找a＞x，b＝x，c＝x的时候索引该怎么设置？,1,question,快手,C++,,0.17,串口环形缓冲区的读写指针该怎么设计？,https://www.nowcoder.com/discuss/957807904994701312
+查找a＞x，b＝x，c＝x的时候索引该怎么设置？,1,question,快手,C++,,1.0,查找a＞x，b＝x，c＝x的时候索引该怎么设置？,https://www.nowcoder.com/discuss/957807904994701312
 讲讲四层上下文压缩每一层逻辑，分别解决什么问题？,1,question,快手,C++,,0.38,MTD、UBI、UBIFS 分别解决什么问题？,https://www.nowcoder.com/discuss/957807904994701312
 完成代码之后，你会重点测哪些测试用例、边界场景？,1,question,快手,C++,,0.22,如何设计测试用例？,https://www.nowcoder.com/discuss/957807904994701312
 简历上写的“商品检索时长优化”等数据是怎么来的？,1,question,快手,C++,,0.26,焦耳定律：热是怎么来的？,https://www.nowcoder.com/discuss/957807904994701312
+3）如何把文本导入向量数据库？切块的依据是什么？,1,question,美团,,,0.29,模型选型的依据是什么？列几个硬指标？,https://www.nowcoder.com/discuss/958315267099037696
 ，这种结构能缓解深层网络的退化。其核心逻辑是？,1,written,华为,推理,,0.3,残差块写成 y = F(x) + x，缓解退化的核心逻辑是什么？,https://www.nowcoder.com/discuss/948632550891593728
 给一段代码，问这段代码中有什么错误，此处省略。,1,question,网易,结构,,0.19,这段 C++ 代码输出什么？（03 类型 · 第 4 题）,https://www.nowcoder.com/discuss/944979238002733056
 追问：在64位系统下，这些数据能够申请成功吗？,1,question,网易,结构,,0.3,64 位系统下一次 malloc 几十 GB 能成功吗？成功等于能用吗？,https://www.nowcoder.com/discuss/944979238002733056
@@ -1462,9 +1475,10 @@ Pre-train 是怎么做的，用了哪些数据？,1,question,快手,推理,,0.39
 CAN 总线的帧结构讲一下，标准帧和扩展帧区别,1,question,比亚迪,结构,二面,0.55,CAN 总线的帧结构讲一下，车上为什么大量用 CAN？,https://www.nowcoder.com/discuss/957265501183320064
 ECU 怎么做刷写升级，UDS 诊断协议了解吗,1,question,比亚迪,结构,二面,0.29,通过 UDS 完成 ECU 固件升级，整个刷写流程是怎样的？从预编程检查到复位激,https://www.nowcoder.com/discuss/957265501183320064
 分布式锁能否解决所有并发问题？当时如何选型的？,1,question,快手,C++,,0.21,分布式锁用 Redis 怎么实现，会有什么问题？,https://www.nowcoder.com/discuss/957807904994701312
-fullGC原因有哪些？除了你说的还有哪几种？,1,question,快手,C++,,0.22,进程间通信有哪几种方式？哪些需要内核参与？,https://www.nowcoder.com/discuss/957807904994701312
+fullGC原因有哪些？除了你说的还有哪几种？,1,question,快手,C++,,1.0,fullGC原因有哪些？除了你说的还有哪几种？,https://www.nowcoder.com/discuss/957807904994701312
 接口限流具体是怎么做的？如何控制模型的并发量？,1,question,快手,C++,,0.25,双塔训练时，负采样是怎么做的？,https://www.nowcoder.com/discuss/957807904994701312
 ThreadLocal 内存泄漏是怎么发生的？,1,question,快手,C++,,0.49,thread_local 的作用是什么？,https://www.nowcoder.com/discuss/957807904994701312
+WorkFlow 和 ReAct的区别是什么？,1,question,滴滴,,二面,0.45,你们组那个 Skill 是什么，和 workflow 有什么区别？,https://www.nowcoder.com/discuss/958066244794564608
 会溢出成 inf。工程上通用的稳定化写法是？,1,written,华为,推理,,0.11,奇异点在什么情况下出现？工程上怎么规避？,https://www.nowcoder.com/discuss/948632550891593728
 针对本地部署，追问了“实际做到了什么程度”。,1,question,地平线,推理,,0.2,介绍一下二维云台这个项目：硬件、软件栈、做到什么程度？,https://www.nowcoder.com/discuss/949071997969985536
 操作系统是如何将虚拟内存映射到物理内存上的？,1,question,网易,结构,,0.62,操作系统如何把虚拟内存映射到物理内存？（页表/TLB/缺页）,https://www.nowcoder.com/discuss/944979238002733056
@@ -1570,7 +1584,7 @@ Bootloader怎么判断固件是否有效？,1,question,理想汽车,嵌入式,�
 项目里用到的芯片有哪些资源？为什么选择它？,1,question,理想汽车,嵌入式,二面,0.3,项目里的 MCU 怎么选型？为什么选这款？,https://www.nowcoder.com/discuss/946697948182646784
 clip-higher 为什么能提升探索？,1,question,吉利汽车,算法,一面,0.38,DAPO 去掉 KL 并使用 Clip-Higher，训练不会跑飞吗？如何解决？,https://www.nowcoder.com/discuss/946799856226476032
 内化之后模型的通用能力会不会退化？怎么测？,1,question,拼多多,推理,,0.19,量化之后精度掉了多少，怎么评的？,https://www.nowcoder.com/discuss/946881005279866880
-如果只能保留内化或检索中的一个，你保哪个？,1,question,拼多多,推理,,0.11,【 500M 信号布线】如果给一个 500M 的信号，该如何布线？,https://www.nowcoder.com/discuss/946881005279866880
+如果只能保留内化或检索中的一个，你保哪个？,1,question,拼多多,推理,,0.14,如果只是提高并发度，合在一个池里增大核心线程数，有什么区别？,https://www.nowcoder.com/discuss/946881005279866880
 离线达标了，线上怎么验证？灰度策略是什么？,1,question,小米汽车,算法,二面,1.0,离线达标了，线上怎么验证？灰度策略是什么？,https://www.nowcoder.com/discuss/946881373397082112
 训练后的效果怎么评，哪些情况会让分数虚高？,1,question,美团,,,1.0,训练后的效果怎么评，哪些情况会让分数虚高？,https://www.nowcoder.com/discuss/947080725491150848
 进程之间有哪些通信方式？线程之间怎么同步？,1,question,vivo,C++,一面,0.32,线程之间共享哪些资源？,https://www.nowcoder.com/discuss/947423015300505600
@@ -1616,13 +1630,14 @@ Function Call 是如何实现的？,1,question,百度,推理,,0.43,Function Call
 10:你觉得你在做软件测试方面具备哪些优势,1,question,迈瑞医疗,机械,,0.21,常见的硬件测试方法有哪些？请简要列举并说明。,https://www.nowcoder.com/discuss/956165778439446528
 PID 讲一下，积分饱和是什么，怎么抗饱和,1,question,大疆,固件,二面,0.25,讲一下你项目里电机控制是怎么做的？串级 PID 实现思路？,https://www.nowcoder.com/discuss/956883949593055232
 你为什么投车身这个方向，平时关注汽车电子吗,1,question,比亚迪,结构,三面,0.27,CAN 总线有哪些特点？为什么适合汽车电子？,https://www.nowcoder.com/discuss/957265501183320064
-假如线上出现CPU打满告警，怎么定位和排查,1,question,快手,C++,,0.28,队列管理出现数据不一致，怎么定位和修复？,https://www.nowcoder.com/discuss/957807904994701312
+假如线上出现CPU打满告警，怎么定位和排查,1,question,快手,C++,,1.0,假如线上出现CPU打满告警，怎么定位和排查？,https://www.nowcoder.com/discuss/957807904994701312
 你提到“分池并发聚合”，能简单描述一下吗？,1,question,快手,C++,,0.18,并发聚合中某服务失败或超时怎么办？,https://www.nowcoder.com/discuss/957807904994701312
 MQ消息重复消费为什么不可避免？怎么处理？,1,question,快手,C++,,0.48,消息队列重复消费怎么处理？,https://www.nowcoder.com/discuss/957807904994701312
 不同业务的优化方式不一样，这块怎么考虑的？,1,question,快手,C++,,0.16,多 Agent 怎么分工、共享状态，意见不一样怎么办？,https://www.nowcoder.com/discuss/957807904994701312
 Agent系统的架构？为什么要多Agent,1,question,快手,C++,,0.43,项目背景，为什么引入 Agent？,https://www.nowcoder.com/discuss/957807904994701312
 你认为 AI 在编程过程中能发挥些什么作用,1,question,快手,C++,,0.21,undolog有什么作用？,https://www.nowcoder.com/discuss/957807904994701312
 数据迁移到 MySQL 后，能省多少成本？,1,question,快手,C++,,0.3,MySQL的SQL优化怎么做？,https://www.nowcoder.com/discuss/957807904994701312
+这个模块为什么这么设计？有没有更好的方案？,1,question,华为,后端,,0.3,退出码怎么设计的？为什么这件事重要？,https://www.nowcoder.com/discuss/958300036872351744
 ：该请求还需要生成的 Token 个数；,1,written,华为,推理,,0.21,Prompt 长度加倍，首 token 延迟是否也会加倍？,https://www.nowcoder.com/discuss/948632550891593728
 ：还剩多少个 Token 没生成，初始为,1,written,华为,推理,,0.22,Prompt 长度加倍，首 token 延迟是否也会加倍？,https://www.nowcoder.com/discuss/948632550891593728
 如果一个命令执行特别慢，会造成什么影响？,1,question,字节跳动,后端,,0.79,Redis 里一个命令执行特别慢会造成什么影响？,https://www.nowcoder.com/discuss/945001410880442368
@@ -1669,7 +1684,7 @@ xx组数据对是否过少，覆盖场景是否不够全,1,question,海尔,,,0.1
 ② 测试开发实习生平时主要负责哪些工作？,1,question,哔哩哔哩,后端,,0.22,U-Boot 在 Linux 启动过程中负责哪些工作？典型启动流程是什么？,https://www.nowcoder.com/discuss/950351127407587328
 题单、需求、接口、代码、环境信息如何关联,1,question,美团,,一面,0.16,信息如何持续积累、迭代更新？执行失败后的结果如何回流？,https://www.nowcoder.com/discuss/950796586802479104
 之前做过 Socket 网络通信编程吗？,1,question,拼多多,C++,,0.29,QTcpSocket 为什么不能跨线程使用？,https://www.nowcoder.com/discuss/950818894371893248
-1）事务有哪些隔离级别，主要差别是什么？,1,question,快手,,,0.24,ARM 的寄存器有哪些？各自的作用是什么？,https://www.nowcoder.com/discuss/951065687722622976
+1）事务有哪些隔离级别，主要差别是什么？,1,question,快手,,,0.28,G1和ZGC的核心差别是什么？,https://www.nowcoder.com/discuss/951065687722622976
 你做过哪些嵌入式项目？最熟悉的是哪一个？,1,question,小米集团,C++,,0.22,"下列激活函数中，值域为开区间 (0,1) 的是哪一个？",https://www.nowcoder.com/discuss/951091308192399360
 削峰怎么做？后面请求积压/超时怎么处理？,1,question,美团,后端,一面,1.0,削峰怎么做？后面请求积压/超时怎么处理？,https://www.nowcoder.com/discuss/951157256031170560
 你觉得做产品可以带给你成就感吗？为什么？,1,question,快手,,,0.21,Java 里可以捕获 Error 吗？为什么可以，该不该捕获？,https://www.nowcoder.com/discuss/952377581985177600
@@ -1761,7 +1776,7 @@ SSE 和 HTTP 完整请求优缺点？,1,question,美团,后端,一面,0.27,TTL�
 多轮对话的上下文膨胀问题是如何解决的？,1,question,快手,算法,,0.3,如何解决模型幻觉的问题？,https://www.nowcoder.com/discuss/952744636378882048
 介绍一下你的项目，它主要解决什么问题？,1,question,快手,算法,,0.35,介绍一下你的本科毕设，四层链路分别是什么？,https://www.nowcoder.com/discuss/952744636378882048
 如何解决多头注意力计算开销过大的问题？,1,question,快手,推理,,0.37,如何解决模型幻觉的问题？,https://www.nowcoder.com/discuss/952744812497653760
-题3. 除了gcc，还有哪些编译工具？,1,question,华为,,,0.22,NCCL 通信的底层算法有哪些？,https://www.nowcoder.com/discuss/952889528929329152
+题3. 除了gcc，还有哪些编译工具？,1,question,华为,,,0.3,fullGC原因有哪些？除了你说的还有哪几种？,https://www.nowcoder.com/discuss/952889528929329152
 GRPO和SFT在本质上的区别是什么？,1,question,百度,算法,,0.51,SFT和GRPO的区别是什么，做完SFT为什么还要做GRPO？,https://www.nowcoder.com/discuss/953259010898079744
 模型是否上线？下游任务的业务效果如何？,1,question,快手,推理,,0.15,如何解决模型幻觉的问题？,https://www.nowcoder.com/discuss/953683777228656640
 Agent 与 LLM 超时怎么处理？,1,question,拼多多,,,0.38,Agent 不听从指令怎么办？,https://www.nowcoder.com/discuss/953964865771577344
@@ -1785,6 +1800,9 @@ openspec具体你们是怎么实现的？,1,question,快手,C++,,0.32,布隆过�
 怎么看这个ai的发展？平时怎么用ai？,1,question,快手,C++,,0.32,平时手写代码多还是用 AI Coding 多？怎么看这件事？,https://www.nowcoder.com/discuss/957807904994701312
 如何保证AI生成的成功率在95%以上？,1,question,快手,C++,,0.19,AI 生成的代码不能直接信，你的质量保障链路是怎么设计的？,https://www.nowcoder.com/discuss/957807904994701312
 如果重新做这个任务，你会如何优化流程？,1,question,快手,C++,,0.25,如果让你重新设计这个网络，你会改什么？,https://www.nowcoder.com/discuss/957807904994701312
+项目，说一下你对上下文管理工程的理解？,1,question,滴滴,,一面,0.25,讲讲你对 ddd 的理解？,https://www.nowcoder.com/discuss/958066244794564608
+你在项目里面上下文管理工程是怎么样的？,1,question,滴滴,,二面,0.21,C++20 的协程是怎么工作的？,https://www.nowcoder.com/discuss/958066244794564608
+了解Kakfa吗？吞吐量为什么这么高？,1,question,滴滴,,二面,0.27,模型和规则，谁先谁后？为什么这么排？,https://www.nowcoder.com/discuss/958066244794564608
 什么是 CMA？它主要解决什么问题？,1,question,地平线,嵌入式,,0.52,什么是 CPU 亲和性？它解决什么问题？,https://www.nowcoder.com/discuss/945100814861815808
 ：当前是否已占住显存（正在被处理）；,1,written,华为,推理,,0.14,长序列怎么处理，全量塞进去显存够吗？,https://www.nowcoder.com/discuss/948632550891593728
 ）。装不下就跳过，继续看后面的请求，,1,written,华为,推理,,0.14,削峰怎么做？后面请求积压/超时怎么处理？,https://www.nowcoder.com/discuss/948632550891593728
@@ -1793,7 +1811,7 @@ Chunk太大或者太小会有什么问题？,1,question,字节跳动,后端,,0.3
 “你为什么选择LangGraph？”,1,question,字节跳动,后端,,0.26,chain 和 graph 范式的区别？你们用的是什么？,https://www.nowcoder.com/discuss/945001410880442368
 State和Memory有什么区别？,1,question,字节跳动,后端,,0.5,memcpy 和 memmove 有什么区别？,https://www.nowcoder.com/discuss/945001410880442368
 为什么使用Redis，回答性能更高。,1,question,字节跳动,后端,,0.52,Redis 为什么快？,https://www.nowcoder.com/discuss/945001410880442368
-02 整个系统的核心执行流程是什么？,1,question,字节跳动,后端,,0.29,传统推荐系统的整体架构是什么？,https://www.nowcoder.com/discuss/945001410880442368
+02 整个系统的核心执行流程是什么？,1,question,字节跳动,后端,,0.29,G1和ZGC的核心差别是什么？,https://www.nowcoder.com/discuss/945001410880442368
 你们在开发过程中主要使用哪些大模型？,1,question,小红书,,,0.26,Agent 开发过程中怎样实施约束？,https://www.nowcoder.com/discuss/945056130978394112
 核心业务数据是如何进行存储和组织的？,1,question,小红书,,,0.24,数据仓库与在线服务的大词表之间是如何进行交互和同步的？,https://www.nowcoder.com/discuss/945056130978394112
 平时玩游戏吗？对游戏开发有没有了解？,1,question,网易,C++,,0.15,你平时开发常用哪些 C/C++ 标准？,https://www.nowcoder.com/discuss/946067334249164800
@@ -1847,7 +1865,7 @@ hashmap的哈希冲突怎么解决的？,1,question,腾讯,C++,,0.36,HashMap 在
 如果把规则那部分剔掉，模型单独多少？,1,question,京东,,一面,0.14,模型和规则，谁先谁后？为什么这么排？,https://www.nowcoder.com/discuss/949423805343035392
 消费失败返回什么？返回成功会怎么样？,1,question,京东,,一面,1.0,消费失败返回什么？返回成功会怎么样？,https://www.nowcoder.com/discuss/949423805343035392
 怎么区分是下游慢还是自己 GC 了？,1,question,京东,,一面,0.25,数组指针和指针数组怎么区分？,https://www.nowcoder.com/discuss/949423805343035392
-Full GC 频繁你会看哪些指标？,1,question,京东,,一面,0.36,选一颗 MCU 时，你会看哪些硬指标？,https://www.nowcoder.com/discuss/949423805343035392
+Full GC 频繁你会看哪些指标？,1,question,京东,,一面,0.36,fullGC原因有哪些？除了你说的还有哪几种？,https://www.nowcoder.com/discuss/949423805343035392
 编译器乱序和 CPU 乱序有什么区别,1,question,华为,驱动,一面,1.0,编译器乱序和 CPU 乱序有什么区别？,https://www.nowcoder.com/discuss/949959503921901568
 ① 介绍一下项目整体架构和运行流程。,1,question,哔哩哔哩,后端,,0.26,介绍一下你项目中的 RAG 是怎么搭的？,https://www.nowcoder.com/discuss/950351127407587328
 ③ 文本分块之后如何存储和建立检索？,1,question,哔哩哔哩,后端,,0.09,如何设计测试用例？,https://www.nowcoder.com/discuss/950351127407587328
@@ -1858,7 +1876,7 @@ vector 为什么访问速度比较快？,1,question,腾讯,C++,,0.4,为什么 li
 是否持久化检查点、幂等、补偿和回放？,1,question,美团,,一面,0.11,你前面说会保存任务状态。检查点与刚才的幂等机制是什么关系？进程恢复时怎样避免重复,https://www.nowcoder.com/discuss/950796586802479104
 3．工作成果有没有真正投入线上使用？,1,question,阿里巴巴,,,0.15,有没有使用GPIO模拟过SPI？软件模拟和硬件SPI有什么区别？,https://www.nowcoder.com/discuss/951790484211421184
 实习先做一做？其实做什么都是对的……,1,question,滴滴,,,0.19,"单槽邮箱：为什么""只保留最新一帧""是对的？",https://www.nowcoder.com/discuss/951817346132291584
-核心线程能设超时吗？空闲时间设多少？,1,question,滴滴,机器人,一面,0.12,你们用的什么冗余协议？恢复时间多少？有哪几档？,https://www.nowcoder.com/discuss/952696051016716288
+核心线程能设超时吗？空闲时间设多少？,1,question,滴滴,机器人,一面,0.15,如果只是提高并发度，合在一个池里增大核心线程数，有什么区别？,https://www.nowcoder.com/discuss/952696051016716288
 哪里人？为何来深圳？实习也在北京吗？,1,question,滴滴,机器人,三面,0.07,Qt 程序调试时，断点下在哪里才有用？,https://www.nowcoder.com/discuss/952696051016716288
 在记忆系统中，意图识别承担什么职责？,1,question,快手,推理,,0.19,意图识别树怎么设计？评测集和指标怎么选？,https://www.nowcoder.com/discuss/952744812497653760
 LightGBM排序模型，介绍一下。,1,question,百度,算法,,1.0,LightGBM排序模型，介绍一下？,https://www.nowcoder.com/discuss/953259010898079744
@@ -1948,13 +1966,14 @@ CAN 和车载以太网各自什么场景用,1,question,百度,自动驾驶,一�
 参加完秋招的机械人，还参加春招吗？,1,question,美团,嵌入式,,0.06,DH 参数是什么？怎么用它建立机械臂的运动学模型？,https://www.nowcoder.com/discuss/957692348706664448
 项目里面的skill是怎么设计的？,1,question,快手,C++,,0.36,双缓冲区的日志库是怎么设计的？,https://www.nowcoder.com/discuss/957807904994701312
 项目里有很多工具，怎么保证工具调用,1,question,快手,C++,,0.36,工具调用超时，重试几次，重试的时候幂等怎么保证？,https://www.nowcoder.com/discuss/957807904994701312
-说说benchmark怎么设计的？,1,question,快手,C++,,0.29,双缓冲区的日志库是怎么设计的？,https://www.nowcoder.com/discuss/957807904994701312
+说说benchmark怎么设计的？,1,question,快手,C++,,1.0,说说benchmark怎么设计的？,https://www.nowcoder.com/discuss/957807904994701312
 穿透/击穿/雪崩是什么，怎么解决？,1,question,快手,C++,,0.33,缓存击穿、穿透、雪崩分别怎么防？,https://www.nowcoder.com/discuss/957807904994701312
 消息队列用过哪些？有什么主要区别？,1,question,快手,C++,,0.36,队列和栈有什么区别？,https://www.nowcoder.com/discuss/957807904994701312
-TRPC框架和gRPC框架的区别？,1,question,快手,C++,,0.33,PPO 和 GRPO 的区别？具身场景为什么偏爱 GRPO,https://www.nowcoder.com/discuss/957807904994701312
+TRPC框架和gRPC框架的区别？,1,question,快手,C++,,1.0,TRPC框架和gRPC框架的区别？,https://www.nowcoder.com/discuss/957807904994701312
 redis缓存三大问题及如何解决？,1,question,快手,C++,,0.4,缓存一致性问题如何解决？,https://www.nowcoder.com/discuss/957807904994701312
 如果瓶颈在数据库连接池，如何处理？,1,question,快手,C++,,0.19,数据库数据越来越多查询变慢，如何优化查询速度？,https://www.nowcoder.com/discuss/957807904994701312
 plan and execute？,1,question,快手,C++,,0.35,ReAct 和 Plan-Execute-Replan 两种 Agent 模式的,https://www.nowcoder.com/discuss/957807904994701312
+QPS多少？怎么压测的？瓶颈在哪？,1,question,华为,后端,,0.23,量化之后精度掉了多少，怎么评的？,https://www.nowcoder.com/discuss/958300036872351744
 考点：多卡训练是怎么同步梯度的？,1,question,小鹏,推理,,0.63,多卡训练是怎么同步梯度的？DDP 的底层机制是什么？,https://www.nowcoder.com/discuss/945709685955395584
 ：到达时刻，用来判断是否已到达。,1,written,华为,推理,,0.18,RRF 融合与简单加权有什么区别？怎样判断是否适合？,https://www.nowcoder.com/discuss/948632550891593728
 阶段一：自我介绍及 PPT 展示,1,question,地平线,推理,,0.17,嵌入式面试自我介绍怎么说？六部分框架与每部分强调什么,https://www.nowcoder.com/discuss/949071997969985536
@@ -1966,7 +1985,7 @@ plan and execute？,1,question,快手,C++,,0.35,ReAct 和 Plan-Execute-Replan �
 如何评测模型输出的质量和稳定性？,1,question,小红书,,,1.0,如何评测模型输出的质量和稳定性？,https://www.nowcoder.com/discuss/945056130978394112
 heap.isEmpty() ?,1,written,拼多多,,,0.2,heap_4 和 heap_5 有什么区别？什么时候必须用 heap_5？,https://www.nowcoder.com/discuss/945487386463510528
 九、干线数据怎么转化为训练数据?,1,question,阿里巴巴,,,0.26,SFT 数据怎么做，怎么防止训练集和评测集串了？,https://www.nowcoder.com/discuss/945984937780350976
-核心线程数和最大线程数你按什么定,1,question,快手,后端,,0.19,乘积最大子数组：为什么要同时维护最大和最小？,https://www.nowcoder.com/discuss/947236309687345152
+核心线程数和最大线程数你按什么定,1,question,快手,后端,,0.26,如果只是提高并发度，合在一个池里增大核心线程数，有什么区别？,https://www.nowcoder.com/discuss/947236309687345152
 为什么 int4 之后反而更慢了,1,question,小红书,推理,一面,1.0,为什么 int4 之后反而更慢了？,https://www.nowcoder.com/discuss/947237875282632704
 你怎么做 A/B，端侧灰度怎么放,1,question,小红书,推理,一面,1.0,你怎么做 A/B，端侧灰度怎么放？,https://www.nowcoder.com/discuss/947237875282632704
 互斥锁和自旋锁分别适合什么场景？,1,question,vivo,C++,二面,0.62,自旋锁和互斥锁有什么区别？各自适合什么场景？,https://www.nowcoder.com/discuss/947423015300505600
@@ -2027,6 +2046,8 @@ Linux上线程怎么进行同步互斥,1,question,快手,C++,,0.26,C/C++ 程序�
 使用Ai工具有没有形成自己的范式,1,question,快手,C++,,0.15,有没有使用GPIO模拟过SPI？软件模拟和硬件SPI有什么区别？,https://www.nowcoder.com/discuss/957807904994701312
 AI 导购系统的具体流程是什么？,1,question,快手,C++,,0.31,传统推荐系统的整体架构是什么？,https://www.nowcoder.com/discuss/957807904994701312
 你目前日常使用哪些 AI 工具？,1,question,快手,C++,,0.17,你平时开发常用哪些 C/C++ 标准？,https://www.nowcoder.com/discuss/957807904994701312
+刚才提到了零拷贝原理，介绍一下？,1,question,滴滴,,二面,0.21,LightGBM排序模型，介绍一下？,https://www.nowcoder.com/discuss/958066244794564608
+数据量大了怎么办？做过什么优化？,1,question,华为,后端,,0.27,数据量到了十万级，C++ 读入太慢超时怎么办？,https://www.nowcoder.com/discuss/958300036872351744
 扫描时遇到第一个装不下的请求就,1,written,华为,推理,,0.13,字符串中第一个唯一字符：为什么用计数数组？,https://www.nowcoder.com/discuss/948632550891593728
 平时怎么进行技术学习、个人规划,1,question,华为,,,0.18,给 VLA 加强化学习难在哪？三条技术路线怎么选,https://www.nowcoder.com/discuss/949607832196804608
 “为什么这里需要Agent？”,1,question,字节跳动,后端,,0.63,为什么这里需要 Agent？直接一次调用模型不行吗？,https://www.nowcoder.com/discuss/945001410880442368
@@ -2096,7 +2117,7 @@ Redis怎么保障数据的一致性,1,question,腾讯,,,0.44,ES 和数据库的�
 如果再来一次，你还会学机械吗？,1,question,快手,机械,,0.13,如果换成能直接嵌入视频和音频的新模型，你还会给这个 Agent 保留字幕搜索吗？,https://www.nowcoder.com/discuss/955480505846091776
 15:测试用例是根据什么来写的,1,question,迈瑞医疗,机械,,0.3,如何设计测试用例？,https://www.nowcoder.com/discuss/956165778439446528
 四、上段实习为什么俩月就辞职了,1,question,海康威视,软件开发,,0.2,为什么选这个题目？,https://www.nowcoder.com/discuss/956236418076942336
-G1和ZGC的核心差别是什么？,1,question,快手,C++,,0.28,C++ 的类有几种访问权限？分别是什么含义？,https://www.nowcoder.com/discuss/957807904994701312
+G1和ZGC的核心差别是什么？,1,question,快手,C++,,1.0,G1和ZGC的核心差别是什么？,https://www.nowcoder.com/discuss/957807904994701312
 tcp udp的区别，三次握手,1,question,快手,C++,,0.33,TCP 三次握手和四次挥手为什么是 3 和 4？,https://www.nowcoder.com/discuss/957807904994701312
 主调对被调的负载均衡会怎么做？,1,question,快手,C++,,0.18,CAN 网络管理怎么做睡眠唤醒？总线负载怎么控制？,https://www.nowcoder.com/discuss/957807904994701312
 拒绝策略有哪些，都适合什么场景,1,question,快手,C++,,0.47,常用的调试方法有哪些？各自适合什么场景？,https://www.nowcoder.com/discuss/957807904994701312
@@ -2104,6 +2125,8 @@ e.Java中的锁有哪些类型？,1,question,快手,C++,,0.28,过孔有哪些类
 如何识别哪些对象需要被垃圾回收,1,question,快手,C++,,0.24,如何识别电路是否为运算电路,https://www.nowcoder.com/discuss/957807904994701312
 介绍一下Java的泛型泛型擦除,1,question,快手,C++,,0.21,LightGBM排序模型，介绍一下？,https://www.nowcoder.com/discuss/957807904994701312
 你觉得这个事情的复杂度在哪里？,1,question,快手,C++,,0.16,std::reverse 的复杂度是多少？它需要哪类迭代器？,https://www.nowcoder.com/discuss/957807904994701312
+数据库与缓存的强一致性如何保证,1,question,小红书,后端,,0.37,ES 和数据库的一致性怎么保证？,https://www.nowcoder.com/discuss/958061228901830656
+目前使用的 ai 工具有哪些？,1,question,滴滴,,一面,0.25,Redis常用的数据结构有哪些？你一般怎么使用？,https://www.nowcoder.com/discuss/958066244794564608
 就是全部请求处理完毕的时刻。,1,written,华为,推理,,0.15,削峰怎么做？后面请求积压/超时怎么处理？,https://www.nowcoder.com/discuss/948632550891593728
 平时是怎么和AI进行交互的？,1,question,网易,结构,,0.19,焦耳定律：热是怎么来的？,https://www.nowcoder.com/discuss/944979238002733056
 Redis是不是完全单线程？,1,question,字节跳动,后端,,1.0,Redis 是不是完全单线程？,https://www.nowcoder.com/discuss/945001410880442368
@@ -2169,7 +2192,7 @@ eino 的几个核心的组件？,1,question,腾讯,后端,,0.33,讲讲 eino 框�
 9:你为什么从上一家公司离职,1,question,迈瑞医疗,机械,,0.27,那你为什么不用规则路由？,https://www.nowcoder.com/discuss/956165778439446528
 这样的安稳封印一共有多少枚；,1,written,华为,,,0.12,输入有多少组不知道，只说到文件结束，C++ 怎么写？,https://www.nowcoder.com/discuss/957091049053093888
 Kafka 怎样保证可靠性？,1,question,快手,,,0.29,TCP 靠什么保证可靠传输？,https://www.nowcoder.com/discuss/957592878191054848
-为什么项目里面要加分布式锁？,1,question,快手,C++,,0.3,项目里的 MCU 怎么选型？为什么选这款？,https://www.nowcoder.com/discuss/957807904994701312
+为什么项目里面要加分布式锁？,1,question,快手,C++,,0.36,为什么项目里面要加LiteFlow规则引擎，不会觉得这样设计有点重了吗？,https://www.nowcoder.com/discuss/957807904994701312
 redis的变量类型有哪些？,1,question,快手,C++,,0.4,Redis 的过期删除策略有哪些，为什么不全用惰性删除？,https://www.nowcoder.com/discuss/957807904994701312
 每个agent的模型怎么选？,1,question,快手,C++,,0.42,Agent 不听从指令怎么办？,https://www.nowcoder.com/discuss/957807904994701312
 HTTP2和HTTP3的区别,1,question,快手,C++,,0.23,HTTPS 相比 HTTP 具体多做了哪些事情？,https://www.nowcoder.com/discuss/957807904994701312
@@ -2229,7 +2252,7 @@ UI自动化怎么操控浏览器的,1,question,网易,,,1.0,UI自动化怎么操
 执行失败的case都是哪些,1,question,网易,,,0.18,信息如何持续积累、迭代更新？执行失败后的结果如何回流？,https://www.nowcoder.com/discuss/953575859544129536
 pytest用过哪些装饰器,1,question,网易,,,0.3,单元测试该怎么写？pytest 和 unittest 怎么选？,https://www.nowcoder.com/discuss/953575859544129536
 缓存击穿是什么，如何防范？,1,question,快手,,,0.28,直接耦合放大电路的特殊问题是什么?如何解决？,https://www.nowcoder.com/discuss/953602465209843712
-大模型推理慢的原因有哪些？,1,question,快手,推理,,0.26,Pod 每隔 20-30 分钟不定期重启，原因有哪些？,https://www.nowcoder.com/discuss/953683777228656640
+大模型推理慢的原因有哪些？,1,question,快手,推理,,0.27,fullGC原因有哪些？除了你说的还有哪几种？,https://www.nowcoder.com/discuss/953683777228656640
 生成素材采用的是什么方案？,1,question,快手,推理,,0.25,迭代器是什么？,https://www.nowcoder.com/discuss/953683777228656640
 如何设计一个模型服务平台？,1,question,快手,推理,,0.33,如何设计测试用例？,https://www.nowcoder.com/discuss/953683777228656640
 压缩专家机制是如何实现的？,1,question,百度,推理,,0.35,项目中多Agent架构的通信机制是如何设计实现的？,https://www.nowcoder.com/discuss/953684827926994944
@@ -2241,7 +2264,7 @@ pytest用过哪些装饰器,1,question,网易,,,0.3,单元测试该怎么写？p
 一、先简单做一下自我介绍吧,1,question,网易,,,0.18,嵌入式面试自我介绍怎么说？六部分框架与每部分强调什么,https://www.nowcoder.com/discuss/956305816615690240
 ）。其最核心的优势是什么？,1,written,华为,算法,,0.29,迭代器是什么？,https://www.nowcoder.com/discuss/957097894950010880
 挑一个印象深的项目介绍一下,1,question,快手,C++,,0.29,介绍一下你项目中的 RAG 是怎么搭的？,https://www.nowcoder.com/discuss/957807904994701312
-分池的核心是提高并发度吗？,1,question,快手,C++,,0.13,RAII 的核心思想是什么？它怎么保证异常安全？,https://www.nowcoder.com/discuss/957807904994701312
+分池的核心是提高并发度吗？,1,question,快手,C++,,0.32,如果只是提高并发度，合在一个池里增大核心线程数，有什么区别？,https://www.nowcoder.com/discuss/957807904994701312
 核心队列选这个数会不会太小,1,question,快手,C++,,0.21,为什么选这个题目？,https://www.nowcoder.com/discuss/957807904994701312
 项目的历史经验沉淀如何处理,1,question,快手,C++,,0.19,【散热问题】在 PCB Layout 中，如何处理散热问题？,https://www.nowcoder.com/discuss/957807904994701312
 f.了解哪些垃圾回收算法？,1,question,快手,C++,,0.17,NCCL 通信的底层算法有哪些？,https://www.nowcoder.com/discuss/957807904994701312
@@ -2249,6 +2272,9 @@ f.了解哪些垃圾回收算法？,1,question,快手,C++,,0.17,NCCL 通信的�
 使用过哪些编程 Agent,1,question,快手,C++,,0.35,Agent 不听从指令怎么办？,https://www.nowcoder.com/discuss/957807904994701312
 日常编码时如何保证代码质量,1,question,快手,C++,,0.15,运放如何减少信号失真，提高信号质量,https://www.nowcoder.com/discuss/957807904994701312
 你说的智能路由怎么实现的？,1,question,快手,C++,,0.4,布隆过滤器怎么实现的？,https://www.nowcoder.com/discuss/957807904994701312
+codex 是如何充值的？,1,question,滴滴,,一面,0.24,为什么不直接做成codex+ skill，而是手搓框架？,https://www.nowcoder.com/discuss/958066244794564608
+社招和校招最大的区别是——,1,question,华为,后端,,0.26,双指针和滑动窗口的区别是什么？,https://www.nowcoder.com/discuss/958300036872351744
+如果现在重做，你会改哪里？,1,question,华为,后端,,0.23,如果让你重新设计这个网络，你会改什么？,https://www.nowcoder.com/discuss/958300036872351744
 自我介绍、了解华为od吗,1,question,华为,,,0.18,嵌入式面试自我介绍怎么说？六部分框架与每部分强调什么,https://www.nowcoder.com/discuss/949607832196804608
 你平时使用哪种AI工具？,1,question,网易,结构,,0.27,你平时开发常用哪些 C/C++ 标准？,https://www.nowcoder.com/discuss/944979238002733056
 为什么这样切Chunk？,1,question,字节跳动,后端,,0.38,Chunk 怎么切，效果怎么测？,https://www.nowcoder.com/discuss/945001410880442368
@@ -2316,6 +2342,7 @@ agent的编排怎么处理,1,question,快手,C++,,0.43,Agent 不听从指令怎�
 使用的什么工具做的向量化,1,question,快手,C++,,0.21,查询向量化前置与跨请求缓存有什么区别？,https://www.nowcoder.com/discuss/957807904994701312
 对象什么时候进入老年代？,1,question,快手,C++,,0.29,什么时候该用多进程，什么时候该用多线程？,https://www.nowcoder.com/discuss/957807904994701312
 消息队列如何实现顺序消费,1,question,快手,C++,,0.36,消息队列重复消费怎么处理？,https://www.nowcoder.com/discuss/957807904994701312
+二、介绍一下你做过的项目,1,question,华为,软件开发,,0.38,介绍一下你项目中的 RAG 是怎么搭的？,https://www.nowcoder.com/discuss/958028816042004480
 在这里主要起什么作用？,1,written,华为,推理,,0.46,向量 v = Mu 中，矩阵 M 在这里起什么作用？,https://www.nowcoder.com/discuss/945497946403971072
 个请求用三个整数描述：,1,written,华为,推理,,0.17,机考第一行给两个整数，C++ 怎么读最稳？,https://www.nowcoder.com/discuss/948632550891593728
 ：某个请求累计被处理满,1,written,华为,推理,,0.17,削峰怎么做？后面请求积压/超时怎么处理？,https://www.nowcoder.com/discuss/948632550891593728
@@ -2375,6 +2402,7 @@ AI提效平台怎么设计的,1,question,快手,C++,,0.35,双缓冲区的日志�
 UDP有哪些使用场景？,1,question,快手,C++,,0.25,IIC 外设有哪些,https://www.nowcoder.com/discuss/957807904994701312
 模型调用失败怎么处理？,1,question,快手,C++,,0.43,调用失败后，怎么避免模型一直重试？,https://www.nowcoder.com/discuss/957807904994701312
 索引失效的场景有哪些？,1,question,快手,C++,,0.29,哪些情况会让 MySQL 索引失效？你怎么验证？,https://www.nowcoder.com/discuss/957807904994701312
+RRF 的作用是什么？,1,question,滴滴,,二面,0.48,负反馈在放大器中的作用是什么？,https://www.nowcoder.com/discuss/958066244794564608
 的绝对误差限是多少？,1,written,华为,推理,,0.55,a* = 1.49（绝对误差限 0.004），a*+b* 的绝对误差限是多少？,https://www.nowcoder.com/discuss/945497946403971072
 ，此时全部请求完成。,1,written,华为,推理,,0.09,削峰怎么做？后面请求积压/超时怎么处理？,https://www.nowcoder.com/discuss/948632550891593728
 先看有没有决策空间。,1,written,华为,推理,,0.12,消息积压了先看什么？,https://www.nowcoder.com/discuss/948632550891593728
@@ -2433,6 +2461,7 @@ boost库用过吗？,1,question,快手,C++,,0.22,Buck 和 Boost 拓扑结构、�
 百万qps怎么处理？,1,question,快手,C++,,0.33,什么是缓存穿透，怎么处理？,https://www.nowcoder.com/discuss/957807904994701312
 结构化输出怎么实现？,1,question,快手,C++,,0.35,布隆过滤器怎么实现的？,https://www.nowcoder.com/discuss/957807904994701312
 如何让UDP变得可靠,1,question,快手,C++,,0.15,CAN 总线如何仲裁？靠什么保证通信可靠性？,https://www.nowcoder.com/discuss/957807904994701312
+拿到什么可量化的结果,1,question,华为,后端,,0.17,INT8 量化的基本原理是什么？量化之后精度损失一般来自哪里？,https://www.nowcoder.com/discuss/958300036872351744
 自我介绍、项目介绍,1,question,华为,,,0.21,嵌入式面试自我介绍怎么说？六部分框架与每部分强调什么,https://www.nowcoder.com/discuss/949607832196804608
 这里的区别就在于：,1,question,字节跳动,后端,,0.24,有源滤波器和无源滤波器的区别,https://www.nowcoder.com/discuss/945001410880442368
 最后怎么验证效果？,1,question,字节跳动,后端,,0.29,怎么验证虚函数表在内存里的布局？,https://www.nowcoder.com/discuss/945001410880442368
