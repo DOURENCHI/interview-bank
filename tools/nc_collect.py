@@ -369,13 +369,7 @@ def cmd_papers() -> int:
 
 
 # ---------------------------------------------------------------- --build
-def dice(a: str, b: str) -> float:
-    def bg(s):
-        s = re.sub(r"[\s，。、？！：:（）()\[\]【】/\\·\-—+,.?'\"]", "", s.lower())
-        return {s[i:i + 2] for i in range(len(s) - 1)} or {s}
-    A, B = bg(a), bg(b)
-    return 2 * len(A & B) / (len(A) + len(B)) if A and B else 0.0
-
+from textsim import dice  # 与 audit 共用一份实现（2026-12-04 合并）
 
 def cmd_build() -> int:
     posts = sorted(POSTS.glob("*.json")) if POSTS.exists() else []

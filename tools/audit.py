@@ -18,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from build import load_questions, MODULE_NAME  # noqa: E402
+from textsim import bigrams  # noqa: E402  与采集脚本共用一份
 
 # 证据等级：source_type → S1~S4（外部评审建议的分级，落地为本库既有字段）
 EVIDENCE = {
@@ -31,11 +32,6 @@ EVIDENCE = {
     "inferred":  "S4 岗位推导预测",
 }
 REAL_EVIDENCE = ("S2", "S3")
-
-
-def bigrams(s: str):
-    s = re.sub(r"[\s，。、？！：:（）()\[\]【】“”\"'…·—+,.?《》/\\]", "", s.lower())
-    return frozenset(s[i:i + 2] for i in range(len(s) - 1)) or frozenset([s])
 
 
 def dup_scan(qs, threshold=0.80):
