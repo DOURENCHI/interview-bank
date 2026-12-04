@@ -54,24 +54,7 @@ SHARE_MODULES = {"career"}
 CODING_SECTIONS = ["题目"]
 
 
-def parse_fm(text: str) -> tuple[dict, str]:
-    if not text.startswith("---"):
-        return {}, text
-    end = text.find("\n---", 3)
-    if end < 0:
-        return {}, text
-    meta = {}
-    for line in text[3:end].splitlines():
-        line = line.rstrip()
-        if line and ":" in line and not line.lstrip().startswith("#"):
-            k, _, v = line.partition(":")
-            v = v.strip()
-            if v[:1] in ('"', "'") and v[-1:] == v[0]:
-                meta[k.strip()] = v[1:-1]      # 带引号：原样保留，不当注释
-            else:
-                v = re.sub(r"\s+#.*$", "", v).strip()
-                meta[k.strip()] = v.strip('"\'')
-    return meta, text[end + 4:]
+from build import parse_fm  # 与构建共用同一份 frontmatter 解析，别再各写一份
 
 
 def main() -> int:

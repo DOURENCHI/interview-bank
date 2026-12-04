@@ -323,7 +323,13 @@ input[type=search],select{
   border:1px solid var(--line);border-radius:8px;padding:7px 10px;outline:none}
 input[type=search]{flex:1 1 240px;min-width:180px}
 input[type=search]:focus,select:focus{border-color:var(--blue)}
-#mod[multiple]{flex:1 1 100%;height:auto;padding:4px;max-height:168px;overflow:auto}
+#mod[multiple]{display:none}
+.modchips{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 100%}
+.mchip{font:13px/1.1 inherit;color:var(--tx);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 11px;cursor:pointer}
+.mchip b{font-weight:600;opacity:.55;margin-left:2px}
+.mchip:hover{border-color:var(--blue)}
+.mchip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.mchip.on b{opacity:.8}
 #mod[multiple] option{padding:5px 8px;border-radius:5px}
 #mod[multiple] option:checked{background:var(--blue);color:#fff}
 label.chk{display:flex;align-items:center;gap:5px;font-size:13px;color:var(--muted);
@@ -343,6 +349,8 @@ label.chk{display:flex;align-items:center;gap:5px;font-size:13px;color:var(--mut
 .tag.appear{color:var(--red);border-color:#d9a89f;background:#fdf1ee}
 .body{display:none;padding:2px 16px 16px;border-top:1px dashed var(--line)}
 .q.open .body{display:block}
+mark{background:#ffe58a;color:inherit;border-radius:2px;padding:0 1px}
+html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .body h2{font-size:15px;color:var(--blue);margin:18px 0 6px;
   padding-left:9px;border-left:3px solid var(--blue)}
 .body h3{font-size:14px;margin:14px 0 4px}
@@ -886,6 +894,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
       <select id="co"><option value="">全部公司</option>__COOPTS__</select>
       <select id="prof" title="岗位模板：按真实 JD 归纳的模块权重过滤题目，并可作为模拟面试题源"><option value="">岗位模板…</option>__PROFOPTS__</select>
       <select id="mod" multiple size="5" title="模块多选：可点选多个，不选=全部"><option value="">全部模块</option>__MODOPTS__</select>
+<div class="modchips" id="modchips" aria-label="模块筛选"></div>
       <select id="sub"><option value="">全部子方向</option></select>
       <select id="dif" title="难度"><option value="">全部难度</option>
         <option value="1">★ 简单</option><option value="2">★★ 中等</option><option value="3">★★★ 困难</option></select>
@@ -1318,6 +1327,13 @@ const $ = id => document.getElementById(id);
 const list = $('list');
 
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+let SEARCHKW = '';
+function hl(s){
+  const text = esc(s);
+  if (!SEARCHKW) return text;
+  const k = SEARCHKW.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  try { return text.replace(new RegExp(k, 'gi'), m => '<mark>' + m + '</mark>'); } catch (e) { return text; }
+}
 
 function gradeBar(q){
   const r = review[q.id];
@@ -1366,8 +1382,8 @@ function card(q){
     <div class="qh">
       <span class="pid">${q.id}</span>
       <span class="pri ${q.priority}">${q.priority}</span>
-      <div class="qt">${esc(q.title)}</div>
-      <span class="tag">${esc(q.sub || q.moduleName)}</span>
+      <div class="qt">${hl(q.title)}</div>
+      <span class="tag">${hl(q.sub || q.moduleName)}</span>
       <span class="tag" title="难度">${stars}</span>
       ${ev}${st}${dot}
       <button class="wrongmark ${isW?'on':''}" data-w="${q.id}">${isW?'已标错':'标错'}</button>
@@ -1390,6 +1406,34 @@ function relq(q){
 }
 
 function modSel(){ return new Set(Array.from($('mod').selectedOptions).map(o => o.value).filter(v => v !== '')); }
+
+const MODS_KEY = 'ib_mods';
+let modsRestored = false;
+function paintModChips(){
+  if (!modsRestored) { modsRestored = true; applySavedMods(); }
+  const box = $('modchips'); if (!box) return;
+  const opts = [...$('mod').options].filter(o => o.value);
+  const sel = new Set(opts.filter(o => o.selected).map(o => o.value));
+  const one = (m, label, n) => `<button type="button" class="mchip${sel.has(m) ? ' on' : ''}" data-m="${esc(m)}" title="再点一次取消">${esc(label)}${n ? ` <b>${esc(String(n))}</b>` : ''}</button>`;
+  box.innerHTML = `<button type="button" class="mchip${sel.size ? '' : ' on'}" data-m="__all">全部</button>` +
+    opts.map(o => one(o.value, o.textContent.trim(), o.dataset.count)).join('');
+}
+function applySavedMods(){
+  try {
+    const saved = store(MODS_KEY, null);
+    if (!Array.isArray(saved)) return;
+    const sel = $('mod');
+    for (const o of sel.options) o.selected = saved.includes(o.value);
+  } catch (e) { console.warn('模块筛选恢复失败', e); }
+}
+$('modchips').addEventListener('click', (event) => {
+  const btn = event.target.closest('.mchip'); if (!btn) return;
+  const m = btn.dataset.m, sel = $('mod');
+  if (m === '__all') for (const o of sel.options) o.selected = false;
+  else { const o = [...sel.options].find(x => x.value === m); if (o) o.selected = !o.selected; }
+  store(MODS_KEY, [...sel.options].filter(o => o.selected && o.value).map(o => o.value));
+  paintModChips(); render();
+});
 function refreshSubs(){
   const ms = modSel();
   const cur = $('sub').value;
@@ -1532,7 +1576,9 @@ $('drill10').addEventListener('click', () => {
 });
 
 function render(){
+  paintModChips();
   const kw = $('q').value.trim().toLowerCase();
+  SEARCHKW = kw;
   const ms = modSel(), pri = $('pri').value, st = $('st').value;
   const sub = $('sub').value, dif = $('dif').value;
   const onlyW = $('wrong').checked;
@@ -1599,7 +1645,7 @@ function render(){
   $('empty').style.display = hit.length ? 'none' : 'block';
   // 搜索/筛选时自动展开，省一次点击；自测模式下不展开，先自己答
   if (!SELFTEST && (kw || mod || pri || st || sub || dif || onlyW || coDef || rlDef || corpFilter || OPEN_ALL)) {
-    list.querySelectorAll('.q').forEach(el => el.classList.add('open'));
+    [...list.querySelectorAll('.q')].slice(0, 20).forEach(el => el.classList.add('open'));
   }
   if (SELFTEST) list.classList.add('selftest'); else list.classList.remove('selftest');
   const dueCnt = DATA.filter(q => revState(q) === 'due').length;
@@ -2078,8 +2124,13 @@ const _p = new URLSearchParams(location.search);
   if (v) $(id).value = v;
 });
 
+let renderT = 0;
 ['q','mod','pri','st','sub','co','rl','wrong','hidepred','selftest','rev','prof','dif','qsort'].forEach(id =>
-  $(id).addEventListener('input', () => { if (id === 'co') corpFilter = ''; render(); }));
+  $(id).addEventListener('input', () => {
+    if (id === 'co') corpFilter = '';
+    if (id === 'q') { clearTimeout(renderT); renderT = setTimeout(render, 180); return; }
+    render();
+  }));
 $('mod').addEventListener('input', () => { refreshSubs(); render(); });
 
 // ---- 模拟面试：抽题 → 逐题计时 → 揭示追问 → 自评 → 总结 ----
@@ -3910,8 +3961,11 @@ def main() -> int:
             rel = [i for _, i in scored[:3]]
         q["related"] = rel
 
+    modcnt = {}
+    for q in qs:
+        modcnt[q["module"]] = modcnt.get(q["module"], 0) + 1
     modopts = "\n".join(
-        f'<option value="{m}">{MODULE_NAME[m]}</option>'
+        f'<option value="{m}" data-count="{modcnt[m]}">{MODULE_NAME[m]}</option>'
         for m in MODULE_ORDER if any(q["module"] == m for q in qs))
 
     # 公司 / 岗位口径：companies/targets.json，缺失时降级为空，不影响构建
@@ -4138,7 +4192,6 @@ def main() -> int:
                 .replace("__COUNT__", str(len(qs))))
 
     target = DIST / "bank.html"
-    target.write_text(out, encoding="utf-8")
 
     # B4 PWA：manifest + Service Worker（仅 http(s) 下注册；file:// 本地打开不受影响）
     ver = "bank-" + hashlib.sha256((out + data_js).encode("utf-8")).hexdigest()[:8]
