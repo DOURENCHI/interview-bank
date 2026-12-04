@@ -103,6 +103,15 @@ def main() -> int:
           return q.id === (main ? main.id : sorted[0].id);
         }""")
         ok.append(("连环问顺序抽题", first_ok))
+        # 主线导航：主卡挂支线 chips，点一条就把题池收窄（2026-12-04）
+        n_br = pg.evaluate("document.querySelectorAll('#m_branches button').length")
+        ok.append(("主线有支线导航", n_br >= 1))
+        if n_br:
+            pool_n = pg.evaluate("MOCK.branchPool.length")
+            pg.click('#m_branches button'); pg.wait_for_timeout(200)
+            sub_n = pg.evaluate("MOCK.list.length")
+            src2 = pg.eval_on_selector("#m_src", "el => el.textContent")
+            ok.append(("支线收窄题池", 0 < sub_n < pool_n and "支线" in src2))
         # 自评两题 → hist 带 m=1
         pg.click("#m_run .gbtn"); pg.wait_for_timeout(100)
         pg.click("#m_next"); pg.wait_for_timeout(100)

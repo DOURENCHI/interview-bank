@@ -14,6 +14,7 @@ source_ref: 方向与规划/项目/YOLO_Road_Detection/docs/deployment/README.md
 verified_at: 2026-12-04
 tags: [项目深挖, YOLO, 主线叙事]
 appearances: []
+branches: [链路与导出:0101-0110, 性能与计时:0102-0103+0182+0186, 踩坑与依赖:0183-0184, 精度与量化:0106-0107+0185, 数据:0181]
 ---
 
 ## 题目

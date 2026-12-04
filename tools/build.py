@@ -256,6 +256,9 @@ def load_questions() -> list[dict]:
             "follows": _fol,
             # 出现记录日期（YYYY-MM-DD 列表，倒序无所谓）
             "dates": _dates,
+            # 主线导航：主卡上标 `branches: [名称:9609-9616, CAN:9605-9608]`，
+            # 值支持多段用 + 连接（BOOT:9601-9604+9617-9618）
+            "branches": meta.get("branches", []),
         })
     qs.sort(key=lambda q: (MODULE_ORDER.index(q["module"]) if q["module"] in MODULE_ORDER else 99,
                            PRI_ORDER.get(q["priority"], 9), q["id"]))
@@ -453,6 +456,10 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .elc.unknown{border-style:dashed;color:var(--muted)}
 .tag.warn{background:var(--social-bg);border-color:var(--social-line);color:var(--orange)}
 .tag.ok{background:#e7f6ec;border-color:#7cc99d;color:#1e7a44}
+.mbranch{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.mbranch b{font-size:12px;color:var(--muted);font-weight:600;margin-right:2px}
+.mbranch button{font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.mbranch button:hover{border-color:var(--accent);color:var(--accent)}
 .mqtitle{font-size:17px;font-weight:700;margin:14px 0;padding:12px 14px;
   background:var(--soft);border-left:4px solid var(--accent);border-radius:6px}
 #m_follows{margin:12px 0;padding:10px 14px;background:var(--soft);border-radius:6px}
@@ -1184,6 +1191,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
       <div class="mrow"><span id="m_pos"></span> ｜ 剩余 <b id="m_clock"></b>
         <button class="mini" id="m_skip">跳过本题</button></div>
       <div class="mqtitle" id="m_title"></div>
+      <div class="mbranch" id="m_branches" style="display:none"></div>
       <textarea id="m_note" placeholder="作答要点草稿：口述前敲几个关键词提醒自己（仅本场保留，切题不丢）"></textarea>
       <div id="m_follows" style="display:none"><div class="gl">高频追问（自检）</div><ol id="m_flist"></ol></div>
       <div class="mrow"><button class="mini" id="m_reveal">揭示追问</button>
@@ -2187,6 +2195,7 @@ function openDrill(sub){
   const qs = (PROJ[sub] || []).slice().sort((a, b) =>
     (isMain(b) ? 1 : 0) - (isMain(a) ? 1 : 0) || (a.id < b.id ? -1 : 1));
   if (!qs.length) return;
+  MOCK.branchPool = qs.slice();
   MOCK.list = qs; MOCK.i = 0; MOCK.graded = []; MOCK.notes = {};
   MOCK.secs = 0; MOCK.live = true; MOCK.drill = sub;
   $('m_src').textContent = `项目连环问 · ${sub} · 顺序 ${qs.length} 题 · 不限时`;
@@ -2195,6 +2204,35 @@ function openDrill(sub){
   $('m_run').style.display = 'block';
   $('m_end').style.display = 'none';
   $('mockov').style.display = 'block';
+  showQ();
+}
+
+
+// ---- 主线导航：主卡挂支线（branches: ["UDS 诊断:9609-9616", ...]） ----
+function parseBranchSpec(spec){
+  const i = spec.lastIndexOf(':');
+  const name = spec.slice(0, i), rng = spec.slice(i + 1);
+  const segs = rng.split('+').map(x => {
+    const [a, b] = x.split('-');
+    return [parseInt(a, 10), parseInt(b || a, 10)];
+  });
+  return { name, segs };
+}
+
+function openBranch(name, spec){
+  const { segs } = parseBranchSpec(spec);
+  const num = q => parseInt(String(q.id).replace(/^Q-/, '').replace(/\D/g, ''), 10);
+  const qs = MOCK.branchPool.filter(q => segs.some(([a, b]) => num(q) >= a && num(q) <= b));
+  if (!qs.length) { alert('这条支线没有匹配到题目（检查卡片编号区间）'); return; }
+  MOCK.list = qs.sort((a, b) => a.id < b.id ? -1 : 1);
+  MOCK.i = 0; MOCK.graded = []; MOCK.notes = {};
+  MOCK.secs = 0; MOCK.live = true;
+  MOCK.drill = name;
+  $('m_src').textContent = `支线 · ${name} · ${qs.length} 题 · 不限时`;
+  $('m_conf').textContent = '';
+  $('m_setup').style.display = 'none';
+  $('m_run').style.display = 'block';
+  $('m_end').style.display = 'none';
   showQ();
 }
 
@@ -2246,6 +2284,19 @@ function showQ(){
   const q = MOCK.list[MOCK.i];
   $('m_pos').textContent = `第 ${MOCK.i + 1} / ${MOCK.list.length} 题 ｜ ${q.id} ｜ ${MODNAME[q.module] || q.module}`;
   $('m_title').textContent = q.title;
+  const br = $('m_branches');
+  if (br){
+    const specs = Array.isArray(q.branches) ? q.branches : [];
+    if (specs.length){
+      br.innerHTML = '<b>支线深入：</b>' + specs.map(x => {
+        const nm = x.slice(0, x.lastIndexOf(':'));
+        return `<button data-br="${esc(x)}">${esc(nm)}</button>`;
+      }).join('');
+      br.style.display = 'flex';
+      br.querySelectorAll('button').forEach(b =>
+        b.addEventListener('click', () => openBranch(b.textContent, b.dataset.br)));
+    } else { br.innerHTML = ''; br.style.display = 'none'; }
+  }
   $('m_note').value = MOCK.notes[q.id] || '';
   $('m_follows').style.display = 'none';
   MOCK.left = MOCK.secs;
