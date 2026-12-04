@@ -123,11 +123,26 @@ def main() -> int:
         pg.click("#m_run .gbtn"); pg.wait_for_timeout(100)
         m_flag = pg.evaluate("hist.slice(-2).every(h => h.m === 1)")
         ok.append(("连环问训练历史标记", m_flag))
+        # 训练卡键盘：3 自评 / 空格揭示 / ← 回退（2026-12-04）
+        pos0 = pg.eval_on_selector("#m_pos", "el => el.textContent")
+        pg.keyboard.press("3"); pg.wait_for_timeout(120)
+        ok.append(("键盘自评", pg.evaluate("hist.slice(-1)[0].g === 3 && hist.slice(-1)[0].m === 1")))
+        pg.keyboard.press(" "); pg.wait_for_timeout(120)
+        ok.append(("空格揭示追问", pg.evaluate("document.querySelector('#m_follows').style.display === 'block'")))
+        pos1 = pg.eval_on_selector("#m_pos", "el => el.textContent")
+        pg.keyboard.press("ArrowLeft"); pg.wait_for_timeout(120)
+        pos2 = pg.eval_on_selector("#m_pos", "el => el.textContent")
+        ok.append(("键盘切题", pos0 != pos1 and pos2 == pos0))
         pg.click("#m_close"); pg.wait_for_timeout(100)
         ok.append(("退出后 live 复位", pg.evaluate("MOCK.live === false")))
 
         # 9. 首页最近记录现在有 hist
         tab("home")
+        tab("bank")
+        pg.fill("#q", "zzzz-no-such-question-zzzz"); pg.wait_for_timeout(350)
+        ok.append(("空结果提示", pg.evaluate("getComputedStyle(document.querySelector('#empty')).display !== 'none'")))
+        pg.click("#empty_clear"); pg.wait_for_timeout(300)
+        ok.append(("清除全部筛选", pg.evaluate("document.querySelector('#q').value === '' && document.querySelectorAll('#list .q').length > 0")))
         ok.append(("最近记录有内容", pg.evaluate("document.querySelectorAll('#h_hist .hitem').length >= 2")))
 
         # 10. 分析视图（回归）：5 卡 + 8 柱 + 模块行

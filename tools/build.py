@@ -962,8 +962,12 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 <div class="hint" id="hint"></div>
 
 <div id="list"></div>
-<div class="empty" id="empty" style="display:none">没有匹配的题目</div>
-<div class="keys">快捷键：<kbd>Ctrl+K</kbd>/<kbd>/</kbd> 搜索 · <kbd>J</kbd>/<kbd>K</kbd> 上下题 · <kbd>空格</kbd> 展开收起 · <kbd>1</kbd>–<kbd>4</kbd> 自评 · <kbd>W</kbd> 标错 · <kbd>Esc</kbd> 关闭弹层</div>
+<div class="empty" id="empty" style="display:none">
+  <div>没有匹配的题目</div>
+  <div class="hint2">试试少选几个条件，或用下面这个一次清空</div>
+  <button class="mini" id="empty_clear">清除全部筛选</button>
+</div>
+<div class="keys">快捷键：<kbd>Ctrl+K</kbd>/<kbd>/</kbd> 搜索 · <kbd>J</kbd>/<kbd>K</kbd> 上下题 · <kbd>空格</kbd> 展开收起 · <kbd>1</kbd>–<kbd>4</kbd> 自评 · <kbd>W</kbd> 标错 · <kbd>Esc</kbd> 关闭弹层 ｜ 训练卡内：<kbd>1</kbd>–<kbd>4</kbd> 自评 · <kbd>空格</kbd> 揭示 · <kbd>←</kbd>/<kbd>→</kbd> 切题</div>
 </section>
 
 <section id="view-train" class="view">
@@ -1190,6 +1194,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
     </div>
     <div id="m_run" style="display:none">
       <div class="mrow"><span id="m_pos"></span> ｜ 剩余 <b id="m_clock"></b>
+        <button class="mini" id="m_prev">上一题</button>
         <button class="mini" id="m_skip">跳过本题</button></div>
       <div class="mqtitle" id="m_title"></div>
       <div class="mbranch" id="m_branches" style="display:none"></div>
@@ -1419,18 +1424,22 @@ function modSel(){ return new Set(Array.from($('mod').selectedOptions).map(o => 
 
 const MODS_KEY = 'ib_mods';
 let modsRestored = false;
+let CHIPS_SIG = '';
 function paintModChips(){
   if (!modsRestored) { modsRestored = true; applySavedMods(); }
   const box = $('modchips'); if (!box) return;
   const opts = [...$('mod').options].filter(o => o.value);
   const sel = new Set(opts.filter(o => o.selected).map(o => o.value));
+  const sig = [...sel].sort().join(',') + '|' + opts.map(o => o.value + ':' + (o.dataset.count || '')).join(',');
+  if (sig === CHIPS_SIG) return;   // 每次 render 都重建 DOM 太浪费
+  CHIPS_SIG = sig;
   const one = (m, label, n) => `<button type="button" class="mchip${sel.has(m) ? ' on' : ''}" data-m="${esc(m)}" title="再点一次取消">${esc(label)}${n ? ` <b>${esc(String(n))}</b>` : ''}</button>`;
   box.innerHTML = `<button type="button" class="mchip${sel.size ? '' : ' on'}" data-m="__all">全部</button>` +
     opts.map(o => one(o.value, o.textContent.trim(), o.dataset.count)).join('');
 }
 function applySavedMods(){
   try {
-    const saved = store(MODS_KEY, null);
+    const saved = lsGet(MODS_KEY, null);
     if (!Array.isArray(saved)) return;
     const sel = $('mod');
     for (const o of sel.options) o.selected = saved.includes(o.value);
@@ -1441,7 +1450,7 @@ $('modchips').addEventListener('click', (event) => {
   const m = btn.dataset.m, sel = $('mod');
   if (m === '__all') for (const o of sel.options) o.selected = false;
   else { const o = [...sel.options].find(x => x.value === m); if (o) o.selected = !o.selected; }
-  store(MODS_KEY, [...sel.options].filter(o => o.selected && o.value).map(o => o.value));
+  lsSet(MODS_KEY, [...sel.options].filter(o => o.selected && o.value).map(o => o.value));
   paintModChips(); render();
 });
 function refreshSubs(){
@@ -1453,6 +1462,18 @@ function refreshSubs(){
     set.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
   if (set.includes(cur)) $('sub').value = cur;
 }
+
+$('empty_clear').addEventListener('click', () => {
+  $('q').value = '';
+  ['pri', 'st', 'sub', 'dif', 'co', 'rl', 'prof', 'rev', 'qsort'].forEach(id => {
+    const el = $(id); if (el) el.value = '';
+  });
+  [...$('mod').options].forEach(o => o.selected = false);
+  $('wrong').checked = false; $('hidepred').checked = false; $('selftest').checked = false;
+  corpFilter = ''; tutFilter = null;
+  lsSet(MODS_KEY, []);
+  CHIPS_SIG = ''; render();
+});
 
 // ── 题库导航：按考点 / 企业题库（对应截图里的分类卡片）──
 function corpOf(q){
@@ -1944,7 +1965,10 @@ document.addEventListener('keydown', e => {
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   const tag = e.target.tagName;
   if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') {
-    if (e.key === 'Escape') e.target.blur();
+    if (e.key === 'Escape') {
+      if (e.target.value) { e.target.value = ''; render(); }
+      e.target.blur();
+    }
     return;
   }
   if (e.key === 'Escape') {
@@ -1953,7 +1977,15 @@ document.addEventListener('keydown', e => {
     }
     return;
   }
-  if ($('mockov').style.display === 'block') return;
+  if ($('mockov').style.display === 'block') {
+    // 训练卡内：1–4 自评 · 空格/回车 揭示追问 · ←/→ 切题（2026-12-04）
+    if ($('m_run').style.display === 'none') return;
+    if (e.key >= '1' && e.key <= '4') { e.preventDefault(); gradeMock(+e.key); return; }
+    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); $('m_reveal').click(); return; }
+    if (e.key === 'ArrowRight') { e.preventDefault(); nextQ(); return; }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); prevQ(); return; }
+    return;
+  }
   if (e.key === '/') { e.preventDefault(); $('q').focus(); $('q').select(); }
   else if (e.key === 'j' || e.key === 'J') moveFocus(fcur < 0 ? 0 : 1);
   else if (e.key === 'k' || e.key === 'K') moveFocus(-1);
@@ -2354,6 +2386,14 @@ function gradeMock(v){
 document.querySelectorAll('#m_run .gbtn').forEach(b =>
   b.addEventListener('click', () => gradeMock(+b.dataset.v)));
 $('m_skip').addEventListener('click', () => { MOCK.graded.push(1); nextQ(); });
+$('m_prev').addEventListener('click', () => prevQ());
+function prevQ(){
+  if (MOCK.i <= 0) return;
+  MOCK.i--;
+  $('m_end').style.display = 'none';
+  $('m_run').style.display = 'block';
+  showQ();
+}
 $('m_next').addEventListener('click', () => nextQ());
 
 function nextQ(){
