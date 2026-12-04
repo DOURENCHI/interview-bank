@@ -190,6 +190,7 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .mbranch{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
 .mbranch b{font-size:12px;color:var(--muted);font-weight:600;margin-right:2px}
 .mbranch button{font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.mbranch .blocked{font-size:12.5px;color:var(--muted)}
 .mbranch button:hover{border-color:var(--accent);color:var(--accent)}
 .mqtitle{font-size:17px;font-weight:700;margin:14px 0;padding:12px 14px;
   background:var(--soft);border-left:4px solid var(--accent);border-radius:6px}
@@ -2175,23 +2176,38 @@ $('m_start').addEventListener('click', () => {
   showQ();
 });
 
+// ---- 支线解锁：主线卡「背完 + 揭示追问」之后才亮支线 ----
+const MAIN_KEY = 'ib_main_v1';
+function mainDone(id){ try { return !!lsGet(MAIN_KEY, {})[id]; } catch { return false; } }
+function markMain(id){
+  try { const m = lsGet(MAIN_KEY, {}); if (!m[id]) { m[id] = Date.now(); lsSet(MAIN_KEY, m); } } catch {}
+}
+function isMainCard(q){ return Array.isArray(q.tags) && q.tags.indexOf('主线叙事') >= 0; }
+
+function renderBranches(q){
+  const br = $('m_branches');
+  if (!br) return;
+  const specs = Array.isArray(q.branches) ? q.branches : [];
+  if (!specs.length) { br.innerHTML = ''; br.style.display = 'none'; return; }
+  if (isMainCard(q) && !mainDone(q.id)){
+    br.innerHTML = '<b>支线深入：</b><span class="blocked">背完主线、点「揭示追问」后解锁支线</span>';
+    br.style.display = 'flex';
+    return;
+  }
+  br.innerHTML = '<b>支线深入：</b>' + specs.map(x => {
+    const nm = x.slice(0, x.lastIndexOf(':'));
+    return `<button data-br="${esc(x)}">${esc(nm)}</button>`;
+  }).join('');
+  br.style.display = 'flex';
+  br.querySelectorAll('button').forEach(b =>
+    b.addEventListener('click', () => openBranch(b.textContent, b.dataset.br)));
+}
+
 function showQ(){
   const q = MOCK.list[MOCK.i];
   $('m_pos').textContent = `第 ${MOCK.i + 1} / ${MOCK.list.length} 题 ｜ ${q.id} ｜ ${MODNAME[q.module] || q.module}`;
   $('m_title').textContent = q.title;
-  const br = $('m_branches');
-  if (br){
-    const specs = Array.isArray(q.branches) ? q.branches : [];
-    if (specs.length){
-      br.innerHTML = '<b>支线深入：</b>' + specs.map(x => {
-        const nm = x.slice(0, x.lastIndexOf(':'));
-        return `<button data-br="${esc(x)}">${esc(nm)}</button>`;
-      }).join('');
-      br.style.display = 'flex';
-      br.querySelectorAll('button').forEach(b =>
-        b.addEventListener('click', () => openBranch(b.textContent, b.dataset.br)));
-    } else { br.innerHTML = ''; br.style.display = 'none'; }
-  }
+  renderBranches(q);
   $('m_note').value = MOCK.notes[q.id] || '';
   $('m_follows').style.display = 'none';
   MOCK.left = MOCK.secs;
@@ -2220,10 +2236,13 @@ $('m_reveal').addEventListener('click', () => {
     ? fs.map(x => `<li>${esc(x)}</li>`).join('')
     : '<li>本题卡未配置高频追问，去题库页面看「讲深一层」自检</li>';
   $('m_follows').style.display = 'block';
+  if (isMainCard(q)) { markMain(q.id); renderBranches(q); }
 });
 
 function gradeMock(v){
-  setGrade(MOCK.list[MOCK.i].id, v);
+  const q0 = MOCK.list[MOCK.i];
+  if (isMainCard(q0)) markMain(q0.id);
+  setGrade(q0.id, v);
   MOCK.graded.push(v);
   nextQ();
 }

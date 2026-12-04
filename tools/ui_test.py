@@ -103,9 +103,14 @@ def main() -> int:
           return q.id === (main ? main.id : sorted[0].id);
         }""")
         ok.append(("连环问顺序抽题", first_ok))
-        # 主线导航：主卡挂支线 chips，点一条就把题池收窄（2026-12-04）
+        # 支线解锁：主卡未揭示追问前，只有锁定提示、没有按钮（2026-12-04）
+        locked = pg.evaluate("(() => { const b = document.querySelector('#m_branches .blocked'); return b ? b.textContent : ''; })()")
+        n_br0 = pg.evaluate("document.querySelectorAll('#m_branches button').length")
+        ok.append(("支线默认锁定", "解锁" in locked and n_br0 == 0))
+        pg.click("#m_reveal"); pg.wait_for_timeout(150)
+        # 主线导航：揭示后主卡挂支线 chips，点一条就把题池收窄
         n_br = pg.evaluate("document.querySelectorAll('#m_branches button').length")
-        ok.append(("主线有支线导航", n_br >= 1))
+        ok.append(("揭示后支线解锁", n_br >= 1))
         if n_br:
             pool_n = pg.evaluate("MOCK.branchPool.length")
             pg.click('#m_branches button'); pg.wait_for_timeout(200)
