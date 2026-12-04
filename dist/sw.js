@@ -1,5 +1,5 @@
-// 由 tools/build.py 生成，勿手改；版本 bank-a2e6daa3
-const V = "bank-a2e6daa3";
+// 由 tools/build.py 生成，勿手改；版本 bank-5ad42597
+const V = "bank-5ad42597";
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./fsrs-5.4.2.umd.js"])));
   self.skipWaiting();
