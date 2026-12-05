@@ -255,7 +255,7 @@ def main() -> int:
         tab("comp")
         n_all_co = pg.evaluate("allCompanies().length")
         n_all_job = pg.evaluate("(RADAR.jobs || []).length")
-        rows_co = pg.evaluate("document.querySelectorAll('#comp_table tbody tr').length")
+        rows_co = pg.evaluate("document.querySelectorAll('#comp_table tbody tr[data-coname]').length")
         rows_job = pg.evaluate("document.querySelectorAll('#comp_jobs tbody tr').length")
         ok.append(("公司总览全量可见", rows_co == n_all_co and rows_co > 100))
         n_tech_job = pg.evaluate("(RADAR.jobs||[]).filter(j => (j.families||[]).some(f => f && f !== '其他')).length")
@@ -272,7 +272,9 @@ def main() -> int:
         ok.append(("校招筛选数量", pg.evaluate(
             "document.querySelectorAll('#comp_jobs tbody tr').length") == tech_cls.get("校招", 0)))
         ok.append(("公司表不受分类筛选影响", pg.evaluate(
-            "document.querySelectorAll('#comp_table tbody tr').length") == n_all_co))
+            "document.querySelectorAll('#comp_table tbody tr[data-coname]').length") == n_all_co))
+        ok.append(("公司表按 tier 分组", pg.evaluate(
+            "document.querySelectorAll('#comp_table .tierhead').length") >= 2))
         pg.click('.chip[data-k="cls"][data-v="all"]'); pg.wait_for_timeout(200)
         n_dis = pg.evaluate("[...loadDismiss()].length")
         pg.click('#comp_more summary'); pg.wait_for_timeout(150)   # 展开「更多筛选」

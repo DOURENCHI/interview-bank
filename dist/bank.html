@@ -400,6 +400,7 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .qref:hover{background:#14486b}
 .qref.near{background:#9a6700}
 .qref.none{background:var(--soft);color:var(--muted)}
+.tierhead td{background:#eef2f7;border-top:2px solid #d5dce6;font-weight:700;color:#1f3a5f;padding:50px 12px;font-size:14px}
 .ctable tbody tr{vertical-align:top}
 .ncq{max-width:380px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cfilter .flab{font-size:12px;color:var(--muted);white-space:nowrap}
@@ -3895,7 +3896,25 @@ function renderCompanies(){
     if (s === 'targets') return e.pool.length === 0 && !!e.target;
     return true;
   });
-  const coRows = shownCo.map(e => {
+  const TIER_ORDER = ['A', 'B', 'C'];
+  const TIER_LABEL = {
+    A: 'A 类 · 主力池（长期大量招人、方向对口）',
+    B: 'B 类 · 对口但岗位有波动（规模较小或季节性）',
+    C: 'C 类 · 观察池（先挂着，出现对口岗再动）'
+  };
+  const tierOf = (e) => {
+    const t = String(e.tier || '').toUpperCase();
+    return TIER_ORDER.indexOf(t) < 0 ? '?' : t;
+  };
+  shownCo.sort((a, b) => (TIER_ORDER.indexOf(tierOf(a)) < 0 ? 9 : TIER_ORDER.indexOf(tierOf(a)))
+    - (TIER_ORDER.indexOf(tierOf(b)) < 0 ? 9 : TIER_ORDER.indexOf(tierOf(b)))
+    || String(a.name).localeCompare(String(b.name), 'zh'));
+  const coRows = (() => {
+    const parts = [];
+    let last = null;
+    const nByTier = {};
+    shownCo.forEach(e => { const t = tierOf(e); nByTier[t] = (nByTier[t] || 0) + 1; });
+    const rowOf = (e) => {
     const c = byCo[e.name] || {'校招': 0, '实习': 0, '社招': 0, '未标明': 0};
     const total = CLASS_ORDER.reduce((a, k) => a + (c[k] || 0), 0);
     const enabled = e.pool.filter(x => x.enabled && x.source).length;
@@ -3931,7 +3950,17 @@ function renderCompanies(){
           <button class="mini" data-sprint="${esc(e.name)}" title="下载该公司关联题的冲刺清单（Markdown，按优先级分组，含锚点与出现记录）">📦 冲刺包</button>
           ${e.target ? '<small>目标公司池有题目/面经索引</small>' : ''}</td>
     </tr>`;
-  }).join('');
+    };
+    shownCo.forEach(e => {
+      const t = tierOf(e);
+      if (t !== last) {
+        last = t;
+        parts.push(`<tr class="tierhead"><td colspan="6">${esc(TIER_LABEL[t] || (t + ' 类 · 未分级'))} · <b>${nByTier[t]}</b> 家</td></tr>`);
+      }
+      parts.push(rowOf(e));
+    });
+    return parts.join('');
+  })();
   $('comp_table').innerHTML = `<table class="rtable ctable"><thead><tr>
       <th>公司</th><th>方向 / 类别</th><th>接入情况</th><th>主要城市</th><th>在招岗位（性质 / 牛客）</th><th>入口</th>
     </tr></thead><tbody>${coRows || '<tr><td colspan="6" class="cempty">没有匹配的公司</td></tr>'}</tbody></table>`;
