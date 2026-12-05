@@ -580,6 +580,53 @@ def scan_hotjob(site: dict) -> list:
     return out
 
 
+def scan_html_list(site: dict) -> list:
+    """服务端渲染的校招列表页（如中芯国际 smics.zhiye.com/campus）：
+    一行一个 <a href="…jobId=…">，内含「类别 / 职位名 / 学历 / 城市 / 查看职位」五个 span。
+    只读公开列表页，不登录。
+    """
+    import requests
+    from html import unescape
+    url = site["url"]
+    s = requests.Session()
+    s.headers.update({"User-Agent": UA})
+    r = s.get(url, timeout=30)
+    r.encoding = r.apparent_encoding or "utf-8"
+    html = r.text
+    rows = re.findall(r'<a[^>]+href="([^"]*campusxq[^"]*)"[^>]*>(.*?)</a>', html, re.S)
+    out, seen = [], set()
+    for href, inner in rows:
+        cells = [re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", "", c))).strip()
+                 for c in re.findall(r"<span[^>]*>(.*?)</span>", inner, re.S)]
+        cells = [c for c in cells if c and c != "查看职位"]
+        if len(cells) < 3:
+            continue
+        # 行结构固定：类别 / 职位名 / 学历 / 城市
+        title = cells[1]
+        degree = cells[2]
+        city = cells[3] if len(cells) > 3 else "待核实"
+        if not title or title in seen:
+            continue
+        seen.add(title)
+        job_id = re.search(r"jobId=(\d+)", href)
+        batch = f"{extract_grad(title)}届" if extract_grad(title) else (site.get("label") or "")
+        out.append({
+            "key": make_key(site["name"], job_id.group(1) if job_id else title, city, batch),
+            "company": site["name"],
+            "title": title,
+            "city": city,
+            "type": site.get("type_label") or "校招",
+            "batch": batch,
+            "grad_year": extract_grad(title) or "",
+            "duty": "",
+            "require": f"{degree}（{cells[0]}）",
+            "jd": "",
+            "links": [href if href.startswith("http") else "https://" + site["base"].split("//")[-1] + href],
+            "src": {"ats_type": "html_list", "url": url},
+        })
+    return out
+
+
 def scan_moka(site: dict) -> list:
     """Moka 招聘门户（app.mokahr.com）：jobs 接口响应加密，改为渲染列表页后
     从 DOM 抓岗位卡（a[href*="#/job/"]），只读公开列表，不登录。
@@ -645,7 +692,7 @@ def scan_moka(site: dict) -> list:
     return list(out.values())
 
 
-ADAPTERS = {"zhiye": scan_zhiye, "feishu": scan_feishu,
+ADAPTERS = {"zhiye": scan_zhiye, "feishu": scan_feishu, "html_list": scan_html_list, "html_list": scan_html_list,
             "hotjob": scan_hotjob, "moka": scan_moka}
 
 # 适配器必需字段：缺字段的源直接标 skipped（不扫、不判下线、报告里写明缺什么），

@@ -2189,13 +2189,15 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "https://sunny.zhiye.com/campus",
-   "ats_type": "zhiye",
+   "career_url": "https://app.mokahr.com/campus-recruitment/sunnyoptical/98169#/jobs",
+   "ats_type": "moka",
    "source": {
-    "type": "inferred"
+    "url": "https://app.mokahr.com/campus-recruitment/sunnyoptical/98169#/jobs",
+    "label": "校招",
+    "type_label": "校招"
    },
-   "enabled": false,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+   "enabled": true,
+   "note": "已核验（2026-12-05）：官网加入我们→moka 分享链解析出的校招站，必须带 #/jobs；8 岗",
    "career_note": "sunny.zhiye.com 与 m 站均为 JS 壳（无 API 请求、无 portalId），真实入口待查"
   },
   {
@@ -2260,13 +2262,16 @@
     "工艺"
    ],
    "tier": "A",
-   "career_url": "https://smics.m.zhiye.com/campus.html",
-   "ats_type": "zhiye",
+   "career_url": "https://smics.zhiye.com/campus",
+   "ats_type": "html_list",
    "source": {
-    "type": "inferred"
+    "url": "https://smics.zhiye.com/campus",
+    "base": "https://smics.zhiye.com",
+    "label": "2027届校招",
+    "type_label": "校招"
    },
-   "enabled": false,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+   "enabled": true,
+   "note": "已核验（2026-12-05）：服务端渲染列表页（10 行/页），适配器 html_list 解析 span[类别/职位名/学历/城市]",
    "career_note": "smics.zhiye.com 与 m.zhiye.com/campus.html 均为壳页（无 API 请求），真实入口待查"
   },
   {
