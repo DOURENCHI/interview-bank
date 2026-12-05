@@ -49,6 +49,7 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 CST = timezone(timedelta(hours=8))
 SUSPECT_AFTER = 2          # 连续 2 次成功扫描未见 → 疑似下线
+PURGE_AFTER = 6            # 连续 6 次成功扫描未见 → 判定已下线，从快照移除
 HISTORY_KEEP = 3           # 每岗位保留最近 3 条变更记录
 HARD_PAT = re.compile(r"届|毕业|学历|本科|硕士|博士")
 # V1.8 招聘性质：校招 / 实习 / 社招 / 未标明（岗位级证据优先于入口级推定）
@@ -686,6 +687,13 @@ def scan_all() -> int:
     merged = [classify_job(j, sites.get(j.get("source_id") or "")) for j in merged]
     merged.sort(key=lambda j: (j["company"], j.get("batch") or "", j["title"]))
 
+    # 清理：连续 ≥ PURGE_AFTER 次成功扫描仍未出现 → 视为已下线，直接移出快照（避免陈旧岗位长期堆积）
+    purged = [j for j in merged
+              if j.get("status") == "suspect" and (j.get("consecutive_missing") or 0) >= PURGE_AFTER]
+    if purged:
+        merged = [j for j in merged
+                  if not (j.get("status") == "suspect" and (j.get("consecutive_missing") or 0) >= PURGE_AFTER)]
+
     by_key = {j["key"]: j for j in merged}
     old_by_key = {j["key"]: j for j in old.get("jobs", [])}
     added = [k for k in by_key if k not in old_by_key]
@@ -725,7 +733,7 @@ def scan_all() -> int:
         "",
         f"- 监控源 {len(src_states)} 个（成功 {n_ok} / 失败 {len(src_states) - n_ok}）· 快照岗位 **{len(merged)}**",
         f"- 新增 **{len(added)}** · 下线 **{len(removed)}** · JD 变更 **{len(changed)}** · 疑似下线 **{len(suspects)}**",
-        f"- 说明：采集失败 ≠ 岗位下线；连续 {SUSPECT_AFTER} 次成功扫描未见才标记疑似下线（suspect），需人工核实",
+        f"- 说明：采集失败 ≠ 岗位下线；连续 {SUSPECT_AFTER} 次成功扫描未见才标记疑似下线（suspect），连续 {PURGE_AFTER} 次未见判定下线并移出快照",
     ]
     lines.append("\n## 岗位族覆盖（open 岗位按族统计）")
     lines.append("| 岗位族 | 官方在招 |")
@@ -735,6 +743,12 @@ def scan_all() -> int:
     lines.append(f"| 其他 | {fam_stat.get('其他', 0)} |")
     lines.append(f"\n公司池 {pool_stats['pool_total']} 家：启用 {pool_stats['enabled']} · 本次成功 {pool_stats['scanned_ok']} · ATS 分布 {pool_stats['ats_dist']} · 排除无关岗 {skipped}")
     lines += class_section(snap)
+    if purged:
+        lines.append(f"\n## 本次清理（连续 ≥{PURGE_AFTER} 次未见，判定已下线）")
+        lines.append(f"- 移除 **{len(purged)}** 条陈旧岗位")
+        lines += [f"- {j['company']} · {j['title']}（连续 {j['consecutive_missing']} 次未出现）" for j in purged[:40]]
+        if len(purged) > 40:
+            lines.append(f"- …其余 {len(purged) - 40} 条略")
     if added:
         lines.append("\n## 新增岗位")
         lines += [f"- **{by_key[k]['company']} · {by_key[k]['title']}**（{by_key[k]['city']}｜{by_key[k].get('label') or by_key[k]['type']}）" for k in added]
