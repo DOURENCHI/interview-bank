@@ -410,6 +410,19 @@
       "extra": []
     },
     {
+      "name": "东软集团",
+      "tier": "watch",
+      "nc_keywords": [
+        "东软集团",
+        "Neusoft"
+      ],
+      "roles": [
+        "A"
+      ],
+      "main": "A · SDK / 基础软件",
+      "extra": []
+    },
+    {
       "name": "东软医疗",
       "tier": "watch",
       "nc_keywords": [
