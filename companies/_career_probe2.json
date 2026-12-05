@@ -1,0 +1,906 @@
+{
+ "比亚�": {
+  "home": "https://www.byd.com/cn/index.html",
+  "candidates": [
+   {
+    "url": "https://www.byd.com/en-bh",
+    "ok": false,
+    "status": 200,
+    "final": "https://www.byd.com/en-bh",
+    "len": 69573,
+    "title": "Electric Cars, Sedans and SUVs | BYD Bahrain"
+   },
+   {
+    "url": "https://job.byd.com/portal/pc/#/home",
+    "ok": true,
+    "status": 200,
+    "final": "https://job.byd.com/portal/pc/#/home",
+    "len": 7848,
+    "title": "比亚迪招聘"
+   },
+   {
+    "url": "https://www.byd.com/cn/dealer-joining",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.byd.com/cn/dealer-joining",
+    "len": 228154,
+    "title": "比亚迪经销商加盟"
+   }
+  ],
+  "pick": "https://job.byd.com/portal/pc/#/home"
+ },
+ "比亚迪": {
+  "home": "https://www.byd.com/cn/index.html",
+  "candidates": [
+   {
+    "url": "https://www.byd.com/en-bh",
+    "ok": false,
+    "status": 200,
+    "final": "https://www.byd.com/en-bh",
+    "len": 69573,
+    "title": "Electric Cars, Sedans and SUVs | BYD Bahrain"
+   },
+   {
+    "url": "https://job.byd.com/portal/pc/#/home",
+    "ok": true,
+    "status": 200,
+    "final": "https://job.byd.com/portal/pc/#/home",
+    "len": 7848,
+    "title": "比亚迪招聘"
+   },
+   {
+    "url": "https://www.byd.com/cn/dealer-joining",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.byd.com/cn/dealer-joining",
+    "len": 228154,
+    "title": "比亚迪经销商加盟"
+   }
+  ],
+  "pick": "https://job.byd.com/portal/pc/#/home"
+ },
+ "小米集团": {
+  "home": "https://www.mi.com/about/",
+  "candidates": [
+   {
+    "url": "https://hr.xiaomi.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://hr.xiaomi.com/",
+    "len": 46161,
+    "title": "小米招聘 | 让全球每个人都能享受科技带来的美好生活"
+   }
+  ],
+  "pick": "https://hr.xiaomi.com/"
+ },
+ "小米汽车": {
+  "home": "https://www.mi.com/about/",
+  "candidates": [
+   {
+    "url": "https://hr.xiaomi.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://hr.xiaomi.com/",
+    "len": 46161,
+    "title": "小米招聘 | 让全球每个人都能享受科技带来的美好生活"
+   }
+  ],
+  "pick": "https://hr.xiaomi.com/"
+ },
+ "吉利汽车": {
+  "home": "https://www.geely.com/",
+  "candidates": [
+   {
+    "url": "https://www.geely.com/servicejoin",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.geely.com/servicejoin",
+    "len": 65910,
+    "title": "售后招商加盟"
+   },
+   {
+    "url": "https://job.geely.com/",
+    "ok": false,
+    "err": "URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ss"
+   }
+  ],
+  "pick": "https://www.geely.com/servicejoin"
+ },
+ "寒武纪": {
+  "home": "https://www.cambricon.com/",
+  "candidates": [
+   {
+    "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   },
+   {
+    "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   },
+   {
+    "url": "https://app.mokahr.com/m/apply/cambricon/1113",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   },
+   {
+    "url": "https://app.mokahr.com/recommendation-recruitment/cambricon/46261",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   },
+   {
+    "url": "https://app.mokahr.com/recommendation-recruitment/cambricon/42452",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   }
+  ],
+  "pick": ""
+ },
+ "海康威视": {
+  "home": "https://www.hikvision.com/cn/",
+  "candidates": [
+   {
+    "url": "https://www.hikvision.com/cn/solutions/Goverment-Affair-and-livelihood-of-people/intelligent-campus/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hikvision.com/cn/solutions/Goverment-Affair-and-livelihood-of-people/intelligent-campus/",
+    "len": 317037,
+    "title": "智慧园区 - 政务民生 - 海康威视Hikvision"
+   },
+   {
+    "url": "https://www.hikvision.com/cn/software-product/three-libraries/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hikvision.com/cn/software-product/three-libraries/",
+    "len": 338122,
+    "title": "组建仓库|算法仓库|模型仓库 - 软件产品 - 海康威视Hikvision"
+   },
+   {
+    "url": "https://www.hikvision.com/cn/solutions/Intelligent-Transportation1/HighRailway/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hikvision.com/cn/solutions/Intelligent-Transportation1/HighRailway/",
+    "len": 318044,
+    "title": "高速交通管理 - 智慧交管 - 海康威视Hikvision"
+   },
+   {
+    "url": "https://www.hikvision.com/cn/aboutus/Joinus/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 403: Forbidden"
+   }
+  ],
+  "pick": "https://www.hikvision.com/cn/solutions/Goverment-Affair-and-livelihood-of-people/intelligent-campus/"
+ },
+ "大华股份": {
+  "home": "https://www.dahuatech.com/",
+  "candidates": [
+   {
+    "url": "https://job.dahuatech.com/#/page",
+    "ok": true,
+    "status": 200,
+    "final": "https://job.dahuatech.com/#/page",
+    "len": 4784,
+    "title": "大华股份招聘官网"
+   }
+  ],
+  "pick": "https://job.dahuatech.com/#/page"
+ },
+ "新华三": {
+  "home": "https://www.h3c.com/cn/",
+  "candidates": [
+   {
+    "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Solutions/Campus_Network/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Solutions/Campus_Network/",
+    "len": 135978,
+    "title": "智能园区网络-智慧园区解决方案-园区网-新华三集团-H3C"
+   },
+   {
+    "url": "https://www.h3c.com/cn/Partner/Join_H3C/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.h3c.com/cn/Partner/Join_H3C/",
+    "len": 120545,
+    "title": "加盟新华三-新华三集团-H3C"
+   },
+   {
+    "url": "https://www.h3c.com/cn/Partner/Join_H3C/Technic_Service_Attestation/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.h3c.com/cn/Partner/Join_H3C/Technic_Service_Attestation/",
+    "len": 122702,
+    "title": "星级服务资质认证标准-新华三集团-H3C"
+   },
+   {
+    "url": "https://www.h3c.com/cn/Partner/Join_H3C/Partner_PreSales_Authentication/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.h3c.com/cn/Partner/Join_H3C/Partner_PreSales_Authentication/",
+    "len": 122701,
+    "title": "售前资质认证标准-新华三集团-H3C"
+   },
+   {
+    "url": "https://career.h3c.com",
+    "ok": true,
+    "status": 200,
+    "final": "https://career.h3c.com",
+    "len": 52611,
+    "title": "新华三集团招聘"
+   },
+   {
+    "url": "https://www.unigroup.com.cn/channels/33.html",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.unigroup.com.cn/channels/33.html",
+    "len": 12694,
+    "title": "招贤纳士"
+   },
+   {
+    "url": "https://career.h3c.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://career.h3c.com/",
+    "len": 52611,
+    "title": "新华三集团招聘"
+   }
+  ],
+  "pick": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Solutions/Campus_Network/"
+ },
+ "联想": {
+  "home": "https://www.lenovo.com.cn/",
+  "candidates": [],
+  "pick": ""
+ },
+ "OPPO": {
+  "home": "https://www.oppo.com/cn/",
+  "candidates": [],
+  "pick": ""
+ },
+ "vivo": {
+  "home": "https://www.vivo.com.cn/",
+  "candidates": [],
+  "pick": ""
+ },
+ "荣耀": {
+  "home": "https://www.honor.com/cn/",
+  "candidates": [
+   {
+    "url": "https://www.honor.com/hr/",
+    "ok": false,
+    "status": 200,
+    "final": "https://www.honor.com/hr/",
+    "len": 399111,
+    "title": "HONOR Hrvatska - HONOR Telefoni"
+   },
+   {
+    "url": "https://www.honor.com/cn/career/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.honor.com/cn/career/",
+    "len": 394133,
+    "title": "荣耀最新招聘信息 | 荣耀招聘官网网站"
+   }
+  ],
+  "pick": "https://www.honor.com/cn/career/"
+ },
+ "歌尔股份": {
+  "home": "https://www.goertek.com/",
+  "candidates": [],
+  "pick": ""
+ },
+ "中芯国际": {
+  "home": "https://www.smics.com/",
+  "err": "HTTPError",
+  "pick": "",
+  "candidates": []
+ },
+ "长鑫存储": {
+  "home": "https://www.cxmt.com/",
+  "candidates": [
+   {
+    "url": "https://www.cxmt.com/join.html",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cxmt.com/join.html",
+    "len": 28521,
+    "title": "加入我们-长鑫存储 - 长鑫存储"
+   },
+   {
+    "url": "https://cxmt.zhiye.com/social/jobs",
+    "ok": true,
+    "status": 200,
+    "final": "https://cxmt.zhiye.com/social/jobs",
+    "len": 15387,
+    "title": "长鑫存储技术有限公司"
+   },
+   {
+    "url": "https://cxmt.zhiye.com/campus/jobs",
+    "ok": true,
+    "status": 200,
+    "final": "https://cxmt.zhiye.com/campus/jobs",
+    "len": 15387,
+    "title": "长鑫存储技术有限公司"
+   },
+   {
+    "url": "https://www.cxmt.com/join.html#training",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cxmt.com/join.html#training",
+    "len": 28521,
+    "title": "加入我们-长鑫存储 - 长鑫存储"
+   },
+   {
+    "url": "https://www.cxmt.com/join.html#life",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cxmt.com/join.html#life",
+    "len": 28521,
+    "title": "加入我们-长鑫存储 - 长鑫存储"
+   },
+   {
+    "url": "https://cxmt.zhiye.com/intern/jobs",
+    "ok": true,
+    "status": 200,
+    "final": "https://cxmt.zhiye.com/intern/jobs",
+    "len": 15387,
+    "title": "长鑫存储技术有限公司"
+   },
+   {
+    "url": "http://jobs.cxmt.com/Social",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 502: Bad Gateway"
+   },
+   {
+    "url": "http://jobs.cxmt.com/Campus",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 502: Bad Gateway"
+   },
+   {
+    "url": "http://jobs.cxmt.com/Intern",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 502: Bad Gateway"
+   }
+  ],
+  "pick": "https://www.cxmt.com/join.html"
+ },
+ "长江存储": {
+  "home": "https://www.ymtc.com/",
+  "candidates": [
+   {
+    "url": "https://www.google.cn/intl/zh-CN/chrome/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.google.cn/intl/zh-CN/chrome/",
+    "len": 394506,
+    "title": "Google Chrome 网络浏览器"
+   },
+   {
+    "url": "https://www.ymtc.com/cn/joinus.html",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ymtc.com/cn/joinus.html",
+    "len": 33320,
+    "title": "加入我们-长江存储"
+   }
+  ],
+  "pick": "https://www.google.cn/intl/zh-CN/chrome/"
+ },
+ "北方华创": {
+  "home": "https://www.naura.com/",
+  "err": "URLError",
+  "pick": "",
+  "candidates": []
+ },
+ "中微公司": {
+  "home": "https://www.amec-inc.com/",
+  "candidates": [
+   {
+    "url": "https://app.mokahr.com/apply/amec/28371#/?anchorName=default_banner&amp;sourceToken=&amp;_k=z7v6pn",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   },
+   {
+    "url": "https://app.mokahr.com/campus_apply/amec/4362",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   },
+   {
+    "url": "https://app.mokahr.com/campus-recruitment/amec/146254",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   }
+  ],
+  "pick": ""
+ },
+ "兆易创新": {
+  "home": "https://www.gigadevice.com.cn/",
+  "candidates": [
+   {
+    "url": "https://www.gigadevice.com.cn/about/career",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.gigadevice.com.cn/about/career",
+    "len": 148791,
+    "title": "加入我们 | 兆易创新 GigaDevice | 官方网站"
+   },
+   {
+    "url": "https://www.gigadevice.com.cn/about/news-and-event/news/gigadevice-desaysv-automotive-chip-joint-lab",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.gigadevice.com.cn/about/news-and-event/news/gigadevice-desaysv-automotive-chip-joint-lab",
+    "len": 149742,
+    "title": "兆易创新与德赛西威联合成立技术实验室，强化车规芯片与系统协同 | 新闻 | 兆易创新 GigaDevice | 官方网站"
+   },
+   {
+    "url": "https://www.gigadevice.com.cn/about/blog/gigadevice-communication-and-drive-tech-for-robot-joints",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.gigadevice.com.cn/about/blog/gigadevice-communication-and-drive-tech-for-robot-joints",
+    "len": 151533,
+    "title": "深耕通信与驱动技术，兆易创新在机器人关节搭起确定性底座 | 博客 | 兆易创新 GigaDevice | 官方网站"
+   },
+   {
+    "url": "https://www.gigadevice.com.cn/about/our-story/etalks/consensus-focused-breakthrough-driven-growth",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.gigadevice.com.cn/about/our-story/etalks/consensus-focused-breakthrough-driven-growth",
+    "len": 147404,
+    "title": "共识聚焦突破 ，变革驱动高速增长兆易创新“良师易友”2026企业家讲堂系列 | 我们的故事-良师易友 | 兆易创新 Gi"
+   },
+   {
+    "url": "https://www.gigadevice.com.cn/about/our-story/talent-development-story/career-long-learning-culture",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.gigadevice.com.cn/about/our-story/talent-development-story/career-long-learning-culture",
+    "len": 140436,
+    "title": "‌构建全职涯学习文化，成长阶梯由我们共建 | 我们的故事-人才培养 | 兆易创新 GigaDevice | 官方网站"
+   }
+  ],
+  "pick": "https://www.gigadevice.com.cn/about/career"
+ },
+ "紫光展锐": {
+  "home": "https://www.unisoc.com/",
+  "candidates": [
+   {
+    "url": "https://www.unisoc.com/cn/about/join-us",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.unisoc.com/cn/about/join-us",
+    "len": 30154,
+    "title": "加入我们-紫光展锐（上海）科技有限公司"
+   }
+  ],
+  "pick": "https://www.unisoc.com/cn/about/join-us"
+ },
+ "立讯精密": {
+  "home": "https://www.luxshare-ict.com/",
+  "candidates": [
+   {
+    "url": "https://www.luxshare-ict.com/careers.html",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.luxshare-ict.com/careers.html",
+    "len": 107775,
+    "title": "加入我们-立讯精密"
+   },
+   {
+    "url": "https://wecruit.hotjob.cn/SU601778b25d83dc072073230a/pb/index.html#/",
+    "ok": false,
+    "status": 200,
+    "final": "https://wecruit.hotjob.cn/SU601778b25d83dc072073230a/pb/index.html#/",
+    "len": 3734,
+    "title": ""
+   }
+  ],
+  "pick": "https://www.luxshare-ict.com/careers.html"
+ },
+ "舜宇光学": {
+  "home": "https://www.sunnyoptical.com/",
+  "candidates": [],
+  "pick": ""
+ },
+ "浪潮信息": {
+  "home": "https://www.inspur.com/",
+  "candidates": [
+   {
+    "url": "http://career.inspur.com/campus2027/",
+    "ok": true,
+    "status": 200,
+    "final": "http://career.inspur.com/campus2027/",
+    "len": 20745,
+    "title": "浪潮招聘"
+   }
+  ],
+  "pick": "http://career.inspur.com/campus2027/"
+ },
+ "九号公司": {
+  "home": "https://www.ninebot.com/",
+  "candidates": [],
+  "pick": ""
+ },
+ "科沃斯": {
+  "home": "https://www.ecovacs.cn/",
+  "candidates": [
+   {
+    "url": "https://detail.tmall.com/item.htm?id=901783114956&pisk=g5arRHfliaQyynBg_50F7OhyEtu-v2WsxyMItWVnNYDlwTeexJwpPUtQtX4Ud-0IxT378-P3EYMIrX_e85qvPJgSRoRU6-yEv_HIKvyQtu1f5NN8w23n8O_15QrVaVwyE3Yltmcs6sGoAledR23hC9-X-0QZJ8litwOkmjDxTUDntJ0DnXkmZUY3KxmmsXYo-22hgIcs63DnEXxDnxhrKbYk-x0mOfAkqX23islZnv0nqJVcgXHmKbzgZWYq10flqbAJxgHj4AVo3FPYubDJ27k2nKz4BDMMCx8H-rlztjBXHFSIIlHSfAeclUuUiXyqfuWwzJP36km48Lf7IW28u43NA_namoZs4oWk8xaSTc0n0BY3gqkYQy0GSKlYm7Z3y8Re-bU75Dkt06YKAq4sjl2y91FmrX2KXy69yYV36PEs7aJtaoVZugSppjx3byEyKHooMjk1gsRHUkllnRtQcHKKmVhqC_GWvHnoijk1Z_KpvmcZgA1W-&scene=taobao_shop&spm=a1z10.1-b-s.w5001-14989492063.5.4feb10d0waoMsI&sku_properties=5919063%3A6536025",
+    "ok": true,
+    "status": 200,
+    "final": "https://detail.tmall.com/item.htm?id=901783114956&pisk=g5arRHfliaQyynBg_50F7OhyEtu-v2WsxyMItWVnNYDlwTeexJwpPUtQtX4Ud-0IxT378-P3EYMIrX_e85qvPJgSRoRU6-yEv_HIKvyQtu1f5NN8w23n8O_15QrVaVwyE3Yltmcs6sGoAledR23hC9-X-0QZJ8litwOkmjDxTUDntJ0DnXkmZUY3KxmmsXYo-22hgIcs63DnEXxDnxhrKbYk-x0mOfAkqX23islZnv0nqJVcgXHmKbzgZWYq10flqbAJxgHj4AVo3FPYubDJ27k2nKz4BDMMCx8H-rlztjBXHFSIIlHSfAeclUuUiXyqfuWwzJP36km48Lf7IW28u43NA_namoZs4oWk8xaSTc0n0BY3gqkYQy0GSKlYm7Z3y8Re-bU75Dkt06YKAq4sjl2y91FmrX2KXy69yYV36PEs7aJtaoVZugSppjx3byEyKHooMjk1gsRHUkllnRtQcHKKmVhqC_GWvHnoijk1Z_KpvmcZgA1W-&scene=taobao_shop&spm=a1z10.1-b-s.w5001-14989492063.5.4feb10d0waoMsI&sku_properties=5919063%3A6536025",
+    "len": 5368,
+    "title": ""
+   },
+   {
+    "url": "https://hr.ecovacs.cn/",
+    "ok": true,
+    "status": 200,
+    "final": "https://hr.ecovacs.cn/",
+    "len": 6830,
+    "title": "科沃斯机器人招聘_机器人，有你更精彩 -科沃斯机器人HR官网"
+   }
+  ],
+  "pick": "https://detail.tmall.com/item.htm?id=901783114956&pisk=g5arRHfliaQyynBg_50F7OhyEtu-v2WsxyMItWVnNYDlwTeexJwpPUtQtX4Ud-0IxT378-P3EYMIrX_e85qvPJgSRoRU6-yEv_HIKvyQtu1f5NN8w23n8O_15QrVaVwyE3Yltmcs6sGoAledR23hC9-X-0QZJ8litwOkmjDxTUDntJ0DnXkmZUY3KxmmsXYo-22hgIcs63DnEXxDnxhrKbYk-x0mOfAkqX23islZnv0nqJVcgXHmKbzgZWYq10flqbAJxgHj4AVo3FPYubDJ27k2nKz4BDMMCx8H-rlztjBXHFSIIlHSfAeclUuUiXyqfuWwzJP36km48Lf7IW28u43NA_namoZs4oWk8xaSTc0n0BY3gqkYQy0GSKlYm7Z3y8Re-bU75Dkt06YKAq4sjl2y91FmrX2KXy69yYV36PEs7aJtaoVZugSppjx3byEyKHooMjk1gsRHUkllnRtQcHKKmVhqC_GWvHnoijk1Z_KpvmcZgA1W-&scene=taobao_shop&spm=a1z10.1-b-s.w5001-14989492063.5.4feb10d0waoMsI&sku_properties=5919063%3A6536025"
+ },
+ "石头科技": {
+  "home": "https://www.roborock.com/",
+  "candidates": [],
+  "pick": ""
+ },
+ "速腾聚创": {
+  "home": "https://www.robosense.cn/",
+  "candidates": [
+   {
+    "url": "http://www.google.cn/chrome/browser/desktop/index class=",
+    "ok": false,
+    "err": "InvalidURL: URL can't contain control characters. 'http://www.google.cn/chrome/browser/desktop/index class=' (fo"
+   },
+   {
+    "url": "https://www.robosense.cn/about/joinus",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.robosense.cn/about/joinus",
+    "len": 35497,
+    "title": "加入我们 - RoboSense速腾聚创 - 自动驾驶激光雷达 - RoboSense速腾聚创 | 让世界更安全，让生活"
+   },
+   {
+    "url": "https://app.mokahr.com/campus-recruitment/robosense/69887#/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   },
+   {
+    "url": "https://app.mokahr.com/social-recruitment/robosense/77883#/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   },
+   {
+    "url": "https://app.mokahr.com/social-recruitment/robosense/118867#/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   },
+   {
+    "url": "https://app.mokahr.com/campus-recruitment/robosense/141961?locale=zh-CN",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+   }
+  ],
+  "pick": "https://www.robosense.cn/about/joinus"
+ },
+ "地平线": {
+  "home": "https://www.horizon.ai/",
+  "err": "URLError",
+  "pick": "",
+  "candidates": []
+ },
+ "Momenta": {
+  "home": "https://www.momenta.cn/",
+  "candidates": [
+   {
+    "url": "https://www.momenta.cn/join.html",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.momenta.cn/join.html",
+    "len": 21046,
+    "title": "加入我们"
+   }
+  ],
+  "pick": "https://www.momenta.cn/join.html"
+ },
+ "小鹏集团": {
+  "home": "https://www.xiaopeng.com/",
+  "candidates": [
+   {
+    "url": "https://xiaopeng.jobs.feishu.cn/index",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "优必选": {
+  "home": "https://www.ubtrobot.com/",
+  "candidates": [
+   {
+    "url": "https://www.ubtrobot.com/cn/_nuxt/throttle.DOHvEwXZ.js",
+    "ok": false,
+    "status": 200,
+    "final": "https://www.ubtrobot.com/cn/_nuxt/throttle.DOHvEwXZ.js",
+    "len": 2758,
+    "title": ""
+   },
+   {
+    "url": "https://ubtrobot.zhiye.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://ubtrobot.zhiye.com/",
+    "len": 30466,
+    "title": "优必选科技"
+   }
+  ],
+  "pick": "https://ubtrobot.zhiye.com/"
+ },
+ "联影医疗": {
+  "home": "https://www.united-imaging.com/",
+  "candidates": [
+   {
+    "url": "https://www.united-imaging.com/zh-cn/careers",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.united-imaging.com/zh-cn/careers",
+    "len": 55985,
+    "title": "联影_招聘_集团_人才_校招_管培"
+   },
+   {
+    "url": "https://www.united-imaging.com/zh-cn/careers/campus-recruitment",
+    "ok": true,
+    "status": 200,
+    "final": "https://united-imaging.zhiye.com/campus",
+    "len": 15095,
+    "title": "联影网申门户"
+   },
+   {
+    "url": "https://www.united-imaging.com/zh-cn/careers/social-recruitment",
+    "ok": true,
+    "status": 200,
+    "final": "https://united-imaging.zhiye.com/",
+    "len": 15095,
+    "title": "联影网申门户"
+   }
+  ],
+  "pick": "https://www.united-imaging.com/zh-cn/careers"
+ },
+ "迈瑞医疗": {
+  "home": "https://www.mindray.com/cn/",
+  "candidates": [
+   {
+    "url": "https://www.mindray.com/cn/products/orthopaedics/arthroplasty/hip",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mindray.com/cn/products/orthopaedics/arthroplasty/hip",
+    "len": 209902,
+    "title": "关节 - 髋关节系统 - 迈瑞医疗"
+   },
+   {
+    "url": "https://www.mindray.com/cn/products/orthopaedics/arthroplasty/knee",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mindray.com/cn/products/orthopaedics/arthroplasty/knee",
+    "len": 204723,
+    "title": "关节 - 膝关节 - 迈瑞医疗"
+   },
+   {
+    "url": "https://www.mindray.com/cn/career",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mindray.com/cn/career",
+    "len": 194711,
+    "title": "人才招聘 - 迈瑞医疗"
+   },
+   {
+    "url": "https://www.mindray.com/cn/media-center/news/qiyuan-digital-intelligence-medical-innovation-joint-laboratory-officially-inaugurated",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mindray.com/cn/media-center/news/qiyuan-digital-intelligence-medical-innovation-joint-laboratory-officially-inaugurated",
+    "len": 203593,
+    "title": "携手跑出AI“深圳速度”，启元数智医疗创新联合实验室揭牌启用 - 迈瑞医疗"
+   },
+   {
+    "url": "https://mindray.zhiye.com/social/jobs",
+    "ok": true,
+    "status": 200,
+    "final": "https://mindray.zhiye.com/social/jobs",
+    "len": 21506,
+    "title": "迈瑞医疗"
+   },
+   {
+    "url": "https://career.mindray.com/campus",
+    "ok": true,
+    "status": 200,
+    "final": "https://career.mindray.com/campus",
+    "len": 21506,
+    "title": "迈瑞医疗"
+   },
+   {
+    "url": "https://www.mindray.com/cn/legal/recruitment-privacy-notice",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mindray.com/cn/legal/recruitment-privacy-notice",
+    "len": 184189,
+    "title": "招聘隐私政策 - 迈瑞医疗"
+   }
+  ],
+  "pick": "https://www.mindray.com/cn/products/orthopaedics/arthroplasty/hip"
+ },
+ "埃斯顿": {
+  "home": "https://www.estun.com/",
+  "err": "HTTPError",
+  "pick": "",
+  "candidates": []
+ },
+ "埃斯顿自动化": {
+  "home": "https://www.estun.com/",
+  "err": "HTTPError",
+  "pick": "",
+  "candidates": []
+ },
+ "西门子": {
+  "home": "https://www.siemens.com/cn/zh.html",
+  "candidates": [
+   {
+    "url": "https://www.siemens.com/hr-hr/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.siemens.com/hr-hr/",
+    "len": 295048,
+    "title": "Siemens početna stranica | Siemens"
+   },
+   {
+    "url": "https://www.siemens.com/zh-cn/company/jobs/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.siemens.com/zh-cn/company/jobs/",
+    "len": 206759,
+    "title": "招聘 | Siemens"
+   }
+  ],
+  "pick": "https://www.siemens.com/hr-hr/"
+ },
+ "壁仞科技": {
+  "home": "https://www.birentech.com/",
+  "candidates": [
+   {
+    "url": "https://www.birentech.com/join/",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.birentech.com/join/",
+    "len": 144216,
+    "title": "加入我们 - 壁仞科技官网"
+   }
+  ],
+  "pick": "https://www.birentech.com/join/"
+ },
+ "摩尔线程": {
+  "home": "https://www.mthreads.com/",
+  "candidates": [
+   {
+    "url": "https://www.mthreads.com",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mthreads.com",
+    "len": 114421,
+    "title": "摩尔线程官方网站 | 全栈AI 为美好世界加速"
+   },
+   {
+    "url": "https://www.mthreads.com/favicon/favicon.ico",
+    "ok": false,
+    "status": 200,
+    "final": "https://www.mthreads.com/favicon/favicon.ico",
+    "len": 12279,
+    "title": ""
+   },
+   {
+    "url": "https://www.mthreads.com/favicon/apple-touch-icon.png",
+    "ok": false,
+    "status": 200,
+    "final": "https://www.mthreads.com/favicon/apple-touch-icon.png",
+    "len": 9906,
+    "title": ""
+   },
+   {
+    "url": "https://www.mthreads.com/favicon/favicon-32x32.png",
+    "ok": false,
+    "status": 200,
+    "final": "https://www.mthreads.com/favicon/favicon-32x32.png",
+    "len": 913,
+    "title": ""
+   },
+   {
+    "url": "https://www.mthreads.com/favicon/favicon-16x16.png",
+    "ok": false,
+    "status": 200,
+    "final": "https://www.mthreads.com/favicon/favicon-16x16.png",
+    "len": 361,
+    "title": ""
+   },
+   {
+    "url": "https://www.mthreads.com/favicon/site.webmanifest",
+    "ok": false,
+    "status": 200,
+    "final": "https://www.mthreads.com/favicon/site.webmanifest",
+    "len": 356,
+    "title": ""
+   },
+   {
+    "url": "https://www.mthreads.com/_nuxt/a217e28.js",
+    "ok": false,
+    "status": 200,
+    "final": "https://www.mthreads.com/_nuxt/a217e28.js",
+    "len": 3871,
+    "title": ""
+   },
+   {
+    "url": "https://www.mthreads.com/_nuxt/576050d.js",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mthreads.com/_nuxt/576050d.js",
+    "len": 269719,
+    "title": ""
+   },
+   {
+    "url": "https://www.mthreads.com/_nuxt/3a02f45.js",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mthreads.com/_nuxt/3a02f45.js",
+    "len": 399570,
+    "title": ""
+   },
+   {
+    "url": "https://www.mthreads.com/_nuxt/5f9aefc.js",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mthreads.com/_nuxt/5f9aefc.js",
+    "len": 397840,
+    "title": ""
+   },
+   {
+    "url": "https://www.mthreads.com/_nuxt/ccb01f7.js",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mthreads.com/_nuxt/ccb01f7.js",
+    "len": 332472,
+    "title": ""
+   },
+   {
+    "url": "https://www.mthreads.com/_nuxt/73486e3.js",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mthreads.com/_nuxt/73486e3.js",
+    "len": 14812,
+    "title": ""
+   }
+  ],
+  "pick": "https://www.mthreads.com"
+ },
+ "宇树科技": {
+  "home": "https://www.unitree.com/",
+  "candidates": [
+   {
+    "url": "https://www.unitree.com/IM6014",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.unitree.com/IM6014/",
+    "len": 54411,
+    "title": "IM6014 Motor Small Size Giant power | Unitree Robotics"
+   },
+   {
+    "url": "https://www.unitree.com/b1-16",
+    "ok": true,
+    "status": 200,
+    "final": "https://www.unitree.com/b1-16/",
+    "len": 44266,
+    "title": "Super Robot Waterproof Joints B1-16 - IP68 Industrial Waterp"
+   }
+  ],
+  "pick": "https://www.unitree.com/IM6014"
+ }
+}

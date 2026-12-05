@@ -1,0 +1,625 @@
+{
+ "宇树科技": {
+  "candidates": [
+   {
+    "url": "https://unitree.zhiye.com/campus",
+    "ok": true,
+    "status": 200,
+    "final": "https://unitree.zhiye.com/campus",
+    "len": 46139,
+    "title": "宇树科技招聘官网"
+   },
+   {
+    "url": "https://unitree.zhiye.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://unitree.zhiye.com/",
+    "len": 46139,
+    "title": "宇树科技招聘官网"
+   }
+  ],
+  "pick": "https://unitree.zhiye.com/campus"
+ },
+ "智元机器人": {
+  "candidates": [
+   {
+    "url": "https://agirobot.jobs.feishu.cn/campusrecruitment",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://agirobot.jobs.feishu.cn/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "优必选": {
+  "candidates": [
+   {
+    "url": "https://ubtrobot.zhiye.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://ubtrobot.zhiye.com/",
+    "len": 30466,
+    "title": "优必选科技"
+   },
+   {
+    "url": "https://ubtrobot.zhiye.com/campus",
+    "ok": true,
+    "status": 200,
+    "final": "https://ubtrobot.zhiye.com/campus",
+    "len": 30466,
+    "title": "优必选科技"
+   }
+  ],
+  "pick": "https://ubtrobot.zhiye.com/"
+ },
+ "Momenta": {
+  "candidates": [
+   {
+    "url": "https://momenta.jobs.feishu.cn/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://momenta.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://momenta.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "地平线": {
+  "candidates": [
+   {
+    "url": "https://horizon.jobs.feishu.cn/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://horizonai.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://horizonai.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "埃斯顿": {
+  "candidates": [
+   {
+    "url": "https://estun.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://estun.zhiye.com/404",
+    "len": 1228,
+    "title": "Not Found"
+   },
+   {
+    "url": "https://www.estun.com/join",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error messag"
+   }
+  ],
+  "pick": ""
+ },
+ "埃斯顿自动化": {
+  "candidates": [
+   {
+    "url": "https://estun.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://estun.zhiye.com/404",
+    "len": 1228,
+    "title": "Not Found"
+   },
+   {
+    "url": "https://www.estun.com/join",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error messag"
+   }
+  ],
+  "pick": ""
+ },
+ "联影医疗": {
+  "candidates": [
+   {
+    "url": "https://united-imaging.zhiye.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://united-imaging.zhiye.com/",
+    "len": 15095,
+    "title": "联影网申门户"
+   },
+   {
+    "url": "https://campus.united-imaging.com/",
+    "ok": false,
+    "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+   }
+  ],
+  "pick": "https://united-imaging.zhiye.com/"
+ },
+ "迈瑞医疗": {
+  "candidates": [
+   {
+    "url": "https://mindray.zhiye.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://mindray.zhiye.com/",
+    "len": 21506,
+    "title": "迈瑞医疗"
+   },
+   {
+    "url": "https://career.mindray.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://career.mindray.com/",
+    "len": 21506,
+    "title": "迈瑞医疗"
+   }
+  ],
+  "pick": "https://mindray.zhiye.com/"
+ },
+ "小鹏集团": {
+  "candidates": [
+   {
+    "url": "https://xiaopeng.jobs.feishu.cn/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://job.xiaopeng.com/",
+    "ok": false,
+    "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+   }
+  ],
+  "pick": ""
+ },
+ "台达电子": {
+  "candidates": [
+   {
+    "url": "https://delta.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://delta.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "施耐德电气": {
+  "candidates": [
+   {
+    "url": "https://schneider.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://schneider.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "西门子": {
+  "candidates": [
+   {
+    "url": "https://siemens.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://siemens.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   },
+   {
+    "url": "https://jobs.siemens.com/",
+    "ok": false,
+    "err": "TimeoutError: The read operation timed out"
+   }
+  ],
+  "pick": ""
+ },
+ "比亚迪": {
+  "candidates": [
+   {
+    "url": "https://job.byd.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://job.byd.com/",
+    "len": 905,
+    "title": "比亚迪人力资源服务平台"
+   },
+   {
+    "url": "https://byd.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://byd.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "小米汽车": {
+  "candidates": [
+   {
+    "url": "https://hr.xiaomi.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://hr.xiaomi.com/",
+    "len": 46161,
+    "title": "小米招聘 | 让全球每个人都能享受科技带来的美好生活"
+   },
+   {
+    "url": "https://xiaomi.jobs.feishu.cn/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ],
+  "pick": "https://hr.xiaomi.com/"
+ },
+ "小米集团": {
+  "candidates": [
+   {
+    "url": "https://hr.xiaomi.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://hr.xiaomi.com/",
+    "len": 46161,
+    "title": "小米招聘 | 让全球每个人都能享受科技带来的美好生活"
+   },
+   {
+    "url": "https://xiaomi.jobs.feishu.cn/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ],
+  "pick": "https://hr.xiaomi.com/"
+ },
+ "吉利汽车": {
+  "candidates": [
+   {
+    "url": "https://job.geely.com/",
+    "ok": false,
+    "err": "URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1082)>"
+   },
+   {
+    "url": "https://geely.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://geely.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "速腾聚创": {
+  "candidates": [
+   {
+    "url": "https://robosense.jobs.feishu.cn/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://robosense.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://robosense.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "寒武纪": {
+  "candidates": [
+   {
+    "url": "https://cambricon.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://cambricon.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "壁仞科技": {
+  "candidates": [
+   {
+    "url": "https://biren.jobs.feishu.cn/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "摩尔线程": {
+  "candidates": [
+   {
+    "url": "https://moorethreads.jobs.feishu.cn/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "科沃斯": {
+  "candidates": [
+   {
+    "url": "https://ecovacs.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://ecovacs.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "石头科技": {
+  "candidates": [
+   {
+    "url": "https://roborock.jobs.feishu.cn/",
+    "ok": false,
+    "err": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "九号公司": {
+  "candidates": [
+   {
+    "url": "https://ninebot.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://ninebot.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "海康威视": {
+  "candidates": [
+   {
+    "url": "https://hikvision.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://hikvision.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "大华股份": {
+  "candidates": [
+   {
+    "url": "https://dahua.zhiye.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://dahua.zhiye.com/",
+    "len": 37530,
+    "title": "浙江大华技术股份有限公司"
+   }
+  ],
+  "pick": "https://dahua.zhiye.com/"
+ },
+ "新华三": {
+  "candidates": [
+   {
+    "url": "https://h3c.zhiye.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://h3c.zhiye.com/",
+    "len": 52611,
+    "title": "新华三集团招聘"
+   }
+  ],
+  "pick": "https://h3c.zhiye.com/"
+ },
+ "浪潮信息": {
+  "candidates": [
+   {
+    "url": "https://inspur.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://inspur.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "联想": {
+  "candidates": [
+   {
+    "url": "https://lenovo.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://lenovo.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "OPPO": {
+  "candidates": [
+   {
+    "url": "https://oppo.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://oppo.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "vivo": {
+  "candidates": [
+   {
+    "url": "https://vivo.zhiye.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://vivo.zhiye.com/",
+    "len": 29403,
+    "title": "vivo员工招聘"
+   }
+  ],
+  "pick": "https://vivo.zhiye.com/"
+ },
+ "荣耀": {
+  "candidates": [
+   {
+    "url": "https://honor.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://honor.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "歌尔股份": {
+  "candidates": [
+   {
+    "url": "https://goertek.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://goertek.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "舜宇光学": {
+  "candidates": [
+   {
+    "url": "https://sunnyoptical.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://sunnyoptical.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "立讯精密": {
+  "candidates": [
+   {
+    "url": "https://luxshare.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://luxshare.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "中芯国际": {
+  "candidates": [
+   {
+    "url": "https://smics.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://smics.zhiye.com/",
+    "len": 1265,
+    "title": ""
+   }
+  ],
+  "pick": ""
+ },
+ "长鑫存储": {
+  "candidates": [
+   {
+    "url": "https://cxmt.zhiye.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://cxmt.zhiye.com/",
+    "len": 15387,
+    "title": "长鑫存储技术有限公司"
+   }
+  ],
+  "pick": "https://cxmt.zhiye.com/"
+ },
+ "长江存储": {
+  "candidates": [
+   {
+    "url": "https://ymtc.zhiye.com/",
+    "ok": true,
+    "status": 200,
+    "final": "https://ymtc.zhiye.com/",
+    "len": 41890,
+    "title": "长江存储"
+   }
+  ],
+  "pick": "https://ymtc.zhiye.com/"
+ },
+ "北方华创": {
+  "candidates": [
+   {
+    "url": "https://naura.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://naura.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "中微公司": {
+  "candidates": [
+   {
+    "url": "https://amec.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://amec.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "兆易创新": {
+  "candidates": [
+   {
+    "url": "https://gigadevice.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://gigadevice.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ },
+ "紫光展锐": {
+  "candidates": [
+   {
+    "url": "https://unisoc.zhiye.com/",
+    "ok": false,
+    "status": 200,
+    "final": "https://unisoc.zhiye.com/404?errorpath=%2f",
+    "len": 1228,
+    "title": "Not Found"
+   }
+  ],
+  "pick": ""
+ }
+}
