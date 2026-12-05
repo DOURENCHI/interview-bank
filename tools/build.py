@@ -248,7 +248,7 @@ def load_questions() -> list[dict]:
             }.get(meta.get("source_type", "inferred"), "S4"),
             "html": render_md(body),
             # 搜索用纯文本
-            "plain": re.sub(r"<[^>]+>", " ", body),
+            "plain": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body)).strip(),
             # A2 锚点背诵：提取卡内的「记忆锚点/锚点」句（行首锚定，排除正文里的术语误命中）
             "anchor": extract_anchor(body),
             # B3 Anki 导出用：口述答案节 + 高频追问列表
@@ -1831,7 +1831,12 @@ function render(){
   // 关键词命中公司名/岗位名时，按那套口径过滤（这样直接搜 "Momenta" 也能用）
   let kwCo = null, kwRl = null, kwPlain = false;
 function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下发，省 4.7MB）
-  if (q._t === undefined) q._t = String(q.plain || q.html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').toLowerCase();
+  if (q._t === undefined) {
+    var body = CARDS[q.id];
+    q._t = (body ? String(body).replace(/<[^>]+>/g, ' ') : '')
+      .concat(' ', q.title || '', ' ', (q.tags || []).join(' '), ' ', q.sub || '', ' ', q.moduleName || '')
+      .replace(/\s+/g, ' ').toLowerCase();
+  }
   return q._t;
 }
   if (kw) {
@@ -1893,6 +1898,10 @@ function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下
   LASTHIT = hit; fcur = -1; shown = Math.min(STEP, hit.length);
   list.innerHTML = hit.slice(0, shown).map(card).join('') + moreBar(hit.length);
   ensureChunksFor(hit.slice(0, shown).map(q => q.id));
+  var _deepKw = ($('q').value || '').trim();
+  if (_deepKw.length >= 2 && hit.length < 8 && _allChunksState === 'idle' && window.__CHUNK_COUNT__) {
+    ensureAllChunks();
+  }
   syncBatch();
   $('empty').style.display = hit.length ? 'none' : 'block';
   // 搜索/筛选时自动展开，省一次点击；自测模式下不展开，先自己答
@@ -2818,6 +2827,25 @@ function qHtml(q){
   if (q.html) return q.html;
   var h = CARDS[q.id];
   return h != null ? h : '<div class="cload">正文载入中…</div>';
+}
+var _allChunksState = "idle";
+function ensureAllChunks(){
+  if (_allChunksState !== "idle") return;
+  _allChunksState = "loading";
+  var total = window.__CHUNK_COUNT__ || 0, left = total;
+  if (!total) { _allChunksState = "ready"; return; }
+  for (var ci = 0; ci < total; ci++) {
+    (function(i){
+      var s = document.createElement("script");
+      s.src = "bank-cards-" + i + ".js";
+      s.onload = function(){
+        Object.assign(CARDS, window.__CARDS__ || {});
+        if (--left === 0) { _allChunksState = "ready"; render(); }
+      };
+      s.onerror = function(){ if (--left === 0) { _allChunksState = "ready"; render(); } };
+      document.head.appendChild(s);
+    })(ci);
+  }
 }
 function ensureChunksFor(ids){
   var need = {};
@@ -5006,7 +5034,7 @@ def main() -> int:
     CHUNK = 200
     for i, q in enumerate(qs):
         q["_c"] = i // CHUNK
-    shipped = [{k: v for k, v in q.items() if k != "html"} for q in qs]
+    shipped = [{k: v for k, v in q.items() if k not in ("html", "plain")} for q in qs]
     data = json.dumps(shipped, ensure_ascii=False, separators=(",", ":"))
     # 数据常量进独立 bank-data.js：壳（头部/导航/加载屏）先渲染，12MB 数据单独加载；
     # 慢网络下显示「载入中」加载屏，而不是空白内容区。序列化口径与原内联版一致。
@@ -5040,6 +5068,8 @@ def main() -> int:
     # A1 FSRS：vendored ts-fsrs 5.4.2 UMD 进 dist（window.FSRS），bank.html 在 bank-data.js 之前加载
     shutil.copy2(Path(__file__).resolve().parent.parent / "vendor" / "ts-fsrs" / "dist_index.umd.js",
                  DIST / "fsrs-5.4.2.umd.js")
+    (DIST / "bank-data.js").open("a", encoding="utf-8").write(
+        "window.__CHUNK_COUNT__ = %d;\n" % len(chunks))
     out = (PAGE
                 .replace("__PROFOPTS__", profopts)
                 .replace("__COOPTS__", coopts)
