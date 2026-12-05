@@ -19,7 +19,15 @@ def main() -> int:
         ok = []
 
         def tab(v):
-            pg.click(f'.tab[data-v="{v}"]')
+            # 2026-12-04 信息架构合并：公司→岗位页，分析→首页入口
+            if v == "comp":
+                v = "jobs"
+            if v == "rep":
+                pg.click('.tab[data-v="home"]')
+                pg.wait_for_timeout(150)
+                pg.click("#home_rep")
+            else:
+                pg.click(f'.tab[data-v="{v}"]')
             pg.wait_for_timeout(200)
 
         # 1. 默认首页：数据卡 4 张 + 快速入口 4 + 今日任务 4 + 岗位进度 8
@@ -153,6 +161,9 @@ def main() -> int:
         pg.wait_for_timeout(120)
         ok.append(("批量条出现", pg.evaluate("getComputedStyle(document.querySelector('#batchbar')).display !== 'none' && document.querySelector('#batch_n').textContent === '1'")))
         bid = pg.evaluate("document.querySelector('#list .qsel').dataset.sel")
+        pg.click("#batchbar [data-b='g3']"); pg.wait_for_timeout(150)
+        armed = pg.evaluate("document.querySelector(\"#batchbar [data-b='g3']\").classList.contains('arm')")
+        ok.append(("批量两段确认(第一下只上膛)", armed))
         pg.click("#batchbar [data-b='g3']"); pg.wait_for_timeout(400)
         ok.append(("批量自评生效", pg.evaluate(f"review['{bid}'] && review['{bid}'].g === 3")))
         ok.append(("批量条收起", pg.evaluate("getComputedStyle(document.querySelector('#batchbar')).display === 'none'")))
@@ -331,7 +342,7 @@ def main() -> int:
             ok.append(("题号跳题库", False))
         tab("home"); pg.click('#h_allco'); pg.wait_for_timeout(200)
         ok.append(("首页入口跳公司总览", pg.eval_on_selector(
-            '#view-comp', "el => el.classList.contains('on')")))
+            '#view-jobs', "el => el.classList.contains('on')")))
 
         # 12. V1.9.1 宝典考点地图：双教程 / 章计数 / 练这一章题数一致 / 清除 / 首页入口
         tab("rep")
@@ -424,6 +435,21 @@ def main() -> int:
         tab("train")
         pg.reload(); pg.wait_for_timeout(300)
         ok.append(("刷新保持视图", pg.eval_on_selector("#view-train", "el => el.classList.contains('on')")))
+
+        # 16. 第四轮：导航四栏 / 岗位页含公司表 / 首页学习分析入口
+        pg.evaluate("location.hash='#home'"); pg.wait_for_timeout(300)
+        ok.append(("导航四栏", pg.evaluate(
+            "document.querySelectorAll('.tab[data-v]').length") == 4 and
+            pg.evaluate("!!document.querySelector('.tab[data-v=\"jobs\"]')")))
+        ok.append(("首页学习分析入口", pg.evaluate(
+            "!!document.getElementById('home_rep') && !!document.getElementById('home_tut')")))
+        pg.set_viewport_size({"width": 1366, "height": 900})
+        pg.evaluate("document.getElementById('home_rep').click()"); pg.wait_for_timeout(500)
+        ok.append(("分析面板从首页可达", pg.eval_on_selector(
+            '#view-rep', "el => el.classList.contains('on')")))
+        tab("jobs")
+        ok.append(("岗位页含公司表", pg.evaluate(
+            "document.querySelectorAll('#jobs_comp #comp_table tbody tr').length") > 0))
 
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_home.png"))
         b.close()

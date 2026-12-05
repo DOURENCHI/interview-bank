@@ -305,6 +305,9 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
   padding:8px 12px;margin:0 0 8px;border-radius:10px;background:var(--card);
   border:1px solid var(--line);box-shadow:var(--shadow);font-size:13px}
 #batchbar b{color:var(--acc)}
+#batchbar [data-b].arm{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:600}
+.tabs .tab{padding:8px 16px;font-size:14px}
+.tabs .tab.on{box-shadow:0 1px 0 var(--acc) inset}
 .only-phone{display:none}
 @media(max-width:900px){.hgrid{grid-template-columns:1fr}}
 .panel{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
@@ -599,9 +602,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
     <button class="tab" data-v="home">🏠 首页</button>
     <button class="tab" data-v="bank">📚 题库</button>
     <button class="tab" data-v="train">🎯 训练</button>
-    <button class="tab" data-v="jobs">💼 岗位</button>
-    <button class="tab" data-v="comp">🏢 公司</button>
-    <button class="tab" data-v="rep">📈 分析</button>
+    <button class="tab" data-v="jobs">💼 岗位与公司</button>
   </nav>
 </header>
 
@@ -624,6 +625,12 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
     <div class="panel"><h3>岗位训练进度（按真实校招 JD 模板）</h3><div id="h_profs"></div></div>
   </div>
   <div class="panel"><h3>最近训练记录</h3><div id="h_hist"></div></div>
+  <div class="panel" id="h_analysis">
+    <h3>📈 学习分析 <span class="hint2" style="font-weight:400">（原来单独一页，现在收在这里）</span></h3>
+    <div id="h_analysis_sum" class="hempty" style="margin:4px 0 8px"></div>
+    <div class="mrow"><button id="home_rep" class="mini">看完整分析（掌握度 / 复习节奏 / 错题健康度）</button>
+      <button id="home_tut" class="mini">考点地图</button></div>
+  </div>
 </section>
 
 <section id="view-bank" class="view">
@@ -631,8 +638,6 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
   <div class="brow">
     <input type="search" id="q" placeholder="搜题目 / 正文 / 公司 / 岗位，如 Momenta、推理部署">
     <button id="mock" class="mini" title="按当前筛选/岗位模板抽题，逐题作答，高频追问揭示">🎤 模拟面试</button>
-    <button id="rep" class="mini" title="自测覆盖、掌握度、复习节奏、错题本健康度">📊 学习报告</button>
-    <button id="rep_tut" class="mini" title="按牛客面试宝典的章节目录刷题（分析视图顶部）">📚 考点地图</button>
     <button id="preset_save" class="mini" title="E1：把当前筛选+chips 组合存为命名预设，随时一键恢复">⭐ 存预设</button>
     <select id="preset_sel" title="应用已存的筛选预设（Alt+点选项 = 删除该预设）" style="max-width:130px"><option value="">预设…</option></select>
     <button id="exp_md" class="mini" title="把薄弱题与错题导出成 Markdown 复习单（含追问与你的草稿）">📄 导出复习单</button>
@@ -1033,6 +1038,8 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 </section>
 
 <section id="view-rep" class="view">
+<div class="mrow" style="margin-bottom:10px"><button class="mini" id="rep_back">← 返回首页</button>
+  <span class="hint2">分析已并入首页入口，这里是完整版</span></div>
   <div class="panel tutpanel" id="tutbox">
     <div class="rhead"><b>📚 牛客面试宝典 · 考点地图</b>
       <span class="rnum" id="tut_meta"></span></div>
@@ -1783,10 +1790,29 @@ function syncBatch(){
   });
   updateBatchBar();
 }
+let batchArm = null;
+function disarmBatch(){
+  batchArm = null;
+  document.querySelectorAll('#batchbar [data-b]').forEach(b => {
+    b.classList.remove('arm');
+    if (b.dataset.label) b.textContent = b.dataset.label;
+  });
+}
 $('batchbar').addEventListener('click', e => {
   const btn = e.target.closest('[data-b]'); if (!btn) return;
   const act = btn.dataset.b;
-  if (act === 'clear') { batchSel.clear(); syncBatch(); return; }
+  if (act === 'clear') { disarmBatch(); batchSel.clear(); syncBatch(); return; }
+  if (batchSel.size === 0) return;
+  // 两段式：第一次只“上膛”，同键再点一次才执行；点别的键会换目标
+  if (batchArm !== act) {
+    disarmBatch();
+    batchArm = act;
+    btn.classList.add('arm');
+    if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+    btn.textContent = btn.dataset.label + ' ✓ 再点确认';
+    return;
+  }
+  disarmBatch();
   const ids = [...batchSel].filter(id => QBY[id]);
   if (act === 'wrong') {
     ids.forEach(id => wrong.add(id));
@@ -1835,6 +1861,9 @@ function exportReviewMarkdown(){
   setTimeout(() => URL.revokeObjectURL(a.href), 3000);
 }
 $('exp_md').addEventListener('click', exportReviewMarkdown);
+$('home_rep').addEventListener('click', () => showView('rep'));
+$('home_tut').addEventListener('click', () => { showView('rep'); renderTut(); $('tutbox').scrollIntoView({ block: 'center' }); });
+$('rep_back').addEventListener('click', () => showView('home'));
 $('mfilter').addEventListener('click', () => {
   document.querySelector('.bar').classList.toggle('filters-open');
 });
@@ -2842,8 +2871,11 @@ $('tutbanner').addEventListener('click', e => {
   if (!e.target.closest('#tutclear')) return;
   tutFilter = null; render();
 });
-$('rep').addEventListener('click', () => showView('rep'));
-$('rep_tut').addEventListener('click', () => {
+// 学习报告/考点地图按钮已并入首页（2026-12-04），这里只保留兜底
+const repBtn = $('rep');
+if (repBtn) repBtn.addEventListener('click', () => showView('rep'));
+const repTutBtn = $('rep_tut');
+if (repTutBtn) repTutBtn.addEventListener('click', () => {
   showView('rep'); renderTut();
   const el = $('tutbox'); if (el) el.scrollIntoView({block: 'start'});
 });
@@ -2903,6 +2935,8 @@ function jdResumeHTML(job, m){
   </details>`;
 }
 function showView(v){
+  if (v === 'comp') v = 'jobs';          // 公司已并入岗位页
+  if (v === 'rep') v = 'rep';
   curView = v;
   document.querySelectorAll('.view').forEach(s =>
     s.classList.toggle('on', s.id === 'view-' + v));
@@ -2910,11 +2944,26 @@ function showView(v){
     t.classList.toggle('on', t.dataset.v === v));
   if (v === 'home') renderHome();
   if (v === 'train') renderTrain();
-  if (v === 'jobs') { renderJobs(); renderRadar(); }
-  if (v === 'comp') renderCompanies();
+  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); }
   if (v === 'rep') { renderRep(); renderTut(); renderLoop(); renderProj(); renderHealth(); }
+  if (v === 'home') { renderAnalysisSum(); }
   try { history.replaceState(null, '', '#' + v); } catch {}
 }
+
+// 公司页并入岗位页（一次性挪 DOM，保留全部 id 与逻辑）
+(function mergeCompaniesIntoJobs(){
+  const src = document.getElementById('view-comp');
+  const dst = document.getElementById('view-jobs');
+  if (src && dst) {
+    const holder = document.createElement('div');
+    holder.id = 'jobs_comp';
+    holder.className = 'mergesec';
+    // 用节点搬运而不是 innerHTML：直接绑在子元素上的事件监听不会丢
+    while (src.firstChild) holder.appendChild(src.firstChild);
+    dst.appendChild(holder);
+    src.remove();
+  }
+})();
 
 // ---- 首页：数据卡 + 快速开始 + 今日任务 + 岗位进度 + 最近记录 ----
 const ACT_LABEL = {due: '今日复习', weak: '薄弱补强', mock: '模拟面试', drill: '项目连环问'};
@@ -2923,7 +2972,15 @@ function runAct(act){
   else if (act === 'weak') { $('rev').value = 'weak'; showView('bank'); render(); }
   else if (act === 'mock') { showView('bank'); openMock(); }
   else if (act === 'drill') showView('train');
-  else if (act === 'comp') { showView('comp'); window.scrollTo(0, 0); }
+  else if (act === 'comp') { showView('jobs'); const el = $('corpgrid'); if (el) el.scrollIntoView({ block: 'start' }); }
+}
+function renderAnalysisSum(){
+  const box = $('h_analysis_sum'); if (!box) return;
+  const tested = Object.keys(review).filter(id => QBY[id]);
+  const weak = tested.filter(id => review[id].g <= 2).length;
+  const due = tested.filter(id => isDue(id)).length;
+  const cov = DATA.length ? Math.round(tested.length / DATA.length * 100) : 0;
+  box.innerHTML = `已自测 <b>${tested.length}</b> / ${DATA.length}（覆盖 ${cov}%） ｜ 薄弱 <b>${weak}</b> ｜ 今日到期 <b>${due}</b> ｜ 错题 <b>${wrong.size}</b>`;
 }
 function renderHome(){
   const d = new Date();
@@ -4020,7 +4077,7 @@ $('comp_table').addEventListener('click', e => {
 });
 document.addEventListener('click', e => {
   const ch = e.target.closest('.chip[data-k]');
-  if (!ch || !ch.closest('#view-comp')) return;
+  if (!ch || !ch.closest('#view-comp, #view-jobs')) return;
   compFilter[ch.dataset.k] = ch.dataset.v;
   document.querySelectorAll(`.chip[data-k="${ch.dataset.k}"]`)
     .forEach(x => x.classList.toggle('on', x === ch));
