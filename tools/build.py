@@ -1830,12 +1830,23 @@ function render(){
 
   // 关键词命中公司名/岗位名时，按那套口径过滤（这样直接搜 "Momenta" 也能用）
   let kwCo = null, kwRl = null, kwPlain = false;
-function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下发，省 4.7MB）
+var SEARCH_TEXT = window.__SEARCH__ || null;
+var _searchState = 'idle';
+function ensureSearchText(){
+  if (_searchState !== 'idle') return;
+  _searchState = 'loading';
+  var s = document.createElement('script');
+  s.src = 'bank-search.js';
+  s.onload = function(){ SEARCH_TEXT = window.__SEARCH__ || null; _searchState = 'ready'; render(); };
+  s.onerror = function(){ _searchState = 'idle'; };
+  document.head.appendChild(s);
+}
+function qText(q){  // 检索文本（build 期生成，首次搜索时加载一次）；未加载时用元数据兜底
+  if (SEARCH_TEXT && SEARCH_TEXT[q.id] !== undefined) return SEARCH_TEXT[q.id];
   if (q._t === undefined) {
-    var body = CARDS[q.id];
-    q._t = (body ? String(body).replace(/<[^>]+>/g, ' ') : '')
-      .concat(' ', q.title || '', ' ', (q.tags || []).join(' '), ' ', q.sub || '', ' ', q.moduleName || '')
-      .replace(/\s+/g, ' ').toLowerCase();
+    q._t = (q.title || '') + ' ' + q.id + ' ' + (q.tags || []).join(' ') + ' ' +
+           (q.sub || '') + ' ' + (q.moduleName || '');
+    q._t = q._t.replace(/\s+/g, ' ').toLowerCase();
   }
   return q._t;
 }
@@ -1865,11 +1876,13 @@ function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下
     if (coDef && !coHit(q, coDef)) return false;
     if (rlDef && !roleHit(q, rlDef)) return false;
     if (!kw) return true;
-    const hay = (q.title + ' ' + q.id + ' ' + q.tags.join(' ') +
+    const hay = (q.title + ' ' + q.id.toLowerCase() + ' ' + q.tags.join(' ') +
                  ' ' + (q.sub || '') + ' ' + (q.appearances || []).join(' ') +
                  ' ' + qText(q));  // qText 已小写
     // 空格分隔 = AND；每个词再按同义词表扩展（2026-12-04）
-    return kw.split(/\s+/).filter(Boolean).every(term => {
+    const terms = kw.replace(/[，。、；：？！,.;:?!()（）【】\[\]"'“”‘’]/g, ' ')
+                     .split(/\s+/).filter(Boolean);
+    return terms.every(term => {
       const cands = [term, ...(SYN[term] || [])];
       return cands.some(x => hay.includes(x)) ||
              (kwCo && coHit(q, kwCo)) || (kwRl && roleHit(q, kwRl));
@@ -1898,10 +1911,7 @@ function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下
   LASTHIT = hit; fcur = -1; shown = Math.min(STEP, hit.length);
   list.innerHTML = hit.slice(0, shown).map(card).join('') + moreBar(hit.length);
   ensureChunksFor(hit.slice(0, shown).map(q => q.id));
-  var _deepKw = ($('q').value || '').trim();
-  if (_deepKw.length >= 2 && hit.length < 8 && _allChunksState === 'idle' && window.__CHUNK_COUNT__) {
-    ensureAllChunks();
-  }
+  if (kw && !SEARCH_TEXT && _searchState === 'idle') ensureSearchText();
   syncBatch();
   $('empty').style.display = hit.length ? 'none' : 'block';
   // 搜索/筛选时自动展开，省一次点击；自测模式下不展开，先自己答
@@ -2562,6 +2572,7 @@ function renderMore(){
   while (holder.firstChild) list.insertBefore(holder.firstChild, wrap || null);
   shown = to;
   if (wrap) wrap.outerHTML = moreBar(hit.length);
+  ensureChunksFor(hit.slice(from, to).map(q => q.id));
   syncBatch();
 }
 document.addEventListener('click', e => {
@@ -2827,25 +2838,6 @@ function qHtml(q){
   if (q.html) return q.html;
   var h = CARDS[q.id];
   return h != null ? h : '<div class="cload">正文载入中…</div>';
-}
-var _allChunksState = "idle";
-function ensureAllChunks(){
-  if (_allChunksState !== "idle") return;
-  _allChunksState = "loading";
-  var total = window.__CHUNK_COUNT__ || 0, left = total;
-  if (!total) { _allChunksState = "ready"; return; }
-  for (var ci = 0; ci < total; ci++) {
-    (function(i){
-      var s = document.createElement("script");
-      s.src = "bank-cards-" + i + ".js";
-      s.onload = function(){
-        Object.assign(CARDS, window.__CARDS__ || {});
-        if (--left === 0) { _allChunksState = "ready"; render(); }
-      };
-      s.onerror = function(){ if (--left === 0) { _allChunksState = "ready"; render(); } };
-      document.head.appendChild(s);
-    })(ci);
-  }
 }
 function ensureChunksFor(ids){
   var need = {};
@@ -5068,6 +5060,15 @@ def main() -> int:
     # A1 FSRS：vendored ts-fsrs 5.4.2 UMD 进 dist（window.FSRS），bank.html 在 bank-data.js 之前加载
     shutil.copy2(Path(__file__).resolve().parent.parent / "vendor" / "ts-fsrs" / "dist_index.umd.js",
                  DIST / "fsrs-5.4.2.umd.js")
+    # 检索文本单独成文件：第一次搜索时加载一次，搜索与 html 分块解耦
+    search_map = {}
+    for q in qs:
+        txt = " ".join([q.get("title") or "", q["id"], " ".join(q.get("tags") or []),
+                        q.get("sub") or "", q.get("moduleName") or "", q.get("plain") or ""])
+        search_map[q["id"]] = " ".join(txt.split()).lower()
+    (DIST / "bank-search.js").write_text(
+        "// 由 tools/build.py 生成，勿手改\nwindow.__SEARCH__ = %s;\n" % json.dumps(
+            search_map, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (DIST / "bank-data.js").open("a", encoding="utf-8").write(
         "window.__CHUNK_COUNT__ = %d;\n" % len(chunks))
     out = (PAGE
@@ -5080,7 +5081,7 @@ def main() -> int:
     target = DIST / "bank.html"
 
     # B4 PWA：manifest + Service Worker（仅 http(s) 下注册；file:// 本地打开不受影响）
-    ver = "bank-" + hashlib.sha256((out + data_js).encode("utf-8")).hexdigest()[:8]
+    ver = "bank-" + hashlib.sha256((out + data_js + str(len(qs)) + str(radar and radar.get("updated") or "")).encode("utf-8")).hexdigest()[:8]
     manifest = {
         "name": "面试题库 · CareerOS",
         "short_name": "面试题库",
@@ -5116,7 +5117,7 @@ def main() -> int:
     sw = f"""// 由 tools/build.py 生成，勿手改；版本 {ver}
 const V = "{ver}";
 self.addEventListener("install", e => {{
-  e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./radar-data.js", "./fsrs-5.4.2.umd.js"])));
+  e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./fsrs-5.4.2.umd.js"])));
   self.skipWaiting();
 }});
 self.addEventListener("activate", e => {{
