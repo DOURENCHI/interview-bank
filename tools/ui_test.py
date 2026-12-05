@@ -258,16 +258,19 @@ def main() -> int:
         rows_co = pg.evaluate("document.querySelectorAll('#comp_table tbody tr').length")
         rows_job = pg.evaluate("document.querySelectorAll('#comp_jobs tbody tr').length")
         ok.append(("公司总览全量可见", rows_co == n_all_co and rows_co > 100))
-        ok.append(("岗位总览含已处理", rows_job == n_all_job and n_all_job > 300))
+        n_tech_job = pg.evaluate("(RADAR.jobs||[]).filter(j => (j.families||[]).some(f => f && f !== '其他')).length")
+        ok.append(("岗位总览默认只看技术岗", rows_job == n_tech_job and n_tech_job > 300))
         heads = pg.eval_on_selector_all('#comp_jobs .rsec', 'els => els.map(e => e.innerText).join(" ")')
         ok.append(("按校招/实习分组", "校招" in heads and "实习" in heads))
-        cs = pg.evaluate("RADAR.class_stats || {}")
+        tech_cls = pg.evaluate("""() => { const o = {}; (RADAR.jobs||[]).forEach(j => {
+            if (!(j.families||[]).some(f => f && f !== '其他')) return;
+            o[j.job_class] = (o[j.job_class]||0) + 1; }); return o; }""")
         pg.click('.chip[data-k="cls"][data-v="实习"]'); pg.wait_for_timeout(200)
         ok.append(("实习筛选数量", pg.evaluate(
-            "document.querySelectorAll('#comp_jobs tbody tr').length") == cs.get("实习", 0)))
+            "document.querySelectorAll('#comp_jobs tbody tr').length") == tech_cls.get("实习", 0)))
         pg.click('.chip[data-k="cls"][data-v="校招"]'); pg.wait_for_timeout(200)
         ok.append(("校招筛选数量", pg.evaluate(
-            "document.querySelectorAll('#comp_jobs tbody tr').length") == cs.get("校招", 0)))
+            "document.querySelectorAll('#comp_jobs tbody tr').length") == tech_cls.get("校招", 0)))
         ok.append(("公司表不受分类筛选影响", pg.evaluate(
             "document.querySelectorAll('#comp_table tbody tr').length") == n_all_co))
         pg.click('.chip[data-k="cls"][data-v="all"]'); pg.wait_for_timeout(200)
@@ -306,7 +309,7 @@ def main() -> int:
             '#comp_reset', 'el => el.innerText.includes("重置(")')))
         pg.click('#comp_reset'); pg.wait_for_timeout(250)
         ok.append(("重置键清空筛选", pg.eval_on_selector('#comp_reset', "el => el.innerText.trim()") == '↩ 重置'
-                   and pg.evaluate("document.querySelectorAll('#comp_jobs tbody tr').length") == n_all_job
+                   and pg.evaluate("document.querySelectorAll('#comp_jobs tbody tr').length") == n_tech_job
                    and pg.eval_on_selector('#comp_q', 'el => el.value') == ''))
         ok.append(("面经面板默认10篇+更多", pg.evaluate(
             "document.querySelectorAll('#nc_exp .nccard').length") == 10

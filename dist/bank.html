@@ -1042,6 +1042,10 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
       <button class="chip rst" id="comp_reset" title="清空全部筛选条件">↩ 重置</button>
     </div>
     <div class="chips" id="comp_chips_main">
+      <span class="flab">范围</span>
+      <button class="chip on" data-k="scope" data-v="tech">只看技术岗</button>
+      <button class="chip" data-k="scope" data-v="all">含非技术岗</button>
+      <span class="csep"></span>
       <span class="flab">性质</span>
       <button class="chip on" data-k="cls" data-v="all">全部</button>
       <button class="chip" data-k="cls" data-v="校招">校招 <b>0</b></button>
@@ -3807,7 +3811,7 @@ function handleOf(j, dis, have){
   if (have.has(j.key)) return ['已收藏', 'hs-saved'];
   return ['待处理', 'hs-todo'];
 }
-let compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', q: ''};
+let compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', scope: 'tech', q: ''};
 // 城市归一：岗位 city 串（「北京、苏州、上海」「广东·深圳市」「上海等」）→ 命中的重点城市列表
 const CITY_LIST = ['苏州', '南京', '无锡', '常州', '合肥', '上海', '北京', '深圳', '广州',
   '杭州', '成都', '西安', '武汉', '宁波', '天津', '重庆', '东莞', '佛山', '珠海',
@@ -3922,6 +3926,8 @@ function renderCompanies(){
           <small>入口性质：${esc(kinds)} · 批次 ${esc(labels)}</small>
           <small>${ncTxt}</small></td>
       <td>${url && safeUrl(url) ? `<a class="tag jlink" href="${esc(safeUrl(url))}" target="_blank" rel="noopener">招聘入口 ↗</a>` : '—'}
+          <a class="tag jlink" href="https://www.zhipin.com/web/geek/job?query=${encodeURIComponent(e.name)}" target="_blank" rel="noopener" title="BOSS 直聘搜该公司（只跳转，不抓取）">BOSS ↗</a>
+          <a class="tag jlink" href="https://we.51job.com/pc/search?keyword=${encodeURIComponent(e.name)}" target="_blank" rel="noopener" title="前程无忧搜该公司（只跳转，不抓取）">51job ↗</a>
           <button class="mini" data-sprint="${esc(e.name)}" title="下载该公司关联题的冲刺清单（Markdown，按优先级分组，含锚点与出现记录）">📦 冲刺包</button>
           ${e.target ? '<small>目标公司池有题目/面经索引</small>' : ''}</td>
     </tr>`;
@@ -3931,7 +3937,9 @@ function renderCompanies(){
     </tr></thead><tbody>${coRows || '<tr><td colspan="6" class="cempty">没有匹配的公司</td></tr>'}</tbody></table>`;
 
   // 岗位表：性质 / 状态 / 搜索；含已收藏、已忽略，按性质分组
+  const techOf = j => (j.families || []).some(f => f && f !== '其他');
   const jobs = all.filter(j => {
+    if (compFilter.scope === 'tech' && !techOf(j)) return false;
     if (compFilter.cls !== 'all' && j.job_class !== compFilter.cls) return false;
     const h = handleOf(j, dis, have)[1];
     const st = compFilter.st;
@@ -4142,7 +4150,7 @@ document.addEventListener('click', e => {
   renderCompanies();
 });
 function updateReset(){
-  const n = ['cls', 'src', 'st', 'city'].filter(k => compFilter[k] !== 'all').length
+  const n = ['cls', 'src', 'st', 'city'].filter(k => compFilter[k] !== 'all').length + (compFilter.scope !== 'tech' ? 1 : 0)
             + (compFilter.q ? 1 : 0);
   const btn = $('comp_reset');
   btn.classList.toggle('act', n > 0);
@@ -4153,7 +4161,7 @@ function updateReset(){
   more.textContent = String(mn);
 }
 $('comp_reset').addEventListener('click', () => {
-  compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', q: ''};
+  compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', scope: 'tech', q: ''};
   ncFilter = {co: 'all', round: 'all', role: 'all', onlyRef: false, limit: 10};
   $('comp_q').value = '';
   if ($('nc_round')) $('nc_round').value = 'all';
