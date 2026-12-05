@@ -1,0 +1,98 @@
+{
+ "舜宇光学": {
+  "name": "舜宇光学",
+  "url": "https://sunny.zhiye.com/campus",
+  "xhr": [
+   {
+    "m": "POST",
+    "u": "https://sunny.zhiye.com/User/Account/GetUserLoginInfo?v=0.32877406558138167",
+    "status": 200,
+    "body": ""
+   },
+   {
+    "m": "GET",
+    "u": "https://sunny.zhiye.com/User/Account/GetPortalAIRobot",
+    "status": 200,
+    "body": ""
+   }
+  ],
+  "title": "天阳地产招聘系统--校园招聘",
+  "err": ""
+ },
+ "中芯国际": {
+  "name": "中芯国际",
+  "url": "https://smics.zhiye.com/campus",
+  "xhr": [
+   {
+    "m": "POST",
+    "u": "https://smics.zhiye.com/User/Account/GetUserLoginInfo?v=0.0897022768540433",
+    "status": 200,
+    "body": ""
+   }
+  ],
+  "title": "中芯国际-校园招聘",
+  "err": ""
+ },
+ "吉利汽车": {
+  "name": "吉利汽车",
+  "url": "https://job.geely.com/",
+  "xhr": [
+   {
+    "m": "GET",
+    "u": "https://job.geely.com/api/env",
+    "status": 200,
+    "body": ""
+   },
+   {
+    "m": "POST",
+    "u": "https://job.geely.com/api/outer/ats-jc-apply/website/feature-switches",
+    "status": 200,
+    "body": "{\"orgId\":\"geely\"}"
+   },
+   {
+    "m": "POST",
+    "u": "https://job.geely.com/api/outer/ats-apply/privacy-policy/get",
+    "status": 200,
+    "body": "{\"orgId\":\"geely\",\"scope\":\"visitWebSite\",\"locale\":\"zh-CN\",\"businessId\":\"96123\"}"
+   },
+   {
+    "m": "POST",
+    "u": "https://job.geely.com/api/outer/ats-apply/website/jobs/departments/flat",
+    "status": 200,
+    "body": "{\"orgId\":\"geely\",\"siteId\":96123,\"locale\":\"zh-CN\"}"
+   },
+   {
+    "m": "POST",
+    "u": "https://job.geely.com/api/outer/ats-apply/website/jobs/departments/structure",
+    "status": 200,
+    "body": "{\"orgId\":\"geely\",\"siteId\":96123,\"locale\":\"zh-CN\"}"
+   },
+   {
+    "m": "POST",
+    "u": "https://job.geely.com/api/outer/ats-apply/website/listCountryCallingCodes",
+    "status": 200,
+    "body": "{\"orgId\":\"geely\"}"
+   },
+   {
+    "m": "POST",
+    "u": "https://job.geely.com/api/outer/ats-apply/website/group-by-job",
+    "status": 200,
+    "body": "{\"orgId\":\"geely\",\"siteId\":96123,\"locale\":\"zh-CN\"}"
+   },
+   {
+    "m": "POST",
+    "u": "https://job.geely.com/api/outer/ats-apply/privacy-policy/get",
+    "status": 200,
+    "body": "{\"orgId\":\"geely\",\"scope\":\"recruitment\",\"locale\":\"zh-CN\",\"businessId\":96123}"
+   },
+   {
+    "m": "GET",
+    "u": "https://job.geely.com/api/extension-server/extension/list-by-org?orgId=geely",
+    "status": 200,
+    "body": ""
+   }
+  ],
+  "title": "浙江吉利控股集团有限公司 - 社会招聘",
+  "err": ""
+ }
+}

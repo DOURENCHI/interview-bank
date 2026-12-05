@@ -1421,9 +1421,9 @@
    "source": {
     "type": "inferred"
    },
-   "enabled": true,
+   "enabled": false,
    "note": "官网入口待核实；方向来自公开业务线",
-   "career_note": "吉利校园招聘（校招主入口）",
+   "career_note": "job.geely.com 为 ats-apply 平台：部门接口可用，岗位接口返回加密串，适配需逆向前端",
    "career_checked_at": "2026-12-05"
   },
   {
@@ -2113,10 +2113,12 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "https://vivo.zhiye.com/",
+   "career_url": "https://vivo.zhiye.com/campus",
    "ats_type": "zhiye",
    "source": {
-    "type": "inferred"
+    "base": "https://vivo.zhiye.com",
+    "portal_id": "18bea182-fcc3-462d-b161-af42a1674a2f",
+    "category": "2"
    },
    "enabled": true,
    "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
@@ -2192,8 +2194,9 @@
    "source": {
     "type": "inferred"
    },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+   "enabled": false,
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+   "career_note": "sunny.zhiye.com 与 m 站均为 JS 壳（无 API 请求、无 portalId），真实入口待查"
   },
   {
    "company_id": "欧菲光",
@@ -2262,8 +2265,9 @@
    "source": {
     "type": "inferred"
    },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+   "enabled": false,
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+   "career_note": "smics.zhiye.com 与 m.zhiye.com/campus.html 均为壳页（无 API 请求），真实入口待查"
   },
   {
    "company_id": "长鑫存储",

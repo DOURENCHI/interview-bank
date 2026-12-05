@@ -412,13 +412,25 @@ def scan_zhiye(site: dict) -> list:
                       "Origin": base, "Referer": base + "/campus"})
     pid = zhiye_portal_id(base, site.get("portal_id", ""), site.get("category", "2"), s,
                           pages=[site.get("url") or base + "/campus", base + "/campus"])
+    # 少数门户（vivo 等）只认字符串 "campus"，数组 ["2"] 返回 0：先试配置值，为空再换一次。
+    cats = [[site.get("category", "2")], "campus"]
+    cat, first = cats[0], None
+    for trial in cats:
+        d0 = s.post(base + "/api/Jobad/GetJobAdPageList", json={
+            "Category": trial, "PageIndex": 0, "PageSize": 50, "KeyWords": "",
+            "SpecialType": 0, "PortalId": pid, "DisplayFields": []}, timeout=25).json()
+        if (d0.get("Count") or 0) > 0:
+            cat, first = trial, d0
+            break
     out, page = [], 0
     while page < 5:                      # 上限 5 页 × 50，防失控
-        r = s.post(base + "/api/Jobad/GetJobAdPageList", json={
-            "Category": [site.get("category", "2")], "PageIndex": page,
-            "PageSize": 50, "KeyWords": "", "SpecialType": 0,
-            "PortalId": pid, "DisplayFields": []}, timeout=25)
-        d = r.json()
+        if page == 0 and first is not None:
+            d = first
+        else:
+            r = s.post(base + "/api/Jobad/GetJobAdPageList", json={
+                "Category": cat, "PageIndex": page, "PageSize": 50, "KeyWords": "",
+                "SpecialType": 0, "PortalId": pid, "DisplayFields": []}, timeout=25)
+            d = r.json()
         data = d.get("Data") or []
         for it in data:
             duty, require = it.get("Duty") or "", it.get("Require") or ""

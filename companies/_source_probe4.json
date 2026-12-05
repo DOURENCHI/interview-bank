@@ -1,0 +1,272 @@
+{
+ "吉利汽车": [
+  {
+   "base": "https://geely.zhiye.com",
+   "page": [
+    200,
+    1228
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": []
+  },
+  {
+   "base": "https://geely.hotjob.cn",
+   "su": "",
+   "jobs": 0,
+   "err": "ConnectionError: ('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', No",
+   "total": 0
+  },
+  {
+   "base": "https://app.mokahr.com/campus-recruitment/geely/",
+   "skip": "moka 需渲染，先只看 URL 结构"
+  }
+ ],
+ "摩尔线程": [
+  {
+   "base": "https://mthreads.zhiye.com",
+   "page": [
+    200,
+    17219
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": [
+    "c8f6f7cb-550c-4c3b-967b-8b3beef6b87a",
+    "192ecad0-32eb-4a28-b6cb-503c520aff75",
+    "8be1219d-f529-4ba3-b87d-206786cd7bf8",
+    "34a02663-6691-4ea8-a700-ade1fc26f5c4",
+    "5c93d536-00bf-9a0e-c304-094af1b8af81"
+   ]
+  },
+  {
+   "base": "https://moorethreads.zhiye.com",
+   "page": [
+    200,
+    1228
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": []
+  },
+  {
+   "base": "https://mthreads.hotjob.cn",
+   "su": "",
+   "jobs": 0,
+   "err": "ConnectionError: ('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', No",
+   "total": 0
+  },
+  {
+   "base": "https://moorethreads.hotjob.cn",
+   "su": "",
+   "jobs": 0,
+   "err": "ConnectionError: ('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', No",
+   "total": 0
+  }
+ ],
+ "石头科技": [
+  {
+   "base": "https://roborock.zhiye.com",
+   "page": [
+    200,
+    36987
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": [
+    "aa47ce81-de7c-460b-b8b9-0330054edde7",
+    "5f5a7886-d474-45c6-8077-fdeb6055800d",
+    "9dcc0af6-af7b-4bb1-9e53-e3a194d56610",
+    "fcd9ee97-212c-40e9-b162-142dacc72c64",
+    "89a19cbb-13d1-4b62-8d7a-b4e18a8205d3"
+   ]
+  },
+  {
+   "base": "https://roborock.hotjob.cn",
+   "su": "",
+   "jobs": 0,
+   "err": "ConnectionError: ('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', No",
+   "total": 0
+  },
+  {
+   "base": "https://app.mokahr.com/campus-recruitment/roborock/",
+   "skip": "moka 需渲染，先只看 URL 结构"
+  }
+ ],
+ "大华股份": [
+  {
+   "base": "https://dahua.zhiye.com",
+   "page": [
+    200,
+    37530
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": [
+    "e8b792c8-cd4f-4d21-bfb4-8c6607934c1b",
+    "8ed5351c-355a-4aa1-95f9-c5ddb66dbd8f",
+    "aaf4e0e3-d267-43a0-a5ff-342001001f44",
+    "455a866e-2e06-4ff1-8c1f-8dd03749a267",
+    "eb2b4e60-2b80-4863-b53b-85f9c98b48ea"
+   ]
+  }
+ ],
+ "新华三": [
+  {
+   "base": "https://h3c.zhiye.com",
+   "page": [
+    200,
+    52611
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": [
+    "c133e2e1-494c-473f-a272-d7df808e8a59",
+    "0572815f-0d90-4655-bfb6-127a65a37a7e",
+    "b5ec6d83-be96-40de-8ed3-35b517091c61",
+    "bc1d43dd-a715-4c9e-a63b-778dd63da6e0",
+    "2b48c8d2-33a7-48c0-a228-863845b6075c"
+   ]
+  }
+ ],
+ "vivo": [
+  {
+   "base": "https://vivo.zhiye.com",
+   "page": [
+    200,
+    29403
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": [
+    "bc5ee714-e56f-4a4f-b505-029c954bf7d4",
+    "066514c8-4c1b-4598-9f38-7f112ef9e48d",
+    "18bea182-fcc3-462d-b161-af42a1674a2f",
+    "fe0626c7-b9b5-48f8-a224-2de4a55d28d5",
+    "e725c3b6-17e1-4e40-980e-0e6fd1ffca07"
+   ]
+  }
+ ],
+ "歌尔股份": [
+  {
+   "base": "https://goertek.hotjob.cn",
+   "su": "SU65dd9ebd1c240e4b11c4f491",
+   "jobs": 12,
+   "err": "",
+   "total": 0,
+   "rt": 1,
+   "sample": [
+    "2027届校招-算法研发岗（精英、歌尔之翼）(048763)",
+    "2027届校招-芯片研发岗（精英）(048769)",
+    "2027届校招-声学研发岗（精英、歌尔之翼）(048770)"
+   ]
+  }
+ ],
+ "舜宇光学": [
+  {
+   "base": "https://sunny.zhiye.com",
+   "page": [
+    200,
+    18659
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": []
+  },
+  {
+   "base": "https://sunnyoptical.zhiye.com",
+   "page": [
+    200,
+    1228
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": []
+  },
+  {
+   "base": "https://sunnyoptical.hotjob.cn",
+   "su": "",
+   "jobs": 0,
+   "err": "ConnectionError: ('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', No",
+   "total": 0
+  }
+ ],
+ "中芯国际": [
+  {
+   "base": "https://smic.zhiye.com",
+   "page": [
+    200,
+    1228
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": []
+  },
+  {
+   "base": "https://smics.zhiye.com",
+   "page": [
+    200,
+    74310
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": []
+  },
+  {
+   "base": "https://smics.hotjob.cn",
+   "su": "",
+   "jobs": 0,
+   "err": "ConnectionError: ('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', No",
+   "total": 0
+  }
+ ],
+ "长鑫存储": [
+  {
+   "base": "https://cxmt.zhiye.com",
+   "page": [
+    200,
+    15387
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": [
+    "9efe42b3-80e4-4609-97e8-4e0707dcef94",
+    "d13dbabb-a032-4367-9335-a8057711bb60",
+    "16bcdec7-8d75-4acb-96bc-33133e184457",
+    "5543a2da-1c7f-42d6-b7d5-1312e28adcdf",
+    "52a60527-45bc-4be9-8826-cfa57df6b94f"
+   ]
+  }
+ ],
+ "长江存储": [
+  {
+   "base": "https://ymtc.zhiye.com",
+   "page": [
+    200,
+    41890
+   ],
+   "pid": "",
+   "jobs": 0,
+   "err": "",
+   "pid_cands": [
+    "f68c96b6-e80f-4f71-8bbb-9da2cff3a164",
+    "718c0610-407d-4fbc-8046-88168995063f",
+    "1f8b643d-e23b-44f4-b49b-c0088a3cb86a",
+    "3f192237-f6e1-472c-a834-300ac726d43d",
+    "5c2709e3-835f-4770-9264-3d48264c7801"
+   ]
+  }
+ ]
+}

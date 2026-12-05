@@ -1,0 +1,47 @@
+{
+ "vivo": {
+  "name": "vivo",
+  "url": "https://vivo.zhiye.com/campus",
+  "reqs": [
+   {
+    "url": "https://vivo.zhiye.com/api/JobAd/GetJobCount?portalId=18bea182-fcc3-462d-b161-af42a1674a2f",
+    "body": "{\"Condition\":[{\"Type\":\"workLocation\",\"Values\":[\"4403\",\"4419\",\"5000\"]}],\"Category\":\"campus\"}"
+   },
+   {
+    "url": "https://vivo.zhiye.com/api/Jobad/GetJobAdPageList",
+    "body": "{\"Category\":[\"2\"],\"PageIndex\":0,\"PageSize\":1,\"KeyWords\":\"\",\"SpecialType\":0,\"PortalId\":\"18bea182-fcc3-462d-b161-af42a1674a2f\",\"DisplayFields\":[\"Category\"]}"
+   }
+  ],
+  "pages": [
+   "vivo员工招聘"
+  ],
+  "err": ""
+ },
+ "舜宇光学": {
+  "name": "舜宇光学",
+  "url": "https://sunny.zhiye.com/campus",
+  "reqs": [],
+  "pages": [
+   "天阳地产招聘系统--校园招聘"
+  ],
+  "err": ""
+ },
+ "中芯国际": {
+  "name": "中芯国际",
+  "url": "https://smics.zhiye.com/campus",
+  "reqs": [],
+  "pages": [
+   "中芯国际-校园招聘"
+  ],
+  "err": ""
+ },
+ "吉利汽车": {
+  "name": "吉利汽车",
+  "url": "https://job.geely.com/",
+  "reqs": [],
+  "pages": [
+   "浙江吉利控股集团有限公司 - 社会招聘"
+  ],
+  "err": "goto: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://job.geely.com/\","
+ }
+}

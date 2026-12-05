@@ -1,0 +1,95 @@
+{
+ "摩尔线程": {
+  "base": "https://mthreads.zhiye.com",
+  "cands": 10,
+  "hit": null,
+  "pid": "c8f6f7cb-550c-4c3b-967b-8b3beef6b87a",
+  "cat": "2",
+  "count": 64,
+  "sample": [
+   "定制电路设计工程师(J11021)",
+   "嵌入式软件工程师(J11020)",
+   "芯片架构设计工程师(J10950)"
+  ]
+ },
+ "石头科技": {
+  "base": "https://roborock.zhiye.com",
+  "cands": 10,
+  "hit": null,
+  "pid": "aa47ce81-de7c-460b-b8b9-0330054edde7",
+  "cat": "2",
+  "count": 41,
+  "sample": [
+   "27届-视频设计师",
+   "海外销售运营岗（北美）",
+   "证券事务"
+  ]
+ },
+ "大华股份": {
+  "base": "https://dahua.zhiye.com",
+  "cands": 10,
+  "hit": null,
+  "pid": "e8b792c8-cd4f-4d21-bfb4-8c6607934c1b",
+  "cat": "2",
+  "count": 127,
+  "sample": [
+   "【海外营销中心】2027届海外分销销售管培生（缅甸语）(J24767)",
+   "【交付与服务中心】2027届维修工程师（管培方向）(J24560)",
+   "【交付与服务中心】2027届AI交付工程师(J24557)"
+  ]
+ },
+ "新华三": {
+  "base": "https://h3c.zhiye.com",
+  "cands": 10,
+  "hit": null,
+  "pid": "c133e2e1-494c-473f-a272-d7df808e8a59",
+  "cat": "2",
+  "count": 78,
+  "sample": [
+   "锐进计划专项人才(J18701)",
+   "硬件开发工程师(J18703)",
+   "软件开发工程师-Java(J18704)"
+  ]
+ },
+ "vivo": {
+  "base": "https://vivo.zhiye.com",
+  "cands": 10,
+  "hit": null
+ },
+ "舜宇光学": {
+  "base": "https://sunny.zhiye.com",
+  "cands": 0,
+  "hit": null
+ },
+ "中芯国际": {
+  "base": "https://smics.zhiye.com",
+  "cands": 0,
+  "hit": null
+ },
+ "长鑫存储": {
+  "base": "https://cxmt.zhiye.com",
+  "cands": 10,
+  "hit": null,
+  "pid": "9efe42b3-80e4-4609-97e8-4e0707dcef94",
+  "cat": "2",
+  "count": 201,
+  "sample": [
+   "AI研究员(J20761)",
+   "智能半导体研究员(J20762)",
+   "战略预备队(J20763)"
+  ]
+ },
+ "长江存储": {
+  "base": "https://ymtc.zhiye.com",
+  "cands": 10,
+  "hit": null,
+  "pid": "f68c96b6-e80f-4f71-8bbb-9da2cff3a164",
+  "cat": "2",
+  "count": 106,
+  "sample": [
+   "工艺工程(J14649)",
+   "工艺整合(J14647)",
+   "设备工程(J14650)"
+  ]
+ }
+}
