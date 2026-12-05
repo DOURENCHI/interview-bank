@@ -1615,7 +1615,7 @@ function card(q){
       <button class="wrongmark ${isW?'on':''}" data-w="${q.id}">${isW?'已标错':'标错'}</button>
     </div>
     ${fq}
-    <div class="body">${q.html}${qmeta}${relq(q)}${gradeBar(q)}</div>
+    <div class="body">${qHtml(q)}${qmeta}${relq(q)}${gradeBar(q)}</div>
   </article>`;
 }
 
@@ -1831,7 +1831,7 @@ function render(){
   // 关键词命中公司名/岗位名时，按那套口径过滤（这样直接搜 "Momenta" 也能用）
   let kwCo = null, kwRl = null, kwPlain = false;
 function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下发，省 4.7MB）
-  if (q._t === undefined) q._t = String(q.html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').toLowerCase();
+  if (q._t === undefined) q._t = String(q.plain || q.html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').toLowerCase();
   return q._t;
 }
   if (kw) {
@@ -1892,6 +1892,7 @@ function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下
   const STEP = 100;
   LASTHIT = hit; fcur = -1; shown = Math.min(STEP, hit.length);
   list.innerHTML = hit.slice(0, shown).map(card).join('') + moreBar(hit.length);
+  ensureChunksFor(hit.slice(0, shown).map(q => q.id));
   syncBatch();
   $('empty').style.display = hit.length ? 'none' : 'block';
   // 搜索/筛选时自动展开，省一次点击；自测模式下不展开，先自己答
@@ -2681,9 +2682,9 @@ function weightedPick(pool, prof, n){
 
 function followOf(q){
   // 从卡面 html 里抽「高频追问」节的列表项
-  const i = q.html.indexOf('高频追问');
+  const _h = qHtml(q); const i = _h.indexOf('高频追问');
   if (i < 0) return [];
-  const seg = q.html.slice(i, q.html.indexOf('<h2', i) > 0 ? q.html.indexOf('<h2', i) : undefined);
+  const seg = _h.slice(i, _h.indexOf('<h2', i) > 0 ? _h.indexOf('<h2', i) : undefined);
   return [...seg.matchAll(/<li>([\s\S]*?)<\/li>/g)].map(m =>
     m[1].replace(/<[^>]+>/g, '').trim()).filter(x => x && x !== '待补充').slice(0, 6);
 }
@@ -2809,6 +2810,34 @@ function weekStart(ts){
 }
 const MODQ = {}; DATA.forEach(q => (MODQ[q.module] = MODQ[q.module] || []).push(q));
 const QBY = {}; DATA.forEach(q => QBY[q.id] = q);
+
+// 题卡正文分块：首屏只带 metadata + plain，html 在渲染到该批题时才注入
+var CARDS = window.__CARDS__ || {};
+var _chunkState = {};
+function qHtml(q){
+  if (q.html) return q.html;
+  var h = CARDS[q.id];
+  return h != null ? h : '<div class="cload">正文载入中…</div>';
+}
+function ensureChunksFor(ids){
+  var need = {};
+  ids.forEach(function(id){
+    var q = QBY[id];
+    if (q && CARDS[id] == null && !_chunkState[q._c]) need[q._c] = 1;
+  });
+  Object.keys(need).forEach(function(ci){
+    _chunkState[ci] = "loading";
+    var s = document.createElement("script");
+    s.src = "bank-cards-" + ci + ".js";
+    s.onload = function(){
+      Object.assign(CARDS, window.__CARDS__ || {});
+      _chunkState[ci] = "ready";
+      if (typeof render === "function") render();
+    };
+    s.onerror = function(){ delete _chunkState[ci]; };
+    document.head.appendChild(s);
+  });
+}
 
 // 岗位雷达（RADAR）体积最大且只有首页/岗位页用，延迟到需要时再注入 radar-data.js
 var RADAR = {updated: null, sources: [], pool_stats: {}, family_stats: {}, class_stats: {}, class_basis_stats: {}, jobs: []};
@@ -4974,7 +5003,10 @@ def main() -> int:
         q.pop("follows", None)
 
     # 导出剔除 plain：正文纯文本改由前端从 html 现场去标签生成，省 ~4.7MB 下载
-    shipped = [{k: v for k, v in q.items() if k != "plain"} for q in qs]
+    CHUNK = 200
+    for i, q in enumerate(qs):
+        q["_c"] = i // CHUNK
+    shipped = [{k: v for k, v in q.items() if k != "html"} for q in qs]
     data = json.dumps(shipped, ensure_ascii=False, separators=(",", ":"))
     # 数据常量进独立 bank-data.js：壳（头部/导航/加载屏）先渲染，12MB 数据单独加载；
     # 慢网络下显示「载入中」加载屏，而不是空白内容区。序列化口径与原内联版一致。
@@ -4991,6 +5023,15 @@ def main() -> int:
     data_js = "// 由 tools/build.py 生成，勿手改\n" + \
               "\n".join("const %s = %s;" % (k, v) for k, v in _pairs) + "\n"
     (DIST / "bank-data.js").write_text(data_js, encoding="utf-8")
+    # 题卡正文分块：bank-cards-<n>.js，前端按需注入（首屏只带元数据 + 纯文本）
+    chunks = {}
+    for i, q in enumerate(qs):
+        chunks.setdefault(i // CHUNK, {})[q["id"]] = q.get("html") or ""
+    for ci, mp in chunks.items():
+        body = "window.__CARDS__ = Object.assign(window.__CARDS__ || {}, %s);\n" % json.dumps(
+            mp, ensure_ascii=False, separators=(",", ":"))
+        (DIST / ("bank-cards-%d.js" % ci)).write_text(
+            "// 由 tools/build.py 生成，勿手改\n" + body, encoding="utf-8")
     # 岗位雷达单独一个文件：题库首屏不依赖它，进入首页/岗位页时再注入
     (DIST / "radar-data.js").write_text(
         "// 由 tools/build.py 生成，勿手改\nwindow.__RADAR__ = "
