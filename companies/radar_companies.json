@@ -19,7 +19,7 @@
     "category": "2"
    },
    "enabled": true,
-   "note": "已验证：36 岗，JD 全文"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "智元机器人_2027届校招",
@@ -60,7 +60,7 @@
     "运动控制"
    ],
    "tier": "A",
-   "career_url": "https://ubtrobot.zhiye.com/campus",
+   "career_url": "https://ubtrobot.zhiye.com/",
    "ats_type": "zhiye",
    "source": {
     "base": "https://ubtrobot.zhiye.com",
@@ -68,7 +68,7 @@
     "category": "2"
    },
    "enabled": true,
-   "note": "已核验（校招简章）：算法/软件/嵌入式全链条"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "傅利叶智能",
@@ -254,15 +254,15 @@
     "系统集成"
    ],
    "tier": "A",
-   "career_url": "https://momenta.jobs.feishu.cn/campus",
-   "ats_type": "feishu",
+   "career_url": "https://www.momenta.cn/join.html",
+   "ats_type": "self-built",
    "source": {
     "url": "https://momenta.jobs.feishu.cn/campus/?project=7664524042879830335",
     "label": "2027届校招",
     "type_label": "校招"
    },
    "enabled": true,
-   "note": "已验证：主校招 7 岗"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "momenta_mstar顶才计划",
@@ -273,15 +273,15 @@
     "端到端大模型"
    ],
    "tier": "A",
-   "career_url": "https://momenta.jobs.feishu.cn/campus",
-   "ats_type": "feishu",
+   "career_url": "https://www.momenta.cn/join.html",
+   "ats_type": "self-built",
    "source": {
     "url": "https://momenta.jobs.feishu.cn/campus",
     "label": "Mstar 顶才计划",
     "type_label": "校招"
    },
    "enabled": true,
-   "note": "已验证：Mstar 10 岗",
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
    "extra_sources": [
     {
      "source": {
@@ -303,8 +303,8 @@
     "异构计算"
    ],
    "tier": "A",
-   "career_url": "https://wecruit.hotjob.cn/SU62d915040dcad43c775ec12c/mc/position/campus",
-   "ats_type": "hotjob",
+   "career_url": "https://sp.wintalent.cn/Horizon/campus/index.html",
+   "ats_type": "self-built",
    "source": {
     "su": "SU62d915040dcad43c775ec12c",
     "base": "https://wecruit.hotjob.cn",
@@ -313,7 +313,7 @@
     "type_label": "校招"
    },
    "enabled": true,
-   "note": "已核验（智能表）：大易 wecruit 校招接口明文可用"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "毫末智行",
@@ -636,7 +636,7 @@
     "软件工程"
    ],
    "tier": "A",
-   "career_url": "https://united-imaging.zhiye.com/campus",
+   "career_url": "https://united-imaging.zhiye.com/",
    "ats_type": "zhiye",
    "source": {
     "base": "https://united-imaging.zhiye.com",
@@ -644,7 +644,7 @@
     "category": "2"
    },
    "enabled": true,
-   "note": "已核验（校招简章）：算法/软件/硬件/芯片"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "迈瑞医疗",
@@ -656,11 +656,11 @@
     "软件工程"
    ],
    "tier": "A",
-   "career_url": "https://www.mindray.com",
-   "ats_type": "self-built",
+   "career_url": "https://mindray.zhiye.com/",
+   "ats_type": "zhiye",
    "source": null,
    "enabled": false,
-   "note": "入口已核验（官网投递），无标准 ATS"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "东软医疗",
@@ -969,24 +969,6 @@
    "source": null,
    "enabled": false,
    "note": "半导体设备厂，MCU 嵌入式岗有真实面经（抖音 2026-09），入口待核验"
-  },
-  {
-   "company_id": "埃斯顿",
-   "company_name": "埃斯顿",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "运动控制",
-    "伺服",
-    "机器人本体"
-   ],
-   "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
   },
   {
    "company_id": "埃夫特",
@@ -1379,13 +1361,13 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://job.byd.com/portal/pc/#/home",
+   "ats_type": "self-built",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "小米汽车",
@@ -1397,13 +1379,13 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://hr.xiaomi.com/",
+   "ats_type": "self-built",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "长安汽车",
@@ -1586,13 +1568,13 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://www.robosense.cn/about/joinus",
+   "ats_type": "self-built",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "图达通",
@@ -1673,13 +1655,13 @@
     "编译"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://www.birentech.com/join/",
+   "ats_type": "self-built",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "摩尔线程",
@@ -1691,13 +1673,13 @@
     "图形"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://mthreads.zhiye.com/campus",
+   "ats_type": "zhiye",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "沐曦集成电路",
@@ -1832,13 +1814,13 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://roborock.zhiye.com/campus",
+   "ats_type": "zhiye",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "九号公司",
@@ -2005,13 +1987,13 @@
     "算法"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://dahua.zhiye.com/",
+   "ats_type": "zhiye",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "新华三",
@@ -2023,13 +2005,13 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://h3c.zhiye.com/",
+   "ats_type": "zhiye",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "浪潮信息",
@@ -2041,13 +2023,13 @@
     "系统"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "http://career.inspur.com/campus2027/",
+   "ats_type": "self-built",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "联想",
@@ -2077,13 +2059,13 @@
     "AI"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://hr.xiaomi.com/",
+   "ats_type": "self-built",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "OPPO",
@@ -2113,13 +2095,13 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://vivo.zhiye.com/",
+   "ats_type": "zhiye",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "荣耀",
@@ -2131,13 +2113,13 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://www.honor.com/cn/career/",
+   "ats_type": "self-built",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "传音控股",
@@ -2184,13 +2166,13 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://sunny.zhiye.com/campus",
+   "ats_type": "zhiye",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "欧菲光",
@@ -2219,13 +2201,13 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://www.luxshare-ict.com/careers.html",
+   "ats_type": "self-built",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "汇顶科技",
@@ -2254,13 +2236,13 @@
     "工艺"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://smics.m.zhiye.com/campus.html",
+   "ats_type": "zhiye",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "长鑫存储",
@@ -2271,13 +2253,13 @@
     "工艺"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://cxmt.zhiye.com/",
+   "ats_type": "zhiye",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "长江存储",
@@ -2288,13 +2270,13 @@
     "工艺"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://ymtc.zhiye.com/",
+   "ats_type": "zhiye",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "北方华创",
@@ -2357,13 +2339,13 @@
     "存储"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://www.gigadevice.com.cn/about/career",
+   "ats_type": "self-built",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "紫光展锐",
@@ -2374,13 +2356,13 @@
     "基带"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://www.unisoc.com/cn/about/join-us",
+   "ats_type": "self-built",
    "source": {
     "type": "inferred"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
    "company_id": "芯原股份",
