@@ -60,6 +60,9 @@ SOCIAL_PAT = re.compile(r"社招|社会招聘|experienced|资深工程师", re.I
 
 # 四层岗位族关键词（V1.7）：很多公司不用新词，传统岗位名也要命中
 JOB_FAMILIES = [
+    ("AI Infra", ["ai infra", "mlops", "推理服务", "模型服务", "模型托管", "serving", "triton",
+                  "k8s", "kubernetes", "容器平台", "集群调度", "训练集群", "模型加速",
+                  "推理平台", "模型运维"]),
     ("AI推理部署", ["模型部署", "推理优化", "推理引擎", "推理框架", "inference", "tensorrt",
                     "onnx", "边缘计算", "异构计算", "ai runtime", "模型压缩", "量化", "编译优化",
                     "算子", "kernel", "图优化", "高性能计算"]),
@@ -633,6 +636,11 @@ def scan_moka(site: dict) -> list:
 ADAPTERS = {"zhiye": scan_zhiye, "feishu": scan_feishu,
             "hotjob": scan_hotjob, "moka": scan_moka}
 
+# 适配器必需字段：缺字段的源直接标 skipped（不扫、不判下线、报告里写明缺什么），
+# 避免把「入口没配」误算成「采集失败」。
+REQUIRED_FIELDS = {"zhiye": ("base",), "hotjob": ("base", "su"), "moka": ("url",),
+                   "feishu": ("url",)}
+
 
 # ---------------------------------------------------------------- main
 def scan_all() -> int:
@@ -694,6 +702,11 @@ def scan_all() -> int:
         merged = [j for j in merged
                   if not (j.get("status") == "suspect" and (j.get("consecutive_missing") or 0) >= PURGE_AFTER)]
 
+    # 真删非技术岗（用户定：雷达只留技术岗，不进快照、不进 UI）
+    non_tech = [j for j in merged if j.get("tech_relevant") is False]
+    if non_tech:
+        merged = [j for j in merged if j.get("tech_relevant") is not False]
+
     by_key = {j["key"]: j for j in merged}
     old_by_key = {j["key"]: j for j in old.get("jobs", [])}
     added = [k for k in by_key if k not in old_by_key]
@@ -749,6 +762,11 @@ def scan_all() -> int:
         lines += [f"- {j['company']} · {j['title']}（连续 {j['consecutive_missing']} 次未出现）" for j in purged[:40]]
         if len(purged) > 40:
             lines.append(f"- …其余 {len(purged) - 40} 条略")
+    if non_tech:
+        lines.append(f"\n## 本次删除非技术岗 **{len(non_tech)}** 条（雷达只留技术岗）")
+        lines += [f"- {j['company']} · {j['title']}" for j in non_tech[:40]]
+        if len(non_tech) > 40:
+            lines.append(f"- …其余 {len(non_tech) - 40} 条略")
     if added:
         lines.append("\n## 新增岗位")
         lines += [f"- **{by_key[k]['company']} · {by_key[k]['title']}**（{by_key[k]['city']}｜{by_key[k].get('label') or by_key[k]['type']}）" for k in added]

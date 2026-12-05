@@ -424,6 +424,17 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .cjobrow.hs-saved,.cjobrow.hs-dismissed{opacity:.68}
 .cjobrow.hs-dismissed .jt{text-decoration:line-through;text-decoration-color:#c9bda0}
 .cempty{font-size:12.5px;color:var(--muted);padding:10px 2px}
+/* ---- V2.2 模块折叠壳（岗位 tab 每块默认收起，展开后再看内部表格） ---- */
+.cshell{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;overflow:hidden}
+.cshell>summary{cursor:pointer;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 14px;font-weight:700;font-size:14px;list-style:none;background:#fbfcfe}
+.cshell>summary::-webkit-details-marker{display:none}
+.cshell>summary::after{content:'▾';margin-left:auto;color:var(--muted);font-size:12px;font-weight:400;display:inline-block}
+.cshell[open]>summary{border-bottom:1px dashed var(--line)}
+.cshell[open]>summary::after{transform:rotate(180deg)}
+.cshell>.cbody{padding:10px 14px 12px}
+.jjrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:7px 0;border-bottom:1px dashed var(--line)}
+.jjrow:last-child{border-bottom:none}
+.jjrow .jh{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 /* ---- 学习分析（平铺视图） ---- */
 .rpanel{width:min(900px,94vw);max-height:88vh;overflow:auto;background:var(--bg);
   border:1px solid var(--line);border-radius:12px;padding:22px 26px;
@@ -989,37 +1000,114 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
       </div>
     </details>
   </div>
-  <details id="radarbox" class="panel" style="margin-bottom:14px">
-    <summary>🛰 岗位雷达 <span class="rnum" id="radar_meta"></span> — 自动监控官方招聘门户（每日低频增量），收藏后进入下方列表</summary>
-    <div class="rgrid2" id="radarlist" style="margin-top:10px"></div>
+  <details id="radarbox" class="cshell">
+    <summary>🛰 岗位雷达 <span class="rnum" id="radar_meta"></span></summary>
+    <div class="cbody">
+      <div class="jfilter">
+        <input type="search" id="radar_q" placeholder="搜公司 / 岗位 / 岗位族 / 关键词">
+        <select id="radar_fam" title="岗位族"><option value="all">全部岗位族</option></select>
+        <select id="radar_city" title="城市"><option value="all">全部城市</option></select>
+        <select id="radar_batch" title="批次"><option value="all">全部批次</option></select>
+        <select id="radar_st" title="在招状态">
+          <option value="all">全部在招状态</option>
+          <option value="open">在招</option>
+          <option value="suspect">疑似下线</option>
+          <option value="todo">待处理</option>
+          <option value="saved">已收藏</option>
+          <option value="dismissed">已忽略</option>
+        </select>
+      </div>
+      <div class="cnote">雷达每天 09:30 由 GitHub Actions 自动扫描官方招聘页；这里是「自动发现的新岗位」，收藏后进「投递决策」里的岗位列表。</div>
+      <div id="radarlist"></div>
+    </div>
   </details>
-  <div class="panel" id="decidebox" style="margin-bottom:14px">
-    <div class="rhead"><b>🎯 投递决策</b><span class="rnum" id="decide_meta"></span></div>
-    <div class="mnote">资格先出局 → 再看相关度 → 最后看证据，不做「匹配度 75%」这种加权。
-      四类卡片只统计<b>已收藏岗位</b>（想去投的才值得决策）；点卡片筛下方列表。下面是五大岗位族的市场供给与我的准备对比。</div>
-    <div class="dgrid" id="decide_cards"></div>
-    <div id="decide_fams"></div>
-  </div>
-  <div class="jfilter" id="jobfilter">
-    <span class="flab">范围</span>
-    <button class="chip on" data-jf="scope" data-v="tech">只看技术岗</button>
-    <button class="chip" data-jf="scope" data-v="all">含非技术岗</button>
-    <span class="csep"></span>
-    <span class="flab">适配</span>
-    <button class="chip on" data-jf="rel" data-v="all">全部</button>
-    <button class="chip" data-jf="rel" data-v="high">高相关</button>
-    <button class="chip" data-jf="rel" data-v="gap">有缺口 / 资格不符</button>
-    <span class="rnum" id="job_meta"></span>
-  </div>
-  <div class="trgrid" id="joblist"></div>
+  <details id="decidebox" class="cshell">
+    <summary>🎯 投递决策 · 已收藏岗位 <span class="rnum" id="decide_meta"></span></summary>
+    <div class="cbody">
+      <div class="mnote">资格先出局 → 再看相关度 → 最后看证据，不做「匹配度 75%」这种加权。
+        四类卡片只统计<b>已收藏岗位</b>（想去投的才值得决策）；点卡片筛下方列表。</div>
+      <div class="dgrid" id="decide_cards"></div>
+      <div id="decide_fams"></div>
+      <details id="jobform">
+        <summary>➕ 添加岗位（人工登记，存本机浏览器，随备份导出）</summary>
+        <div style="display:flex;flex-direction:column;gap:8px;padding:8px 0">
+          <div class="jrow">
+            <input id="j_co" placeholder="公司 *">
+            <input id="j_ti" placeholder="岗位名称 *">
+            <input id="j_city" placeholder="城市">
+            <select id="j_ty"><option>校招</option><option>实习</option><option>社招</option></select>
+            <input id="j_url" placeholder="JD 链接（官网/招聘页）">
+          </div>
+          <textarea id="j_jd" placeholder="粘贴 JD 原文，用于技能匹配分析（命中 C++/Linux/部署/ROS2/感知等技能表，对照你的题库自评数据给出缺口判断）" style="min-height:110px;font:14px/1.7 inherit;color:var(--tx);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 12px;outline:none;resize:vertical"></textarea>
+          <div class="mrow"><button id="j_save" style="padding:7px 18px">保存岗位</button>
+            <span class="rnum">点一条已收藏岗位展开「JD → 题库」匹配分析</span></div>
+        </div>
+      </details>
+      <div class="jfilter" id="jobfilter">
+        <span class="flab">适配</span>
+        <button class="chip on" data-jf="rel" data-v="all">全部</button>
+        <button class="chip" data-jf="rel" data-v="high">高相关</button>
+        <button class="chip" data-jf="rel" data-v="gap">有缺口 / 资格不符</button>
+        <span class="rnum" id="job_meta"></span>
+      </div>
+      <div class="trgrid" id="joblist"></div>
+    </div>
+  </details>
+
 </section>
 
 <section id="view-comp" class="view">
-  <div class="panel">
-    <h3>🏢 全部公司 & 全部岗位 · 招聘性质分类（校招 / 实习 / 社招 / 未标明）</h3>
-    <div class="cnote" id="comp_note"></div>
-    <details class="panel" id="ncbox" open style="margin:12px 0 14px">
-      <summary style="cursor:pointer;font-weight:700">📰 真实面经（牛客，每周自动同步）<span class="rnum" id="nc_meta"></span></summary>
+  <details id="compbox" class="cshell">
+    <summary>🏢 全部公司 · 💼 全部岗位 <span class="rnum" id="comp_meta"></span></summary>
+    <div class="cbody">
+      <div class="cnote" id="comp_note"></div>
+      <div class="cstat" id="comp_stat"></div>
+      <div class="cbar">
+        <input type="search" id="comp_q" placeholder="搜公司 / 岗位 / 城市 / 批次 / 岗位族（同时过滤公司、岗位、面经与真题卷）">
+        <button class="chip rst" id="comp_reset" title="清空全部筛选条件">↩ 重置</button>
+      </div>
+      <div class="chips" id="comp_chips_main">
+        <span class="flab">性质</span>
+        <button class="chip on" data-k="cls" data-v="all">全部</button>
+        <button class="chip" data-k="cls" data-v="校招">校招 <b>0</b></button>
+        <button class="chip" data-k="cls" data-v="实习">实习 <b>0</b></button>
+        <button class="chip" data-k="cls" data-v="社招">社招 <b>0</b></button>
+        <button class="chip" data-k="cls" data-v="未标明">未标明 <b>0</b></button>
+        <span class="csep"></span><span class="flab">岗位族</span>
+        <button class="chip on" data-k="fam" data-v="all">全部</button>
+        <span id="fam_chips" style="display:contents"></span>
+        <span class="csep"></span><span class="flab">公司</span>
+        <button class="chip on" data-k="src" data-v="all">全部公司</button>
+        <button class="chip" data-k="src" data-v="pool">雷达池</button>
+        <button class="chip" data-k="src" data-v="enabled">已接入</button>
+        <button class="chip" data-k="src" data-v="unset">未接入</button>
+        <button class="chip" data-k="src" data-v="targets">仅目标池</button>
+      </div>
+      <details class="moref" id="comp_more">
+        <summary>⚙ 更多筛选（岗位状态 / 城市）<span class="fc" id="comp_more_n" hidden>0</span></summary>
+        <div class="chips" id="comp_chips_more" style="padding:8px 0 2px">
+          <span class="flab">岗位状态</span>
+          <button class="chip on" data-k="st" data-v="all">全部</button>
+          <button class="chip" data-k="st" data-v="open">在招</button>
+          <button class="chip" data-k="st" data-v="suspect">疑似下线</button>
+          <button class="chip" data-k="st" data-v="todo">待处理</button>
+          <button class="chip" data-k="st" data-v="saved">已收藏</button>
+          <button class="chip" data-k="st" data-v="dismissed">已忽略</button>
+          <span class="csep"></span>
+          <span class="flab">城市</span>
+          <button class="chip on" data-k="city" data-v="all">全部</button>
+          <span id="city_chips" style="display:contents"></span>
+        </div>
+      </details>
+      <div class="rsec">全部公司（按 tier 分组，点开看公司表）</div>
+      <div id="comp_tiers"></div>
+      <div class="rsec">全部岗位（含已收藏 / 已忽略；按性质分组）</div>
+      <div id="comp_jobs"></div>
+    </div>
+  </details>
+  <details id="ncbox" class="cshell">
+    <summary>📰 真实面经 · 📄 公司真题卷 <span class="rnum" id="nc_meta"></span></summary>
+    <div class="cbody">
       <div class="cnote">面经帖来自牛客公开版块，只保留「公司 × 岗位 × 轮次 × 题目原文摘录 × 原帖链接」，不含发帖人信息。
         题目右侧 <b>Q-xxxx</b> 是题库里的同考点题号，点它直接跳到题库复习；「近似」是同考点不同措辞，「未入库」可点原帖看正文。</div>
       <div class="ncfilter">
@@ -1033,56 +1121,18 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
         <label class="chk"><input type="checkbox" id="nc_onlyref"> 只看有题号</label>
       </div>
       <div id="nc_exp"></div>
-      <div class="rsec">📄 公司真题卷（牛客企业真题，仅登记元数据；题干有平台版权限制，点链接去牛客在线作答）</div>
+      <div class="rsec">📄 公司真题卷（点链接去牛客在线作答；题干有版权限制，这里只登记元数据）</div>
+      <div class="cbar">
+        <input type="search" id="paper_q" placeholder="搜公司 / 卷名 / 岗位族">
+        <select id="paper_co"><option value="all">全部公司</option></select>
+        <select id="paper_fam"><option value="all">全部岗位族</option></select>
+        <span class="rnum" id="paper_meta"></span>
+      </div>
       <div id="nc_papers"></div>
       <div class="rsec">🎯 牛客专项题库（选择题，站内练习；题干与答案需登录且有版权限制，这里只做导航）</div>
       <div class="chips" id="nc_topics" style="gap:6px"></div>
-    </details>
-    <div class="cstat" id="comp_stat"></div>
-    <div class="cbar">
-      <input type="search" id="comp_q" placeholder="搜公司 / 岗位 / 城市 / 批次 / 岗位族（同时过滤面经与真题卷）">
-      <button class="chip rst" id="comp_reset" title="清空全部筛选条件">↩ 重置</button>
     </div>
-    <div class="chips" id="comp_chips_main">
-      <span class="flab">范围</span>
-      <button class="chip on" data-k="scope" data-v="tech">只看技术岗</button>
-      <button class="chip" data-k="scope" data-v="all">含非技术岗</button>
-      <span class="csep"></span>
-      <span class="flab">性质</span>
-      <button class="chip on" data-k="cls" data-v="all">全部</button>
-      <button class="chip" data-k="cls" data-v="校招">校招 <b>0</b></button>
-      <button class="chip" data-k="cls" data-v="实习">实习 <b>0</b></button>
-      <button class="chip" data-k="cls" data-v="社招">社招 <b>0</b></button>
-      <button class="chip" data-k="cls" data-v="未标明">未标明 <b>0</b></button>
-      <span class="csep"></span>
-      <span class="flab">公司</span>
-      <button class="chip on" data-k="src" data-v="all">全部公司</button>
-      <button class="chip" data-k="src" data-v="pool">雷达池</button>
-      <button class="chip" data-k="src" data-v="enabled">已接入</button>
-      <button class="chip" data-k="src" data-v="unset">未接入</button>
-      <button class="chip" data-k="src" data-v="targets">仅目标池</button>
-    </div>
-    <details class="moref" id="comp_more">
-      <summary>⚙ 更多筛选（岗位状态 / 城市）<span class="fc" id="comp_more_n" hidden>0</span></summary>
-      <div class="chips" id="comp_chips_more" style="padding:8px 0 2px">
-        <span class="flab">岗位状态</span>
-        <button class="chip on" data-k="st" data-v="all">全部</button>
-        <button class="chip" data-k="st" data-v="open">在招</button>
-        <button class="chip" data-k="st" data-v="suspect">疑似下线</button>
-        <button class="chip" data-k="st" data-v="todo">待处理</button>
-        <button class="chip" data-k="st" data-v="saved">已收藏</button>
-        <button class="chip" data-k="st" data-v="dismissed">已忽略</button>
-        <span class="csep"></span>
-        <span class="flab">城市</span>
-        <button class="chip on" data-k="city" data-v="all">全部</button>
-        <span id="city_chips" style="display:contents"></span>
-      </div>
-    </details>
-    <div class="rsec">全部公司（公司池 + 目标公司池，同名合并；只看「公司来源 / 搜索」两类筛选）</div>
-    <div id="comp_table"></div>
-    <div class="rsec">全部岗位（含已收藏 / 已忽略；按性质、岗位状态与搜索筛选）</div>
-    <div id="comp_jobs"></div>
-  </div>
+  </details>
 </section>
 
 <section id="view-rep" class="view">
@@ -3317,7 +3367,7 @@ function sprintPack(coName){
   a.click();
   URL.revokeObjectURL(a.href);
 }
-$('comp_table').addEventListener('click', e => {
+document.addEventListener('click', e => {
   const b = e.target.closest('[data-sprint]');
   if (b) sprintPack(b.dataset.sprint);
 });
@@ -3356,7 +3406,7 @@ const SKILLS = [
   {name: '工业通信/现场总线', tier: 'eng', kws: ['profinet', 'mrp', 'plc', 'modbus', 'canopen', '现场总线', '工业以太网', 'opc ua'], mods: ['ros2', 'hardware']},
 ];
 const TIER_LABEL = {core: '核心', eng: '工程', domain: '场景'};
-const TARGET_FAMS = ['AI推理部署', '机器人软件/ROS2', 'C++ SDK/系统软件', 'VLM/VLA/视觉算法', '嵌入式/控制'];
+const TARGET_FAMS = ['AI Infra', 'AI推理部署', '机器人软件/ROS2', 'C++ SDK/系统软件', 'VLM/VLA/视觉算法', '嵌入式/控制'];
 
 // 取 JD 里第一处命中词的前后原文，作为「为什么判它命中」的证据
 function jdSnippet(jd, kws){
@@ -3534,7 +3584,7 @@ function renderDecide(){
   $('decide_meta').textContent = `已收藏 ${jobs.length} 岗 · 点卡片筛下方列表`;
   const rows = famStats();
   const total = rows.reduce((a, r) => a + r.n, 0) || 1;
-  $('decide_fams').innerHTML = `<div class="rsec">五大岗位族 · 市场供给 vs 我的准备（雷达 ${(RADAR.jobs || []).filter(j => j.tech_relevant !== false).length} 个技术岗）</div>
+  $('decide_fams').innerHTML = `<div class="rsec">${TARGET_FAMS.length} 个目标岗位族 · 市场供给 vs 我的准备（雷达 ${(RADAR.jobs || []).filter(j => j.tech_relevant !== false).length} 个技术岗）</div>
     <table class="rtable"><thead><tr>
       <th>岗位族</th><th>在招</th><th>高相关</th><th>我的知识覆盖</th><th>我的掌握</th><th>判断</th>
     </tr></thead><tbody>` + rows.map(r => {
@@ -3554,8 +3604,7 @@ function renderDecide(){
 function renderJobs(){
   renderDecide();
   const all = loadJobs();
-  const scoped = all.filter(j => jobFilter.scope === 'all' || j.tech_relevant !== false);
-  const jobs = scoped.filter(j => {
+  const jobs = all.filter(j => {
     if (jobFilter.decide !== 'all' && decideOf(j, jobMatch(j)).k !== jobFilter.decide) return false;
     if (jobFilter.rel === 'all') return true;
     const m = jobMatch(j);
@@ -3563,9 +3612,7 @@ function renderJobs(){
     if (jobFilter.rel === 'gap') return m.gaps.length > 0 || m.eligibility.cls === 'lo';
     return true;
   });
-  const hidden = all.length - scoped.length;
   $('job_meta').textContent = `${jobs.length} / ${all.length} 岗` +
-    (hidden ? `（已隐藏非技术岗 ${hidden}）` : '') +
     (jobFilter.rel !== 'all' ? ` ｜ 筛选：${jobFilter.rel === 'high' ? '高相关' : '有缺口/资格不符'}` : '');
 
   $('joblist').innerHTML = jobs.length ? jobs.map((job) => {
@@ -3599,7 +3646,7 @@ function renderJobs(){
             ? `<span class="tag" title="按公司总部城市推定（HQ_CITY），非雇主声明">${esc(dc.c)}</span>`
             : `<span class="tag">${esc(dc.c)}</span>`; })()}
         <span class="tag">${esc(job.type || '')}</span>
-        ${job.family_conf === 'low' ? '<span class="tag warn" title="未归入五大目标岗位族，需人工复核">岗位族待复核</span>' : ''}
+        ${job.family_conf === 'low' ? '<span class="tag warn" title="未归入目标岗位族（含 AI Infra），需人工复核">岗位族待复核</span>' : ''}
         ${jobVerified(job)
           ? `<span class="tag ok" title="手动标记已核实 ${new Date(jobVerified(job)).toLocaleDateString('zh-CN')}（本地标记）">✓ 已核实</span>`
           : `<span class="tag" title="招聘状态（采集/核实后更新）">${esc(job.status || '待核实')}</span>`}
@@ -3623,7 +3670,7 @@ function renderJobs(){
         ${m.hits.length ? jdResumeHTML(job, m) : ''}
       </div>
     </article>`;
-  }).join('') : '<div class="hempty">当前筛选下没有岗位。切到「含非技术岗」或放宽适配度筛选。</div>';
+  }).join('') : '<div class="hempty">当前筛选下没有岗位。放宽「适配」筛选试试。</div>';
 }
 
 $('joblist').addEventListener('input', e => {
@@ -3706,66 +3753,107 @@ $('j_save').addEventListener('click', () => {
   renderJobs(); renderRadar();
 });
 
-// ---- 岗位雷达：自动发现的新岗位 → 收藏转正 / 忽略 ----
+// ---- 岗位雷达：自动发现的新岗位 → 收藏转正 / 忽略（V2.2 紧凑公司折叠 + 五维筛选）----
 const DISMISS_KEY = 'ib_jobs_dismiss_v1';
 function loadDismiss(){
   try { return new Set(JSON.parse(localStorage.getItem(DISMISS_KEY) || '[]')); }
   catch { return new Set(); }
 }
-function renderRadar(){
-  const jobs = RADAR.jobs || [];
-  const dis = loadDismiss();
+let radarFilter = {q: '', fam: 'all', city: 'all', batch: 'all', st: 'all'};
+let radarOptsReady = false;
+function radarOptions(jobs){
+  if (radarOptsReady) return;
+  radarOptsReady = true;
+  const fams = {}, cities = {}, batches = {};
+  jobs.forEach(j => {
+    (j.families || []).forEach(f => fams[f] = (fams[f] || 0) + 1);
+    const c = dispCity(j).c; cities[c] = (cities[c] || 0) + 1;
+    const b = j.batch || '未标注'; batches[b] = (batches[b] || 0) + 1;
+  });
+  const fill = (id, obj, allLabel) => {
+    const sel = $(id); if (!sel) return;
+    sel.innerHTML = `<option value="all">${allLabel}</option>` +
+      Object.keys(obj).sort((a, b) => obj[b] - obj[a] || a.localeCompare(b, 'zh'))
+        .map(k => `<option value="${esc(k)}">${esc(k)}（${obj[k]}）</option>`).join('');
+  };
+  fill('radar_fam', fams, '全部岗位族');
+  fill('radar_city', cities, '全部城市');
+  fill('radar_batch', batches, '全部批次');
+}
+function radarRows(){
+  const jobs = allRadarJobs(), dis = loadDismiss();
   const have = new Set(loadJobs().map(j => j.key).filter(Boolean));
-  const pending = jobs.filter(j => !dis.has(j.key) && !have.has(j.key));
-  const scopeAll = (typeof jobFilter !== 'undefined') && jobFilter.scope === 'all';
-  const hiddenNonTech = scopeAll ? 0 : pending.filter(j => j.tech_relevant === false).length;
-  const pendingTech = scopeAll ? pending : pending.filter(j => j.tech_relevant !== false);
-  const show = pendingTech.slice(0, radarLimit);
-  const savedN = jobs.length - pending.length;
-  const restN = pendingTech.length - show.length;
-  $('radar_meta').textContent = `全部 ${jobs.length} 岗 · 待处理 ${pendingTech.length}`
-    + (hiddenNonTech ? `（另隐藏非技术岗 ${hiddenNonTech}）` : '')
-    + ` · 快照 ${(RADAR.updated || '').slice(0, 10)}`;
-  $('radarlist').innerHTML = show.length
-    ? show.map(j => {
-        const idx = jobs.indexOf(j);
-        const m = jobMatch(j);
-        const gcls = m.cover >= 60 ? 'hi' : m.cover >= 30 ? 'mid' : 'lo';
-        return `<div class="rcard2">
-          <div class="rh"><b>${esc(j.company)}</b>
-            ${cbadge(jobClass(j))}
-            <span class="rscore ${m.relevance.cls}" title="${esc(m.relevance.why)}">${esc(m.relevance.lvl)}</span>
-            <span class="rscore ${gcls}" title="知识覆盖 ${m.cover}% ｜ 掌握 ${m.mastery.txt} ｜ 工程证据 ${m.evidence.covered}/${m.evidence.total}">覆盖 ${m.cover}%</span></div>
-          <div class="rt">${esc(j.title)}</div>
-          <small>${esc(dispCity(j).c)} ｜ ${esc((j.families || []).join('/'))}${j.family_conf === 'low' ? '（待复核）' : ''} ｜ 资格 ${esc(m.eligibility.txt)} ｜ ${esc(j.class_basis || '分类待重算')} ｜ 发现 ${esc(j.found || j.first_seen || '')}${j.status === 'suspect' ? ` ｜ ⚠ 疑似下线（连续 ${j.consecutive_missing || 2} 次未见）` : ''}</small>
-          <div class="mrow">
-            <button class="mini" data-rcollect="${idx}">⭐ 收藏转正</button>
-            <button class="mini" data-rdismiss="${idx}">忽略</button>
-            ${(j.links || []).length && safeUrl(j.links[0]) ? `<a class="tag jlink" href="${esc(safeUrl(j.links[0]))}" target="_blank" rel="noopener">投递入口 ↗</a>` : ''}
-          </div>
-        </div>`;
-      }).join('') +
-      (jobs.length > show.length
-        ? `<div class="hempty" style="grid-column:1/-1">本区只列<b>待处理的新发现</b>（显示 ${show.length} / ${pendingTech.length} 条）：已收藏或已忽略 ${savedN} 条${hiddenNonTech ? `、非技术岗 ${hiddenNonTech} 条（切「含非技术岗」可见）` : ''}${restN ? `、未展开 ${restN} 条` : ''}。
-           ${restN ? `<button class="mini" data-rmore="1" style="margin-left:8px">再看 ${Math.min(restN, 18)} 条 →</button>` : ''}
-           <button class="mini" data-rall="1" style="margin-left:8px">查看全部公司 / 岗位 →</button></div>` : '')
-    : '<div class="hempty">没有待处理的新发现（已收藏或已忽略的不再显示在这里）。全部公司、全部岗位（含已处理）请到「🏢 公司」视图查看；雷达由 GitHub Actions 每日 09:30 自动扫描。</div>';
+  const f = radarFilter, q = (f.q || '').toLowerCase();
+  return jobs.filter(j => {
+    const dish = dis.has(j.key), hv = have.has(j.key);
+    if (f.st === 'open' && j.status !== 'open') return false;
+    if (f.st === 'suspect' && j.status !== 'suspect') return false;
+    if (f.st === 'todo' && (dish || hv)) return false;
+    if (f.st === 'saved' && !hv) return false;
+    if (f.st === 'dismissed' && !dish) return false;
+    if (f.fam !== 'all' && (j.families || []).indexOf(f.fam) < 0) return false;
+    if (f.city !== 'all' && dispCity(j).c !== f.city) return false;
+    if (f.batch !== 'all' && (j.batch || '未标注') !== f.batch) return false;
+    if (q) {
+      const hay = (j.company + ' ' + j.title + ' ' + (j.families || []).join(' ') + ' '
+        + (j.duty || '') + ' ' + (j.require || '') + ' ' + (j.jd || '')).toLowerCase();
+      if (hay.indexOf(q) < 0) return false;
+    }
+    return true;
+  });
+}
+function renderRadar(){
+  const jobs = allRadarJobs(), dis = loadDismiss();
+  const have = new Set(loadJobs().map(j => j.key).filter(Boolean));
+  radarOptions(jobs);
+  const rows = radarRows();
+  const show = rows.slice(0, radarLimit);
+  const groups = {};
+  show.forEach(j => (groups[j.company] = groups[j.company] || []).push(j));
+  const todoN = rows.filter(j => !dis.has(j.key) && !have.has(j.key)).length;
+  $('radar_meta').textContent = `${rows.length} 岗 · 待处理 ${todoN} · 快照 ${(RADAR.updated || '').slice(0, 10)}`;
+  $('radarlist').innerHTML = show.length ? Object.keys(groups).map(co => {
+    const list = groups[co];
+    const cities = [...new Set(list.map(j => dispCity(j).c))].slice(0, 3).join('/');
+    const body = list.map(j => {
+      const m = jobMatch(j), h = handleOf(j, dis, have);
+      const link = (j.links || []).length && safeUrl(j.links[0])
+        ? `<a class="tag jlink" href="${esc(safeUrl(j.links[0]))}" target="_blank" rel="noopener">投递入口 ↗</a>` : '';
+      return `<div class="jjrow">
+        <span class="jh"><b>${esc(j.title)}</b>${cbadge(jobClass(j))}
+          <span class="rscore ${m.relevance.cls}" title="${esc(m.relevance.why)}">${esc(m.relevance.lvl)}</span>
+          <span class="rscore ${m.cover >= 60 ? 'hi' : m.cover >= 30 ? 'mid' : 'lo'}" title="知识覆盖 ${m.cover}% ｜ 资格 ${esc(m.eligibility.txt)}">覆盖 ${m.cover}%</span></span>
+        <span class="rnum">${esc(dispCity(j).c)} ｜ ${esc((j.families || []).join('/'))}${j.family_conf === 'low' ? '（待复核）' : ''} ｜ 资格 ${esc(m.eligibility.txt)} ｜ ${esc(j.class_basis || '分类待重算')}</span>
+        <span class="tstat ${h[1]}">${h[0]}</span>
+        <button class="mini" data-rcollect="${esc(j.key)}">${h[1] === 'hs-saved' ? '✓ 已收藏' : '⭐ 收藏转正'}</button>
+        <button class="mini" data-rdismiss="${esc(j.key)}">忽略</button>${link}</div>`;
+    }).join('');
+    return `<details class="cshell"><summary><b>${esc(co)}</b><span class="rnum">${list.length} 岗 · ${esc(cities)}</span></summary>
+      <div class="cbody">${body}</div></details>`;
+  }).join('') + (rows.length > show.length
+      ? `<div class="hempty">还有 ${rows.length - show.length} 条未展开<button class="mini" data-rmore="1" style="margin-left:8px">再看 ${Math.min(rows.length - show.length, 18)} 条 →</button></div>` : '')
+    : '<div class="hempty">当前筛选下没有岗位。切到「全部在招状态」并清空筛选试试；雷达由 GitHub Actions 每日 09:30 自动扫描。</div>';
 }
 $('radarlist').addEventListener('click', e => {
   if (e.target.closest('[data-rmore]')) { radarLimit += 18; renderRadar(); return; }
   const c = e.target.closest('[data-rcollect], [data-rdismiss]'); if (!c) return;
-  const j = (RADAR.jobs || [])[+(c.dataset.rcollect ?? c.dataset.rdismiss)];
-  if (!j) return;
+  const key = c.dataset.rcollect ?? c.dataset.rdismiss;
+  const j = allRadarJobs().find(x => x.key === key); if (!j) return;
   if (c.dataset.rcollect !== undefined) {
     const local = JSON.parse(localStorage.getItem(LOCAL_JOBS_KEY) || '[]');
-    local.push(Object.assign({}, j, { id: 'radar_' + j.key, src: 'local', status: '待核实' }));
-    localStorage.setItem(LOCAL_JOBS_KEY, JSON.stringify(local));
+    if (!local.some(x => x.id === 'radar_' + key)) {
+      local.push(Object.assign({}, j, {id: 'radar_' + key, src: 'local', status: '待核实'}));
+      localStorage.setItem(LOCAL_JOBS_KEY, JSON.stringify(local));
+    }
   } else {
-    const dis = loadDismiss(); dis.add(j.key);
+    const dis = loadDismiss(); dis.add(key);
     localStorage.setItem(DISMISS_KEY, JSON.stringify([...dis]));
   }
   renderJobs(); renderRadar();
 });
+$('radar_q').addEventListener('input', e => { radarFilter.q = e.target.value.trim(); radarLimit = 18; renderRadar(); });
+['radar_fam', 'radar_city', 'radar_batch', 'radar_st'].forEach(id =>
+  $(id).addEventListener('change', e => { radarFilter[id.slice(6)] = e.target.value; radarLimit = 18; renderRadar(); }));
 
 // ---- V1.8 全部公司 & 全部岗位总览：公司池全量 + 校招/实习/社招分类 ----
 const NAME_ALIAS = {'小鹏集团': '小鹏'};
@@ -3813,7 +3901,7 @@ function handleOf(j, dis, have){
   if (have.has(j.key)) return ['已收藏', 'hs-saved'];
   return ['待处理', 'hs-todo'];
 }
-let compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', scope: 'tech', q: ''};
+let compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', fam: 'all', q: ''};
 // 城市归一：岗位 city 串（「北京、苏州、上海」「广东·深圳市」「上海等」）→ 命中的重点城市列表
 const CITY_LIST = ['苏州', '南京', '无锡', '常州', '合肥', '上海', '北京', '深圳', '广州',
   '杭州', '成都', '西安', '武汉', '宁波', '天津', '重庆', '东莞', '佛山', '珠海',
@@ -3879,13 +3967,23 @@ function renderCompanies(){
   const savedN = all.filter(j => have.has(j.key)).length;
   const disN = all.filter(j => dis.has(j.key)).length;
 
-  // 公司表：只受「来源 / 搜索」影响，保证「全部公司」始终可见
+  // 公司表：性质 / 岗位族 / 公司来源 / 搜索；按 tier 分组成折叠卡，点开才看公司表
   const q = compFilter.q;
+  const famSeen = {};
+  all.forEach(j => (j.families || []).forEach(f => famSeen[f] = (famSeen[f] || 0) + 1));
+  $('fam_chips').innerHTML = TARGET_FAMS.map(f =>
+    `<button class="chip ${compFilter.fam === f ? 'on' : ''}" data-k="fam" data-v="${esc(f)}">${esc(f)} <b>${famSeen[f] || 0}</b></button>`).join('');
+  const famsOfCo = (name) => {
+    const s = new Set();
+    (jobsByCo[name] || []).forEach(j => (j.families || []).forEach(f => s.add(f)));
+    return s;
+  };
   const shownCo = cos.filter(e => {
     const enabled = e.pool.filter(c => c.enabled && c.source).length;
     const hay = (e.name + ' ' + e.cat + ' ' + (e.target ? (e.target.main || '') : '') + ' '
                  + e.pool.map(c => (c.ats_type || '') + ' ' + (c.directions || []).join(' ')).join(' ')).toLowerCase();
     if (q && hay.indexOf(q) < 0) return false;
+    if (compFilter.fam !== 'all' && !famsOfCo(e.name).has(compFilter.fam)) return false;
     if (compFilter.city !== 'all') {
       const set = new Set((jobsByCo[e.name] || []).flatMap(j => citiesOf(dispCity(j).c)));
       if (!set.has(compFilter.city)) return false;
@@ -3910,12 +4008,7 @@ function renderCompanies(){
   shownCo.sort((a, b) => (TIER_ORDER.indexOf(tierOf(a)) < 0 ? 9 : TIER_ORDER.indexOf(tierOf(a)))
     - (TIER_ORDER.indexOf(tierOf(b)) < 0 ? 9 : TIER_ORDER.indexOf(tierOf(b)))
     || String(a.name).localeCompare(String(b.name), 'zh'));
-  const coRows = (() => {
-    const parts = [];
-    let last = null;
-    const nByTier = {};
-    shownCo.forEach(e => { const t = tierOf(e); nByTier[t] = (nByTier[t] || 0) + 1; });
-    const rowOf = (e) => {
+  const rowOf = (e) => {
     const c = byCo[e.name] || {'校招': 0, '实习': 0, '社招': 0, '未标明': 0};
     const total = CLASS_ORDER.reduce((a, k) => a + (c[k] || 0), 0);
     const enabled = e.pool.filter(x => x.enabled && x.source).length;
@@ -3951,25 +4044,21 @@ function renderCompanies(){
           <button class="mini" data-sprint="${esc(e.name)}" title="下载该公司关联题的冲刺清单（Markdown，按优先级分组，含锚点与出现记录）">📦 冲刺包</button>
           ${e.target ? '<small>目标公司池有题目/面经索引</small>' : ''}</td>
     </tr>`;
-    };
-    shownCo.forEach(e => {
-      const t = tierOf(e);
-      if (t !== last) {
-        last = t;
-        parts.push(`<tr class="tierhead"><td colspan="6">${esc(TIER_LABEL[t] || (t + ' 类 · 未分级'))} · <b>${nByTier[t]}</b> 家</td></tr>`);
-      }
-      parts.push(rowOf(e));
-    });
-    return parts.join('');
-  })();
-  $('comp_table').innerHTML = `<table class="rtable ctable"><thead><tr>
-      <th>公司</th><th>方向 / 类别</th><th>接入情况</th><th>主要城市</th><th>在招岗位（性质 / 牛客）</th><th>入口</th>
-    </tr></thead><tbody>${coRows || '<tr><td colspan="6" class="cempty">没有匹配的公司</td></tr>'}</tbody></table>`;
+  };
+  const TIER_GROUPS = TIER_ORDER.concat(['?']).map(t => [t, shownCo.filter(e => tierOf(e) === t)])
+    .filter(g => g[1].length);
+  $('comp_meta').textContent = `${cos.length} 家 · ${shownCo.length} 家命中 · ${all.length} 岗`;
+  $('comp_tiers').innerHTML = TIER_GROUPS.length ? TIER_GROUPS.map(([t, list]) =>
+    `<details class="cshell"><summary><b>${esc((TIER_LABEL[t] || (t + ' 类 · 未分级')).split(' · ')[0])}</b><span class="rnum">${list.length} 家</span></summary>
+      <div class="cbody"><table class="rtable ctable"><thead><tr>
+        <th>公司</th><th>方向 / 类别</th><th>接入情况</th><th>主要城市</th><th>在招岗位（性质 / 牛客）</th><th>入口</th>
+      </tr></thead><tbody>${list.map(rowOf).join('')}</tbody></table></div></details>`).join('')
+    : '<div class="cempty">没有匹配的公司</div>';
 
   // 岗位表：性质 / 状态 / 搜索；含已收藏、已忽略，按性质分组
   const techOf = j => (j.families || []).some(f => f && f !== '其他');
   const jobs = all.filter(j => {
-    if (compFilter.scope === 'tech' && !techOf(j)) return false;
+    if (compFilter.fam !== 'all' && (j.families || []).indexOf(compFilter.fam) < 0) return false;
     if (compFilter.cls !== 'all' && j.job_class !== compFilter.cls) return false;
     const h = handleOf(j, dis, have)[1];
     const st = compFilter.st;
@@ -4035,6 +4124,8 @@ function renderCompanies(){
 
 // 真实面经 + 公司真题卷面板（牛客同步数据，随搜索词与自身筛选联动）
 let ncFilter = {co: 'all', round: 'all', role: 'all', onlyRef: false, limit: 10};
+let paperFilter = {q: '', co: 'all', fam: 'all'};
+let paperOptsReady = false;
 function renderNC(q){
   const all = NC.experiences || [];
   const cos = {};
@@ -4076,8 +4167,30 @@ function renderNC(q){
     }
     return true;
   });
-  const papers = (NC.papers || []).filter(p => !q ||
-    (p.company + ' ' + p.paperName).toLowerCase().indexOf(q) >= 0);
+  const famOfCo = {};
+  allRadarJobs().forEach(j => (j.families || []).forEach(f => {
+    if (!famOfCo[j.company]) famOfCo[j.company] = new Set();
+    famOfCo[j.company].add(f);
+  }));
+  const pco = p => p.company || '通用';
+  if (!paperOptsReady) {
+    paperOptsReady = true;
+    const coSel = $('paper_co'), famSel = $('paper_fam');
+    const pcos = {};
+    (NC.papers || []).forEach(p => pcos[pco(p)] = (pcos[pco(p)] || 0) + 1);
+    coSel.innerHTML = '<option value="all">全部公司</option>' +
+      Object.keys(pcos).sort((x, y) => pcos[y] - pcos[x]).map(c =>
+        `<option value="${esc(c)}">${esc(c)}（${pcos[c]} 套）</option>`).join('');
+    famSel.innerHTML = '<option value="all">全部岗位族</option>' +
+      TARGET_FAMS.map(f => `<option value="${esc(f)}">${esc(f)}</option>`).join('');
+  }
+  const pf = paperFilter, pq = (pf.q || q || '').toLowerCase();
+  const papers = (NC.papers || []).filter(p => {
+    if (pf.co !== 'all' && pco(p) !== pf.co) return false;
+    if (pf.fam !== 'all' && !(famOfCo[pco(p)] || new Set()).has(pf.fam)) return false;
+    if (pq && (pco(p) + ' ' + p.paperName).toLowerCase().indexOf(pq) < 0) return false;
+    return true;
+  });
   const last = all.reduce((a, x) => (x.collected_at || '') > a ? x.collected_at : a, '');
   const refN = exps.filter(x => (x.highlights || []).some(h => h.ref)).length;
   $('nc_meta').textContent = `面经 ${exps.length} / ${all.length} 篇（含题号 ${refN}）· 真题卷 ${papers.length} / ${(NC.papers || []).length} 套 · 最近同步 ${(last || '—').slice(0, 10)}`;
@@ -4155,6 +4268,9 @@ document.addEventListener('click', e => {
   tutOpen(ids, (ncCo || '面经卷') + ' · 题库练本卷');
 });
 $('nc_onlyref').addEventListener('change', e => { ncFilter.onlyRef = e.target.checked; renderNC(compFilter.q); });
+$('paper_q').addEventListener('input', e => { paperFilter.q = e.target.value.trim(); renderNC(compFilter.q); });
+$('paper_co').addEventListener('change', e => { paperFilter.co = e.target.value; renderNC(compFilter.q); });
+$('paper_fam').addEventListener('change', e => { paperFilter.fam = e.target.value; renderNC(compFilter.q); });
 document.addEventListener('click', e => {
   const a = e.target.closest('a.qref[data-q]'); if (!a) return;
   e.preventDefault();
@@ -4163,7 +4279,7 @@ document.addEventListener('click', e => {
   window.scrollTo(0, 0);
   render();
 });
-$('comp_table').addEventListener('click', e => {
+$('comp_tiers').addEventListener('click', e => {
   if (e.target.closest('a')) return;
   const tr = e.target.closest('tr[data-coname]'); if (!tr) return;
   compFilter.q = tr.dataset.coname.toLowerCase();
@@ -4180,7 +4296,7 @@ document.addEventListener('click', e => {
   renderCompanies();
 });
 function updateReset(){
-  const n = ['cls', 'src', 'st', 'city'].filter(k => compFilter[k] !== 'all').length + (compFilter.scope !== 'tech' ? 1 : 0)
+  const n = ['cls', 'src', 'st', 'city', 'fam'].filter(k => compFilter[k] !== 'all').length
             + (compFilter.q ? 1 : 0);
   const btn = $('comp_reset');
   btn.classList.toggle('act', n > 0);
@@ -4191,12 +4307,16 @@ function updateReset(){
   more.textContent = String(mn);
 }
 $('comp_reset').addEventListener('click', () => {
-  compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', scope: 'tech', q: ''};
+  compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', fam: 'all', q: ''};
   ncFilter = {co: 'all', round: 'all', role: 'all', onlyRef: false, limit: 10};
+  paperFilter = {q: '', co: 'all', fam: 'all'};
   $('comp_q').value = '';
   if ($('nc_round')) $('nc_round').value = 'all';
   if ($('nc_role')) $('nc_role').value = 'all';
   if ($('nc_onlyref')) $('nc_onlyref').checked = false;
+  if ($('paper_q')) $('paper_q').value = '';
+  if ($('paper_co')) $('paper_co').value = 'all';
+  if ($('paper_fam')) $('paper_fam').value = 'all';
   document.querySelectorAll('#view-comp .chip[data-k]').forEach(x =>
     x.classList.toggle('on', x.dataset.v === 'all'));
   renderCompanies();

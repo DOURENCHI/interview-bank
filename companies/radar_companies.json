@@ -1680,10 +1680,12 @@
    "career_url": "https://mthreads.zhiye.com/campus",
    "ats_type": "zhiye",
    "source": {
-    "type": "inferred"
+    "base": "https://mthreads.zhiye.com",
+    "portal_id": "c8f6f7cb-550c-4c3b-967b-8b3beef6b87a",
+    "category": "2"
    },
    "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+   "note": "摩尔线程校招门户已核实：64 岗（2026-12-05 探针）"
   },
   {
    "company_id": "沐曦集成电路",
@@ -1823,10 +1825,12 @@
    "career_url": "https://roborock.zhiye.com/campus",
    "ats_type": "zhiye",
    "source": {
-    "type": "inferred"
+    "base": "https://roborock.zhiye.com",
+    "portal_id": "aa47ce81-de7c-460b-b8b9-0330054edde7",
+    "category": "2"
    },
    "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+   "note": "石头科技校招门户已核实：41 岗（2026-12-05 探针）"
   },
   {
    "company_id": "九号公司",
@@ -1996,10 +2000,12 @@
    "career_url": "https://dahua.zhiye.com/",
    "ats_type": "zhiye",
    "source": {
-    "type": "inferred"
+    "base": "https://dahua.zhiye.com",
+    "portal_id": "e8b792c8-cd4f-4d21-bfb4-8c6607934c1b",
+    "category": "2"
    },
    "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+   "note": "大华校招门户已核实：127 岗（2026-12-05 探针）"
   },
   {
    "company_id": "新华三",
@@ -2014,10 +2020,12 @@
    "career_url": "https://h3c.zhiye.com/",
    "ats_type": "zhiye",
    "source": {
-    "type": "inferred"
+    "base": "https://h3c.zhiye.com",
+    "portal_id": "c133e2e1-494c-473f-a272-d7df808e8a59",
+    "category": "2"
    },
    "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+   "note": "新华三校招门户已核实：78 岗（2026-12-05 探针）"
   },
   {
    "company_id": "浪潮信息",
@@ -2161,10 +2169,11 @@
    "career_url": "https://www.hotjob.cn/wt/GoerTek/web/index",
    "ats_type": "hotjob",
    "source": {
-    "type": "inferred"
+    "base": "https://goertek.hotjob.cn",
+    "su": "SU65dd9ebd1c240e4b11c4f491"
    },
    "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线",
+   "note": "歌尔校招门户已核实：12 岗（2026-12-05 探针）",
    "career_note": "热招 GoerTek 门户",
    "career_checked_at": "2026-12-05"
   },
@@ -2268,10 +2277,12 @@
    "career_url": "https://cxmt.zhiye.com/",
    "ats_type": "zhiye",
    "source": {
-    "type": "inferred"
+    "base": "https://cxmt.zhiye.com",
+    "portal_id": "9efe42b3-80e4-4609-97e8-4e0707dcef94",
+    "category": "2"
    },
    "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+   "note": "长鑫存储校招门户已核实：201 岗（2026-12-05 探针）"
   },
   {
    "company_id": "长江存储",
@@ -2285,10 +2296,12 @@
    "career_url": "https://ymtc.zhiye.com/",
    "ats_type": "zhiye",
    "source": {
-    "type": "inferred"
+    "base": "https://ymtc.zhiye.com",
+    "portal_id": "f68c96b6-e80f-4f71-8bbb-9da2cff3a164",
+    "category": "2"
    },
    "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+   "note": "长江存储校招门户已核实：106 岗（2026-12-05 探针）"
   },
   {
    "company_id": "北方华创",
