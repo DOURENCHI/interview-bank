@@ -1486,6 +1486,14 @@ function lsSet(k, v){
 }
 let wrong = new Set(lsGet(WRONG_KEY, []));
 let review = lsGet(REV_KEY, {});
+
+// 复习/错题只保留两个写入入口，避免四处各写一遍造成不同步
+function saveReview(){ lsSet(REV_KEY, review); }
+function saveWrong(){ lsSet(WRONG_KEY, [...wrong]); }
+function toggleWrong(id){
+  if (wrong.has(id)) wrong.delete(id); else wrong.add(id);
+  saveWrong();
+}
 let SELFTEST = false;
 let LASTHIT = [];            // 最近一次渲染命中的题，供模拟面试抽题
 let tutFilter = null;        // 宝典章节筛选：{ids:Set, label}（点「练这一章」写入）
@@ -2026,12 +2034,12 @@ function pushHist(qid, v){
 }
 function setGrade(qid, v){
   review[qid] = { g: v, ts: Date.now() };
-  localStorage.setItem(REV_KEY, JSON.stringify(review));
+  saveReview();
   pushHist(qid, v);
   const fcard = fsrsGrade(qid, v, Date.now());   // A1: FSRS 排程
   if (v <= 2 && !wrong.has(qid)) {
     wrong.add(qid);
-    localStorage.setItem(WRONG_KEY, JSON.stringify([...wrong]));
+    saveWrong();
   }
   return fcard;
 }
@@ -2076,10 +2084,10 @@ $('batchbar').addEventListener('click', e => {
   const ids = [...batchSel].filter(id => QBY[id]);
   if (act === 'wrong') {
     ids.forEach(id => wrong.add(id));
-    lsSet(WRONG_KEY, [...wrong]);
+    saveWrong();
   } else if (act === 'unwrong') {
     ids.forEach(id => wrong.delete(id));
-    lsSet(WRONG_KEY, [...wrong]);
+    saveWrong();
   } else if (act[0] === 'g') {
     const v = +act.slice(1);
     ids.forEach(id => setGrade(id, v));
@@ -2149,8 +2157,7 @@ list.addEventListener('click', e => {
   const wb = e.target.closest('[data-w]');
   if (wb) {
     const id = wb.dataset.w;
-    wrong.has(id) ? wrong.delete(id) : wrong.add(id);
-    localStorage.setItem(WRONG_KEY, JSON.stringify([...wrong]));
+    toggleWrong(id);
     wb.classList.toggle('on');
     wb.textContent = wrong.has(id) ? '已标错' : '标错';
     $('stat').textContent = $('stat').textContent.replace(/错题 \d+/, '错题 ' + wrong.size);
@@ -2322,8 +2329,7 @@ document.addEventListener('keydown', e => {
     const el = list.children[fcur];
     if (el) {
       const id = el.dataset.id;
-      wrong.has(id) ? wrong.delete(id) : wrong.add(id);
-      localStorage.setItem(WRONG_KEY, JSON.stringify([...wrong]));
+      toggleWrong(id);
       render();
       const el2 = list.children[fcur];
       if (el2) el2.classList.add('foc');
@@ -3235,7 +3241,7 @@ $('r_clean').addEventListener('click', () => {
   if (!healed.length) { alert('错题本没有「自评≥3」的题，无需清理'); return; }
   if (!confirm(`把 ${healed.length} 道已自评 ≥3 的题移出错题本？\n（只影响错题标记，复习计划保留）`)) return;
   healed.forEach(id => wrong.delete(id));
-  localStorage.setItem(WRONG_KEY, JSON.stringify([...wrong]));
+  saveWrong();
   renderRep();
 });
 
@@ -3279,7 +3285,9 @@ function showView(v){
   if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); }
   if (v === 'rep') { renderRep(); renderTut(); renderLoop(); renderProj(); renderHealth(); }
   if (v === 'home') { renderAnalysisSum(); }
-  try { history.replaceState(null, '', '#' + v); } catch {}
+  // 回到题库时保留筛选（syncURL 负责序列化），其它视图只留 #视图名
+  if (v === 'bank') { syncURL(); }
+  else { try { history.replaceState(null, '', '#' + v); } catch {} }
 }
 
 // 公司页并入岗位页（一次性挪 DOM，保留全部 id 与逻辑）
