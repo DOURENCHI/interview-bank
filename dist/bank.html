@@ -589,6 +589,46 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 .navmore button{font:12.5px/1.6 inherit;border:1px dashed var(--line);background:transparent;
   color:var(--accent);border-radius:8px;padding:5px 12px;cursor:pointer}
 .navmore button:hover{border-color:var(--accent);background:var(--hover2)}
+
+/* ---- 首页一屏精简（2026-12-05） ---- */
+#view-home .hdate{font-size:12.5px}
+#view-home .scards{margin:8px 0 0;gap:8px}
+#view-home .scard{padding:8px 12px}
+#view-home .scard b{font-size:20px}
+#view-home .scard small{font-size:11.5px}
+.hstrip{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.hstrip #h_analysis_sum{flex:1;min-width:260px}
+.hstrip .mini{padding:3px 10px;font-size:12px}
+.hradar{font-size:12.5px;line-height:1.75;margin:2px 0 6px;color:var(--muted)}
+.hradar b{color:var(--ink)}
+#view-home .quick{gap:8px;margin:6px 0 8px}
+#view-home .qcard{padding:8px 12px;flex:1 1 160px}
+#view-home .qcard b{font-size:13.5px;margin-bottom:1px}
+#view-home .qcard small{font-size:11.5px;line-height:1.4}
+#view-home .hgrid{gap:10px;margin:8px 0}
+#view-home .panel{padding:9px 12px}
+#view-home .panel h3{margin:0 0 2px;font-size:13.5px}
+#view-home .titem{padding:6px 2px;gap:8px}
+#view-home .titem b{font-size:13.5px;flex:0 0 78px}
+#view-home .tnote{font-size:11.5px}
+#view-home .prow{padding:4px 2px}
+#view-home .prow>b{font-size:13px;margin-bottom:0}
+#view-home .hitem{padding:4px 0;font-size:12.5px}
+.tbar{flex:0 0 54px;height:5px;background:var(--soft);border-radius:3px;overflow:hidden}
+.tbar i{display:block;height:100%;background:var(--green)}
+.hweek{display:flex;align-items:flex-end;gap:8px;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}
+.hweek-l{font-size:11px;color:var(--muted);align-self:center}
+.hwb{display:flex;flex-direction:column;align-items:center;gap:2px}
+.hwb i{width:14px;background:var(--accent);border-radius:2px;opacity:.75}
+.hwb span{font-size:10px;color:var(--muted)}
+
+/* 岗位进度单行紧凑 */
+#view-home .prow{display:flex;align-items:center;gap:10px;padding:5px 2px}
+#view-home .prow>b{flex:0 0 178px;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0}
+#view-home .pmet{display:flex;align-items:center;gap:6px;flex:1;min-width:0}
+#view-home .pmet .pbar{width:72px;flex:0 0 72px;height:6px}
+#view-home .pmet .rnum{font-size:11px;white-space:nowrap}
+#view-home .pmet .pn{color:#9a917d}
 </style>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1f4e79">
@@ -617,19 +657,21 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 <section id="view-home" class="view">
   <div class="hdate" id="h_date"></div>
   <div class="scards" id="scards"></div>
-  <div class="hempty" id="h_radar" style="margin:8px 2px"></div>
-  <div class="panel" id="h_nc" style="margin:10px 0"></div>
+  <div class="hstrip">
+    <span id="h_analysis_sum"></span>
+    <button id="home_rep" class="mini">完整分析</button>
+    <button id="home_tut" class="mini">考点地图</button>
+  </div>
+  <div id="h_radar" class="hradar"></div>
   <div class="quick" id="h_quick"></div>
   <div class="hgrid">
-    <div class="panel"><h3>今日训练任务</h3><div id="h_tasks"></div></div>
-    <div class="panel"><h3>岗位训练进度（按真实校招 JD 模板）</h3><div id="h_profs"></div></div>
+    <div class="panel"><h3>今日训练任务 <span class="hint2" id="h_task_meta" style="font-weight:400"></span></h3>
+      <div id="h_tasks"></div><div id="h_week" class="hweek"></div></div>
+    <div class="panel"><h3>岗位训练进度 <span class="hint2" style="font-weight:400">按真实校招 JD 模板</span></h3><div id="h_profs"></div></div>
   </div>
-  <div class="panel"><h3>最近训练记录</h3><div id="h_hist"></div></div>
-  <div class="panel" id="h_analysis">
-    <h3>📈 学习分析 <span class="hint2" style="font-weight:400">（原来单独一页，现在收在这里）</span></h3>
-    <div id="h_analysis_sum" class="hempty" style="margin:4px 0 8px"></div>
-    <div class="mrow"><button id="home_rep" class="mini">看完整分析（掌握度 / 复习节奏 / 错题健康度）</button>
-      <button id="home_tut" class="mini">考点地图</button></div>
+  <div class="hgrid">
+    <div class="panel"><h3>📰 真实面经 <span class="hint2" id="h_nc_meta" style="font-weight:400"></span></h3><div id="h_nc"></div></div>
+    <div class="panel"><h3>最近训练记录</h3><div id="h_hist"></div></div>
   </div>
 </section>
 
@@ -3024,15 +3066,15 @@ function renderHome(){
   // 首页：最近真实面经（3 条）+ 全部入口
   const exps = (NC.experiences || []).slice()
     .sort((a, b) => (b.collected_at || '').localeCompare(a.collected_at || ''));
-  $('h_nc').innerHTML =
-    `<div class="rsec" style="margin:0 0 6px">📰 真实面经（牛客同步 · 共 ${exps.length} 篇 / 有题号关联 ${exps.filter(x => (x.highlights || []).some(h => h.ref)).length} 篇）</div>` +
-    exps.slice(0, 3).map(x => `<div class="hitem">
+  const ncOk = exps.filter(x => (x.highlights || []).some(h => h.ref)).length;
+  $('h_nc_meta').innerHTML = `牛客同步 · ${exps.length} 篇（有题号 ${ncOk}）` +
+    ` <button class="mini" id="h_nc_more" style="margin-left:6px">全部 →</button>`;
+  $('h_nc').innerHTML = exps.slice(0, 2).map(x => `<div class="hitem">
       <span class="pid">${esc(x.company)}</span>
       <b title="${esc(x.title)}">${esc(x.title)}</b>
       <span class="rnum">${x.n_questions || 0} 题</span>
       ${safeUrl(x.url) ? `<a class="tag jlink" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">原帖 ↗</a>` : '—'}
-    </div>`).join('') +
-    `<div class="mrow" style="margin-top:8px"><button class="mini" id="h_nc_more">查看全部面经 / 按公司筛选 →</button></div>`;
+    </div>`).join('') || '<div class="hempty">还没有同步到面经</div>';
   renderScards();
   $('h_quick').innerHTML = `
     <div class="qcard" data-a="due"><b>📋 今日复习</b><small>处理间隔复习到期的题目</small></div>
@@ -3060,26 +3102,42 @@ function renderHome(){
   $('h_tasks').innerHTML = tasks.map(t => {
     const st = t.need === 0 ? 'done' : t.done >= t.need ? 'done' : t.done > 0 ? 'doing' : 'todo';
     const stTxt = st === 'done' ? '已完成' : st === 'doing' ? `进行中 ${t.done}/${t.need}` : t.need === 0 ? '无任务' : '待开始';
+    const pct = t.need ? Math.min(100, Math.round(t.done / t.need * 100)) : 100;
     return `<div class="titem" data-a="${t.act}">
       <b>${ACT_LABEL[t.act]}</b><span class="tnote">${t.note}</span>
+      <span class="tbar"><i style="width:${pct}%"></i></span>
       <span class="tstat ${st}">${stTxt}</span></div>`;
   }).join('');
+  // 本周节奏：近 7 天每天的训练量（柱高按最大值归一）
+  const wkDays = [];
+  for (let k = 6; k >= 0; k--) {
+    const d0 = new Date(); d0.setHours(0, 0, 0, 0); d0.setDate(d0.getDate() - k);
+    const d1 = d0.getTime() + 864e5;
+    wkDays.push({ n: hist.filter(h => h.t >= d0.getTime() && h.t < d1).length,
+                  lb: k === 0 ? '今' : '日一二三四五六'[(6 - k + 7) % 7] });
+  }
+  const wkMax = Math.max(1, ...wkDays.map(x => x.n));
+  const wkSum = wkDays.reduce((a, x) => a + x.n, 0);
+  $('h_task_meta').textContent = `本周 ${wkSum} 次`;
+  $('h_week').innerHTML = `<div class="hweek-l">近 7 天</div>` + wkDays.map(x =>
+    `<div class="hwb" title="${x.n} 次"><i style="height:${Math.max(4, Math.round(x.n / wkMax * 26))}px"></i><span>${x.lb}</span></div>`).join('');
   // 岗位训练进度：对口 = 模板有权重的模块 + 通用门槛（算法机考）
   $('h_profs').innerHTML = PROFILES.map(p => {
     const pool = DATA.filter(q => (p.weights[q.module] || 0) > 0 || ALWAYS.has(q.module));
     const done = pool.filter(q => review[q.id]);
     const cov = pool.length ? Math.round(done.length / pool.length * 100) : 0;
     const mas = done.length ? Math.round(done.filter(q => review[q.id].g >= 3).length / done.length * 100) : 0;
-    return `<div class="prow" data-p="${esc(p.id)}">
+    return `<div class="prow" data-p="${esc(p.id)}" title="${esc(p.name)}：覆盖 ${cov}% · 掌握 ${mas}%（自评≥3） · 对口 ${pool.length} 题">
       <b>${esc(p.name)}</b>
-      <div class="pbarw"><span>覆盖</span><span class="pbar"><i style="width:${cov}%"></i></span><span class="rnum">${cov}% · 对口 ${pool.length} 题</span></div>
-      <div class="pbarw"><span>掌握</span><span class="pbar mas"><i style="width:${mas}%"></i></span><span class="rnum">${mas}%（自评≥3）</span></div>
+      <span class="pmet"><span class="pbar"><i style="width:${cov}%"></i></span><span class="rnum">覆盖 ${cov}%</span>
+      <span class="pbar mas"><i style="width:${mas}%"></i></span><span class="rnum">掌握 ${mas}%</span>
+      <span class="rnum pn">${pool.length} 题</span></span>
     </div>`;
   }).join('');
   // 最近训练记录：有 hist 用 hist，没有就用 review 最新时间兜底
   let items;
   if (hist.length) {
-    items = hist.slice(-6).reverse().map(h => {
+    items = hist.slice(-3).reverse().map(h => {
       const q = QBY[h.i]; if (!q) return '';
       const d2 = new Date(h.t);
       const sameDay = d2.toDateString() === new Date().toDateString();
@@ -3092,7 +3150,7 @@ function renderHome(){
     });
   } else {
     const recent = Object.keys(review).filter(id => QBY[id])
-      .sort((a, b) => review[b].ts - review[a].ts).slice(0, 6);
+      .sort((a, b) => review[b].ts - review[a].ts).slice(0, 3);
     items = recent.length
       ? recent.map(id => {
           const q = QBY[id], r = review[id], d2 = new Date(r.ts);
