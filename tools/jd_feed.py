@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 POOL = ROOT / "companies" / "radar_companies.json"
 OUT = ROOT / "sources" / "jd_feed.json"
 
-ADAPTERS = ("zhiye", "hotjob", "moka", "html_list")
+ADAPTERS = ("zhiye", "hotjob", "moka", "html_list", "feishu")
 
 # 给「只给入口」的公司准备检索直达
 SEARCH_LINKS = {
@@ -63,6 +63,8 @@ def direct_sources(pool: list[dict]) -> list[dict]:
         elif kind == "moka" and src.get("url"):
             out.append({"company": c["company_name"], "kind": kind, "url": src["url"]})
         elif kind == "html_list" and src.get("url"):
+            out.append({"company": c["company_name"], "kind": kind, "url": src["url"]})
+        elif kind == "feishu" and src.get("url"):
             out.append({"company": c["company_name"], "kind": kind, "url": src["url"]})
     return out
 
@@ -139,8 +141,11 @@ def fetch_html_list(src: dict) -> list[dict]:
 def fetch_hotjob(src: dict) -> list[dict]:
     import requests
     url = f"{src['base']}/wecruit/positionInfo/listPosition/{src['su']}?iSaJAx=isAjax&request_locale=zh_CN"
-    r = requests.post(url, data={"recruitType": 1, "currentPage": 1, "pageSize": 100},
-                      timeout=25, headers={"User-Agent": "Mozilla/5.0"})
+    params = {"recruitType": 1, "currentPage": 1, "pageSize": 100}
+    hdr = {"User-Agent": "Mozilla/5.0", "X-Requested-With": "XMLHttpRequest"}
+    r = requests.post(url, data=params, timeout=25, headers=hdr)
+    if r.status_code == 405:          # 部分租户（立讯/紫光）只认 GET
+        r = requests.get(url, params=params, timeout=25, headers=hdr)
     r.raise_for_status()
     j = r.json()
     rows = ((j.get("data") or {}).get("pageForm") or {}).get("pageData") or []
@@ -194,8 +199,27 @@ def fetch_moka(src: dict) -> list[dict]:
     return out
 
 
+def fetch_feishu(src: dict) -> list[dict]:
+    """飞书招聘门户：复用 job_radar 的 scan_feishu（拦截 search/job/posts 响应）。"""
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from job_radar import scan_feishu  # noqa: E402
+    rows = scan_feishu({"name": src["company"], "url": src["url"], "label": ""})
+    out = []
+    for r in rows:
+        link = (r.get("links") or [src["url"]])[0]
+        out.append({"company": r.get("company", src["company"]),
+                    "title": (r.get("title") or "").strip(),
+                    "city": (r.get("city") or "").strip(),
+                    "duty": (r.get("duty") or "")[:1200],
+                    "require": "",
+                    "url": link, "source": "feishu"})
+    return out
+
+
 FETCH = {"zhiye": fetch_zhiye, "html_list": fetch_html_list,
-         "hotjob": fetch_hotjob, "moka": fetch_moka}
+         "hotjob": fetch_hotjob, "moka": fetch_moka, "feishu": fetch_feishu}
 
 
 def scan(sources: list[dict], only: str | None = None) -> dict:

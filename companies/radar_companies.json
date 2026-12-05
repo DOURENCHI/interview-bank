@@ -1,2400 +1,2642 @@
 {
- "companies": [
-  {
-   "company_id": "宇树科技",
-   "company_name": "宇树科技",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "机器人软件",
-    "推理部署",
-    "系统集成",
-    "运动控制"
-   ],
-   "tier": "A",
-   "career_url": "https://unitree.zhiye.com/campus",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://unitree.zhiye.com",
-    "portal_id": "d2c6fa34-0953-4dee-bc53-522382ea6e19",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "智元机器人_2027届校招",
-   "company_name": "智元机器人",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "机器人软件",
-    "推理部署",
-    "系统集成"
-   ],
-   "tier": "A",
-   "career_url": "https://agirobot.jobs.feishu.cn/campusrecruitment",
-   "ats_type": "feishu",
-   "source": {
-    "url": "https://agirobot.jobs.feishu.cn/campusrecruitment",
-    "label": "2027届校招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（官网简章）：50 个方向",
-   "extra_sources": [
+  "companies": [
     {
-     "source": {
-      "url": "https://agirobot.jobs.feishu.cn/s/Ahz3KUEtJ4o",
-      "label": "27届暑期实习",
-      "type_label": "实习"
-     },
-     "note": "智能表核验 2026-11-10"
-    }
-   ]
-  },
-  {
-   "company_id": "优必选",
-   "company_name": "优必选",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "机器人软件",
-    "运动控制"
-   ],
-   "tier": "A",
-   "career_url": "https://ubtrobot.zhiye.com/",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://ubtrobot.zhiye.com",
-    "portal_id": "",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "傅利叶智能",
-   "company_name": "傅利叶智能",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "机器人软件",
-    "系统集成"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "入口待核验"
-  },
-  {
-   "company_id": "乐聚机器人",
-   "company_name": "乐聚机器人",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "机器人软件"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "银河通用机器人",
-   "company_name": "银河通用机器人",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "机器人软件",
-    "推理部署"
-   ],
-   "tier": "B",
-   "career_url": "https://app.mokahr.com/m/campus-recruitment/yinhetongyong/165930",
-   "ats_type": "moka",
-   "source": {
-    "url": "https://app.mokahr.com/m/campus-recruitment/yinhetongyong/165930",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（智能表）：Moka 校招入口（北京/深圳/苏州）"
-  },
-  {
-   "company_id": "星海图",
-   "company_name": "星海图",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "机器人软件",
-    "运动控制"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "入口待核验"
-  },
-  {
-   "company_id": "启元机器人_2027届校招",
-   "company_name": "启元机器人",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "机器人软件",
-    "算法"
-   ],
-   "tier": "B",
-   "career_url": "https://primebot.jobs.feishu.cn/campusrecruitment",
-   "ats_type": "feishu",
-   "source": {
-    "url": "https://primebot.jobs.feishu.cn/campusrecruitment",
-    "label": "2027届校招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（校招快讯）：算法/软件/硬件"
-  },
-  {
-   "company_id": "灵心巧手",
-   "company_name": "灵心巧手",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "机器人软件",
-    "灵巧手"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "已有岗位模板种子"
-  },
-  {
-   "company_id": "海康机器人",
-   "company_name": "海康机器人",
-   "category": "移动机器人/AMR",
-   "directions": [
-    "ROS2",
-    "导航",
-    "边缘部署"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "入口待核验"
-  },
-  {
-   "company_id": "极智嘉",
-   "company_name": "极智嘉",
-   "category": "移动机器人/AMR",
-   "directions": [
-    "机器人软件",
-    "导航"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "快仓智能",
-   "company_name": "快仓智能",
-   "category": "移动机器人/AMR",
-   "directions": [
-    "机器人软件",
-    "导航"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "斯坦德机器人",
-   "company_name": "斯坦德机器人",
-   "category": "移动机器人/AMR",
-   "directions": [
-    "ROS2",
-    "导航"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "仙工智能",
-   "company_name": "仙工智能",
-   "category": "移动机器人/AMR",
-   "directions": [
-    "ROS2",
-    "导航",
-    "边缘部署"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "momenta_2027届校招",
-   "company_name": "Momenta",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "C++SDK",
-    "推理部署",
-    "系统集成"
-   ],
-   "tier": "A",
-   "career_url": "https://www.momenta.cn/join.html",
-   "ats_type": "self-built",
-   "source": {
-    "url": "https://momenta.jobs.feishu.cn/campus/?project=7664524042879830335",
-    "label": "2027届校招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "地平线",
-   "company_name": "地平线",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "C++SDK",
-    "推理部署",
-    "异构计算"
-   ],
-   "tier": "A",
-   "career_url": "https://sp.wintalent.cn/Horizon/campus/index.html",
-   "ats_type": "self-built",
-   "source": {
-    "su": "SU62d915040dcad43c775ec12c",
-    "base": "https://wecruit.hotjob.cn",
-    "url": "https://wecruit.hotjob.cn/SU62d915040dcad43c775ec12c/mc/position/campus",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "毫末智行",
-   "company_name": "毫末智行",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "C++SDK",
-    "感知部署"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "元戎启行",
-   "company_name": "元戎启行",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "推理部署",
-    "C++SDK"
-   ],
-   "tier": "B",
-   "career_url": "https://app.mokahr.com/campus-recruitment/deeproute/145894",
-   "ats_type": "moka",
-   "source": {
-    "url": "https://app.mokahr.com/campus-recruitment/deeproute/145894",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（智能表）：Moka 校招入口"
-  },
-  {
-   "company_id": "小马智行",
-   "company_name": "小马智行",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "C++SDK",
-    "感知部署"
-   ],
-   "tier": "B",
-   "career_url": "https://ponyai.jobs.feishu.cn/s/9NZJlh4cpL8",
-   "ats_type": "feishu",
-   "source": {
-    "url": "https://ponyai.jobs.feishu.cn/s/9NZJlh4cpL8",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（智能表）：27届秋招，北京/广州/上海"
-  },
-  {
-   "company_id": "文远知行",
-   "company_name": "文远知行",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "C++SDK",
-    "推理部署"
-   ],
-   "tier": "B",
-   "career_url": "https://app.mokahr.com/campus_apply/jingchi/2137",
-   "ats_type": "moka",
-   "source": {
-    "url": "https://app.mokahr.com/campus_apply/jingchi/2137",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（智能表）：Moka 校招入口",
-   "extra_sources": [
+      "company_id": "宇树科技",
+      "company_name": "宇树科技",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "机器人软件",
+        "推理部署",
+        "系统集成",
+        "运动控制"
+      ],
+      "tier": "A",
+      "career_url": "https://unitree.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://unitree.zhiye.com",
+        "portal_id": "d2c6fa34-0953-4dee-bc53-522382ea6e19",
+        "category": "2"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
     {
-     "source": {
-      "url": "https://app.mokahr.com/campus_apply/jingchi/2137#/jobs?commitment=%E5%AE%9E%E4%B9%A0",
-      "label": "27届暑期实习",
-      "type_label": "实习"
-     },
-     "note": "智能表核验 2026-11-10"
-    }
-   ]
-  },
-  {
-   "company_id": "轻舟智航",
-   "company_name": "轻舟智航",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "C++SDK",
-    "感知部署"
-   ],
-   "tier": "C",
-   "career_url": "https://qcraft.jobs.feishu.cn/s/yxH8NMS4XGc",
-   "ats_type": "feishu",
-   "source": {
-    "url": "https://qcraft.jobs.feishu.cn/s/yxH8NMS4XGc",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（智能表2026-11-10）：27届秋招，北京/苏州"
-  },
-  {
-   "company_id": "百度apollo",
-   "company_name": "百度 Apollo",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "C++SDK",
-    "推理部署"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "入口待核验"
-  },
-  {
-   "company_id": "黑芝麻智能",
-   "company_name": "黑芝麻智能",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "推理引擎",
-    "SDK",
-    "异构计算"
-   ],
-   "tier": "B",
-   "career_url": "https://bsthr.zhiye.com/campus",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://bsthr.zhiye.com",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "已核验（智能表）：27届秋招，zhiye 校招入口"
-  },
-  {
-   "company_id": "芯驰科技",
-   "company_name": "芯驰科技",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "SDK",
-    "嵌入式"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "爱芯元智",
-   "company_name": "爱芯元智",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "推理引擎",
-    "模型部署"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "算能",
-   "company_name": "算能",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "推理引擎",
-    "边缘计算"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "燧原科技",
-   "company_name": "燧原科技",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "推理引擎",
-    "异构计算"
-   ],
-   "tier": "C",
-   "career_url": "https://app.mokahr.com/campus-recruitment/enflame/168420",
-   "ats_type": "moka",
-   "source": {
-    "url": "https://app.mokahr.com/campus-recruitment/enflame/168420",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（智能表）：Moka 校招入口"
-  },
-  {
-   "company_id": "埃斯顿自动化",
-   "company_name": "埃斯顿自动化",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "C++",
-    "运动控制",
-    "机器人系统集成"
-   ],
-   "tier": "A",
-   "career_url": "https://estun1.zhiye.com/campus",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://estun1.zhiye.com",
-    "portal_id": "",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "已验证：21 岗，portalId 自动探测"
-  },
-  {
-   "company_id": "汇川技术",
-   "company_name": "汇川技术",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "C++",
-    "运动控制",
-    "嵌入式"
-   ],
-   "tier": "B",
-   "career_url": "https://recruit.inovance.com/#/campus/jobs",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "入口已核验，自建站接口待适配"
-  },
-  {
-   "company_id": "节卡机器人",
-   "company_name": "节卡机器人",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "机器人软件",
-    "运动控制"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "遨博智能",
-   "company_name": "遨博智能",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "机器人软件",
-    "运动控制"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "珞石机器人",
-   "company_name": "珞石机器人",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "机器人软件",
-    "运动控制"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "abb",
-   "company_name": "ABB",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "C++",
-    "嵌入式",
-    "控制"
-   ],
-   "tier": "B",
-   "career_url": "https://www.abb.com/cn",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "core 池；入口待核验（2026-11-26 复核：careers 门户本机 DNS 不可达，暂填官网根；ATS 类型待人工核验）"
-  },
-  {
-   "company_id": "发那科",
-   "company_name": "发那科",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "运动控制",
-    "嵌入式"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "联影医疗",
-   "company_name": "联影医疗",
-   "category": "医疗AI/医疗设备",
-   "directions": [
-    "医学影像AI",
-    "推理部署",
-    "软件工程"
-   ],
-   "tier": "A",
-   "career_url": "https://united-imaging.zhiye.com/",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://united-imaging.zhiye.com",
-    "portal_id": "",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "迈瑞医疗",
-   "company_name": "迈瑞医疗",
-   "category": "医疗AI/医疗设备",
-   "directions": [
-    "医学影像AI",
-    "嵌入式",
-    "软件工程"
-   ],
-   "tier": "A",
-   "career_url": "https://mindray.zhiye.com/",
-   "ats_type": "zhiye",
-   "source": null,
-   "enabled": false,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "东软医疗",
-   "company_name": "东软医疗",
-   "category": "医疗AI/医疗设备",
-   "directions": [
-    "医学影像AI"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "ge医疗",
-   "company_name": "GE医疗",
-   "category": "医疗AI/医疗设备",
-   "directions": [
-    "医学影像AI",
-    "软件工程"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "飞利浦医疗",
-   "company_name": "飞利浦医疗",
-   "category": "医疗AI/医疗设备",
-   "directions": [
-    "医学影像AI",
-    "软件工程"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "观察"
-  },
-  {
-   "company_id": "大疆创新",
-   "company_name": "大疆创新",
-   "category": "智能硬件/无人机",
-   "directions": [
-    "嵌入式",
-    "推理部署",
-    "机器人软件"
-   ],
-   "tier": "B",
-   "career_url": "https://app.mokahr.com/m/campus-recruitment/dji/143359",
-   "ats_type": "moka",
-   "source": {
-    "url": "https://app.mokahr.com/m/campus-recruitment/dji/143359",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（智能表）：Moka 校招入口（深圳/北京/上海）"
-  },
-  {
-   "company_id": "小鹏集团_2027届探索者计划",
-   "company_name": "小鹏集团",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "C++SDK",
-    "智驾系统"
-   ],
-   "tier": "A",
-   "career_url": "https://xiaopeng.jobs.feishu.cn/campus",
-   "ats_type": "feishu",
-   "source": {
-    "url": "https://xiaopeng.jobs.feishu.cn/campus",
-    "label": "2027届探索者计划",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（校招简章）：探索者计划",
-   "extra_sources": [
+      "company_id": "智元机器人_2027届校招",
+      "company_name": "智元机器人",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "机器人软件",
+        "推理部署",
+        "系统集成"
+      ],
+      "tier": "A",
+      "career_url": "https://agirobot.jobs.feishu.cn/campusrecruitment",
+      "ats_type": "feishu",
+      "source": {
+        "url": "https://agirobot.jobs.feishu.cn/campusrecruitment",
+        "label": "2027届校招",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "已核验（官网简章）：50 个方向",
+      "extra_sources": [
+        {
+          "source": {
+            "url": "https://agirobot.jobs.feishu.cn/s/Ahz3KUEtJ4o",
+            "label": "27届暑期实习",
+            "type_label": "实习"
+          },
+          "note": "智能表核验 2026-11-10"
+        }
+      ]
+    },
     {
-     "source": {
-      "url": "https://xiaopeng.jobs.feishu.cn/s/rStfS1RkIa0",
-      "label": "27届暑期实习",
-      "type_label": "实习"
-     },
-     "note": "智能表核验 2026-11-10"
-    }
-   ]
-  },
-  {
-   "company_id": "追觅",
-   "company_name": "追觅",
-   "category": "智能硬件/消费机器人",
-   "directions": [
-    "机器人软件",
-    "算法"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "core 池；入口待核验"
-  },
-  {
-   "company_id": "华为",
-   "company_name": "华为",
-   "category": "其他(core池)",
-   "directions": [],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "targets 核心池；入口待核验"
-  },
-  {
-   "company_id": "蔚来",
-   "company_name": "蔚来",
-   "category": "其他(core池)",
-   "directions": [],
-   "tier": "B",
-   "career_url": "https://nio.jobs.feishu.cn/campus",
-   "ats_type": "feishu",
-   "source": {
-    "url": "https://nio.jobs.feishu.cn/campus",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验：标准 campus 列表页（/s/ 分享页仅 10 条）；27届校招，上海/合肥/北京/深圳",
-   "extra_sources": [
+      "company_id": "优必选",
+      "company_name": "优必选",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "机器人软件",
+        "运动控制"
+      ],
+      "tier": "A",
+      "career_url": "https://ubtrobot.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://ubtrobot.zhiye.com",
+        "portal_id": "a60b3c0b-a806-4250-a4f3-6bf83bb5353c",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
     {
-     "source": {
-      "url": "https://nio.jobs.feishu.cn/s/bHQPe0lbQxw",
-      "label": "27届暑期实习",
-      "type_label": "实习"
-     },
-     "note": "智能表核验 2026-11-10"
-    }
-   ]
-  },
-  {
-   "company_id": "小鹏",
-   "company_name": "小鹏",
-   "category": "其他(core池)",
-   "directions": [],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "targets 核心池；入口待核验"
-  },
-  {
-   "company_id": "西门子医疗",
-   "company_name": "西门子医疗",
-   "category": "医疗AI/医疗设备",
-   "directions": [
-    "C++",
-    "嵌入式",
-    "医疗设备软件"
-   ],
-   "tier": "B",
-   "career_url": "https://www.siemens-healthineers.com.cn",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "targets 核心池；入口待核验（2026-11-26 复核：web 搜索配额耗尽，暂填官网根；ATS 类型待人工核验）"
-  },
-  {
-   "company_id": "禾赛科技",
-   "company_name": "禾赛科技",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "C++ SDK",
-    "推理部署",
-    "嵌入式"
-   ],
-   "tier": "B",
-   "career_url": "https://kwh0jtf778.jobs.feishu.cn/s/fT1cgIjWdbE",
-   "ats_type": "feishu",
-   "source": {
-    "url": "https://kwh0jtf778.jobs.feishu.cn/s/fT1cgIjWdbE",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "新增（智能表核验）：车规激光雷达龙头，上海/杭州"
-  },
-  {
-   "company_id": "拓竹科技",
-   "company_name": "拓竹科技",
-   "category": "智能硬件/消费机器人",
-   "directions": [
-    "嵌入式",
-    "机器人软件",
-    "推理部署"
-   ],
-   "tier": "B",
-   "career_url": "https://bambulab.jobs.feishu.cn/s/bWi9cqMTpyw",
-   "ats_type": "feishu",
-   "source": {
-    "url": "https://bambulab.jobs.feishu.cn/s/bWi9cqMTpyw",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "新增（智能表核验）：消费级 3D 打印/智能硬件，深圳/上海/杭州"
-  },
-  {
-   "company_id": "柏楚电子",
-   "company_name": "柏楚电子",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "C++ SDK",
-    "嵌入式",
-    "运动控制"
-   ],
-   "tier": "B",
-   "career_url": "https://fscut.zhiye.com/campus",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://fscut.zhiye.com",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "新增（智能表核验）：激光切割控制系统龙头，上海/南京，C++/运动控制对口"
-  },
-  {
-   "company_id": "普渡机器人",
-   "company_name": "普渡机器人",
-   "category": "移动机器人/AMR",
-   "directions": [
-    "机器人软件",
-    "嵌入式",
-    "系统集成"
-   ],
-   "tier": "C",
-   "career_url": "https://pudutech1.zhiye.com/campus",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://pudutech1.zhiye.com",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "新增（智能表核验）：商用配送机器人，深圳/成都",
-   "extra_sources": [
+      "company_id": "傅利叶智能",
+      "company_name": "傅利叶智能",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "机器人软件",
+        "系统集成"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "入口待核验"
+    },
     {
-     "source": {
-      "base": "https://pudutech.zhiye.com",
-      "url": "https://pudutech.zhiye.com/intern/jobs?shareId=202ff78a-e2e0-4914-a932-2ecbadda13c6&shareSource=2",
-      "label": "27届暑期实习",
-      "type_label": "实习",
-      "category": "3"
-     },
-     "note": "智能表核验 2026-11-10；category=3 实习门户（实测 10 岗）"
-    }
-   ]
-  },
-  {
-   "company_id": "理想汽车",
-   "company_name": "理想汽车",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "C++ SDK",
-    "嵌入式",
-    "系统集成"
-   ],
-   "tier": "B",
-   "ats_type": "feishu",
-   "career_url": "https://li.jobs.feishu.cn/s/tJF4dkXEZkI",
-   "source": {
-    "url": "https://li.jobs.feishu.cn/s/tJF4dkXEZkI",
-    "label": "27届秋招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "新增（智能表核验）：27届秋招分享页 + 暑期实习分享页；/campus 营销页超时弃用",
-   "extra_sources": [
+      "company_id": "乐聚机器人",
+      "company_name": "乐聚机器人",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "机器人软件"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
     {
-     "source": {
-      "url": "https://li.jobs.feishu.cn/s/hH1Nv347wak",
-      "label": "27届暑期实习",
-      "type_label": "实习"
-     },
-     "note": "智能表核验 2026-11-10"
+      "company_id": "银河通用机器人",
+      "company_name": "银河通用机器人",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "机器人软件",
+        "推理部署"
+      ],
+      "tier": "B",
+      "career_url": "https://app.mokahr.com/campus-recruitment/yinhetongyong/165930#/jobs",
+      "ats_type": "moka",
+      "source": {
+        "url": "https://app.mokahr.com/campus-recruitment/yinhetongyong/165930#/jobs"
+      },
+      "enabled": true,
+      "note": "已核验（智能表）：Moka 校招入口（北京/深圳/苏州）"
+    },
+    {
+      "company_id": "星海图",
+      "company_name": "星海图",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "机器人软件",
+        "运动控制"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "入口待核验"
+    },
+    {
+      "company_id": "启元机器人_2027届校招",
+      "company_name": "启元机器人",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "机器人软件",
+        "算法"
+      ],
+      "tier": "B",
+      "career_url": "https://primebot.jobs.feishu.cn/campusrecruitment",
+      "ats_type": "feishu",
+      "source": {
+        "url": "https://primebot.jobs.feishu.cn/campusrecruitment",
+        "label": "2027届校招",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "已核验（校招快讯）：算法/软件/硬件"
+    },
+    {
+      "company_id": "灵心巧手",
+      "company_name": "灵心巧手",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "机器人软件",
+        "灵巧手"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "已有岗位模板种子"
+    },
+    {
+      "company_id": "海康机器人",
+      "company_name": "海康机器人",
+      "category": "移动机器人/AMR",
+      "directions": [
+        "ROS2",
+        "导航",
+        "边缘部署"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "入口待核验"
+    },
+    {
+      "company_id": "极智嘉",
+      "company_name": "极智嘉",
+      "category": "移动机器人/AMR",
+      "directions": [
+        "机器人软件",
+        "导航"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "快仓智能",
+      "company_name": "快仓智能",
+      "category": "移动机器人/AMR",
+      "directions": [
+        "机器人软件",
+        "导航"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "斯坦德机器人",
+      "company_name": "斯坦德机器人",
+      "category": "移动机器人/AMR",
+      "directions": [
+        "ROS2",
+        "导航"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "仙工智能",
+      "company_name": "仙工智能",
+      "category": "移动机器人/AMR",
+      "directions": [
+        "ROS2",
+        "导航",
+        "边缘部署"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "momenta_2027届校招",
+      "company_name": "Momenta",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "C++SDK",
+        "推理部署",
+        "系统集成"
+      ],
+      "tier": "A",
+      "career_url": "https://www.momenta.cn/join.html",
+      "ats_type": "self-built",
+      "source": {
+        "url": "https://momenta.jobs.feishu.cn/campus/?project=7664524042879830335",
+        "label": "2027届校招",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
+    {
+      "company_id": "地平线",
+      "company_name": "地平线",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "C++SDK",
+        "推理部署",
+        "异构计算"
+      ],
+      "tier": "A",
+      "career_url": "https://sp.wintalent.cn/Horizon/campus/index.html",
+      "ats_type": "self-built",
+      "source": {
+        "su": "SU62d915040dcad43c775ec12c",
+        "base": "https://wecruit.hotjob.cn",
+        "url": "https://wecruit.hotjob.cn/SU62d915040dcad43c775ec12c/mc/position/campus",
+        "label": "27届秋招",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
+    {
+      "company_id": "毫末智行",
+      "company_name": "毫末智行",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "C++SDK",
+        "感知部署"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "元戎启行",
+      "company_name": "元戎启行",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "推理部署",
+        "C++SDK"
+      ],
+      "tier": "B",
+      "career_url": "https://app.mokahr.com/campus-recruitment/deeproute/145894",
+      "ats_type": "moka",
+      "source": {
+        "url": "https://app.mokahr.com/campus-recruitment/deeproute#/jobs"
+      },
+      "enabled": true,
+      "note": "已核验（智能表）：Moka 校招入口"
+    },
+    {
+      "company_id": "小马智行",
+      "company_name": "小马智行",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "C++SDK",
+        "感知部署"
+      ],
+      "tier": "B",
+      "career_url": "https://ponyai.jobs.feishu.cn/s/9NZJlh4cpL8",
+      "ats_type": "feishu",
+      "source": {
+        "url": "https://ponyai.jobs.feishu.cn/s/9NZJlh4cpL8",
+        "label": "27届秋招",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "已核验（智能表）：27届秋招，北京/广州/上海"
+    },
+    {
+      "company_id": "文远知行",
+      "company_name": "文远知行",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "C++SDK",
+        "推理部署"
+      ],
+      "tier": "B",
+      "career_url": "https://app.mokahr.com/campus-recruitment/jingchi/2137#/jobs",
+      "ats_type": "moka",
+      "source": {
+        "url": "https://app.mokahr.com/campus-recruitment/jingchi/2137#/jobs"
+      },
+      "enabled": true,
+      "note": "已核验（智能表）：Moka 校招入口",
+      "extra_sources": [
+        {
+          "source": {
+            "url": "https://app.mokahr.com/campus_apply/jingchi/2137#/jobs?commitment=%E5%AE%9E%E4%B9%A0",
+            "label": "27届暑期实习",
+            "type_label": "实习"
+          },
+          "note": "智能表核验 2026-11-10"
+        }
+      ]
+    },
+    {
+      "company_id": "轻舟智航",
+      "company_name": "轻舟智航",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "C++SDK",
+        "感知部署"
+      ],
+      "tier": "C",
+      "career_url": "https://qcraft.jobs.feishu.cn/s/yxH8NMS4XGc",
+      "ats_type": "feishu",
+      "source": {
+        "url": "https://qcraft.jobs.feishu.cn/s/yxH8NMS4XGc",
+        "label": "27届秋招",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "已核验（智能表2026-11-10）：27届秋招，北京/苏州"
+    },
+    {
+      "company_id": "百度apollo",
+      "company_name": "百度 Apollo",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "C++SDK",
+        "推理部署"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "入口待核验"
+    },
+    {
+      "company_id": "黑芝麻智能",
+      "company_name": "黑芝麻智能",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "推理引擎",
+        "SDK",
+        "异构计算"
+      ],
+      "tier": "B",
+      "career_url": "https://bsthr.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://bsthr.zhiye.com",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "已核验（智能表）：27届秋招，zhiye 校招入口"
+    },
+    {
+      "company_id": "芯驰科技",
+      "company_name": "芯驰科技",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "SDK",
+        "嵌入式"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "爱芯元智",
+      "company_name": "爱芯元智",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "推理引擎",
+        "模型部署"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "算能",
+      "company_name": "算能",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "推理引擎",
+        "边缘计算"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "燧原科技",
+      "company_name": "燧原科技",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "推理引擎",
+        "异构计算"
+      ],
+      "tier": "C",
+      "career_url": "https://app.mokahr.com/campus-recruitment/enflame/168420",
+      "ats_type": "moka",
+      "source": {
+        "url": "https://app.mokahr.com/campus-recruitment/enflame#/jobs"
+      },
+      "enabled": true,
+      "note": "已核验（智能表）：Moka 校招入口"
+    },
+    {
+      "company_id": "埃斯顿自动化",
+      "company_name": "埃斯顿自动化",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "C++",
+        "运动控制",
+        "机器人系统集成"
+      ],
+      "tier": "A",
+      "career_url": "https://estun1.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://estun1.zhiye.com",
+        "portal_id": "3b490023-4373-4e14-9e97-58df98129c18",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "已验证：21 岗，portalId 自动探测"
+    },
+    {
+      "company_id": "汇川技术",
+      "company_name": "汇川技术",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "C++",
+        "运动控制",
+        "嵌入式"
+      ],
+      "tier": "B",
+      "career_url": "https://recruit.inovance.com/#/campus/jobs",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "入口已核验，自建站接口待适配"
+    },
+    {
+      "company_id": "节卡机器人",
+      "company_name": "节卡机器人",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "机器人软件",
+        "运动控制"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "遨博智能",
+      "company_name": "遨博智能",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "机器人软件",
+        "运动控制"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "珞石机器人",
+      "company_name": "珞石机器人",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "机器人软件",
+        "运动控制"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "abb",
+      "company_name": "ABB",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "C++",
+        "嵌入式",
+        "控制"
+      ],
+      "tier": "B",
+      "career_url": "https://www.abb.com/cn",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "core 池；入口待核验（2026-11-26 复核：careers 门户本机 DNS 不可达，暂填官网根；ATS 类型待人工核验）"
+    },
+    {
+      "company_id": "发那科",
+      "company_name": "发那科",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "运动控制",
+        "嵌入式"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "联影医疗",
+      "company_name": "联影医疗",
+      "category": "医疗AI/医疗设备",
+      "directions": [
+        "医学影像AI",
+        "推理部署",
+        "软件工程"
+      ],
+      "tier": "A",
+      "career_url": "https://united-imaging.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://united-imaging.zhiye.com",
+        "portal_id": "a6475ac1-dadf-411e-be35-9cb66025a25c",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
+    {
+      "company_id": "迈瑞医疗",
+      "company_name": "迈瑞医疗",
+      "category": "医疗AI/医疗设备",
+      "directions": [
+        "医学影像AI",
+        "嵌入式",
+        "软件工程"
+      ],
+      "tier": "A",
+      "career_url": "https://mindray.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://mindray.zhiye.com",
+        "portal_id": "376b5500-a93b-4339-89d8-ae3cbb13fa67",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": false,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
+    {
+      "company_id": "东软医疗",
+      "company_name": "东软医疗",
+      "category": "医疗AI/医疗设备",
+      "directions": [
+        "医学影像AI"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "ge医疗",
+      "company_name": "GE医疗",
+      "category": "医疗AI/医疗设备",
+      "directions": [
+        "医学影像AI",
+        "软件工程"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "飞利浦医疗",
+      "company_name": "飞利浦医疗",
+      "category": "医疗AI/医疗设备",
+      "directions": [
+        "医学影像AI",
+        "软件工程"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "观察"
+    },
+    {
+      "company_id": "大疆创新",
+      "company_name": "大疆创新",
+      "category": "智能硬件/无人机",
+      "directions": [
+        "嵌入式",
+        "推理部署",
+        "机器人软件"
+      ],
+      "tier": "B",
+      "career_url": "https://app.mokahr.com/campus-recruitment/dji/143359#/jobs",
+      "ats_type": "moka",
+      "source": {
+        "url": "https://app.mokahr.com/campus-recruitment/dji/143359#/jobs"
+      },
+      "enabled": true,
+      "note": "已核验（智能表）：Moka 校招入口（深圳/北京/上海）"
+    },
+    {
+      "company_id": "小鹏集团_2027届探索者计划",
+      "company_name": "小鹏集团",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "C++SDK",
+        "智驾系统"
+      ],
+      "tier": "A",
+      "career_url": "https://xiaopeng.jobs.feishu.cn/campus",
+      "ats_type": "feishu",
+      "source": {
+        "url": "https://xiaopeng.jobs.feishu.cn/campus",
+        "label": "2027届探索者计划",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "已核验（校招简章）：探索者计划",
+      "extra_sources": [
+        {
+          "source": {
+            "url": "https://xiaopeng.jobs.feishu.cn/s/rStfS1RkIa0",
+            "label": "27届暑期实习",
+            "type_label": "实习"
+          },
+          "note": "智能表核验 2026-11-10"
+        }
+      ]
+    },
+    {
+      "company_id": "追觅",
+      "company_name": "追觅",
+      "category": "智能硬件/消费机器人",
+      "directions": [
+        "机器人软件",
+        "算法"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "core 池；入口待核验"
+    },
+    {
+      "company_id": "华为",
+      "company_name": "华为",
+      "category": "其他(core池)",
+      "directions": [],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "targets 核心池；入口待核验"
+    },
+    {
+      "company_id": "蔚来",
+      "company_name": "蔚来",
+      "category": "其他(core池)",
+      "directions": [],
+      "tier": "B",
+      "career_url": "https://nio.jobs.feishu.cn/campus",
+      "ats_type": "feishu",
+      "source": {
+        "url": "https://nio.jobs.feishu.cn/campus",
+        "label": "27届秋招",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "已核验：标准 campus 列表页（/s/ 分享页仅 10 条）；27届校招，上海/合肥/北京/深圳",
+      "extra_sources": [
+        {
+          "source": {
+            "url": "https://nio.jobs.feishu.cn/s/bHQPe0lbQxw",
+            "label": "27届暑期实习",
+            "type_label": "实习"
+          },
+          "note": "智能表核验 2026-11-10"
+        }
+      ]
+    },
+    {
+      "company_id": "小鹏",
+      "company_name": "小鹏",
+      "category": "其他(core池)",
+      "directions": [],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "targets 核心池；入口待核验"
+    },
+    {
+      "company_id": "西门子医疗",
+      "company_name": "西门子医疗",
+      "category": "医疗AI/医疗设备",
+      "directions": [
+        "C++",
+        "嵌入式",
+        "医疗设备软件"
+      ],
+      "tier": "B",
+      "career_url": "https://www.siemens-healthineers.com.cn",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "targets 核心池；入口待核验（2026-11-26 复核：web 搜索配额耗尽，暂填官网根；ATS 类型待人工核验）"
+    },
+    {
+      "company_id": "禾赛科技",
+      "company_name": "禾赛科技",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "C++ SDK",
+        "推理部署",
+        "嵌入式"
+      ],
+      "tier": "B",
+      "career_url": "https://kwh0jtf778.jobs.feishu.cn/s/fT1cgIjWdbE",
+      "ats_type": "feishu",
+      "source": {
+        "url": "https://kwh0jtf778.jobs.feishu.cn/s/fT1cgIjWdbE",
+        "label": "27届秋招",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "新增（智能表核验）：车规激光雷达龙头，上海/杭州"
+    },
+    {
+      "company_id": "拓竹科技",
+      "company_name": "拓竹科技",
+      "category": "智能硬件/消费机器人",
+      "directions": [
+        "嵌入式",
+        "机器人软件",
+        "推理部署"
+      ],
+      "tier": "B",
+      "career_url": "https://bambulab.jobs.feishu.cn/s/bWi9cqMTpyw",
+      "ats_type": "feishu",
+      "source": {
+        "url": "https://bambulab.jobs.feishu.cn/s/bWi9cqMTpyw",
+        "label": "27届秋招",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "新增（智能表核验）：消费级 3D 打印/智能硬件，深圳/上海/杭州"
+    },
+    {
+      "company_id": "柏楚电子",
+      "company_name": "柏楚电子",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "C++ SDK",
+        "嵌入式",
+        "运动控制"
+      ],
+      "tier": "B",
+      "career_url": "https://fscut.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://fscut.zhiye.com",
+        "portal_id": "48a03558-b6b5-4a98-b83b-d59a84f60c3c",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "新增（智能表核验）：激光切割控制系统龙头，上海/南京，C++/运动控制对口"
+    },
+    {
+      "company_id": "普渡机器人",
+      "company_name": "普渡机器人",
+      "category": "移动机器人/AMR",
+      "directions": [
+        "机器人软件",
+        "嵌入式",
+        "系统集成"
+      ],
+      "tier": "C",
+      "career_url": "https://pudutech1.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://pudutech1.zhiye.com",
+        "portal_id": "8d9b2211-e5a9-47c3-9528-5bb328947d31",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "新增（智能表核验）：商用配送机器人，深圳/成都",
+      "extra_sources": [
+        {
+          "source": {
+            "base": "https://pudutech.zhiye.com",
+            "url": "https://pudutech.zhiye.com/intern/jobs?shareId=202ff78a-e2e0-4914-a932-2ecbadda13c6&shareSource=2",
+            "label": "27届暑期实习",
+            "type_label": "实习",
+            "category": "3"
+          },
+          "note": "智能表核验 2026-11-10；category=3 实习门户（实测 10 岗）"
+        }
+      ]
+    },
+    {
+      "company_id": "理想汽车",
+      "company_name": "理想汽车",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "C++ SDK",
+        "嵌入式",
+        "系统集成"
+      ],
+      "tier": "B",
+      "ats_type": "feishu",
+      "career_url": "https://li.jobs.feishu.cn/s/tJF4dkXEZkI",
+      "source": {
+        "url": "https://li.jobs.feishu.cn/s/tJF4dkXEZkI",
+        "label": "27届秋招",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "新增（智能表核验）：27届秋招分享页 + 暑期实习分享页；/campus 营销页超时弃用",
+      "extra_sources": [
+        {
+          "source": {
+            "url": "https://li.jobs.feishu.cn/s/hH1Nv347wak",
+            "label": "27届暑期实习",
+            "type_label": "实习"
+          },
+          "note": "智能表核验 2026-11-10"
+        }
+      ]
+    },
+    {
+      "company_id": "新凯来",
+      "company_name": "新凯来",
+      "category": "工业自动化",
+      "directions": [
+        "嵌入式控制"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": null,
+      "enabled": false,
+      "note": "半导体设备厂，MCU 嵌入式岗有真实面经（抖音 2026-09），入口待核验"
+    },
+    {
+      "company_id": "埃夫特",
+      "company_name": "埃夫特",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "机器人本体",
+        "运动控制"
+      ],
+      "tier": "B",
+      "career_url": "https://efort.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://efort.zhiye.com",
+        "portal_id": "a4d24033-09e2-41f9-9e5b-612cfbac3047",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "新松机器人",
+      "company_name": "新松机器人",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "机器人本体",
+        "移动机器人",
+        "运动控制"
+      ],
+      "tier": "B",
+      "career_url": "https://siasun.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://siasun.zhiye.com",
+        "portal_id": "066bdc31-5929-4f09-88c0-b63bcade964d",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "越疆科技",
+      "company_name": "越疆科技",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "协作机器人",
+        "运动控制"
+      ],
+      "tier": "B",
+      "career_url": "https://dobot.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://dobot.zhiye.com",
+        "portal_id": "67adb5ad-05d4-4a72-bbf7-d6dbbbff43b9",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "配天机器人",
+      "company_name": "配天机器人",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "机器人本体",
+        "伺服"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "广州数控",
+      "company_name": "广州数控",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "数控系统",
+        "伺服驱动"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "华中数控",
+      "company_name": "华中数控",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "数控系统",
+        "运动控制"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "台达电子",
+      "company_name": "台达电子",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "伺服",
+        "工控",
+        "电源"
+      ],
+      "tier": "A",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "施耐德电气",
+      "company_name": "施耐德电气",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "工控",
+        "电力电子",
+        "自动化"
+      ],
+      "tier": "A",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "西门子",
+      "company_name": "西门子",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "工控",
+        "自动化",
+        "工业软件"
+      ],
+      "tier": "A",
+      "career_url": "https://jobs.siemens.com/careers",
+      "ats_type": "官网",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线",
+      "career_note": "Siemens Careers Marketplace",
+      "career_checked_at": "2026-12-05"
+    },
+    {
+      "company_id": "罗克韦尔自动化",
+      "company_name": "罗克韦尔自动化",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "工控",
+        "自动化"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "库卡",
+      "company_name": "库卡",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "机器人本体",
+        "运动控制"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "安川电机",
+      "company_name": "安川电机",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "伺服",
+        "机器人本体"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "海柔创新",
+      "company_name": "海柔创新",
+      "category": "移动机器人/AMR",
+      "directions": [
+        "仓储机器人",
+        "运动控制"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "优艾智合",
+      "company_name": "优艾智合",
+      "category": "移动机器人/AMR",
+      "directions": [
+        "AMR",
+        "导航"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "灵动科技",
+      "company_name": "灵动科技",
+      "category": "移动机器人/AMR",
+      "directions": [
+        "AMR",
+        "视觉导航"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "星动纪元",
+      "company_name": "星动纪元",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "人形机器人",
+        "运动控制",
+        "强化学习"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "云深处科技",
+      "company_name": "云深处科技",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "四足机器人",
+        "运动控制"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "开普勒机器人",
+      "company_name": "开普勒机器人",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "人形机器人",
+        "运动控制"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "银河通用",
+      "company_name": "银河通用",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "具身智能",
+        "抓取",
+        "强化学习"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "它石智航",
+      "company_name": "它石智航",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "具身智能",
+        "机器人学习"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "自变量机器人",
+      "company_name": "自变量机器人",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "具身智能",
+        "机器人学习"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "加速进化",
+      "company_name": "加速进化",
+      "category": "具身智能/人形机器人",
+      "directions": [
+        "人形机器人",
+        "运动控制"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "比亚迪",
+      "company_name": "比亚迪",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能驾驶",
+        "车载软件",
+        "三电",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://job.byd.com/portal/pc/#/home",
+      "ats_type": "self-built",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
+    {
+      "company_id": "小米汽车",
+      "company_name": "小米汽车",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能驾驶",
+        "车载软件",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://hr.xiaomi.com/",
+      "ats_type": "self-built",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
+    {
+      "company_id": "长安汽车",
+      "company_name": "长安汽车",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能驾驶",
+        "车载软件"
+      ],
+      "tier": "B",
+      "career_url": "https://changan.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://changan.zhiye.com",
+        "portal_id": "eb813743-6084-42e2-955c-4b78a550cb6d",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "吉利汽车",
+      "company_name": "吉利汽车",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能驾驶",
+        "车载软件",
+        "三电"
+      ],
+      "tier": "A",
+      "career_url": "https://campus.geely.com",
+      "ats_type": "moka",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": false,
+      "note": "官网入口待核实；方向来自公开业务线",
+      "career_note": "job.geely.com 为 ats-apply 平台：部门接口可用，岗位接口返回加密串，适配需逆向前端",
+      "career_checked_at": "2026-12-05"
+    },
+    {
+      "company_id": "长城汽车",
+      "company_name": "长城汽车",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能驾驶",
+        "车载软件"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "奇瑞汽车",
+      "company_name": "奇瑞汽车",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能驾驶",
+        "车载软件"
+      ],
+      "tier": "B",
+      "career_url": "https://chery.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://chery.zhiye.com",
+        "portal_id": "df75d182-dfb8-45cf-9c7f-83ece6f64e3f",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "上汽集团",
+      "company_name": "上汽集团",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能驾驶",
+        "车载软件"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "广汽集团",
+      "company_name": "广汽集团",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能驾驶",
+        "车载软件"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "一汽集团",
+      "company_name": "一汽集团",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能驾驶",
+        "车载软件"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "江淮汽车",
+      "company_name": "江淮汽车",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能驾驶",
+        "车载软件"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "赛力斯",
+      "company_name": "赛力斯",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能驾驶",
+        "车载软件"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "商汤绝影",
+      "company_name": "商汤绝影",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "智能座舱",
+        "感知"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "速腾聚创",
+      "company_name": "速腾聚创",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "激光雷达",
+        "光学",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://app.mokahr.com/campus-recruitment/robosense/69887#/jobs",
+      "ats_type": "moka",
+      "source": {
+        "url": "https://app.mokahr.com/campus-recruitment/robosense/69887#/jobs"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+      "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）"
+    },
+    {
+      "company_id": "图达通",
+      "company_name": "图达通",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "激光雷达",
+        "光学"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "亮道智能",
+      "company_name": "亮道智能",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "激光雷达",
+        "感知"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "四维图新",
+      "company_name": "四维图新",
+      "category": "自动驾驶/智能驾驶",
+      "directions": [
+        "高精地图",
+        "定位"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "寒武纪",
+      "company_name": "寒武纪",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "AI芯片",
+        "算子",
+        "编译"
+      ],
+      "tier": "A",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "壁仞科技",
+      "company_name": "壁仞科技",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "GPU",
+        "算子",
+        "编译"
+      ],
+      "tier": "A",
+      "career_url": "https://app.mokahr.com/campus-recruitment/biren/44727#/jobs",
+      "ats_type": "moka",
+      "source": {
+        "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/jobs"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+      "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）"
+    },
+    {
+      "company_id": "摩尔线程",
+      "company_name": "摩尔线程",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "GPU",
+        "算子",
+        "图形"
+      ],
+      "tier": "A",
+      "career_url": "https://mthreads.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://mthreads.zhiye.com",
+        "portal_id": "c8f6f7cb-550c-4c3b-967b-8b3beef6b87a",
+        "category": "2"
+      },
+      "enabled": true,
+      "note": "摩尔线程校招门户已核实：64 岗（2026-12-05 探针）"
+    },
+    {
+      "company_id": "沐曦集成电路",
+      "company_name": "沐曦集成电路",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "GPU",
+        "算子"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "天数智芯",
+      "company_name": "天数智芯",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "GPU",
+        "算子"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "昆仑芯",
+      "company_name": "昆仑芯",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "AI芯片",
+        "算子",
+        "推理部署"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "后摩智能",
+      "company_name": "后摩智能",
+      "category": "AI芯片/边缘计算",
+      "directions": [
+        "存算一体",
+        "算子"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "影石创新",
+      "company_name": "影石创新",
+      "category": "智能硬件/无人机",
+      "directions": [
+        "嵌入式",
+        "图像",
+        "云台"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "道通智能",
+      "company_name": "道通智能",
+      "category": "智能硬件/无人机",
+      "directions": [
+        "无人机",
+        "嵌入式",
+        "视觉"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "科沃斯",
+      "company_name": "科沃斯",
+      "category": "智能硬件/消费机器人",
+      "directions": [
+        "扫地机器人",
+        "SLAM",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://hr.ecovacs.cn/",
+      "ats_type": "官网",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线",
+      "career_note": "科沃斯机器人 HR 官网",
+      "career_checked_at": "2026-12-05"
+    },
+    {
+      "company_id": "石头科技",
+      "company_name": "石头科技",
+      "category": "智能硬件/消费机器人",
+      "directions": [
+        "扫地机器人",
+        "SLAM",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://roborock.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://roborock.zhiye.com",
+        "portal_id": "aa47ce81-de7c-460b-b8b9-0330054edde7",
+        "category": "2"
+      },
+      "enabled": true,
+      "note": "石头科技校招门户已核实：41 岗（2026-12-05 探针）"
+    },
+    {
+      "company_id": "九号公司",
+      "company_name": "九号公司",
+      "category": "智能硬件/消费机器人",
+      "directions": [
+        "平衡车",
+        "嵌入式",
+        "电机控制"
+      ],
+      "tier": "A",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "云鲸智能",
+      "company_name": "云鲸智能",
+      "category": "智能硬件/消费机器人",
+      "directions": [
+        "扫地机器人",
+        "SLAM"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "添可智能",
+      "company_name": "添可智能",
+      "category": "智能硬件/消费机器人",
+      "directions": [
+        "清洁电器",
+        "嵌入式"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "万东医疗",
+      "company_name": "万东医疗",
+      "category": "医疗AI/医疗设备",
+      "directions": [
+        "医学影像",
+        "嵌入式"
+      ],
+      "tier": "C",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "推想医疗",
+      "company_name": "推想医疗",
+      "category": "医疗AI/医疗设备",
+      "directions": [
+        "医学影像AI",
+        "算法"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "深睿医疗",
+      "company_name": "深睿医疗",
+      "category": "医疗AI/医疗设备",
+      "directions": [
+        "医学影像AI",
+        "算法"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "联影智能",
+      "company_name": "联影智能",
+      "category": "医疗AI/医疗设备",
+      "directions": [
+        "医学影像AI",
+        "算法"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "微创医疗",
+      "company_name": "微创医疗",
+      "category": "医疗AI/医疗设备",
+      "directions": [
+        "医疗器械",
+        "嵌入式"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "海康威视",
+      "company_name": "海康威视",
+      "category": "其他(core池)",
+      "directions": [
+        "机器视觉",
+        "嵌入式",
+        "算法"
+      ],
+      "tier": "A",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "大华股份",
+      "company_name": "大华股份",
+      "category": "其他(core池)",
+      "directions": [
+        "机器视觉",
+        "嵌入式",
+        "算法"
+      ],
+      "tier": "A",
+      "career_url": "https://dahua.zhiye.com/",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://dahua.zhiye.com",
+        "portal_id": "e8b792c8-cd4f-4d21-bfb4-8c6607934c1b",
+        "category": "2"
+      },
+      "enabled": true,
+      "note": "大华校招门户已核实：127 岗（2026-12-05 探针）"
+    },
+    {
+      "company_id": "新华三",
+      "company_name": "新华三",
+      "category": "其他(core池)",
+      "directions": [
+        "网络",
+        "云计算",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://h3c.zhiye.com/",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://h3c.zhiye.com",
+        "portal_id": "c133e2e1-494c-473f-a272-d7df808e8a59",
+        "category": "2"
+      },
+      "enabled": true,
+      "note": "新华三校招门户已核实：78 岗（2026-12-05 探针）"
+    },
+    {
+      "company_id": "浪潮信息",
+      "company_name": "浪潮信息",
+      "category": "其他(core池)",
+      "directions": [
+        "服务器",
+        "AI Infra",
+        "系统"
+      ],
+      "tier": "A",
+      "career_url": "http://career.inspur.com/campus2027/",
+      "ats_type": "self-built",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
+    {
+      "company_id": "联想",
+      "company_name": "联想",
+      "category": "其他(core池)",
+      "directions": [
+        "终端",
+        "服务器",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://jobs.lenovo.com/",
+      "ats_type": "官网",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线",
+      "career_note": "联想招聘官网",
+      "career_checked_at": "2026-12-05"
+    },
+    {
+      "company_id": "小米集团",
+      "company_name": "小米集团",
+      "category": "其他(core池)",
+      "directions": [
+        "终端",
+        "嵌入式",
+        "AI"
+      ],
+      "tier": "A",
+      "career_url": "https://hr.xiaomi.com/",
+      "ats_type": "self-built",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
+    {
+      "company_id": "OPPO",
+      "company_name": "OPPO",
+      "category": "其他(core池)",
+      "directions": [
+        "终端",
+        "影像算法",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://careers.oppo.com/",
+      "ats_type": "官网",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线",
+      "career_note": "OPPO 招聘官网",
+      "career_checked_at": "2026-12-05"
+    },
+    {
+      "company_id": "vivo",
+      "company_name": "vivo",
+      "category": "其他(core池)",
+      "directions": [
+        "终端",
+        "影像算法",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://vivo.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://vivo.zhiye.com",
+        "portal_id": "18bea182-fcc3-462d-b161-af42a1674a2f",
+        "category": "2"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
+    {
+      "company_id": "荣耀",
+      "company_name": "荣耀",
+      "category": "其他(core池)",
+      "directions": [
+        "终端",
+        "影像算法",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://www.honor.com/cn/career/",
+      "ats_type": "self-built",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+    },
+    {
+      "company_id": "传音控股",
+      "company_name": "传音控股",
+      "category": "其他(core池)",
+      "directions": [
+        "终端",
+        "影像算法"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "歌尔股份",
+      "company_name": "歌尔股份",
+      "category": "其他(core池)",
+      "directions": [
+        "声学",
+        "光学",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://www.hotjob.cn/wt/GoerTek/web/index",
+      "ats_type": "hotjob",
+      "source": {
+        "base": "https://goertek.hotjob.cn",
+        "su": "SU65dd9ebd1c240e4b11c4f491"
+      },
+      "enabled": true,
+      "note": "歌尔校招门户已核实：12 岗（2026-12-05 探针）",
+      "career_note": "热招 GoerTek 门户",
+      "career_checked_at": "2026-12-05"
+    },
+    {
+      "company_id": "舜宇光学",
+      "company_name": "舜宇光学",
+      "category": "其他(core池)",
+      "directions": [
+        "光学",
+        "车载镜头",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://app.mokahr.com/campus-recruitment/sunnyoptical/98169#/jobs",
+      "ats_type": "moka",
+      "source": {
+        "url": "https://app.mokahr.com/campus-recruitment/sunnyoptical/98169#/jobs"
+      },
+      "enabled": true,
+      "note": "已核验（2026-12-05）：官网加入我们→moka 分享链解析出的校招站，必须带 #/jobs；8 岗",
+      "career_note": "sunny.zhiye.com 与 m 站均为 JS 壳（无 API 请求、无 portalId），真实入口待查"
+    },
+    {
+      "company_id": "欧菲光",
+      "company_name": "欧菲光",
+      "category": "其他(core池)",
+      "directions": [
+        "光学",
+        "摄像头模组"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "立讯精密",
+      "company_name": "立讯精密",
+      "category": "其他(core池)",
+      "directions": [
+        "精密制造",
+        "自动化",
+        "嵌入式"
+      ],
+      "tier": "A",
+      "career_url": "https://www.luxshare-ict.com/careers.html",
+      "ats_type": "hotjob",
+      "source": {
+        "base": "https://wecruit.hotjob.cn",
+        "su": "SU601778b25d83dc072073230a",
+        "label": "2027届校招"
+      },
+      "enabled": false,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+      "career_note": "hotjob 接口 405（2026-12-05 实测，疑似限流/租户限制），待重试"
+    },
+    {
+      "company_id": "汇顶科技",
+      "company_name": "汇顶科技",
+      "category": "其他(core池)",
+      "directions": [
+        "芯片",
+        "指纹识别",
+        "嵌入式"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "中芯国际",
+      "company_name": "中芯国际",
+      "category": "其他(core池)",
+      "directions": [
+        "半导体制造",
+        "工艺"
+      ],
+      "tier": "A",
+      "career_url": "https://smics.zhiye.com/campus",
+      "ats_type": "html_list",
+      "source": {
+        "url": "https://smics.zhiye.com/campus",
+        "base": "https://smics.zhiye.com",
+        "label": "2027届校招",
+        "type_label": "校招"
+      },
+      "enabled": true,
+      "note": "已核验（2026-12-05）：服务端渲染列表页（10 行/页），适配器 html_list 解析 span[类别/职位名/学历/城市]",
+      "career_note": "smics.zhiye.com 与 m.zhiye.com/campus.html 均为壳页（无 API 请求），真实入口待查"
+    },
+    {
+      "company_id": "长鑫存储",
+      "company_name": "长鑫存储",
+      "category": "其他(core池)",
+      "directions": [
+        "存储芯片",
+        "工艺"
+      ],
+      "tier": "A",
+      "career_url": "https://cxmt.zhiye.com/",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://cxmt.zhiye.com",
+        "portal_id": "9efe42b3-80e4-4609-97e8-4e0707dcef94",
+        "category": "2"
+      },
+      "enabled": true,
+      "note": "长鑫存储校招门户已核实：201 岗（2026-12-05 探针）"
+    },
+    {
+      "company_id": "长江存储",
+      "company_name": "长江存储",
+      "category": "其他(core池)",
+      "directions": [
+        "存储芯片",
+        "工艺"
+      ],
+      "tier": "A",
+      "career_url": "https://ymtc.zhiye.com/",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://ymtc.zhiye.com",
+        "portal_id": "f68c96b6-e80f-4f71-8bbb-9da2cff3a164",
+        "category": "2"
+      },
+      "enabled": true,
+      "note": "长江存储校招门户已核实：106 岗（2026-12-05 探针）"
+    },
+    {
+      "company_id": "北方华创",
+      "company_name": "北方华创",
+      "category": "其他(core池)",
+      "directions": [
+        "半导体设备",
+        "工艺"
+      ],
+      "tier": "A",
+      "career_url": "https://career.naura.com/",
+      "ats_type": "官网",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线",
+      "career_note": "北方华创招聘官网",
+      "career_checked_at": "2026-12-05"
+    },
+    {
+      "company_id": "中微公司",
+      "company_name": "中微公司",
+      "category": "其他(core池)",
+      "directions": [
+        "半导体设备",
+        "工艺"
+      ],
+      "tier": "A",
+      "career_url": "https://app.mokahr.com/campus-recruitment/amec/146254#/jobs",
+      "ats_type": "moka",
+      "source": {
+        "url": "https://app.mokahr.com/campus-recruitment/amec/146254#/jobs"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线",
+      "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）",
+      "career_checked_at": "2026-12-05"
+    },
+    {
+      "company_id": "澜起科技",
+      "company_name": "澜起科技",
+      "category": "其他(core池)",
+      "directions": [
+        "芯片设计",
+        "高速接口"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "兆易创新",
+      "company_name": "兆易创新",
+      "category": "其他(core池)",
+      "directions": [
+        "芯片设计",
+        "MCU",
+        "存储"
+      ],
+      "tier": "A",
+      "career_url": "https://app.mokahr.com/campus-recruitment/gigadevice/92215#/jobs",
+      "ats_type": "moka",
+      "source": {
+        "url": "https://app.mokahr.com/campus-recruitment/gigadevice/92215#/jobs"
+      },
+      "enabled": true,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+      "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）"
+    },
+    {
+      "company_id": "紫光展锐",
+      "company_name": "紫光展锐",
+      "category": "其他(core池)",
+      "directions": [
+        "芯片设计",
+        "基带"
+      ],
+      "tier": "A",
+      "career_url": "https://www.unisoc.com/cn/about/join-us",
+      "ats_type": "hotjob",
+      "source": {
+        "base": "https://wecruit.hotjob.cn",
+        "su": "SU650d409e6202cc7d7a295264",
+        "label": "2027届校招"
+      },
+      "enabled": false,
+      "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+      "career_note": "hotjob 接口 405（2026-12-05 实测，疑似限流/租户限制），待重试"
+    },
+    {
+      "company_id": "芯原股份",
+      "company_name": "芯原股份",
+      "category": "其他(core池)",
+      "directions": [
+        "芯片设计",
+        "IP"
+      ],
+      "tier": "B",
+      "career_url": "",
+      "ats_type": "unknown",
+      "source": {
+        "type": "inferred"
+      },
+      "enabled": true,
+      "note": "官网入口待核实；方向来自公开业务线"
+    },
+    {
+      "company_id": "零跑汽车",
+      "company_name": "零跑汽车",
+      "category": "汽车/新能源",
+      "directions": [
+        "嵌入式/控制",
+        "智能驾驶",
+        "三电"
+      ],
+      "tier": "B",
+      "career_url": "https://leapmotor.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://leapmotor.zhiye.com",
+        "portal_id": "85cde9f8-8281-4828-acde-d8586b79e7ac",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "2026-12-05 校招门户核验，152 个岗位"
+    },
+    {
+      "company_id": "蜂巢能源",
+      "company_name": "蜂巢能源",
+      "category": "汽车/新能源",
+      "directions": [
+        "嵌入式/控制",
+        "电池管理"
+      ],
+      "tier": "B",
+      "career_url": "https://svolt.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://svolt.zhiye.com",
+        "portal_id": "23d119ab-8fab-4246-af05-5a8c1218b054",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "2026-12-05 校招门户核验，189 个岗位"
+    },
+    {
+      "company_id": "三一重工",
+      "company_name": "三一重工",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "嵌入式/控制",
+        "机械电子"
+      ],
+      "tier": "B",
+      "career_url": "https://sany.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://sany.zhiye.com",
+        "portal_id": "7570418c-f2b9-4b24-9730-eafb5722454b",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "2026-12-05 校招门户核验，110 个岗位"
+    },
+    {
+      "company_id": "科大讯飞",
+      "company_name": "科大讯飞",
+      "category": "泛技术",
+      "directions": [
+        "C++ SDK/系统软件",
+        "AI"
+      ],
+      "tier": "B",
+      "career_url": "https://iflytek.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://iflytek.zhiye.com",
+        "portal_id": "983d025f-fef9-49c8-9d9f-ceb80414b85a",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "2026-12-05 校招门户核验，121 个岗位"
+    },
+    {
+      "company_id": "潍柴动力",
+      "company_name": "潍柴动力",
+      "category": "汽车/新能源",
+      "directions": [
+        "嵌入式/控制",
+        "动力总成"
+      ],
+      "tier": "B",
+      "career_url": "https://weichai.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://weichai.zhiye.com",
+        "portal_id": "7efdd081-1734-4818-8a9e-d53ddebfef86",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "2026-12-05 校招门户核验，28 个岗位"
+    },
+    {
+      "company_id": "国轩高科",
+      "company_name": "国轩高科",
+      "category": "汽车/新能源",
+      "directions": [
+        "嵌入式/控制",
+        "电池管理"
+      ],
+      "tier": "B",
+      "career_url": "https://gotion.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://gotion.zhiye.com",
+        "portal_id": "a8f12940-2469-4a5a-9e88-f2afc1265c18",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "2026-12-05 校招门户核验，596 个岗位"
+    },
+    {
+      "company_id": "拓荆科技",
+      "company_name": "拓荆科技",
+      "category": "AI芯片/半导体设备",
+      "directions": [
+        "设备控制",
+        "C++ SDK/系统软件"
+      ],
+      "tier": "B",
+      "career_url": "https://piotech.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://piotech.zhiye.com",
+        "portal_id": "de42396c-66f4-44b4-a19c-d9a1af7e6de1",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "2026-12-05 校招门户核验，66 个岗位"
+    },
+    {
+      "company_id": "华海清科",
+      "company_name": "华海清科",
+      "category": "AI芯片/半导体设备",
+      "directions": [
+        "设备控制",
+        "嵌入式/控制"
+      ],
+      "tier": "B",
+      "career_url": "https://hwatsing.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://hwatsing.zhiye.com",
+        "portal_id": "a10c2d1a-d026-4046-84a6-e876338f41b0",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "2026-12-05 校招门户核验，16 个岗位"
+    },
+    {
+      "company_id": "追觅科技",
+      "company_name": "追觅科技",
+      "category": "消费机器人",
+      "directions": [
+        "机器人软件/ROS2",
+        "嵌入式/控制"
+      ],
+      "tier": "B",
+      "career_url": "https://dreame.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://dreame.zhiye.com",
+        "portal_id": "6f8bc4ae-1c7b-4cd5-8949-89c0d1713733",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "2026-12-05 校招门户核验，76 个岗位"
+    },
+    {
+      "company_id": "中科曙光",
+      "company_name": "中科曙光",
+      "category": "泛技术",
+      "directions": [
+        "C++ SDK/系统软件",
+        "AI推理部署"
+      ],
+      "tier": "B",
+      "career_url": "https://sugon.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://sugon.zhiye.com",
+        "portal_id": "3fa39fb7-e7b4-4cab-8e96-c30901ff641d",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "2026-12-05 校招门户核验，174 个岗位"
+    },
+    {
+      "company_id": "亿嘉和",
+      "company_name": "亿嘉和",
+      "category": "工业自动化/机器人",
+      "directions": [
+        "机器人软件/ROS2",
+        "嵌入式/控制"
+      ],
+      "tier": "B",
+      "career_url": "https://yijiahe.zhiye.com/campus",
+      "ats_type": "zhiye",
+      "source": {
+        "base": "https://yijiahe.zhiye.com",
+        "portal_id": "a2e668f7-ab53-46b2-aa18-89b1f9c0a49b",
+        "category": "2",
+        "label": "2027届校招"
+      },
+      "enabled": true,
+      "note": "2026-12-05 校招门户核验，26 个岗位"
     }
-   ]
-  },
-  {
-   "company_id": "新凯来",
-   "company_name": "新凯来",
-   "category": "工业自动化",
-   "directions": [
-    "嵌入式控制"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": null,
-   "enabled": false,
-   "note": "半导体设备厂，MCU 嵌入式岗有真实面经（抖音 2026-09），入口待核验"
-  },
-  {
-   "company_id": "埃夫特",
-   "company_name": "埃夫特",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "机器人本体",
-    "运动控制"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "新松机器人",
-   "company_name": "新松机器人",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "机器人本体",
-    "移动机器人",
-    "运动控制"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "越疆科技",
-   "company_name": "越疆科技",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "协作机器人",
-    "运动控制"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "配天机器人",
-   "company_name": "配天机器人",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "机器人本体",
-    "伺服"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "广州数控",
-   "company_name": "广州数控",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "数控系统",
-    "伺服驱动"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "华中数控",
-   "company_name": "华中数控",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "数控系统",
-    "运动控制"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "台达电子",
-   "company_name": "台达电子",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "伺服",
-    "工控",
-    "电源"
-   ],
-   "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "施耐德电气",
-   "company_name": "施耐德电气",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "工控",
-    "电力电子",
-    "自动化"
-   ],
-   "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "西门子",
-   "company_name": "西门子",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "工控",
-    "自动化",
-    "工业软件"
-   ],
-   "tier": "A",
-   "career_url": "https://jobs.siemens.com/careers",
-   "ats_type": "官网",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线",
-   "career_note": "Siemens Careers Marketplace",
-   "career_checked_at": "2026-12-05"
-  },
-  {
-   "company_id": "罗克韦尔自动化",
-   "company_name": "罗克韦尔自动化",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "工控",
-    "自动化"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "库卡",
-   "company_name": "库卡",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "机器人本体",
-    "运动控制"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "安川电机",
-   "company_name": "安川电机",
-   "category": "工业自动化/机器人",
-   "directions": [
-    "伺服",
-    "机器人本体"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "海柔创新",
-   "company_name": "海柔创新",
-   "category": "移动机器人/AMR",
-   "directions": [
-    "仓储机器人",
-    "运动控制"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "优艾智合",
-   "company_name": "优艾智合",
-   "category": "移动机器人/AMR",
-   "directions": [
-    "AMR",
-    "导航"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "灵动科技",
-   "company_name": "灵动科技",
-   "category": "移动机器人/AMR",
-   "directions": [
-    "AMR",
-    "视觉导航"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "星动纪元",
-   "company_name": "星动纪元",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "人形机器人",
-    "运动控制",
-    "强化学习"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "云深处科技",
-   "company_name": "云深处科技",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "四足机器人",
-    "运动控制"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "开普勒机器人",
-   "company_name": "开普勒机器人",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "人形机器人",
-    "运动控制"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "银河通用",
-   "company_name": "银河通用",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "具身智能",
-    "抓取",
-    "强化学习"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "它石智航",
-   "company_name": "它石智航",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "具身智能",
-    "机器人学习"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "自变量机器人",
-   "company_name": "自变量机器人",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "具身智能",
-    "机器人学习"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "加速进化",
-   "company_name": "加速进化",
-   "category": "具身智能/人形机器人",
-   "directions": [
-    "人形机器人",
-    "运动控制"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "比亚迪",
-   "company_name": "比亚迪",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能驾驶",
-    "车载软件",
-    "三电",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://job.byd.com/portal/pc/#/home",
-   "ats_type": "self-built",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "小米汽车",
-   "company_name": "小米汽车",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能驾驶",
-    "车载软件",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://hr.xiaomi.com/",
-   "ats_type": "self-built",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "长安汽车",
-   "company_name": "长安汽车",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能驾驶",
-    "车载软件"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "吉利汽车",
-   "company_name": "吉利汽车",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能驾驶",
-    "车载软件",
-    "三电"
-   ],
-   "tier": "A",
-   "career_url": "https://campus.geely.com",
-   "ats_type": "moka",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": false,
-   "note": "官网入口待核实；方向来自公开业务线",
-   "career_note": "job.geely.com 为 ats-apply 平台：部门接口可用，岗位接口返回加密串，适配需逆向前端",
-   "career_checked_at": "2026-12-05"
-  },
-  {
-   "company_id": "长城汽车",
-   "company_name": "长城汽车",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能驾驶",
-    "车载软件"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "奇瑞汽车",
-   "company_name": "奇瑞汽车",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能驾驶",
-    "车载软件"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "上汽集团",
-   "company_name": "上汽集团",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能驾驶",
-    "车载软件"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "广汽集团",
-   "company_name": "广汽集团",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能驾驶",
-    "车载软件"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "一汽集团",
-   "company_name": "一汽集团",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能驾驶",
-    "车载软件"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "江淮汽车",
-   "company_name": "江淮汽车",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能驾驶",
-    "车载软件"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "赛力斯",
-   "company_name": "赛力斯",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能驾驶",
-    "车载软件"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "商汤绝影",
-   "company_name": "商汤绝影",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "智能座舱",
-    "感知"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "速腾聚创",
-   "company_name": "速腾聚创",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "激光雷达",
-    "光学",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://app.mokahr.com/campus-recruitment/robosense/69887#/jobs",
-   "ats_type": "moka",
-   "source": {
-    "url": "https://app.mokahr.com/campus-recruitment/robosense/69887#/jobs"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
-   "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）"
-  },
-  {
-   "company_id": "图达通",
-   "company_name": "图达通",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "激光雷达",
-    "光学"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "亮道智能",
-   "company_name": "亮道智能",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "激光雷达",
-    "感知"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "四维图新",
-   "company_name": "四维图新",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "高精地图",
-    "定位"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "寒武纪",
-   "company_name": "寒武纪",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "AI芯片",
-    "算子",
-    "编译"
-   ],
-   "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "壁仞科技",
-   "company_name": "壁仞科技",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "GPU",
-    "算子",
-    "编译"
-   ],
-   "tier": "A",
-   "career_url": "https://app.mokahr.com/campus-recruitment/biren/44727#/jobs",
-   "ats_type": "moka",
-   "source": {
-    "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/jobs"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
-   "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）"
-  },
-  {
-   "company_id": "摩尔线程",
-   "company_name": "摩尔线程",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "GPU",
-    "算子",
-    "图形"
-   ],
-   "tier": "A",
-   "career_url": "https://mthreads.zhiye.com/campus",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://mthreads.zhiye.com",
-    "portal_id": "c8f6f7cb-550c-4c3b-967b-8b3beef6b87a",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "摩尔线程校招门户已核实：64 岗（2026-12-05 探针）"
-  },
-  {
-   "company_id": "沐曦集成电路",
-   "company_name": "沐曦集成电路",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "GPU",
-    "算子"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "天数智芯",
-   "company_name": "天数智芯",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "GPU",
-    "算子"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "昆仑芯",
-   "company_name": "昆仑芯",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "AI芯片",
-    "算子",
-    "推理部署"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "后摩智能",
-   "company_name": "后摩智能",
-   "category": "AI芯片/边缘计算",
-   "directions": [
-    "存算一体",
-    "算子"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "影石创新",
-   "company_name": "影石创新",
-   "category": "智能硬件/无人机",
-   "directions": [
-    "嵌入式",
-    "图像",
-    "云台"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "道通智能",
-   "company_name": "道通智能",
-   "category": "智能硬件/无人机",
-   "directions": [
-    "无人机",
-    "嵌入式",
-    "视觉"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "科沃斯",
-   "company_name": "科沃斯",
-   "category": "智能硬件/消费机器人",
-   "directions": [
-    "扫地机器人",
-    "SLAM",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://hr.ecovacs.cn/",
-   "ats_type": "官网",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线",
-   "career_note": "科沃斯机器人 HR 官网",
-   "career_checked_at": "2026-12-05"
-  },
-  {
-   "company_id": "石头科技",
-   "company_name": "石头科技",
-   "category": "智能硬件/消费机器人",
-   "directions": [
-    "扫地机器人",
-    "SLAM",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://roborock.zhiye.com/campus",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://roborock.zhiye.com",
-    "portal_id": "aa47ce81-de7c-460b-b8b9-0330054edde7",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "石头科技校招门户已核实：41 岗（2026-12-05 探针）"
-  },
-  {
-   "company_id": "九号公司",
-   "company_name": "九号公司",
-   "category": "智能硬件/消费机器人",
-   "directions": [
-    "平衡车",
-    "嵌入式",
-    "电机控制"
-   ],
-   "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "云鲸智能",
-   "company_name": "云鲸智能",
-   "category": "智能硬件/消费机器人",
-   "directions": [
-    "扫地机器人",
-    "SLAM"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "添可智能",
-   "company_name": "添可智能",
-   "category": "智能硬件/消费机器人",
-   "directions": [
-    "清洁电器",
-    "嵌入式"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "万东医疗",
-   "company_name": "万东医疗",
-   "category": "医疗AI/医疗设备",
-   "directions": [
-    "医学影像",
-    "嵌入式"
-   ],
-   "tier": "C",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "推想医疗",
-   "company_name": "推想医疗",
-   "category": "医疗AI/医疗设备",
-   "directions": [
-    "医学影像AI",
-    "算法"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "深睿医疗",
-   "company_name": "深睿医疗",
-   "category": "医疗AI/医疗设备",
-   "directions": [
-    "医学影像AI",
-    "算法"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "联影智能",
-   "company_name": "联影智能",
-   "category": "医疗AI/医疗设备",
-   "directions": [
-    "医学影像AI",
-    "算法"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "微创医疗",
-   "company_name": "微创医疗",
-   "category": "医疗AI/医疗设备",
-   "directions": [
-    "医疗器械",
-    "嵌入式"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "海康威视",
-   "company_name": "海康威视",
-   "category": "其他(core池)",
-   "directions": [
-    "机器视觉",
-    "嵌入式",
-    "算法"
-   ],
-   "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "大华股份",
-   "company_name": "大华股份",
-   "category": "其他(core池)",
-   "directions": [
-    "机器视觉",
-    "嵌入式",
-    "算法"
-   ],
-   "tier": "A",
-   "career_url": "https://dahua.zhiye.com/",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://dahua.zhiye.com",
-    "portal_id": "e8b792c8-cd4f-4d21-bfb4-8c6607934c1b",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "大华校招门户已核实：127 岗（2026-12-05 探针）"
-  },
-  {
-   "company_id": "新华三",
-   "company_name": "新华三",
-   "category": "其他(core池)",
-   "directions": [
-    "网络",
-    "云计算",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://h3c.zhiye.com/",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://h3c.zhiye.com",
-    "portal_id": "c133e2e1-494c-473f-a272-d7df808e8a59",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "新华三校招门户已核实：78 岗（2026-12-05 探针）"
-  },
-  {
-   "company_id": "浪潮信息",
-   "company_name": "浪潮信息",
-   "category": "其他(core池)",
-   "directions": [
-    "服务器",
-    "AI Infra",
-    "系统"
-   ],
-   "tier": "A",
-   "career_url": "http://career.inspur.com/campus2027/",
-   "ats_type": "self-built",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "联想",
-   "company_name": "联想",
-   "category": "其他(core池)",
-   "directions": [
-    "终端",
-    "服务器",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://jobs.lenovo.com/",
-   "ats_type": "官网",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线",
-   "career_note": "联想招聘官网",
-   "career_checked_at": "2026-12-05"
-  },
-  {
-   "company_id": "小米集团",
-   "company_name": "小米集团",
-   "category": "其他(core池)",
-   "directions": [
-    "终端",
-    "嵌入式",
-    "AI"
-   ],
-   "tier": "A",
-   "career_url": "https://hr.xiaomi.com/",
-   "ats_type": "self-built",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "OPPO",
-   "company_name": "OPPO",
-   "category": "其他(core池)",
-   "directions": [
-    "终端",
-    "影像算法",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://careers.oppo.com/",
-   "ats_type": "官网",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线",
-   "career_note": "OPPO 招聘官网",
-   "career_checked_at": "2026-12-05"
-  },
-  {
-   "company_id": "vivo",
-   "company_name": "vivo",
-   "category": "其他(core池)",
-   "directions": [
-    "终端",
-    "影像算法",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://vivo.zhiye.com/campus",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://vivo.zhiye.com",
-    "portal_id": "18bea182-fcc3-462d-b161-af42a1674a2f",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "荣耀",
-   "company_name": "荣耀",
-   "category": "其他(core池)",
-   "directions": [
-    "终端",
-    "影像算法",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://www.honor.com/cn/career/",
-   "ats_type": "self-built",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "传音控股",
-   "company_name": "传音控股",
-   "category": "其他(core池)",
-   "directions": [
-    "终端",
-    "影像算法"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "歌尔股份",
-   "company_name": "歌尔股份",
-   "category": "其他(core池)",
-   "directions": [
-    "声学",
-    "光学",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://www.hotjob.cn/wt/GoerTek/web/index",
-   "ats_type": "hotjob",
-   "source": {
-    "base": "https://goertek.hotjob.cn",
-    "su": "SU65dd9ebd1c240e4b11c4f491"
-   },
-   "enabled": true,
-   "note": "歌尔校招门户已核实：12 岗（2026-12-05 探针）",
-   "career_note": "热招 GoerTek 门户",
-   "career_checked_at": "2026-12-05"
-  },
-  {
-   "company_id": "舜宇光学",
-   "company_name": "舜宇光学",
-   "category": "其他(core池)",
-   "directions": [
-    "光学",
-    "车载镜头",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://app.mokahr.com/campus-recruitment/sunnyoptical/98169#/jobs",
-   "ats_type": "moka",
-   "source": {
-    "url": "https://app.mokahr.com/campus-recruitment/sunnyoptical/98169#/jobs",
-    "label": "校招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（2026-12-05）：官网加入我们→moka 分享链解析出的校招站，必须带 #/jobs；8 岗",
-   "career_note": "sunny.zhiye.com 与 m 站均为 JS 壳（无 API 请求、无 portalId），真实入口待查"
-  },
-  {
-   "company_id": "欧菲光",
-   "company_name": "欧菲光",
-   "category": "其他(core池)",
-   "directions": [
-    "光学",
-    "摄像头模组"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "立讯精密",
-   "company_name": "立讯精密",
-   "category": "其他(core池)",
-   "directions": [
-    "精密制造",
-    "自动化",
-    "嵌入式"
-   ],
-   "tier": "A",
-   "career_url": "https://www.luxshare-ict.com/careers.html",
-   "ats_type": "self-built",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "汇顶科技",
-   "company_name": "汇顶科技",
-   "category": "其他(core池)",
-   "directions": [
-    "芯片",
-    "指纹识别",
-    "嵌入式"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "中芯国际",
-   "company_name": "中芯国际",
-   "category": "其他(core池)",
-   "directions": [
-    "半导体制造",
-    "工艺"
-   ],
-   "tier": "A",
-   "career_url": "https://smics.zhiye.com/campus",
-   "ats_type": "html_list",
-   "source": {
-    "url": "https://smics.zhiye.com/campus",
-    "base": "https://smics.zhiye.com",
-    "label": "2027届校招",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "已核验（2026-12-05）：服务端渲染列表页（10 行/页），适配器 html_list 解析 span[类别/职位名/学历/城市]",
-   "career_note": "smics.zhiye.com 与 m.zhiye.com/campus.html 均为壳页（无 API 请求），真实入口待查"
-  },
-  {
-   "company_id": "长鑫存储",
-   "company_name": "长鑫存储",
-   "category": "其他(core池)",
-   "directions": [
-    "存储芯片",
-    "工艺"
-   ],
-   "tier": "A",
-   "career_url": "https://cxmt.zhiye.com/",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://cxmt.zhiye.com",
-    "portal_id": "9efe42b3-80e4-4609-97e8-4e0707dcef94",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "长鑫存储校招门户已核实：201 岗（2026-12-05 探针）"
-  },
-  {
-   "company_id": "长江存储",
-   "company_name": "长江存储",
-   "category": "其他(core池)",
-   "directions": [
-    "存储芯片",
-    "工艺"
-   ],
-   "tier": "A",
-   "career_url": "https://ymtc.zhiye.com/",
-   "ats_type": "zhiye",
-   "source": {
-    "base": "https://ymtc.zhiye.com",
-    "portal_id": "f68c96b6-e80f-4f71-8bbb-9da2cff3a164",
-    "category": "2"
-   },
-   "enabled": true,
-   "note": "长江存储校招门户已核实：106 岗（2026-12-05 探针）"
-  },
-  {
-   "company_id": "北方华创",
-   "company_name": "北方华创",
-   "category": "其他(core池)",
-   "directions": [
-    "半导体设备",
-    "工艺"
-   ],
-   "tier": "A",
-   "career_url": "https://career.naura.com/",
-   "ats_type": "官网",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线",
-   "career_note": "北方华创招聘官网",
-   "career_checked_at": "2026-12-05"
-  },
-  {
-   "company_id": "中微公司",
-   "company_name": "中微公司",
-   "category": "其他(core池)",
-   "directions": [
-    "半导体设备",
-    "工艺"
-   ],
-   "tier": "A",
-   "career_url": "https://app.mokahr.com/campus-recruitment/amec/146254#/jobs",
-   "ats_type": "moka",
-   "source": {
-    "url": "https://app.mokahr.com/campus-recruitment/amec/146254#/jobs"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线",
-   "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）",
-   "career_checked_at": "2026-12-05"
-  },
-  {
-   "company_id": "澜起科技",
-   "company_name": "澜起科技",
-   "category": "其他(core池)",
-   "directions": [
-    "芯片设计",
-    "高速接口"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  },
-  {
-   "company_id": "兆易创新",
-   "company_name": "兆易创新",
-   "category": "其他(core池)",
-   "directions": [
-    "芯片设计",
-    "MCU",
-    "存储"
-   ],
-   "tier": "A",
-   "career_url": "https://app.mokahr.com/campus-recruitment/gigadevice/92215#/jobs",
-   "ats_type": "moka",
-   "source": {
-    "url": "https://app.mokahr.com/campus-recruitment/gigadevice/92215#/jobs"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
-   "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）"
-  },
-  {
-   "company_id": "紫光展锐",
-   "company_name": "紫光展锐",
-   "category": "其他(core池)",
-   "directions": [
-    "芯片设计",
-    "基带"
-   ],
-   "tier": "A",
-   "career_url": "https://www.unisoc.com/cn/about/join-us",
-   "ats_type": "self-built",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
-  },
-  {
-   "company_id": "芯原股份",
-   "company_name": "芯原股份",
-   "category": "其他(core池)",
-   "directions": [
-    "芯片设计",
-    "IP"
-   ],
-   "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
-   "source": {
-    "type": "inferred"
-   },
-   "enabled": true,
-   "note": "官网入口待核实；方向来自公开业务线"
-  }
- ],
- "_sources": [
-  "入口批量核验来源：腾讯文档智能表「2027届秋招内推汇总」DY3pHYkNvb0ZRSHdi（硬件&机器人/智驾&新能源/实习内推，2026-11-10 抓取）；已剥离内推码，只登记官方入口"
- ]
+  ],
+  "_sources": [
+    "入口批量核验来源：腾讯文档智能表「2027届秋招内推汇总」DY3pHYkNvb0ZRSHdi（硬件&机器人/智驾&新能源/实习内推，2026-11-10 抓取）；已剥离内推码，只登记官方入口"
+  ]
 }

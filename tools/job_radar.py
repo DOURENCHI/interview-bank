@@ -549,9 +549,11 @@ def scan_hotjob(site: dict) -> list:
     api = f"{base}/wecruit/positionInfo/listPosition/{su}?iSaJAx=isAjax&request_locale=zh_CN"
     out, page = [], 1
     while page <= 20:                      # 上限 20 页 × 10，防失控
-        r = s.post(api, data={"recruitType": site.get("recruit_type", 1),
-                              "currentPage": page, "pageSize": 10,
-                              "coordinateLat": "", "coordinateLng": ""}, timeout=25)
+        params = {"recruitType": site.get("recruit_type", 1), "currentPage": page,
+                  "pageSize": 10, "coordinateLat": "", "coordinateLng": ""}
+        r = s.post(api, data=params, timeout=25)
+        if r.status_code == 405:              # 部分租户只认 GET（如立讯、紫光展锐）
+            r = s.get(api, params=params, timeout=25)
         pf = ((r.json().get("data") or {}).get("pageForm") or {})
         data = pf.get("pageData") or []
         if not data:
