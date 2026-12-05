@@ -2705,6 +2705,27 @@ function weekStart(ts){
 }
 const MODQ = {}; DATA.forEach(q => (MODQ[q.module] = MODQ[q.module] || []).push(q));
 const QBY = {}; DATA.forEach(q => QBY[q.id] = q);
+
+// 岗位雷达（RADAR）体积最大且只有首页/岗位页用，延迟到需要时再注入 radar-data.js
+var RADAR = {updated: null, sources: [], pool_stats: {}, family_stats: {}, class_stats: {}, class_basis_stats: {}, jobs: []};
+var _radarState = 'idle';
+function ensureRadar(){
+  if (_radarState !== 'idle') return;
+  _radarState = 'loading';
+  var s = document.createElement('script');
+  s.src = 'radar-data.js';
+  s.onload = function(){
+    Object.assign(RADAR, window.__RADAR__ || {});
+    _radarState = 'ready';
+    repaintForRadar();
+  };
+  s.onerror = function(){ _radarState = 'idle'; };
+  document.head.appendChild(s);
+}
+function repaintForRadar(){
+  if (curView === 'jobs') { renderRadar(); renderCompanies(); renderJobs(); }
+  if (curView === 'home') { renderHome(); renderAnalysisSum(); }
+}
 const isDue = id => {
   const r = review[id];
   if (!r || r.g <= 2) return false;
@@ -3176,9 +3197,9 @@ function showView(v){
     s.classList.toggle('on', s.id === 'view-' + v));
   document.querySelectorAll('.tab').forEach(t =>
     t.classList.toggle('on', t.dataset.v === v));
-  if (v === 'home') renderHome();
+  if (v === 'home') { renderHome(); ensureRadar(); }
   if (v === 'train') renderTrain();
-  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); }
+  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); ensureRadar(); }
   if (v === 'rep') { renderRep(); renderTut(); renderLoop(); renderProj(); renderHealth(); }
   if (v === 'home') { renderAnalysisSum(); }
   // 回到题库时保留筛选（syncURL 负责序列化），其它视图只留 #视图名

@@ -2809,6 +2809,27 @@ function weekStart(ts){
 }
 const MODQ = {}; DATA.forEach(q => (MODQ[q.module] = MODQ[q.module] || []).push(q));
 const QBY = {}; DATA.forEach(q => QBY[q.id] = q);
+
+// 岗位雷达（RADAR）体积最大且只有首页/岗位页用，延迟到需要时再注入 radar-data.js
+var RADAR = {updated: null, sources: [], pool_stats: {}, family_stats: {}, class_stats: {}, class_basis_stats: {}, jobs: []};
+var _radarState = 'idle';
+function ensureRadar(){
+  if (_radarState !== 'idle') return;
+  _radarState = 'loading';
+  var s = document.createElement('script');
+  s.src = 'radar-data.js';
+  s.onload = function(){
+    Object.assign(RADAR, window.__RADAR__ || {});
+    _radarState = 'ready';
+    repaintForRadar();
+  };
+  s.onerror = function(){ _radarState = 'idle'; };
+  document.head.appendChild(s);
+}
+function repaintForRadar(){
+  if (curView === 'jobs') { renderRadar(); renderCompanies(); renderJobs(); }
+  if (curView === 'home') { renderHome(); renderAnalysisSum(); }
+}
 const isDue = id => {
   const r = review[id];
   if (!r || r.g <= 2) return false;
@@ -3280,9 +3301,9 @@ function showView(v){
     s.classList.toggle('on', s.id === 'view-' + v));
   document.querySelectorAll('.tab').forEach(t =>
     t.classList.toggle('on', t.dataset.v === v));
-  if (v === 'home') renderHome();
+  if (v === 'home') { renderHome(); ensureRadar(); }
   if (v === 'train') renderTrain();
-  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); }
+  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); ensureRadar(); }
   if (v === 'rep') { renderRep(); renderTut(); renderLoop(); renderProj(); renderHealth(); }
   if (v === 'home') { renderAnalysisSum(); }
   // 回到题库时保留筛选（syncURL 负责序列化），其它视图只留 #视图名
@@ -4962,7 +4983,6 @@ def main() -> int:
               ("PROFILES", json.dumps(profiles, ensure_ascii=False, separators=(",", ":"))),
               ("JOBS_SEED", json.dumps(jobs, ensure_ascii=False, separators=(",", ":"))),
               ("HQ_CITY", json.dumps(hqc, ensure_ascii=False, separators=(",", ":"))),
-              ("RADAR", json.dumps(radar, ensure_ascii=False, separators=(",", ":"))),
               ("POOL", json.dumps(pool, ensure_ascii=False, separators=(",", ":"))),
               ("NC", json.dumps(nc, ensure_ascii=False, separators=(",", ":"))),
               ("TUT", json.dumps(tut, ensure_ascii=False, separators=(",", ":"))),
@@ -4971,6 +4991,11 @@ def main() -> int:
     data_js = "// 由 tools/build.py 生成，勿手改\n" + \
               "\n".join("const %s = %s;" % (k, v) for k, v in _pairs) + "\n"
     (DIST / "bank-data.js").write_text(data_js, encoding="utf-8")
+    # 岗位雷达单独一个文件：题库首屏不依赖它，进入首页/岗位页时再注入
+    (DIST / "radar-data.js").write_text(
+        "// 由 tools/build.py 生成，勿手改\nwindow.__RADAR__ = "
+        + json.dumps(radar, ensure_ascii=False, separators=(",", ":")) + ";\n",
+        encoding="utf-8")
     # A1 FSRS：vendored ts-fsrs 5.4.2 UMD 进 dist（window.FSRS），bank.html 在 bank-data.js 之前加载
     shutil.copy2(Path(__file__).resolve().parent.parent / "vendor" / "ts-fsrs" / "dist_index.umd.js",
                  DIST / "fsrs-5.4.2.umd.js")
@@ -5020,7 +5045,7 @@ def main() -> int:
     sw = f"""// 由 tools/build.py 生成，勿手改；版本 {ver}
 const V = "{ver}";
 self.addEventListener("install", e => {{
-  e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./fsrs-5.4.2.umd.js"])));
+  e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./radar-data.js", "./fsrs-5.4.2.umd.js"])));
   self.skipWaiting();
 }});
 self.addEventListener("activate", e => {{
