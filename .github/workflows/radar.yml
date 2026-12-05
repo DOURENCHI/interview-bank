@@ -27,9 +27,20 @@ jobs:
       - name: 扫描官方招聘门户（低频只读）
         run: python tools/job_radar.py --scan
 
-      - name: 有变化才提交
+      - name: 有变化才提交；快照变了就连带重建产物
+        env:
+          PYTHONIOENCODING: utf-8
         run: |
           git config user.name "radar-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add sources/jobs_radar.json sources/radar_report.md
-          git diff --cached --quiet || (git commit -m "radar: 岗位雷达每日快照 $(date -u +%F)" && git push)
+          if ! git diff --quiet -- sources/jobs_radar.json; then
+            echo "快照有变化 → 重建 dist/"
+            python tools/build.py
+            git add sources/jobs_radar.json sources/radar_report.md dist/
+            git commit -m "radar+build: 快照与产物 $(date -u +%F)"
+            git push
+          else
+            echo "快照无变化 → 只提报告（如有）"
+            git add sources/radar_report.md
+            git diff --cached --quiet || (git commit -m "radar: 报告 $(date -u +%F)" && git push)
+          fi

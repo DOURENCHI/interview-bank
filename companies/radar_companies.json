@@ -265,35 +265,6 @@
    "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
   },
   {
-   "company_id": "momenta_mstar顶才计划",
-   "company_name": "Momenta",
-   "category": "自动驾驶/智能驾驶",
-   "directions": [
-    "推理部署",
-    "端到端大模型"
-   ],
-   "tier": "A",
-   "career_url": "https://www.momenta.cn/join.html",
-   "ats_type": "self-built",
-   "source": {
-    "url": "https://momenta.jobs.feishu.cn/campus",
-    "label": "Mstar 顶才计划",
-    "type_label": "校招"
-   },
-   "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
-   "extra_sources": [
-    {
-     "source": {
-      "url": "https://momenta.jobs.feishu.cn/s/yRixGuzh874",
-      "label": "27届暑期实习",
-      "type_label": "实习"
-     },
-     "note": "智能表核验 2026-11-10"
-    }
-   ]
-  },
-  {
    "company_id": "地平线",
    "company_name": "地平线",
    "category": "自动驾驶/智能驾驶",
@@ -1572,13 +1543,14 @@
     "嵌入式"
    ],
    "tier": "A",
-   "career_url": "https://www.robosense.cn/about/joinus",
-   "ats_type": "self-built",
+   "career_url": "https://app.mokahr.com/campus-recruitment/robosense/69887#/jobs",
+   "ats_type": "moka",
    "source": {
-    "type": "inferred"
+    "url": "https://app.mokahr.com/campus-recruitment/robosense/69887#/jobs"
    },
    "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+   "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）"
   },
   {
    "company_id": "图达通",
@@ -1659,13 +1631,14 @@
     "编译"
    ],
    "tier": "A",
-   "career_url": "https://www.birentech.com/join/",
-   "ats_type": "self-built",
+   "career_url": "https://app.mokahr.com/campus-recruitment/biren/44727#/jobs",
+   "ats_type": "moka",
    "source": {
-    "type": "inferred"
+    "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/jobs"
    },
    "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+   "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）"
   },
   {
    "company_id": "摩尔线程",
@@ -2340,14 +2313,14 @@
     "工艺"
    ],
    "tier": "A",
-   "career_url": "http://www.amec-inc.com/index/Lists/index/catid/100.html",
-   "ats_type": "官网",
+   "career_url": "https://app.mokahr.com/campus-recruitment/amec/146254#/jobs",
+   "ats_type": "moka",
    "source": {
-    "type": "inferred"
+    "url": "https://app.mokahr.com/campus-recruitment/amec/146254#/jobs"
    },
    "enabled": true,
    "note": "官网入口待核实；方向来自公开业务线",
-   "career_note": "招贤纳士页",
+   "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）",
    "career_checked_at": "2026-12-05"
   },
   {
@@ -2377,13 +2350,14 @@
     "存储"
    ],
    "tier": "A",
-   "career_url": "https://www.gigadevice.com.cn/about/career",
-   "ats_type": "self-built",
+   "career_url": "https://app.mokahr.com/campus-recruitment/gigadevice/92215#/jobs",
+   "ats_type": "moka",
    "source": {
-    "type": "inferred"
+    "url": "https://app.mokahr.com/campus-recruitment/gigadevice/92215#/jobs"
    },
    "enabled": true,
-   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
+   "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线",
+   "career_note": "2026-12-05 发现器从官网抽出 moka 门户，已接 JD 直抓（待抽检）"
   },
   {
    "company_id": "紫光展锐",

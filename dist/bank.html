@@ -372,6 +372,16 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .rcard2 .rh{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .rcard2 .rt{font-size:14.5px;font-weight:600;margin:2px 0;line-height:1.5}
 .rcard2 small{display:block;color:var(--muted);font-size:11.5px;margin-bottom:6px;line-height:1.6}
+.pipe{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:10px 0 2px}
+.pipe .ps{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;
+  padding:2px 10px;font-size:12.5px;background:var(--paper);cursor:pointer;color:var(--tx)}
+.pipe .ps b{font-size:14px}
+.pipe .ps.on{border-color:var(--accent);background:var(--soft);color:var(--accent)}
+.pipe .arw{color:var(--muted);font-size:12px}
+.pipe .pmeta{margin-left:auto;font-size:12px;color:var(--muted)}
+.pstage.on{border-color:var(--accent);color:var(--accent)}
+html[data-theme=dark] .pipe .ps{background:#1f242a}
+html[data-theme=dark] .pipe .ps.on{background:#26313b}
 /* ---- V1.8 公司 & 岗位总览（全部公司 / 校招·实习分类） ---- */
 .cstat{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 14px}
 .cstat .scard{flex:1 1 140px}
@@ -423,6 +433,12 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .conf.low{color:var(--muted)} .conf.none{color:var(--red)}
 .cjobrow.hs-saved,.cjobrow.hs-dismissed{opacity:.68}
 .cjobrow.hs-dismissed .jt{text-decoration:line-through;text-decoration-color:#c9bda0}
+.rechead{font-size:12.5px;font-weight:600;color:var(--ink);margin:10px 0 6px}
+.recitem{display:flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;margin-bottom:6px;background:var(--card);font-size:13px;flex-wrap:wrap}
+.recitem b{font-weight:600;flex:1;min-width:180px}
+.recitem .pid{font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+.recitem .rnum{font-size:12px;color:var(--muted)}
+html[data-theme=dark] .recitem{background:#191d22;border-color:#2a3038}
 .cempty{font-size:12.5px;color:var(--muted);padding:10px 2px}
 /* ---- V2.2 模块折叠壳（岗位 tab 每块默认收起，展开后再看内部表格） ---- */
 .cshell{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;overflow:hidden}
@@ -714,7 +730,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
   <div class="quick" id="h_quick"></div>
   <div class="hgrid">
     <div class="panel"><h3>今日训练任务 <span class="hint2" id="h_task_meta" style="font-weight:400"></span></h3>
-      <div id="h_tasks"></div><div id="h_week" class="hweek"></div></div>
+      <div id="h_rec"></div><div id="h_tasks"></div><div id="h_week" class="hweek"></div></div>
     <div class="panel"><h3>岗位训练进度 <span class="hint2" style="font-weight:400">按真实校招 JD 模板</span></h3><div id="h_profs"></div></div>
   </div>
   <div class="hgrid">
@@ -1048,23 +1064,9 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
     <div class="cbody">
       <div class="mnote">资格先出局 → 再看相关度 → 最后看证据，不做「匹配度 75%」这种加权。
         四类卡片只统计<b>已收藏岗位</b>（想去投的才值得决策）；点卡片筛下方列表。</div>
+      <div class="pipe" id="decide_pipe"></div>
       <div class="dgrid" id="decide_cards"></div>
       <div id="decide_fams"></div>
-      <details id="jobform">
-        <summary>➕ 添加岗位（人工登记，存本机浏览器，随备份导出）</summary>
-        <div style="display:flex;flex-direction:column;gap:8px;padding:8px 0">
-          <div class="jrow">
-            <input id="j_co" placeholder="公司 *">
-            <input id="j_ti" placeholder="岗位名称 *">
-            <input id="j_city" placeholder="城市">
-            <select id="j_ty"><option>校招</option><option>实习</option><option>社招</option></select>
-            <input id="j_url" placeholder="JD 链接（官网/招聘页）">
-          </div>
-          <textarea id="j_jd" placeholder="粘贴 JD 原文，用于技能匹配分析（命中 C++/Linux/部署/ROS2/感知等技能表，对照你的题库自评数据给出缺口判断）" style="min-height:110px;font:14px/1.7 inherit;color:var(--tx);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 12px;outline:none;resize:vertical"></textarea>
-          <div class="mrow"><button id="j_save" style="padding:7px 18px">保存岗位</button>
-            <span class="rnum">点一条已收藏岗位展开「JD → 题库」匹配分析</span></div>
-        </div>
-      </details>
       <div class="jfilter" id="jobfilter">
         <span class="flab">适配</span>
         <button class="chip on" data-jf="rel" data-v="all">全部</button>
@@ -1774,9 +1776,11 @@ function qText(q){  // 正文纯文本按需生成并缓存（不再随数据下
     hit.sort((a, b) => sc(a) - sc(b));
   }
 
-  list.innerHTML = hit.map(card).join('');
+  // 增量渲染：先出前 100 题，底部「加载更多」继续追加（2041 题全量建 DOM 会卡）
+  const STEP = 100;
+  LASTHIT = hit; fcur = -1; shown = Math.min(STEP, hit.length);
+  list.innerHTML = hit.slice(0, shown).map(card).join('') + moreBar(hit.length);
   syncBatch();
-  LASTHIT = hit; fcur = -1;
   $('empty').style.display = hit.length ? 'none' : 'block';
   // 搜索/筛选时自动展开，省一次点击；自测模式下不展开，先自己答
   if (!SELFTEST && (kw || mod || pri || st || sub || dif || onlyW || coDef || rlDef || corpFilter || OPEN_ALL)) {
@@ -2232,7 +2236,7 @@ function backupPayload(){
     counts: {review: Object.keys(review).length, wrong: wrong.size,
              hist: hist.length, jobs: jobs.length, fsrs: Object.keys(fsrsCards).length,
              dismiss: [...loadDismiss()].length},
-    data: {wrong: [...wrong], review, hist, jobs, fsrs: fsrsSave(), dismiss: [...loadDismiss()]}
+    data: {wrong: [...wrong], review, hist, jobs, fsrs: fsrsSave(), dismiss: [...loadDismiss()], pipe: loadPipe()}
   };
 }
 $('exp').addEventListener('click', () => {
@@ -2245,7 +2249,7 @@ $('exp').addEventListener('click', () => {
 
 // 校验 + 归一化：返回 {errs, warns, review, wrong, hist, jobs, dismiss, ver}
 function parseBackup(text){
-  const out = {errs: [], warns: [], review: {}, wrong: [], hist: [], jobs: [], fsrs: {}, dismiss: [], ver: 0};
+  const out = {errs: [], warns: [], review: {}, wrong: [], hist: [], jobs: [], fsrs: {}, dismiss: [], pipe: {}, ver: 0};
   let d;
   try { d = JSON.parse(text); } catch { out.errs.push('不是合法 JSON'); return out; }
   if (!d || typeof d !== 'object' || Array.isArray(d)) { out.errs.push('顶层不是对象'); return out; }
@@ -2276,6 +2280,12 @@ function parseBackup(text){
     if (!Array.isArray(data.jobs)) out.errs.push('jobs 应为数组');
     else out.jobs = data.jobs.filter(j => j && typeof j === 'object' && (j.company || j.title));
   }
+  if (data.pipe != null) {
+    if (typeof data.pipe !== 'object' || Array.isArray(data.pipe)) out.errs.push('pipe 应为对象');
+    else Object.entries(data.pipe).forEach(([k, v]) => {
+      if (v && typeof v === 'object' && typeof v.stage === 'string') out.pipe[k] = v;
+    });
+  }
   if (data.dismiss != null && Array.isArray(data.dismiss)) {
     out.dismiss = data.dismiss.filter(k => typeof k === 'string');
   }
@@ -2294,6 +2304,38 @@ function parseBackup(text){
 
 const jobKeyOf = j => j.id || j.key || ((j.company || '') + '|' + (j.title || ''));
 
+// ---- 投递漏斗（人工维护，只存本机；键 = jobKeyOf(job)，与收藏列表解耦） ----
+const PIPE_KEY = 'ib_pipe_v1';
+const PIPE_STAGES = [
+  {k: 'applied', label: '已投'},
+  {k: 'written', label: '笔试'},
+  {k: 'i1', label: '一面'},
+  {k: 'i2', label: '二面'},
+  {k: 'offer', label: 'Offer'},
+  {k: 'rej', label: '挂了'},
+];
+const PIPE_LABEL = Object.fromEntries(PIPE_STAGES.map(s => [s.k, s.label]));
+function loadPipe(){ try { return JSON.parse(localStorage.getItem(PIPE_KEY) || '{}'); } catch { return {}; } }
+function pipeOf(job){ const p = loadPipe()[jobKeyOf(job)]; return p ? p.stage : ''; }
+function pipeEvents(job){ const p = loadPipe()[jobKeyOf(job)]; return (p && p.events) || []; }
+function setPipe(job, stage){
+  const all = loadPipe(), key = jobKeyOf(job);
+  const cur = all[key] || {stage: '', events: []};
+  if (!stage) delete all[key];
+  else {
+    if (cur.stage !== stage) cur.events = (cur.events || []).concat([{s: stage, d: new Date().toISOString().slice(0, 10)}]);
+    cur.stage = stage;
+    all[key] = cur;
+  }
+  lsSet(PIPE_KEY, all);
+  renderJobs();
+}
+function pipeCounts(jobs){
+  const cnt = Object.fromEntries(PIPE_STAGES.map(s => [s.k, 0]));
+  jobs.forEach(j => { const st = pipeOf(j); if (st && cnt[st] !== undefined) cnt[st] += 1; });
+  return cnt;
+}
+
 function planImport(p){
   const revAdd = [], revUpd = [];
   Object.entries(p.review).forEach(([id, v]) => {
@@ -2309,7 +2351,13 @@ function planImport(p){
   const dis = loadDismiss();
   const disAdd = p.dismiss.filter(k => !dis.has(k));
   const fsrsAdd = Object.keys(p.fsrs).filter(id => !fsrsCards[id]);
-  return {revAdd, revUpd, wrongAdd, jobsAdd, histAdd, fsrsAdd, disAdd};
+  const curPipe = loadPipe();
+  const pipeAdd = Object.keys(p.pipe).filter(k => {
+    const a = curPipe[k], b = p.pipe[k];
+    if (!a || !b) return true;
+    return (b.events || []).length > (a.events || []).length;
+  });
+  return {revAdd, revUpd, wrongAdd, jobsAdd, histAdd, fsrsAdd, disAdd, pipeAdd};
 }
 
 $('impb').addEventListener('click', () => $('imp').click());
@@ -2330,7 +2378,8 @@ $('imp').addEventListener('change', e => {
       + `· FSRS 排程：新增 ${plan.fsrsAdd.length} 条\n`
       + `· 岗位：新增 ${plan.jobsAdd.length} 个\n`
       + `· 训练记录：新增 ${plan.histAdd.length} 条\n`
-      + `· 忽略清单：新增 ${plan.disAdd.length} 条`
+      + `· 忽略清单：新增 ${plan.disAdd.length} 条\n`
+      + `· 投递进度：新增/更新 ${plan.pipeAdd.length} 条`
       + warn + `\n\n确定导入？`;
     if (!confirm(msg)) return;
     // 合并：自测按 ts 取新，其余取并集
@@ -2345,6 +2394,12 @@ $('imp').addEventListener('change', e => {
     const curJobs = lsGet(LOCAL_JOBS_KEY, []);
     const curKeys = new Set(curJobs.map(jobKeyOf));
     p.jobs.forEach(j => { if (!curKeys.has(jobKeyOf(j))) { curJobs.push(j); curKeys.add(jobKeyOf(j)); } });
+    const curPipe = loadPipe();
+    Object.entries(p.pipe).forEach(([k, v]) => {
+      const a = curPipe[k];
+      if (!a || (v.events || []).length >= (a.events || []).length) curPipe[k] = v;
+    });
+    lsSet(PIPE_KEY, curPipe);
     const dis = loadDismiss();
     p.dismiss.forEach(k => dis.add(k));
     if (fsrs) {
@@ -2371,6 +2426,27 @@ const _p = new URLSearchParams(location.search);
   if (v) $(id).value = v;
 });
 
+let shown = 100;
+function moreBar(total){
+  if (shown >= total) return '';
+  return `<div id="morewrap" style="text-align:center;padding:14px 0 4px">
+    <button class="mini" id="loadmore">加载更多（还有 ${total - shown} 题）</button></div>`;
+}
+function renderMore(){
+  const hit = LASTHIT || [];
+  const step = 100, from = shown, to = Math.min(shown + step, hit.length);
+  if (from >= hit.length) return;
+  const wrap = $('morewrap');
+  const holder = document.createElement('div');
+  holder.innerHTML = hit.slice(from, to).map(card).join('');
+  while (holder.firstChild) list.insertBefore(holder.firstChild, wrap || null);
+  shown = to;
+  if (wrap) wrap.outerHTML = moreBar(hit.length);
+  syncBatch();
+}
+document.addEventListener('click', e => {
+  if (e.target.closest('#loadmore')) { e.preventDefault(); renderMore(); }
+});
 let renderT = 0;
 ['q','mod','pri','st','sub','co','rl','wrong','hidepred','selftest','rev','prof','dif','qsort'].forEach(id =>
   $(id).addEventListener('input', () => {
@@ -3132,8 +3208,75 @@ function renderAnalysisSum(){
   const weak = tested.filter(id => review[id].g <= 2).length;
   const due = tested.filter(id => isDue(id)).length;
   const cov = DATA.length ? Math.round(tested.length / DATA.length * 100) : 0;
-  box.innerHTML = `已自测 <b>${tested.length}</b> / ${DATA.length}（覆盖 ${cov}%） ｜ 薄弱 <b>${weak}</b> ｜ 今日到期 <b>${due}</b> ｜ 错题 <b>${wrong.size}</b>`;
+  box.innerHTML = `已自测 <b>${tested.length}</b> / ${DATA.length}（覆盖 ${cov}%） ｜ 薄弱 <b>${weak}</b> ｜ 今日到期 <b>${due}</b> ｜ 错题 <b>${wrong.size}</b> <button class="mini" id="h_review">📝 生成周复盘</button>`;
 }
+function recJobs(n){
+  const pipe = loadPipe();
+  const jobs = (RADAR.jobs || []).filter(j => j.status === "open" && !pipe[jobKeyOf(j)]
+    && (j.families || []).some(f => f && f !== "其他"));
+  jobs.sort((a, b) => ((b.req && b.req.skill_match) || 0) - ((a.req && a.req.skill_match) || 0));
+  // 同一家公司最多 1 条，避免推荐全是同一家的相近岗位
+  const seen = new Set(), out = [];
+  for (const j of jobs) {
+    const co = j.company || "";
+    if (seen.has(co)) continue;
+    seen.add(co); out.push(j);
+    if (out.length >= n) break;
+  }
+  return out;
+}
+function renderRec(){
+  const el = $("h_rec"); if (!el) return;
+  const jobs = recJobs(3);
+  if (!jobs.length) { el.innerHTML = ""; return; }
+  // 本周投递目标：按 pipeline 事件里最近 7 天的「已投」计数
+  const GOAL = Number(localStorage.getItem("ib_weekgoal") || 10);
+  const t0 = Date.now() - 7 * 864e5;
+  let wk = 0;
+  try {
+    Object.values(loadPipe()).forEach(p => (p.events || []).forEach(ev => {
+      if (ev.s === "applied" && new Date(ev.d + "T00:00:00").getTime() >= t0) wk++;
+    }));
+  } catch {}
+  const goalLine = `<span class="rnum" style="margin-left:8px">本周投递目标 ${GOAL} · 已完成 <b>${wk}</b> · 还差 ${Math.max(0, GOAL - wk)}</span>`;
+  el.innerHTML = `<div class="rechead">🎯 今日推荐 · 从 ${(RADAR.jobs||[]).filter(j=>j.status==="open").length} 个在招岗里挑的匹配项${goalLine}</div>`
+    + jobs.map(j => `<div class="recitem"><span class="pid">${esc(j.company)}</span><b>${esc(j.title)}</b>
+        <span class="rnum">${esc(j.city || "")}${j.families && j.families[0] ? " · " + esc(j.families[0]) : ""}</span>
+        <button class="mini" data-recpipe="${esc(j.key)}">标记已投</button>
+        ${(j.links && (j.links.apply || j.links.url)) ? `<a class="tag jlink" href="${esc(j.links.apply || j.links.url)}" target="_blank" rel="noopener">去投 ↗</a>` : ""}
+      </div>`).join("");
+}
+function weekReview(){
+  const pipe = loadPipe(), jobs = (RADAR.jobs || []);
+  const byStage = {};
+  jobs.forEach(j => { const st = (pipe[jobKeyOf(j)] || {}).stage; if (st) byStage[st] = (byStage[st] || 0) + 1; });
+  const tested = Object.keys(review).filter(id => QBY[id]).length;
+  const names = {applied:"已投",written:"笔试",i1:"一面",i2:"二面",offer:"Offer",rej:"挂了"};
+  const lines = [
+    "# 本周复盘（" + new Date().toISOString().slice(0, 10) + "）", "",
+    "## 投递漏斗",
+    "| 阶段 | 数量 |", "| --- | --- |",
+    ...["applied","written","i1","i2","offer","rej"].map(k => `| ${names[k]} | ${byStage[k] || 0} |`),
+    "", "## 题库进度", `- 已自测 ${tested} / ${DATA.length}（${DATA.length ? Math.round(tested / DATA.length * 100) : 0}%）`,
+    `- 错题 ${wrong.size} ｜ 今日到期 ${Object.keys(review).filter(id => QBY[id] && isDue(id)).length}`, "",
+    "## 雷达", `- 在招 ${jobs.filter(j => j.status === "open").length} 岗 · 公司 ${allCompanies().length} 家`, "",
+    "## 下一步", "- 按 A 类公司优先补齐投递；缺口族继续练。",
+  ];
+  const blob = new Blob([lines.join("\n")], { type: "text/markdown;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "周复盘-" + new Date().toISOString().slice(0, 10) + ".md";
+  a.click();
+}
+document.addEventListener("click", e => {
+  const rp = e.target.closest("[data-recpipe]");
+  if (rp) {
+    const j = (RADAR.jobs || []).find(x => x.key === rp.dataset.recpipe);
+    if (j) { setPipe(j, "applied"); renderRec(); }
+    return;
+  }
+  if (e.target.closest("#h_review")) { weekReview(); return; }
+});
 function renderHome(){
   const d = new Date();
   const wk = '日一二三四五六'[d.getDay()];
@@ -3186,6 +3329,7 @@ function renderHome(){
       ${safeUrl(x.url) ? `<a class="tag jlink" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">原帖 ↗</a>` : '—'}
     </div>`).join('') || '<div class="hempty">还没有同步到面经</div>';
   renderScards();
+  renderRec();
   $('h_quick').innerHTML = `
     <div class="qcard" data-a="due"><b>📋 今日复习</b><small>处理间隔复习到期的题目</small></div>
     <div class="qcard" data-a="drill"><b>🎯 岗位专项训练</b><small>按真实 JD 模板选题训练</small></div>
@@ -3425,6 +3569,19 @@ document.addEventListener('click', e => {
   const b = e.target.closest('[data-sprint]');
   if (b) sprintPack(b.dataset.sprint);
 });
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-jpipe]');
+  if (b) {
+    const job = loadJobs()[+b.dataset.jpipe];
+    if (job) setPipe(job, b.dataset.stage);
+    return;
+  }
+  const f = e.target.closest('[data-pfilter]');
+  if (f) {
+    jobFilter.pipe = jobFilter.pipe === f.dataset.pfilter ? 'all' : f.dataset.pfilter;
+    renderJobs();
+  }
+});
 
 // ---- 岗位视图：收藏 + JD 技能匹配分析（规则版，JD → 题库缺口联动） ----
 const LOCAL_JOBS_KEY = 'ib_jobs_v1';
@@ -3582,7 +3739,7 @@ function jobMatch(job){
   return {hits, relevance, cover, mastery, evidence, eligibility: eligibilityOf(job), gaps};
 }
 function masteryCls(m){ return m.pct == null ? 'mid' : m.pct >= 80 ? 'hi' : m.pct >= 60 ? 'mid' : 'lo'; }
-let jobFilter = {scope: 'tech', rel: 'all', decide: 'all'};
+let jobFilter = {scope: 'tech', rel: 'all', decide: 'all', pipe: 'all'};
 let radarLimit = 18;
 const DECIDE_ORDER = ['apply', 'watch', 'ref', 'no'];
 const DECIDE_META = {
@@ -3635,7 +3792,14 @@ function renderDecide(){
   $('decide_cards').innerHTML = DECIDE_ORDER.map(k =>
     `<div class="scard ${jobFilter.decide === k ? 'on' : ''}" data-decide="${k}" title="${DECIDE_META[k][1]}">
       <b>${cnt[k]}</b><small>${DECIDE_META[k][0]}</small><em>${DECIDE_META[k][1]}</em></div>`).join('');
-  $('decide_meta').textContent = `已收藏 ${jobs.length} 岗 · 点卡片筛下方列表`;
+  const cntPipe = pipeCounts(jobs);
+  const visited = PIPE_STAGES.reduce((a, s) => a + cntPipe[s.k], 0);
+  $('decide_pipe').innerHTML = PIPE_STAGES.map((s, i) =>
+    (i ? '<span class="arw">→</span>' : '') +
+    `<span class="ps ${jobFilter.pipe === s.k ? 'on' : ''}" data-pfilter="${s.k}"
+       title="只显示${s.label}的岗位（再点取消）"><b>${cntPipe[s.k]}</b> ${s.label}</span>`).join('')
+    + `<span class="pmeta">已进入流程 ${visited} 岗 · 点击阶段筛下方列表</span>`;
+  $('decide_meta').textContent = `已收藏 ${jobs.length} 岗 · 已投 ${visited} · Offer ${cntPipe.offer}`;
   const rows = famStats();
   const total = rows.reduce((a, r) => a + r.n, 0) || 1;
   $('decide_fams').innerHTML = `<div class="rsec">${TARGET_FAMS.length} 个目标岗位族 · 市场供给 vs 我的准备（雷达 ${(RADAR.jobs || []).filter(j => j.tech_relevant !== false).length} 个技术岗）</div>
@@ -3660,6 +3824,7 @@ function renderJobs(){
   const all = loadJobs();
   const jobs = all.filter(j => {
     if (jobFilter.decide !== 'all' && decideOf(j, jobMatch(j)).k !== jobFilter.decide) return false;
+    if (jobFilter.pipe !== 'all' && pipeOf(j) !== jobFilter.pipe) return false;
     if (jobFilter.rel === 'all') return true;
     const m = jobMatch(j);
     if (jobFilter.rel === 'high') return m.relevance.lvl === '高相关';
@@ -3709,6 +3874,12 @@ function renderJobs(){
         ${isLocal ? `<button class="wrongmark" data-jdel="${esc(job.id)}" title="删除本地岗位">删除</button>` : ''}
       </div>
       <div class="jbody" style="display:none">
+        <div class="qmeta" style="margin-top:0"><span><b>投递进度：</b>${
+          PIPE_STAGES.map(st => `<button class="mini pstage ${pipeOf(job) === st.k ? 'on' : ''}"
+            data-jpipe="${idx}" data-stage="${st.k}">${st.label}</button>`).join(' ')
+        }${pipeOf(job) ? ` <button class="mini" data-jpipe="${idx}" data-stage="">清除</button>` : ''}
+        ${(() => { const ev = pipeEvents(job); return ev.length
+          ? `<span class="muted">${esc(ev.map(e => e.d + ' ' + (PIPE_LABEL[e.s] || e.s)).slice(-2).join(' ｜ '))}</span>` : ''; })()}</span></div>
         <div class="qmeta" style="margin-top:0"><span><b>相关度依据：</b>${esc(rel.why)}</span></div>
         ${m.hits.length
           ? `<table class="rtable"><thead><tr>

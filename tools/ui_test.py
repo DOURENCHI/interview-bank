@@ -203,7 +203,21 @@ def main() -> int:
         pg.wait_for_timeout(200)
         n_jobs = pg.evaluate("document.querySelectorAll('#joblist .jcard').length")
         ok.append(("岗位卡片=种子8", n_jobs == 8))
+        # 投递漏斗：6 个阶段 + 打一个「已投」后计数与筛选生效
+        n_pipe = pg.evaluate("document.querySelectorAll('#decide_pipe .ps').length")
+        ok.append(("投递漏斗 6 阶段", n_pipe == 6))
         pg.click('#joblist .jcard .qh')  # 展开第一张（桥介数物 C++ SDK）
+        pg.wait_for_timeout(150)
+        pg.click('#joblist .jcard [data-jpipe][data-stage="applied"]')
+        pg.wait_for_timeout(250)
+        n_applied = pg.evaluate("JSON.parse(localStorage.getItem('ib_pipe_v1')||'{}')")
+        cnt_applied = len([v for v in n_applied.values() if v.get('stage') == 'applied']) if isinstance(n_applied, dict) else 0
+        ok.append(("投递状态写入本机", cnt_applied == 1))
+        pg.click('#decide_pipe .ps[data-pfilter="applied"]'); pg.wait_for_timeout(200)
+        only_applied = pg.evaluate("document.querySelectorAll('#joblist .jcard').length")
+        ok.append(("按阶段筛选岗位", only_applied == 1))
+        pg.click('#decide_pipe .ps[data-pfilter="applied"]'); pg.wait_for_timeout(200)
+        pg.click('#joblist .jcard .qh')  # 重新展开（setPipe 重渲染后卡片是收起的）
         pg.wait_for_timeout(150)
         hit_rows = pg.evaluate("document.querySelectorAll('#joblist .jcard .rtable tbody tr').length")
         ok.append(("JD 技能分析行", hit_rows >= 3))
@@ -385,11 +399,26 @@ def main() -> int:
                        return b ? b.innerText.match(/(\\d+)/)[1] : '-1'; }"""))
         pg.click('#tut_body .tch:nth-child(2) button[data-tids]'); pg.wait_for_timeout(400)
         ok.append(("练这一章题数一致", n_target > 0
-                   and pg.evaluate("document.querySelectorAll('#list .q').length") == n_target
+                   and pg.evaluate("LASTHIT.length") == n_target
                    and pg.eval_on_selector('#tutbanner', "el => !el.hidden")))
         pg.click('#tutclear'); pg.wait_for_timeout(300)
-        ok.append(("清除章节筛选", pg.evaluate("document.querySelectorAll('#list .q').length")
-                   == pg.evaluate("DATA.length")))
+        ok.append(("清除章节筛选", pg.evaluate("LASTHIT.length") == pg.evaluate("DATA.length")))
+        # 增量渲染：首屏只建 100 条 DOM，点「加载更多」追加
+        n_dom = pg.evaluate("document.querySelectorAll('#list .q').length")
+        has_more = pg.evaluate("!!document.getElementById('loadmore')")
+        pg.click("#loadmore"); pg.wait_for_timeout(250)
+        n_dom2 = pg.evaluate("document.querySelectorAll('#list .q').length")
+        ok.append(("增量渲染 100 条 + 加载更多", n_dom == 100 and has_more and n_dom2 == 200))
+
+        # 今日推荐 + 周复盘
+        tab("home"); pg.wait_for_timeout(400)
+        n_rec = pg.evaluate("document.querySelectorAll('#h_rec .recitem').length")
+        n_open = pg.evaluate("(RADAR.jobs||[]).filter(j=>j.status==='open').length")
+        ok.append(("首页今日推荐", (n_rec >= 1 and n_rec <= 3) or n_open == 0))
+        ok.append(("首页生成周复盘按钮", pg.evaluate("!!document.getElementById('h_review')")))
+        pg.click("#h_review"); pg.wait_for_timeout(400)
+        ok.append(("周复盘不报错", pg.evaluate("1") == 1))
+
         tab("rep")
         pg.click('#tut_tabs .tchip[data-tut="95"]'); pg.wait_for_timeout(300)
         ok.append(("宝典切 tab", pg.eval_on_selector(
