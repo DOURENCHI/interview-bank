@@ -243,7 +243,9 @@ def main() -> int:
         # 11.5 岗位雷达：快照注入 + 收藏转正/忽略闭环
         n_radar = pg.evaluate("(RADAR.jobs || []).length")
         ok.append(("雷达快照>50岗", n_radar > 50))
-        pg.click("#radarbox summary"); pg.wait_for_timeout(150)
+        pg.evaluate("document.getElementById('ovbox').open = true")
+        pg.click('#ov_tabs [data-ov="radar"]'); pg.wait_for_timeout(200)
+        pg.evaluate("document.getElementById('radarbox').open = true"); pg.wait_for_timeout(150)
         n_cards = pg.evaluate("document.querySelectorAll('#radarlist .cshell').length")
         ok.append(("雷达按公司折叠", 0 < n_cards <= 200))
         pg.click('#radarlist .cshell summary'); pg.wait_for_timeout(200)
@@ -258,6 +260,8 @@ def main() -> int:
 
         # 11.8 V1.8：全部公司总览 + 校招/实习分类 + 已收藏/已忽略仍可查
         tab("comp")
+        pg.evaluate("document.getElementById('ovbox').open = true")
+        pg.click('#ov_tabs [data-ov="comp"]')
         pg.evaluate("document.getElementById('compbox').open = true")
         pg.evaluate("document.getElementById('ncbox').open = true")
         pg.wait_for_timeout(200)
@@ -300,16 +304,16 @@ def main() -> int:
         ok.append(("已收藏岗位仍可查", n_saved == 0 or pg.evaluate(
             "document.querySelectorAll('#comp_jobs tbody tr').length") == n_saved))
         pg.click('.chip[data-k="st"][data-v="all"]'); pg.wait_for_timeout(200)
-        pg.fill('#comp_q', "Momenta"); pg.wait_for_timeout(350)
+        pg.fill('#ov_q', "Momenta"); pg.wait_for_timeout(350)
         n_hit = pg.evaluate("document.querySelectorAll('#comp_tiers tbody tr').length")
         ok.append(("搜索联动公司/岗位", 0 < n_hit < n_all_co and pg.evaluate(
             "document.querySelectorAll('#comp_jobs tbody tr').length") > 0))
-        pg.fill('#comp_q', ""); pg.wait_for_timeout(350)
+        pg.fill('#ov_q', ""); pg.wait_for_timeout(350)
         pg.evaluate("document.querySelectorAll('#comp_tiers details').forEach(d => d.open = true)")
         pg.click('#comp_tiers tbody tr[data-coname] td:first-child'); pg.wait_for_timeout(350)
-        ok.append(("点公司行联动搜索", pg.eval_on_selector('#comp_q', 'el => el.value') != ""
+        ok.append(("点公司行联动搜索", pg.eval_on_selector('#ov_q', 'el => el.value') != ""
                    and pg.evaluate("document.querySelectorAll('#comp_tiers tbody tr').length") < n_all_co))
-        pg.fill('#comp_q', ""); pg.wait_for_timeout(350)
+        pg.fill('#ov_q', ""); pg.wait_for_timeout(350)
         city_sum = pg.evaluate("""() => [...document.querySelectorAll(
             '.chip[data-k="city"] b')].reduce((a, b) => a + Number(b.textContent), 0)""")
         expect = pg.evaluate("""() => (RADAR.jobs || []).reduce(
@@ -330,7 +334,7 @@ def main() -> int:
         pg.click('#comp_reset'); pg.wait_for_timeout(250)
         ok.append(("重置键清空筛选", pg.eval_on_selector('#comp_reset', "el => el.innerText.trim()") == '↩ 重置'
                    and pg.evaluate("document.querySelectorAll('#comp_jobs tbody tr').length") == n_tech_job
-                   and pg.eval_on_selector('#comp_q', 'el => el.value') == ''))
+                   and pg.eval_on_selector('#ov_q', 'el => el.value') == ''))
         ok.append(("面经面板默认10篇+更多", pg.evaluate(
             "document.querySelectorAll('#nc_exp .nccard').length") == 10
             and pg.evaluate("!!document.querySelector('[data-ncmore]')")))
@@ -340,11 +344,11 @@ def main() -> int:
         ok.append(("真题卷独立搜索", pg.evaluate(
             "document.querySelectorAll('#nc_papers tbody tr').length") <= pg.evaluate("(NC.papers||[]).length")))
         pg.fill('#paper_q', ''); pg.wait_for_timeout(300)
-        pg.fill('#comp_q', '华为'); pg.wait_for_timeout(350)
+        pg.fill('#ov_q', '华为'); pg.wait_for_timeout(350)
         ok.append(("面经/套卷随搜索联动", pg.evaluate(
             "document.querySelectorAll('#nc_papers tbody tr').length") < pg.evaluate("(NC.papers||[]).length")
             and pg.eval_on_selector('#nc_exp', 'el => el.innerText.includes("华为")')))
-        pg.fill('#comp_q', ''); pg.wait_for_timeout(350)
+        pg.fill('#ov_q', ''); pg.wait_for_timeout(350)
         # V1.8.4：面经筛选（公司/轮次/只看有题号）+ 原文展开 + 题号跳题库
         n_cards = pg.evaluate("document.querySelectorAll('#nc_exp .nccard').length")
         pg.click('#nc_co_chips .chip[data-nk="co"]:nth-child(2)'); pg.wait_for_timeout(250)
@@ -407,15 +411,17 @@ def main() -> int:
             "document.querySelectorAll('#joblist .elc.ok, #joblist .elc.unknown, #joblist .elc.warn').length") >= 3))
         ok.append(("工程证据可追溯", pg.eval_on_selector(
             '#joblist .jcard .jbody', "el => el.innerText.includes('项目证据')")))
+        pg.evaluate("document.getElementById('ovbox').open = true")
         pg.evaluate("document.getElementById('radarbox').open = true")
+        pg.click('#ov_tabs [data-ov="radar"]')
         pg.wait_for_timeout(400)
         meta0 = pg.eval_on_selector('#radar_meta', "el => el.innerText")
         ok.append(("雷达已无非技术岗开关", "隐藏非技术岗" not in meta0 and "岗" in meta0))
-        fam_opt = pg.evaluate("[...document.querySelectorAll('#radar_fam option')].map(o => o.value).filter(v => v !== 'all')[0]")
+        fam_opt = pg.evaluate("[...document.querySelectorAll('#ov_fam option')].map(o => o.value).filter(v => v !== 'all')[0]")
         if fam_opt:
-            pg.select_option('#radar_fam', fam_opt); pg.wait_for_timeout(350)
+            pg.select_option('#ov_fam', fam_opt); pg.wait_for_timeout(350)
             ok.append(("雷达岗位族筛选", pg.evaluate("document.querySelectorAll('#radarlist .cshell').length") > 0))
-            pg.select_option('#radar_fam', "all"); pg.wait_for_timeout(300)
+            pg.select_option('#ov_fam', "all"); pg.wait_for_timeout(300)
         ok.append(("备份版本 v2", pg.evaluate("backupPayload().schema_version === 2")))
         ok.append(("备份拒绝非法 JSON", pg.evaluate("parseBackup('{oops').errs.length > 0")))
         ok.append(("备份跳过无效题号", pg.evaluate("""() => {
