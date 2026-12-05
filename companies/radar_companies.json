@@ -969,6 +969,1435 @@
    "source": null,
    "enabled": false,
    "note": "半导体设备厂，MCU 嵌入式岗有真实面经（抖音 2026-09），入口待核验"
+  },
+  {
+   "company_id": "埃斯顿",
+   "company_name": "埃斯顿",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "运动控制",
+    "伺服",
+    "机器人本体"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "埃夫特",
+   "company_name": "埃夫特",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "机器人本体",
+    "运动控制"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "新松机器人",
+   "company_name": "新松机器人",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "机器人本体",
+    "移动机器人",
+    "运动控制"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "越疆科技",
+   "company_name": "越疆科技",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "协作机器人",
+    "运动控制"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "配天机器人",
+   "company_name": "配天机器人",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "机器人本体",
+    "伺服"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "广州数控",
+   "company_name": "广州数控",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "数控系统",
+    "伺服驱动"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "华中数控",
+   "company_name": "华中数控",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "数控系统",
+    "运动控制"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "台达电子",
+   "company_name": "台达电子",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "伺服",
+    "工控",
+    "电源"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "施耐德电气",
+   "company_name": "施耐德电气",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "工控",
+    "电力电子",
+    "自动化"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "西门子",
+   "company_name": "西门子",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "工控",
+    "自动化",
+    "工业软件"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "罗克韦尔自动化",
+   "company_name": "罗克韦尔自动化",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "工控",
+    "自动化"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "库卡",
+   "company_name": "库卡",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "机器人本体",
+    "运动控制"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "安川电机",
+   "company_name": "安川电机",
+   "category": "工业自动化/机器人",
+   "directions": [
+    "伺服",
+    "机器人本体"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "海柔创新",
+   "company_name": "海柔创新",
+   "category": "移动机器人/AMR",
+   "directions": [
+    "仓储机器人",
+    "运动控制"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "优艾智合",
+   "company_name": "优艾智合",
+   "category": "移动机器人/AMR",
+   "directions": [
+    "AMR",
+    "导航"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "灵动科技",
+   "company_name": "灵动科技",
+   "category": "移动机器人/AMR",
+   "directions": [
+    "AMR",
+    "视觉导航"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "星动纪元",
+   "company_name": "星动纪元",
+   "category": "具身智能/人形机器人",
+   "directions": [
+    "人形机器人",
+    "运动控制",
+    "强化学习"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "云深处科技",
+   "company_name": "云深处科技",
+   "category": "具身智能/人形机器人",
+   "directions": [
+    "四足机器人",
+    "运动控制"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "开普勒机器人",
+   "company_name": "开普勒机器人",
+   "category": "具身智能/人形机器人",
+   "directions": [
+    "人形机器人",
+    "运动控制"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "银河通用",
+   "company_name": "银河通用",
+   "category": "具身智能/人形机器人",
+   "directions": [
+    "具身智能",
+    "抓取",
+    "强化学习"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "它石智航",
+   "company_name": "它石智航",
+   "category": "具身智能/人形机器人",
+   "directions": [
+    "具身智能",
+    "机器人学习"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "自变量机器人",
+   "company_name": "自变量机器人",
+   "category": "具身智能/人形机器人",
+   "directions": [
+    "具身智能",
+    "机器人学习"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "加速进化",
+   "company_name": "加速进化",
+   "category": "具身智能/人形机器人",
+   "directions": [
+    "人形机器人",
+    "运动控制"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "比亚迪",
+   "company_name": "比亚迪",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能驾驶",
+    "车载软件",
+    "三电",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "小米汽车",
+   "company_name": "小米汽车",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能驾驶",
+    "车载软件",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "长安汽车",
+   "company_name": "长安汽车",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能驾驶",
+    "车载软件"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "吉利汽车",
+   "company_name": "吉利汽车",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能驾驶",
+    "车载软件",
+    "三电"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "长城汽车",
+   "company_name": "长城汽车",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能驾驶",
+    "车载软件"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "奇瑞汽车",
+   "company_name": "奇瑞汽车",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能驾驶",
+    "车载软件"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "上汽集团",
+   "company_name": "上汽集团",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能驾驶",
+    "车载软件"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "广汽集团",
+   "company_name": "广汽集团",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能驾驶",
+    "车载软件"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "一汽集团",
+   "company_name": "一汽集团",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能驾驶",
+    "车载软件"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "江淮汽车",
+   "company_name": "江淮汽车",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能驾驶",
+    "车载软件"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "赛力斯",
+   "company_name": "赛力斯",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能驾驶",
+    "车载软件"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "商汤绝影",
+   "company_name": "商汤绝影",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "智能座舱",
+    "感知"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "速腾聚创",
+   "company_name": "速腾聚创",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "激光雷达",
+    "光学",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "图达通",
+   "company_name": "图达通",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "激光雷达",
+    "光学"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "亮道智能",
+   "company_name": "亮道智能",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "激光雷达",
+    "感知"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "四维图新",
+   "company_name": "四维图新",
+   "category": "自动驾驶/智能驾驶",
+   "directions": [
+    "高精地图",
+    "定位"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "寒武纪",
+   "company_name": "寒武纪",
+   "category": "AI芯片/边缘计算",
+   "directions": [
+    "AI芯片",
+    "算子",
+    "编译"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "壁仞科技",
+   "company_name": "壁仞科技",
+   "category": "AI芯片/边缘计算",
+   "directions": [
+    "GPU",
+    "算子",
+    "编译"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "摩尔线程",
+   "company_name": "摩尔线程",
+   "category": "AI芯片/边缘计算",
+   "directions": [
+    "GPU",
+    "算子",
+    "图形"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "沐曦集成电路",
+   "company_name": "沐曦集成电路",
+   "category": "AI芯片/边缘计算",
+   "directions": [
+    "GPU",
+    "算子"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "天数智芯",
+   "company_name": "天数智芯",
+   "category": "AI芯片/边缘计算",
+   "directions": [
+    "GPU",
+    "算子"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "昆仑芯",
+   "company_name": "昆仑芯",
+   "category": "AI芯片/边缘计算",
+   "directions": [
+    "AI芯片",
+    "算子",
+    "推理部署"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "后摩智能",
+   "company_name": "后摩智能",
+   "category": "AI芯片/边缘计算",
+   "directions": [
+    "存算一体",
+    "算子"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "影石创新",
+   "company_name": "影石创新",
+   "category": "智能硬件/无人机",
+   "directions": [
+    "嵌入式",
+    "图像",
+    "云台"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "道通智能",
+   "company_name": "道通智能",
+   "category": "智能硬件/无人机",
+   "directions": [
+    "无人机",
+    "嵌入式",
+    "视觉"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "科沃斯",
+   "company_name": "科沃斯",
+   "category": "智能硬件/消费机器人",
+   "directions": [
+    "扫地机器人",
+    "SLAM",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "石头科技",
+   "company_name": "石头科技",
+   "category": "智能硬件/消费机器人",
+   "directions": [
+    "扫地机器人",
+    "SLAM",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "九号公司",
+   "company_name": "九号公司",
+   "category": "智能硬件/消费机器人",
+   "directions": [
+    "平衡车",
+    "嵌入式",
+    "电机控制"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "云鲸智能",
+   "company_name": "云鲸智能",
+   "category": "智能硬件/消费机器人",
+   "directions": [
+    "扫地机器人",
+    "SLAM"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "添可智能",
+   "company_name": "添可智能",
+   "category": "智能硬件/消费机器人",
+   "directions": [
+    "清洁电器",
+    "嵌入式"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "万东医疗",
+   "company_name": "万东医疗",
+   "category": "医疗AI/医疗设备",
+   "directions": [
+    "医学影像",
+    "嵌入式"
+   ],
+   "tier": "C",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "推想医疗",
+   "company_name": "推想医疗",
+   "category": "医疗AI/医疗设备",
+   "directions": [
+    "医学影像AI",
+    "算法"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "深睿医疗",
+   "company_name": "深睿医疗",
+   "category": "医疗AI/医疗设备",
+   "directions": [
+    "医学影像AI",
+    "算法"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "联影智能",
+   "company_name": "联影智能",
+   "category": "医疗AI/医疗设备",
+   "directions": [
+    "医学影像AI",
+    "算法"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "微创医疗",
+   "company_name": "微创医疗",
+   "category": "医疗AI/医疗设备",
+   "directions": [
+    "医疗器械",
+    "嵌入式"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "海康威视",
+   "company_name": "海康威视",
+   "category": "其他(core池)",
+   "directions": [
+    "机器视觉",
+    "嵌入式",
+    "算法"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "大华股份",
+   "company_name": "大华股份",
+   "category": "其他(core池)",
+   "directions": [
+    "机器视觉",
+    "嵌入式",
+    "算法"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "新华三",
+   "company_name": "新华三",
+   "category": "其他(core池)",
+   "directions": [
+    "网络",
+    "云计算",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "浪潮信息",
+   "company_name": "浪潮信息",
+   "category": "其他(core池)",
+   "directions": [
+    "服务器",
+    "AI Infra",
+    "系统"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "联想",
+   "company_name": "联想",
+   "category": "其他(core池)",
+   "directions": [
+    "终端",
+    "服务器",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "小米集团",
+   "company_name": "小米集团",
+   "category": "其他(core池)",
+   "directions": [
+    "终端",
+    "嵌入式",
+    "AI"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "OPPO",
+   "company_name": "OPPO",
+   "category": "其他(core池)",
+   "directions": [
+    "终端",
+    "影像算法",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "vivo",
+   "company_name": "vivo",
+   "category": "其他(core池)",
+   "directions": [
+    "终端",
+    "影像算法",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "荣耀",
+   "company_name": "荣耀",
+   "category": "其他(core池)",
+   "directions": [
+    "终端",
+    "影像算法",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "传音控股",
+   "company_name": "传音控股",
+   "category": "其他(core池)",
+   "directions": [
+    "终端",
+    "影像算法"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "歌尔股份",
+   "company_name": "歌尔股份",
+   "category": "其他(core池)",
+   "directions": [
+    "声学",
+    "光学",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "舜宇光学",
+   "company_name": "舜宇光学",
+   "category": "其他(core池)",
+   "directions": [
+    "光学",
+    "车载镜头",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "欧菲光",
+   "company_name": "欧菲光",
+   "category": "其他(core池)",
+   "directions": [
+    "光学",
+    "摄像头模组"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "立讯精密",
+   "company_name": "立讯精密",
+   "category": "其他(core池)",
+   "directions": [
+    "精密制造",
+    "自动化",
+    "嵌入式"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "汇顶科技",
+   "company_name": "汇顶科技",
+   "category": "其他(core池)",
+   "directions": [
+    "芯片",
+    "指纹识别",
+    "嵌入式"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "中芯国际",
+   "company_name": "中芯国际",
+   "category": "其他(core池)",
+   "directions": [
+    "半导体制造",
+    "工艺"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "长鑫存储",
+   "company_name": "长鑫存储",
+   "category": "其他(core池)",
+   "directions": [
+    "存储芯片",
+    "工艺"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "长江存储",
+   "company_name": "长江存储",
+   "category": "其他(core池)",
+   "directions": [
+    "存储芯片",
+    "工艺"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "北方华创",
+   "company_name": "北方华创",
+   "category": "其他(core池)",
+   "directions": [
+    "半导体设备",
+    "工艺"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "中微公司",
+   "company_name": "中微公司",
+   "category": "其他(core池)",
+   "directions": [
+    "半导体设备",
+    "工艺"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "澜起科技",
+   "company_name": "澜起科技",
+   "category": "其他(core池)",
+   "directions": [
+    "芯片设计",
+    "高速接口"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "兆易创新",
+   "company_name": "兆易创新",
+   "category": "其他(core池)",
+   "directions": [
+    "芯片设计",
+    "MCU",
+    "存储"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "紫光展锐",
+   "company_name": "紫光展锐",
+   "category": "其他(core池)",
+   "directions": [
+    "芯片设计",
+    "基带"
+   ],
+   "tier": "A",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
+  },
+  {
+   "company_id": "芯原股份",
+   "company_name": "芯原股份",
+   "category": "其他(core池)",
+   "directions": [
+    "芯片设计",
+    "IP"
+   ],
+   "tier": "B",
+   "career_url": "",
+   "ats_type": "unknown",
+   "source": {
+    "type": "inferred"
+   },
+   "enabled": true,
+   "note": "官网入口待核实；方向来自公开业务线"
   }
  ],
  "_sources": [
