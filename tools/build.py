@@ -362,7 +362,7 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .body ul,.body ol{margin:6px 0;padding-left:22px}
 .body li{margin:3px 0}
 .body blockquote{margin:8px 0;padding:8px 12px;background:var(--soft);
-  border-left:3px solid var(--yellow);border-radius:0 6px 6px 0;color:#4a4334;font-size:14.5px}
+  border-left:3px solid var(--yellow);border-radius:0 6px 6px 0;color:var(--tx);font-size:14.5px}
 .body code{background:var(--soft);border:1px solid var(--line);border-radius:4px;
   padding:1px 5px;font:13px/1.5 ui-monospace,Consolas,monospace}
 .body pre{background:var(--soft);border:1px solid var(--line);border-radius:8px;
@@ -476,7 +476,7 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .grade{display:flex;align-items:center;gap:6px;margin-top:14px;padding-top:10px;
   border-top:1px dashed var(--line)}
 .grade .gl{font-size:11px;color:var(--muted)}
-.gbtn{width:26px;height:22px;border:1px solid var(--line);background:var(--bg);
+.gbtn{width:auto;padding:2px 10px;height:22px;border:1px solid var(--line);background:var(--bg);
   border-radius:5px;cursor:pointer;font-size:11px;color:var(--muted)}
 .gbtn:hover{border-color:var(--accent)}
 .gbtn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
@@ -711,6 +711,11 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 #ov_comp>.inner>summary,#ov_radar>.inner>summary{background:transparent;padding:2px 0 8px;font-size:13px;color:var(--muted);font-weight:600}
 #ov_comp>.inner>.cbody,#ov_radar>.inner>.cbody{padding:0}
 /* 暗色模式：新加的卡片组件统一补一份 */
+html[data-theme=dark] .body{color:#e4dfd4}
+html[data-theme=dark] .body blockquote{background:#23282e;color:#e8e2d4;border-left-color:#c9a227}
+html[data-theme=dark] .body p,html[data-theme=dark] .body li,html[data-theme=dark] .body td{color:#e4dfd4}
+html[data-theme=dark] .body b,html[data-theme=dark] .body strong{color:#f6f2e8}
+html[data-theme=dark] .body code,html[data-theme=dark] .body pre{color:#ead9a8}
 html[data-theme=dark] .cshell{background:#191d22;border-color:#2a313a}
 html[data-theme=dark] .cshell>summary{background:#1f242a;color:#dbe3ec}
 html[data-theme=dark] .cshell>summary .rnum,html[data-theme=dark] .cshell .cnote,html[data-theme=dark] .cshell .rsec,html[data-theme=dark] .cshell small{color:#8e99a6}
@@ -1072,10 +1077,9 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
   <span>已选 <b id="batch_n">0</b> 题</span>
   <button class="mini" data-b="wrong">标错</button>
   <button class="mini" data-b="unwrong">取消标错</button>
-  <button class="mini" data-b="g1">1 不会</button>
-  <button class="mini" data-b="g2">2 想不起</button>
-  <button class="mini" data-b="g3">3 掌握</button>
-  <button class="mini" data-b="g4">4 牢固</button>
+  <button class="mini" data-b="g1">完全不会</button>
+  <button class="mini" data-b="g2">待熟悉</button>
+  <button class="mini" data-b="g3">已掌握</button>
   <button class="mini" data-b="clear">取消选择</button>
 </div>
 <div id="list"></div>
@@ -1096,7 +1100,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
     </div>
     <div class="panel">
       <h3>🩹 复习中心</h3>
-      <div class="hempty">间隔复习由 FSRS-5 模型按自评分（1~4）自适应排程：答得越差间隔越短，答得越稳间隔越长；首次评分的题从短间隔起步。自评不会的题自动进错题本。</div>
+      <div class="hempty">间隔复习由 FSRS-5 模型按自评分（完全不会 / 待熟悉 / 已掌握）自适应排程：答得越差间隔越短，答得越稳间隔越长；首次评分的题从短间隔起步。自评不会的题自动进错题本。</div>
       <div class="mrow">
         <button class="mini" id="tr_due">📋 今日该复习</button>
         <button class="mini" id="tr_weak">🩹 薄弱题清单</button>
@@ -1330,7 +1334,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
   <div class="panel" id="loopbox" style="margin-top:14px">
     <div class="rhead"><b>🔁 训练闭环</b><span class="rnum" id="loop_meta"></span></div>
     <div class="mnote">不看「做了多少题」，看「有没有变强」：7 天均值变化 / P0 掌握率 / 连续两次低分 /
-      跨 7 天复测通过率 / 卡点模块。复测指同一题间隔 ≥7 天再自评，第一次 4 分不代表长期掌握。</div>
+      跨 7 天复测通过率 / 卡点模块。复测指同一题间隔 ≥7 天再自评，第一次评「已掌握」不代表长期掌握。</div>
     <div id="loop_body"></div>
     <div class="mrow" style="margin-top:8px">
       <button class="mini" id="loop_drill">🎯 生成今日训练（12 题）</button>
@@ -1367,7 +1371,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
         ／ <label class="chk"><input type="checkbox" id="m_follow" checked> 作答后揭示高频追问</label>
       </div>
       <div class="mrow"><button id="m_start" style="padding:8px 20px">开始面试</button></div>
-      <div class="mnote">作答方式：对着每道题**先口述完整回答**（自测纪律），再看「高频追问」自检有没有被问倒；每题自评 1~4 分——1 不知道答案 / 2 知道答案但讲不清 / 3 能独立解释 / 4 能应对追问与实现，评分会计入间隔复习。抽题按当前筛选与岗位模板权重进行。</div>
+      <div class="mnote">作答方式：对着每道题**先口述完整回答**（自测纪律），再看「高频追问」自检有没有被问倒；每题自评三档——完全不会 / 待熟悉 / 已掌握，评分会计入间隔复习。抽题按当前筛选与岗位模板权重进行。</div>
     </div>
     <div id="m_run" style="display:none">
       <div class="mrow"><span id="m_pos"></span> ｜ 剩余 <b id="m_clock"></b>
@@ -1379,10 +1383,9 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
       <div id="m_follows" style="display:none"><div class="gl">高频追问（自检）</div><ol id="m_flist"></ol></div>
       <div class="mrow"><button class="mini" id="m_reveal">揭示追问</button>
         <span class="gl">自评：</span>
-        <button class="gbtn" data-v="1">1 不会</button>
-        <button class="gbtn" data-v="2">2 想不起</button>
-        <button class="gbtn" data-v="3">3 掌握</button>
-        <button class="gbtn" data-v="4">4 牢固</button>
+        <button class="gbtn" data-v="1">完全不会</button>
+        <button class="gbtn" data-v="2">待熟悉</button>
+        <button class="gbtn" data-v="3">已掌握</button>
         <button id="m_next" style="margin-left:auto">下一题 →</button></div>
     </div>
     <div id="m_end" style="display:none"></div>
@@ -1541,13 +1544,18 @@ function hl(s){
   try { return text.replace(new RegExp(k, 'gi'), m => '<mark>' + m + '</mark>'); } catch (e) { return text; }
 }
 
+const GRADES = [
+  {v: 3, label: '已掌握', title: '能独立讲清原理、关键参数和取舍，也能接住追问'},
+  {v: 2, label: '待熟悉', title: '知道大方向，但细节讲不完整、举例说不出'},
+  {v: 1, label: '完全不会', title: '基本没思路，需要重新学'},
+];
 function gradeBar(q){
   const r = review[q.id];
-  const cls = v => r && r.g === v ? 'on' : '';
-  const when = r ? `上次自评 ${r.g} · ${new Date(r.ts).toLocaleDateString()}` : '未自测';
+  const cur = r ? (r.g >= 3 ? 3 : r.g === 2 ? 2 : 1) : 0;
+  const when = r ? `上次：${GRADES.find(g => g.v === cur).label} · ${new Date(r.ts).toLocaleDateString()}` : '未自测';
   return `<div class="grade" data-q="${q.id}"><span class="gl">自评</span>
-    ${[1,2,3,4].map(v=>`<button class="gbtn ${cls(v)}" data-g="${q.id}" data-v="${v}"
-      title="${{1:'不知道答案',2:'知道答案但讲不清',3:'能独立解释',4:'能应对追问与实现'}[v]}">${v}</button>`).join('')}
+    ${GRADES.map(g => `<button class="gbtn ${cur === g.v ? 'on' : ''}" data-g="${q.id}" data-v="${g.v}"
+      title="${g.title}">${g.label}</button>`).join('')}
     <span class="gstat">${when}</span></div>`;
 }
 const ST_NAME = {official: '官方文档', upstream: '上游项目', self_doc: '本人项目文档',
@@ -2277,7 +2285,7 @@ document.addEventListener('keydown', e => {
   if ($('mockov').style.display === 'block') {
     // 训练卡内：1–4 自评 · 空格/回车 揭示追问 · ←/→ 切题（2026-12-04）
     if ($('m_run').style.display === 'none') return;
-    if (e.key >= '1' && e.key <= '4') { e.preventDefault(); gradeMock(+e.key); return; }
+    if (e.key >= '1' && e.key <= '4') { e.preventDefault(); gradeMock(e.key === '4' ? 3 : +e.key); return; }
     if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); $('m_reveal').click(); return; }
     if (e.key === 'ArrowRight') { e.preventDefault(); nextQ(); return; }
     if (e.key === 'ArrowLeft') { e.preventDefault(); prevQ(); return; }
