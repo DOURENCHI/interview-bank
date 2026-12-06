@@ -279,7 +279,7 @@ PAGE = r"""<!DOCTYPE html>
   --tx:#2d2a21; --muted:#665c49; --blue:#1b5e8c; --green:#2e6b3e;
   --red:#a63a2e; --orange:#9a5a12; --purple:#6b4fa8; --yellow:#6f5520;
   --accent:#1b5e8c;
-  --hover:#fdf8ea; --hover2:var(--hover2);
+  --hover:#fdf8ea; --hover2:#f3ede0;
 }
 /* D1 暗色模式：变量整体翻转 + 浅底徽章批量子集覆盖 */
 html[data-theme=dark]{
@@ -717,14 +717,14 @@ html[data-theme=dark] .recitem{background:#191d22;border-color:#2a3038}
 .cshell[open]>summary{border-bottom:1px dashed var(--line)}
 .cshell[open]>summary::after{transform:rotate(180deg)}
 .cshell>.cbody{padding:10px 14px 12px}
-.cosub{margin:8px 0 4px;font-size:12px;font-weight:700;color:var(--dim)}
+.cosub{margin:8px 0 4px;font-size:12px;font-weight:700;color:var(--muted)}
 html[data-theme=dark] .cosub{color:#9aa7b4}
 .rnew{margin-left:6px;font-size:10px;font-weight:700;color:#0a7a3d;background:#daf3e3;border-radius:8px;padding:1px 5px;letter-spacing:.5px}
 html[data-theme=dark] .rnew{color:#8fe0b0;background:#173a26}
 .jdrow{display:flex;gap:8px;align-items:baseline;padding:3px 0;border-bottom:1px dashed #e6eaef;font-size:12px}
 .jdrow .jt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#2b3440}
 .jdrow .jc{color:#8a93a0;flex:0 0 auto}
-.jdrow a{color:#1a6ed8;flex:0 0 auto;text-decoration:none}
+.jdrow a{color:var(--accent);flex:0 0 auto;text-decoration:none}
 .jdrow .jf{flex:0 0 auto;font-size:11px;color:#5b6b7c;background:#eef2f7;border-radius:9px;padding:1px 6px}
 .jco>summary{cursor:pointer;font-weight:600;padding:4px 0;font-size:12.5px}
 html[data-theme=dark] .jdrow{border-color:#2a3038} html[data-theme=dark] .jdrow .jt{color:#cfd6de}
@@ -926,7 +926,9 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 .mchip{font:12.5px/1.6 inherit;border:1px solid var(--line);background:var(--paper);
   color:var(--tx);border-radius:999px;padding:4px 11px;cursor:pointer;white-space:nowrap}
 .mchip:hover{border-color:var(--accent)}
-.mchip.on{background:var(--accent);border-color:var(--accent);color:#fffcf3}
+.mchip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+html[data-theme=dark] .mchip.on{background:var(--accent-tech);border-color:var(--accent-tech);color:#04141a}
+html[data-theme=dark] .jdrow .jf{color:#cfe3ef;background:#1f2a33;border-color:#2c3d4a}
 .mchip b{font-weight:600}
 .modrow .mchip:first-child{margin-right:2px}
 .navmore{margin-top:8px}
@@ -2853,10 +2855,12 @@ function openMock(){
   $('mockov').style.display = 'block';
   MOCK.pool = pool;
   MOCK.mode = null;
+  MOCK.branchPool = null;
 }
 $('mock').addEventListener('click', openMock);
 $('m_close').addEventListener('click', () => {
   clearInterval(MOCK.timer); MOCK.live = false; $('mockov').style.display = 'none';
+  MOCK.mode = null; MOCK.branchPool = null;
 });
 
 // ---- 项目连环问：按项目顺序过全部题，不限时（面试官就是这么连环问的） ----
@@ -2953,6 +2957,7 @@ $('m_start').addEventListener('click', () => {
   MOCK.list = weightedPick(MOCK.pool, prof, n);
   if (!MOCK.list.length) { alert('题池为空：先调整筛选或选择岗位模板'); return; }
   MOCK.i = 0; MOCK.graded = []; MOCK.notes = {}; MOCK.live = true; MOCK.drill = null; MOCK.mode = null;
+  MOCK.branchPool = MOCK.list.slice();
   $('m_setup').style.display = 'none';
   $('m_run').style.display = 'block';
   showQ();
@@ -3059,7 +3064,7 @@ function nextQ(){
   $('m_again').addEventListener('click', () =>
     MOCK.mode === 'deep' ? openDeepDrill(MOCK.deepSub)
       : MOCK.drill ? openDrill(MOCK.drill) : openMock());
-  $('m_done').addEventListener('click', () => { $('mockov').style.display = 'none'; render(); });
+  $('m_done').addEventListener('click', () => { $('mockov').style.display = 'none'; MOCK.mode = null; MOCK.branchPool = null; render(); });
 }
 // ---- 学习报告：自测覆盖 / 节奏 / 模块掌握度 / 错题本健康度 ----
 function weekStart(ts){
@@ -3770,8 +3775,6 @@ function renderHome(){
   const ps = RADAR.pool_stats || {};
   const openN = all.filter(x => x.status === 'open').length;
   const targetN = all.filter(x => x.status === 'open' && (x.families || []).some(f => f !== '其他')).length;
-  const todayS = new Date().toISOString().slice(0, 10);
-  const newTodayN = all.filter(x => String(x.first_seen || '').slice(0, 10) === todayS).length;
   const csx = RADAR.class_stats || {}, bsx = RADAR.class_basis_stats || {};
   const clsLine = `招聘性质：<b>校招 ${csx['校招'] || 0}</b> · <b>实习 ${csx['实习'] || 0}</b> · 社招 ${csx['社招'] || 0} · 未标明 ${csx['未标明'] || 0} · 入口推定待核实 ${bsx['校园招聘入口推定'] || 0}<br>` +
     `<button class="mini" id="h_allco">🏢 查看全部 ${allCompanies().length} 家公司 / 全部 ${all.length} 岗（按校招 · 实习分类）→</button>`;
@@ -3929,8 +3932,8 @@ function openDeepDrill(sub){
     (isMainCard(b) ? 1 : 0) - (isMainCard(a) ? 1 : 0) || (a.id < b.id ? -1 : 1));
   if (!all.length) return;
   const mains = all.filter(isMainCard), rest = all.filter(q => !isMainCard(q));
-  let picked = mains.slice(0, 3).concat(rest.slice(0, 3));
-  if (picked.length < 5) picked = all.slice(0, Math.min(6, all.length));
+  let picked = mains.slice(0, 3).concat(rest.slice(0, 5));
+  if (picked.length < 5) picked = all.slice(0, Math.min(8, all.length));
   picked = picked.slice(0, 8);
   ensureChunksFor(picked.map(q => q.id));
   MOCK.branchPool = picked.slice();
@@ -3951,7 +3954,7 @@ function wrongDrill(){
   const qs = shuffle([...wrong].map(id => DATA.find(q => q.id === id)).filter(Boolean));
   if (!qs.length) { alert('错题本是空的，没有需要重练的题。\n（自评 1~2 分的题会自动进错题本）'); return; }
   MOCK.list = qs; MOCK.i = 0; MOCK.graded = []; MOCK.notes = {};
-  MOCK.secs = 0; MOCK.live = true; MOCK.drill = '错题重练'; MOCK.mode = null;
+  MOCK.secs = 0; MOCK.live = true; MOCK.drill = '错题重练'; MOCK.mode = null; MOCK.branchPool = qs.slice();
   $('m_src').textContent = `错题重练 · ${qs.length} 题 · 不限时 · 先口述再揭示追问`;
   $('m_conf').textContent = '';
   $('m_setup').style.display = 'none';

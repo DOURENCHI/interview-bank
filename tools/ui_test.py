@@ -569,7 +569,13 @@ def main() -> int:
         dn = pg.evaluate("(() => { const t = document.getElementById('m_pos').innerText; const m = t.match(/1 \/ (\d+)/); return m ? +m[1] : -1; })()")
         ok.append(("深挖题量 5~8 题", 5 <= dn <= 8))
         ok.append(("深挖不出支线 chip", pg.evaluate("(() => { const b = document.getElementById('m_branches'); return !b || getComputedStyle(b).display === 'none' || b.innerText.trim() === ''; })()")))
-        pg.click('#m_close'); pg.wait_for_timeout(200)
+        pg.click('#m_reveal'); pg.wait_for_timeout(500)
+        ok.append(("深挖揭示追问非空", pg.evaluate("document.querySelectorAll('#m_flist li').length") > 0))
+        pg.click('#m_close'); pg.wait_for_timeout(250)
+        ok.append(("关闭后 MOCK 状态清干净", pg.evaluate("MOCK.mode === null && MOCK.branchPool === null")))
+        pg.evaluate("closeTrainDrawer()"); pg.wait_for_timeout(200)
+        pg.evaluate("document.getElementById('tb_deep').click()"); pg.wait_for_timeout(400)
+        ok.append(("训练条深挖入口可开抽屉", pg.evaluate("document.getElementById('view-train').classList.contains('on')")))
         pg.evaluate("closeTrainDrawer()"); pg.wait_for_timeout(200)
         ok.append(("首页学习分析入口", pg.evaluate(
             "!!document.getElementById('home_rep') && !!document.getElementById('home_tut')")))
@@ -670,7 +676,7 @@ def main() -> int:
               return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05); })); };
           return {t: min('.tcard .tn'), c: min('.ccard .cn')};
         })()""")
-        ok.append(("浅色考点/公司卡标题对比度 ≥4.5", light["t"] >= 4.5 or light["t"] == -1))
+        ok.append(("浅色考点/公司卡标题对比度 ≥4.5", light["t"] >= 4.5 and light["c"] >= 4.5))
         pg.evaluate("window.scrollTo(0, 260)"); pg.wait_for_timeout(400)
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_light_bank_scroll.png"))
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_home.png"))
