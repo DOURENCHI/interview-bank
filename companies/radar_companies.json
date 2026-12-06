@@ -1213,10 +1213,12 @@
     "视觉导航"
    ],
    "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://mammotion.jobs.feishu.cn/AgileX_campus_recruitment",
+   "ats_type": "feishu",
    "source": {
-    "type": "inferred"
+    "type": "feishu",
+    "url": "https://mammotion.jobs.feishu.cn/AgileX_campus_recruitment",
+    "label": "校招"
    },
    "enabled": true,
    "note": "官网入口待核实；方向来自公开业务线"
@@ -1628,10 +1630,14 @@
     "定位"
    ],
    "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://navinfo102.zhiye.com/campus",
+   "ats_type": "zhiye",
    "source": {
-    "type": "inferred"
+    "type": "zhiye",
+    "base": "https://navinfo102.zhiye.com",
+    "portal_id": "ceb6d92a-2ddc-440e-b2d0-b05eae525b31",
+    "category": "2",
+    "label": "校招"
    },
    "enabled": true,
    "note": "官网入口待核实；方向来自公开业务线"
@@ -1646,10 +1652,12 @@
     "编译"
    ],
    "tier": "A",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://app.mokahr.com/campus-recruitment/cambricon/44201",
+   "ats_type": "moka",
    "source": {
-    "type": "inferred"
+    "type": "moka",
+    "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/jobs",
+    "label": "校招"
    },
    "enabled": true,
    "note": "官网入口待核实；方向来自公开业务线"
@@ -1737,10 +1745,14 @@
     "推理部署"
    ],
    "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://kunlunxin1.zhiye.com/campus",
+   "ats_type": "zhiye",
    "source": {
-    "type": "inferred"
+    "type": "zhiye",
+    "base": "https://kunlunxin1.zhiye.com",
+    "portal_id": "2a1c0f81-afa6-44f7-9f54-3eae09acafeb",
+    "category": "2",
+    "label": "校招"
    },
    "enabled": true,
    "note": "官网入口待核实；方向来自公开业务线"

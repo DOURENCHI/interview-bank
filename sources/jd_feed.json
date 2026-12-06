@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T01:40:56+00:00",
- "companies_total": 59,
+ "built_at": "2026-12-06T01:45:19+00:00",
+ "companies_total": 63,
  "ok": [
   {
    "company": "宇树科技",
@@ -103,6 +103,10 @@
    "jobs": 52
   },
   {
+   "company": "灵动科技",
+   "jobs": 7
+  },
+  {
    "company": "长安汽车",
    "jobs": 100
   },
@@ -123,12 +127,24 @@
    "jobs": 27
   },
   {
+   "company": "四维图新",
+   "jobs": 3
+  },
+  {
+   "company": "寒武纪",
+   "jobs": 31
+  },
+  {
    "company": "壁仞科技",
    "jobs": 30
   },
   {
    "company": "摩尔线程",
    "jobs": 64
+  },
+  {
+   "company": "昆仑芯",
+   "jobs": 21
   },
   {
    "company": "后摩智能",
@@ -7447,6 +7463,83 @@
    "family": "其他"
   },
   {
+   "company": "灵动科技",
+   "title": "电气实习生",
+   "city": "东莞",
+   "duty": "1、开发设计机器人底盘周边配套、测试设备/工治具的功能实现方案设计，电子器件开发、选型、采购、接线、调试工作；\n2、参与新产品的试产工作，如整车试产、生产组装、电气接线、软件烧录、功能测试、人员培训指导、功能故障返修工作；\n3、识别试产中存在的缺陷如：设计、物料、材料、工艺、装配、软件BUG、问题并记录输出试产报告，追踪至闭环；\n4、文档编制、SOP编制输出；\n5、其他临时任务。",
+   "require": "",
+   "url": "https://mammotion.jobs.feishu.cn/AgileX_campus_recruitment",
+   "source": "feishu",
+   "key": "fca3aa0853d3",
+   "family": "嵌入式/控制"
+  },
+  {
+   "company": "灵动科技",
+   "title": "行政实习生（客户接待与市场支持）",
+   "city": "东莞",
+   "duty": "你将获得什么：\n1.前沿科技学习： 接触机器人、人工智能及具身智能前沿技术，了解机器人产品及应用场景。\n2.商务实践机会： 接触政企、高校及国际客户，积累真实商务接待与沟通经验。\n3.综合能力提升： 锻炼英语表达、跨文化沟通及现场协调能力，提升职业素养。\n4.开阔行业视野： 参与客户参访、行业展会及商务交流，了解机器人行业发展趋势。\n\n职位描述：\n1. 负责展厅日常运营，独立完成客户、政企、高校、媒体来访接待及中英文展厅讲解，介绍机器人、AI 产品；\n2. 承担外籍访客英文商务接待与沟通，做好来访记录与客户信息收集；\n3. 协助市场活动、交流会议、展会的落地执行，含前期筹备、现场协调、后期资料整理；\n4. 主动协调市场、研发、销售等内部资源，推进事项落地；\n5. 完成市场交办的其他工作。",
+   "require": "",
+   "url": "https://mammotion.jobs.feishu.cn/AgileX_campus_recruitment",
+   "source": "feishu",
+   "key": "6fc13ca5dfd7",
+   "family": "其他"
+  },
+  {
+   "company": "灵动科技",
+   "title": "硬件实习生",
+   "city": "深圳",
+   "duty": "1、参与硬件产品（工业控制板、嵌入式单板等）开发，配合完成方案评估、原理图修改、PCB Layout 设计，跟进样品打样、焊接与基础测试验证；\n2、参与硬件单板调试，协助复现、定位研发 / 试产阶段硬件问题，记录测试数据，整理调试记录与问题解决方案；\n3、协同嵌入式软件、结构工程师对接需求，验证硬件和固件、结构的适配兼容性，保障项目节点推进；\n4、协助维护 BOM 清单、器件封装库、硬件测试规范，参与元器件选型评估，跟进供应链，关注硬件成本、单板可靠；性；\n5、跟踪嵌入式、物联网硬件相关技术，学习高速信号、电源、接口电路相关设计要点，参与产品优化迭代。",
+   "require": "",
+   "url": "https://mammotion.jobs.feishu.cn/AgileX_campus_recruitment",
+   "source": "feishu",
+   "key": "8208f59186e4",
+   "family": "嵌入式/控制"
+  },
+  {
+   "company": "灵动科技",
+   "title": "机械结构实习生（机械臂组&底盘）",
+   "city": "东莞",
+   "duty": "工作内容：\n1、协助工程师完成机械设计与建模以及其他机械项目；\n2、产品试制与装配；\n3、完成其他领导交办的工作。",
+   "require": "",
+   "url": "https://mammotion.jobs.feishu.cn/AgileX_campus_recruitment",
+   "source": "feishu",
+   "key": "9abacea5fc4c",
+   "family": "机器人软件/ROS2"
+  },
+  {
+   "company": "灵动科技",
+   "title": "初级销售工程师",
+   "city": "深圳",
+   "duty": "1、市场开拓与客户开发：负责机器人产品及解决方案的市场推广与销售，挖掘潜在客户需求；\n2、全流程销售跟进：独立完成客户对接、需求调研、方案沟通、技术交流、报价、商务谈判、合同签订、订单跟进及回款全流程；\n3、客户关系维护：维护新老客户资源，建立长期合作关系，挖掘复购及转介绍机会；\n4、市场信息收集：收集行业动态、竞对信息及客户需求反馈，为产品优化和市场策略调整提供依据；\n5、渠道与生态合作：发展并管理代理商、集成商等渠道伙伴，赋能渠道，推动渠道销售；\n6、业绩达成：根据公司年度/季度销售目标，制定个人销售计划并完成既定指标。",
+   "require": "",
+   "url": "https://mammotion.jobs.feishu.cn/AgileX_campus_recruitment",
+   "source": "feishu",
+   "key": "c51099b17f4b",
+   "family": "其他"
+  },
+  {
+   "company": "灵动科技",
+   "title": "海外技术支持工程师（东莞）",
+   "city": "东莞",
+   "duty": "1.诊断和解决机器人设备的硬件、软件、控制系统及通信问题；通过电话、微信、电子邮件、视频会议或现场访问等方式，为客户提供远程或现场技术支持；\n2.定期更新客户支持工单，记录常见技术问题及跟进解决方案，协助研发同事进行产品迭代；\n3.在遇到复杂问题时，能够有效与销售和研发团队进行跨部门沟通与协作，确保客户需求得到及时响应，共同解决客户问题。",
+   "require": "",
+   "url": "https://mammotion.jobs.feishu.cn/AgileX_campus_recruitment",
+   "source": "feishu",
+   "key": "7eaf51a917d7",
+   "family": "其他"
+  },
+  {
+   "company": "灵动科技",
+   "title": "ROS开发实习生",
+   "city": "深圳",
+   "duty": "1.配合完成机器人传感与设备的驱动和接口程序开发及测试工作；\n2.与硬件工程师配合，完成项目软件设计工作；根据客户产品交付需求，辅助项目的调试与开发工作；\n3.协助完成软件系统及模块的编码与测试，特别是软件故障的诊断、定位、分析、调试与修复；\n4.整理 ROS 机器人产品的课程资料和实验手册，标准化软件产品文档，包括调试文档的撰写与输出工作；\n5.参与公司产品的软件技术预研，提供产品生产必要的技术支持；在产品交付客户后，处理常见问题并提供必要的技术支持。",
+   "require": "",
+   "url": "https://mammotion.jobs.feishu.cn/AgileX_campus_recruitment",
+   "source": "feishu",
+   "key": "509f4a576331",
+   "family": "机器人软件/ROS2"
+  },
+  {
    "company": "长安汽车",
    "title": "重庆铃耀-生产管理(J28645)",
    "city": "",
@@ -10626,6 +10719,380 @@
    "family": "其他"
   },
   {
+   "company": "四维图新",
+   "title": "AI-Native 应用工程师 （智能体与AI应用方向）(J12749)",
+   "city": "",
+   "duty": "我们寻找怎样的你】\n我们需要的是生于数字时代、信仰 AI-Native 的行动派。比起完美的理论，我们更看重你快速构建 MVP（最小可行性产品）的实战能力。如果你习惯用 AI 武装自己，能够一个人活成一支队伍，这里就是你的主场。\n1.AI-Native 应用与智能体（Agent）研发：负责基于大语言模型和多模态模型构建企业级 AI-Native 应用、智能体工作流及多智能体协同系统。\n2.大模型工程化与集成：构建稳定、高效的 LLM 中台或应用集成层，实现模型能力与企业现有业务系统（如飞书、CRM、质量/项目管理系统等）的深度打通。\n3.架构设计与高可用保障：负责 AI 应用的后端架构设计，建立完善的 AI 应用评估、监控、日志追踪与安全合规体系（如防幻觉、敏感词过滤、数据隐私保护）。\n4.技术探索与业务赋能：紧跟大模型前沿技术，探索 AI 在企业数智化转型中的创新落地场景，赋能团队及业务线，推动“人机协同”的高效研发文化。",
+   "require": "1.基本要求：\n本科及以上学历，计算机、软件工程、人工智能等相关专业，3年及以上后端研发经验，且有 1年以上 AI-Native 应用 / 大模型落地实战经验。\n2.技术栈要求：\ni.编程语言： 至少精通一门开发语言，具备良好的代码规范和工程素养。\nii.AI 开发框架： 熟练掌握 LangChain、LlamaIndex、Semantic Kernel 等主流 LLM 开发框架，有纯代码或低代码平台智能体开发经验者优先。\niii.工程基础： 熟悉常见后端技术栈（MySQL、Redis、Kafka、Docker、K8s），具备高并发、微服务架构设计与性能调优能力。\n3.核心能力：\ni.对大模型生态有深刻理解，能独立解决大模型落地过程中的“幻觉”与延迟痛点。\nii.具备极强的学习能力和技术敏感度，能够快速将前沿 AI 论文或开源方案转化为生产力。\n4.加分项：\n拥有独立开源 AI 项目、Hackathon 获奖经历、或在顶级 AI/技术社区活跃者优先。\n有企业级软件AI 改造或智能体开发经验者优先。",
+   "url": "https://navinfo102.zhiye.com/campusxq?jobId=561315721",
+   "source": "zhiye",
+   "key": "596f15b012d4",
+   "family": "其他"
+  },
+  {
+   "company": "四维图新",
+   "title": "WAM算法工程师(J12751)",
+   "city": "",
+   "duty": "1.参与SOTA world action model算法跟踪，调研。持续跟踪相关领域最新进展。\n2.参与WAM模型的训练，微调和评估。\n3.参与机器人数据的采集，清洗，标注和质量评估。\n4.撰写学术论文，通过同行评审。",
+   "require": "1.硕士以上学历，计算机/数学/机器人/自动化相关专业。\n2.熟练使用python，linux和pytorch，良好的代码规范。\n3.熟悉具身相关模型的基础技术（VLA, WAM等），并了解目前行业的主流进展。\n4.熟练的论文阅读和复现能力，快速的理解和动手能力",
+   "url": "https://navinfo102.zhiye.com/campusxq?jobId=561315727",
+   "source": "zhiye",
+   "key": "6f3d85dcb39b",
+   "family": "VLM/VLA/视觉算法"
+  },
+  {
+   "company": "四维图新",
+   "title": "端到端算法工程师(J12748)",
+   "city": "",
+   "duty": "1.参与自动驾驶端到端模型的研究、开发与迭代。 \n2.协助完成数据清洗、样本构建、特征分析与训练集整理。 \n3.参与模型训练、调参、评估与实验结果分析，定位性能瓶颈。 \n4.协助搭建和维护训练/评测流程，提升实验效率。 \n5.跟进前沿论文和开源方案，输出调研结论并推动方案验证。 \n6.与算法、工程、产品等团队协作，支持模型落地与上线验证。",
+   "require": "1.本科及以上学历，计算机、自动化、电子工程、数学、人工智能等相关专业。 \n2.熟悉 Python，具备良好的编程基础，了解 C++ 更佳。 \n3.熟悉深度学习基础，了解 PyTorch / TensorFlow 中至少一种框架。 \n4.对自动驾驶、端到端建模、多模态学习、轨迹预测、规划控制等方向有兴趣。 \n5.具备较强的学习能力、问题分析能力和团队协作能力。 \n6.能保证连续实习 3 个月及以上，每周至少 4 天优先。",
+   "url": "https://navinfo102.zhiye.com/campusxq?jobId=561315718",
+   "source": "zhiye",
+   "key": "6b753a3c532c",
+   "family": "VLM/VLA/视觉算法"
+  },
+  {
+   "company": "寒武纪",
+   "title": "高性能系统研发实习生（通信性能仿真方向）",
+   "city": "",
+   "duty": "高性能系统研发实习生（通信性能仿真方向） / 日常实习生招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/bd224b82-49a8-4075-a610-4e3bcb78699a",
+   "source": "moka",
+   "key": "236cffd7278c",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "Linux系统运维实习生-27届",
+   "city": "",
+   "duty": "Linux系统运维实习生-27届 / 2027届实习生招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/a57a5ab8-c267-44ad-bb93-e89556680425",
+   "source": "moka",
+   "key": "4b5a2a15e056",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "服务器NPI项目管理工程师-27届",
+   "city": "",
+   "duty": "服务器NPI项目管理工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/177cfa4a-66ae-47d4-8a6e-1824981f791a",
+   "source": "moka",
+   "key": "528f07d6fd8d",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "大模型推理优化实习生",
+   "city": "",
+   "duty": "大模型推理优化实习生 / 日常实习生招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/5add1004-74c3-4a60-9e03-45314c56138e",
+   "source": "moka",
+   "key": "79ea0a5d88d4",
+   "family": "AI推理部署"
+  },
+  {
+   "company": "寒武纪",
+   "title": "算法工程师-27届",
+   "city": "",
+   "duty": "算法工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/2257f7e9-a8ff-45c2-a4fe-336f1e86be79",
+   "source": "moka",
+   "key": "20aa42c43365",
+   "family": "VLM/VLA/视觉算法"
+  },
+  {
+   "company": "寒武纪",
+   "title": "大模型算法优化工程师-27届",
+   "city": "",
+   "duty": "大模型算法优化工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/dcdc400a-a895-4355-8f1f-d1ef617dfd7b",
+   "source": "moka",
+   "key": "eb24a9941f65",
+   "family": "VLM/VLA/视觉算法"
+  },
+  {
+   "company": "寒武纪",
+   "title": "大模型训练优化工程师-27届",
+   "city": "",
+   "duty": "大模型训练优化工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/85d1350d-6b8c-4ad4-a67f-2c1d86322f3d",
+   "source": "moka",
+   "key": "495e58c5a7a0",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "AI通信系统研发工程师-27届",
+   "city": "",
+   "duty": "AI通信系统研发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/3834e46a-6353-429d-89c1-d4c32814486f",
+   "source": "moka",
+   "key": "ea925773381e",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "软件测试开发工程师-27届",
+   "city": "",
+   "duty": "软件测试开发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/83fa6b6c-ef47-4b10-9837-cd6e68dcdc3b",
+   "source": "moka",
+   "key": "581b35336077",
+   "family": "嵌入式/控制"
+  },
+  {
+   "company": "寒武纪",
+   "title": "AI编译器研发工程师-27届",
+   "city": "",
+   "duty": "AI编译器研发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/99567c90-3486-490d-8b0d-0470337af13d",
+   "source": "moka",
+   "key": "ffc66bf772c8",
+   "family": "AI推理部署"
+  },
+  {
+   "company": "寒武纪",
+   "title": "AI 智算平台研发工程师-27届",
+   "city": "",
+   "duty": "AI 智算平台研发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/02b7a8f4-f602-4f65-8383-3089efb2d54a",
+   "source": "moka",
+   "key": "522da3c3391b",
+   "family": "AI Infra"
+  },
+  {
+   "company": "寒武纪",
+   "title": "大模型训练框架研发工程师-27届",
+   "city": "",
+   "duty": "大模型训练框架研发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/c4320e17-f662-4ba8-bc2c-21afc5468b44",
+   "source": "moka",
+   "key": "e3531ed3993e",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "AIGC推理框架研发工程师-27届",
+   "city": "",
+   "duty": "AIGC推理框架研发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/92eccec9-8929-4721-930c-6474b173f40b",
+   "source": "moka",
+   "key": "76dfc16c27fa",
+   "family": "AI推理部署"
+  },
+  {
+   "company": "寒武纪",
+   "title": "AI现场应用工程师-27届",
+   "city": "",
+   "duty": "AI现场应用工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/36bdfa21-8300-4bc1-9b1f-73bd1c3018bf",
+   "source": "moka",
+   "key": "acb56ebfd68b",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "分布式基础软件开发工程师-27届",
+   "city": "",
+   "duty": "分布式基础软件开发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/b230068a-de34-4fb2-832e-d4b448e2d031",
+   "source": "moka",
+   "key": "9a532a2630cd",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "训练解决方案工程师-27届",
+   "city": "",
+   "duty": "训练解决方案工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/49aa1cbf-67bc-4283-89c7-25127ad2ab08",
+   "source": "moka",
+   "key": "bc4ee5f185a3",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "AI软件开发工程师-27届",
+   "city": "",
+   "duty": "AI软件开发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/4a04c0cf-b409-40bb-bffa-98ed4ff87efa",
+   "source": "moka",
+   "key": "2a7b06a24f38",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "AIGC训练解决方案工程师-27届",
+   "city": "",
+   "duty": "AIGC训练解决方案工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/faa68560-d583-4584-bb88-7666f6c138ed",
+   "source": "moka",
+   "key": "ce243db77cbd",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "PCB设计工程师-27届",
+   "city": "",
+   "duty": "PCB设计工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/ce66c497-7d87-4a55-bf80-b1501f5b1321",
+   "source": "moka",
+   "key": "1d4d3c602263",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "散热工程师-27届",
+   "city": "",
+   "duty": "散热工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/81f4f601-bd14-4b31-a55d-7f62a789aa9d",
+   "source": "moka",
+   "key": "26a90f801c65",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "结构工程师-27届",
+   "city": "",
+   "duty": "结构工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/ecf478f0-0f62-463a-969c-02611feb9d34",
+   "source": "moka",
+   "key": "4b5294d9fa13",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "芯片封装设计工程师-27届",
+   "city": "",
+   "duty": "芯片封装设计工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/cd7ae0f7-0ab9-451a-9558-0ccbc9e6cd13",
+   "source": "moka",
+   "key": "c758be472b72",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "硬件设计工程师-27届",
+   "city": "",
+   "duty": "硬件设计工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/707e7f97-7e06-440f-bea2-89736e3dd611",
+   "source": "moka",
+   "key": "d0f52f7964dd",
+   "family": "嵌入式/控制"
+  },
+  {
+   "company": "寒武纪",
+   "title": "高性能计算库开发工程师-27届",
+   "city": "",
+   "duty": "高性能计算库开发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/b21dffc8-e44e-43e2-be5c-0249103fdd6e",
+   "source": "moka",
+   "key": "92f7a56b7beb",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "财务管培生-27届",
+   "city": "",
+   "duty": "财务管培生-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/b30a1b8a-5b4e-45f4-9dcc-c1e003bf867b",
+   "source": "moka",
+   "key": "09f758838038",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "工程效率研发工程师-27届",
+   "city": "",
+   "duty": "工程效率研发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/d99d6438-f6b9-4949-805f-1d6b369c94aa",
+   "source": "moka",
+   "key": "afca511b8080",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "编译器全栈（含AI编译器）开发工程师-27届",
+   "city": "",
+   "duty": "编译器全栈（含AI编译器）开发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/fc2ba4b3-c404-484e-b31e-591eb647e768",
+   "source": "moka",
+   "key": "c42b7eb94839",
+   "family": "AI推理部署"
+  },
+  {
+   "company": "寒武纪",
+   "title": "硬件系统测试开发工程师-27届",
+   "city": "",
+   "duty": "硬件系统测试开发工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/318a6043-6737-4208-a224-9feaf1b7f222",
+   "source": "moka",
+   "key": "6eac8f8f0527",
+   "family": "嵌入式/控制"
+  },
+  {
+   "company": "寒武纪",
+   "title": "芯片封装工艺工程师-27届",
+   "city": "",
+   "duty": "芯片封装工艺工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/6ddfbadc-2ebc-43dc-b543-18f8cb0178b5",
+   "source": "moka",
+   "key": "6b9e91d71927",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "芯片可靠性工程师-27届",
+   "city": "",
+   "duty": "芯片可靠性工程师-27届 / 2027届校园招聘允许投递3次，请选择适合的职位进行投递 / 立即投递",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/cd563962-825f-42ee-8a35-bdc14e84c6f0",
+   "source": "moka",
+   "key": "d2f95d0994e7",
+   "family": "其他"
+  },
+  {
+   "company": "寒武纪",
+   "title": "AI框架/图编译工程师-27届",
+   "city": "",
+   "duty": "AI框架/图编译工程师-27届",
+   "require": "",
+   "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/c7ea6e28-1ea9-498e-bb23-810e67aae4ed",
+   "source": "moka",
+   "key": "44b18ecc8b16",
+   "family": "AI推理部署"
+  },
+  {
    "company": "壁仞科技",
    "title": "2027校招-芯片诊断工程师（软件方向）",
    "city": "",
@@ -11658,6 +12125,237 @@
    "source": "zhiye",
    "key": "b742dd59c82e",
    "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AI infra与芯片架构工程师-超芯人才计划专项",
+   "city": "",
+   "duty": "-参与AI处理器核与系统软件的协同设计，负责微架构探索、硬件规格定义及性能建模\n-负责主流AI模型（Transformer/多模态等）在芯片上的端到端适配、性能分析与优化，包括算子实现与Kernel调优\n-研究分布式训练/推理的通信方案，解决芯片互联、通信库（如NCCL）及内存一致性等关键系统问题\n-跟踪前沿编程模型与编译技术，参与新一代芯片软硬件接口设计，推动整体算力效率提升",
+   "require": "-计算机/电子/微电子等相关专业硕士及以上学历，体系结构、操作系统或数字电路基础扎实\n-精通C/C++，熟悉Python及Linux开发环境，具备良好的数据结构与算法功底\n-了解深度学习框架（PyTorch/TensorFlow等）或分布式通信技术",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621113983",
+   "source": "zhiye",
+   "key": "31cb0a0dbbd4",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-处理器研发工程师-超芯人才计划专项",
+   "city": "",
+   "duty": "\"-参与AI处理器核的微架构设计、RTL实现及功能验证，完成模块级交付\n-参与设计空间探索、微架构调优及指令集协同优化，提升PPA指标\n-参与典型AI算子的硬件映射与性能分析，推动硬件利用率持续提升\n-跟踪前沿芯片技术，参与创新方案的研究与原型验证\"",
+   "require": "-电子/微电子/计算机等相关专业硕士及以上学历，数字电路与计算机体系结构基础扎实\n-熟悉至少一种主流处理器架构（CPU/GPU/NPU），理解流水线、存储层次、指令集等核心概念\n-有处理器/加速器相关课题研究、芯片设计竞赛（如龙芯杯、ICPC等）、流片或FPGA验证项目经验者优先\n-逻辑清晰，学习能力强，善于团队协作，能快速适应工程化研发节奏",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621113979",
+   "source": "zhiye",
+   "key": "161e0b7a47bb",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AI for EDA 算法工程师",
+   "city": "",
+   "duty": "-围绕时序、功耗、面积、拥塞等一个或多个指标，分析其影响因素，定义预测目标、适用条件和评估标准\n-结合 RTL、网表、时序约束、工艺库、布局及早期工具结果，设计具有领域意义的输入特征与电路表示，平衡信息获取成本与预测效果\n-设计实验与数据采样方案，利用实际设计和 EDA 工具生成训练及评测数据，控制数据生成成本，提升样本覆盖和标签可信度\n-与算法团队共同研发代理模型，探索机器学习、图学习、物理先验与数值近似等方法，实现跨阶段指标预测、设计版本排序及变化趋势判断\n-建立与真实 EDA 结果对照的评估体系，分析预测误差、跨设计泛化、小幅变化识别能力及端到端加速收益\n-研究模型不确定性、失效检测及真实工具回查机制，持续迭代模型，提升其在设计优化和强化学习过程中的可靠性\n-与芯片设计、后训练和基础设施团队协作，推动代理模型接入实际设计迭代及 RL 评估流程",
+   "require": "-具备微电子、集成电路、电子工程、计算机、应用数学或相关专业背景\n-在数字电路设计、综合、静态时序分析、布局布线、功耗分析等方向中，具备至少一个方向的研究或实践积累；能够解释相关指标的物理意义、影响因素与分析流程\n-具备预测建模、代理建模、数值建模或机器学习研究经验，能够将领域问题转化为明确的输入、输出和可验证的实验\n-熟悉 Python，能够完成特征提取、实验分析和模型开发；具备使用或学习 PyTorch、Scikit-learn 等工具的能力\n-重视实验严谨性，能够设计合理基线、划分训练与测试数据、分析失败案例，并识别模型的适用边界\n-具备良好的沟通与协作能力，能够与芯片设计和算法团队共同定义问题、推进验证与落地",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621165698",
+   "source": "zhiye",
+   "key": "2a12d5fd97bd",
+   "family": "VLM/VLA/视觉算法"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AI 推理极致性能架构工程师",
+   "city": "",
+   "duty": "-深入研究 AI 推理的计算本质与性能瓶颈，从算法、系统软件到硬件架构全链路优化，追求极致推理性能与效率\n-持续跟踪并预判大模型架构演进，深入拆解不同模型结构、不同推理阶段及不同业务场景的计算与访存特征，探索最优推理架构与实现方案\n-面向下一代 AI 推理专用芯片，探索前沿软硬件协同架构，参与体系结构设计、关键规格定义、性能建模与架构评估\n-探索 AI Native 的软件研发模式，研究利用 AI Agent、代码生成与自动优化等技术提升系统软件和高性能计算开发效率\n-负责单卡、多卡及集群级 AI 推理架构设计与实现，包括卡内并行、卡间互联、分布式推理、通信与计算协同优化等\n-针对 Attention、KV Cache、MoE、Prefill/Decode、PD 分离等关键推理模块进行深入性能分析，并探索算法、Kernel、Runtime 与硬件之间的联合优化空间",
+   "require": "-计算机相关专业，本科及以上学历；具备突出的学习、逻辑分析和技术探索能力\n-扎实掌握计算机体系结构、操作系统、算法与数据结构等计算机基础知识\n-熟悉 C/C++ 或 Python，具备优秀的编程能力和工程实现能力\n-对 AI、大模型及 AI 辅助研发具有浓厚兴趣，能够快速学习并深入理解新的模型、系统与硬件架构\n-具备以下任一方向的经验者优先：\n    高性能计算与 GPU 编程：CUDA、Triton、TileLang、PTX 等\n    AI 推理框架与系统：vLLM、SGLang、PyTorch 等\n    大模型架构与推理技术：Transformer、Attention、KV Cache、MoE、Prefill/Decode、PD 分离等\n    GPU / NPU / AI 加速器体系结构、性能建模或软硬件协同优化\n-在 NOI、ICPC、CCPC 等计算机类竞赛中获奖者优先",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621154313",
+   "source": "zhiye",
+   "key": "9e0e8ba38bad",
+   "family": "AI推理部署"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-前端实现工程师",
+   "city": "",
+   "duty": "-负责SOC顶层/模块 逻辑综合、形式验证\n-负责相关SDC设计，时序分析和优化\n-参与DFT设计和实现",
+   "require": "-本科或以上学历\n-电子、微电子、集成电路、计算机相关专业\n-熟练使用synopsys或者cadence相关工具（DesignCompiler/Formality/PrimeTime等）\n-了解时钟复位总线基本架构和概念\n-有DFT设计或者参与经验优先",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621126089",
+   "source": "zhiye",
+   "key": "223c7a984711",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AI框架开发工程师-物理AI",
+   "city": "",
+   "duty": "- 构建昆仑芯监督学习、强化学习加速框架，支撑物理 AI 模型训练\n- 开发自动驾驶、具身智能高性能计算库，优化核心算法与算子\n- 完成主流模型在昆仑芯平台的训推部署与性能优化\n- 支持重点客户项目，推动模型适配与业务落地。",
+   "require": "- 相关专业硕士及以上学历，精通 C++、Python，基础扎实\n- 熟悉 GPU 架构、CUDA 并行优化及相关调试工具\n- 熟悉 PyTorch、DeepSpeed、Megatron 及分布式训练；\n了解 PPO、GRPO 和主流 RL 框架\n- 熟悉 VLA、WAM、3DGS、世界模型, 具备模型优化经验者优先",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621120599",
+   "source": "zhiye",
+   "key": "f4c0f69c009a",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AI推理训练研发工程师",
+   "city": "",
+   "duty": "\"-负责AI模型对昆仑AI芯片的适配和性能优化工作，完成客户需求的落地任务\n-为昆仑AI芯片各系列高性能加速芯片提供推理及训练软件栈，包括框架，图编译器以及周边产品的技术支持\n-支持主流框架的模型对接，算法优化，上线部署，并探索新一代AI芯片编程模型和架构\n-参与昆仑AI芯片技术栈相关的研发工作\"",
+   "require": "-计算机及计算机相关专业，本科及以上学历\n-熟悉Python/C/C++，良好的编程习惯，熟悉计算机基础算法和数据结构，熟悉 Linux 开发环境\n-熟悉深度学习基础理论，了解主流网络模型结构\n-有模型推理、训练性能调优经验优先",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621113984",
+   "source": "zhiye",
+   "key": "518fbc3178d4",
+   "family": "AI推理部署"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-芯片后端工程师",
+   "city": "",
+   "duty": "-从Netlist到GDS物理实现工作\r\n-模块的收敛及signoff工作\r\n-负责模块的物理验证工作\r\n-参与数字后端流程的开发和完善，评估、分析和验证",
+   "require": "-电子类专业本科或以上学历\r\n-了解P&R相关EDA工具的使用，了解P&R的设计流程和相关优化原理\r\n-具备良好的沟通和协调能力，以及良好的英语读写能力和脚本编辑能力",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103236",
+   "source": "zhiye",
+   "key": "2db8f1268590",
+   "family": "C++ SDK/系统软件"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-芯片验证工程师",
+   "city": "",
+   "duty": "-根据设计规格，提取功能点和测试点，设计和编写测试用例，完成验证计划编写\r\n-搭建模块级和系统级验证环境，执行验证计划，收集并分析覆盖率，完成验证报告编写\r\n-协助软、硬件设计人员开展软、硬件相关调试工作\r\n-参与芯片研发全周期的验证工作",
+   "require": "-本科或以上学历\r\n-常见仿真工具的使用，例如但不限于vcs，verdi\r\n-掌握Verilog，SystemVerilog语言\r\n-有开发逻辑代码并使用仿真工具debug问题的经验\r\n-对如何保证验证收敛并满足逻辑功能、性能、功耗要求有一定了解\r\n-熟悉至少一种验证方法学UVM/VMM/OVM，理解基于OOP思想的验证环境加分\r\n-能使用至少一种脚本语言perl/bash/csh/tcl开发自动化工具加分",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103235",
+   "source": "zhiye",
+   "key": "d1e3f8ac7813",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-芯片设计工程师",
+   "city": "",
+   "duty": "工作职责\r\n-参与设计及实现昆仑芯下一代通用微处理器架构\r\n-参与处理器前端、后端、访存部件的微架构设计和硬件实现\r\n-前端取指部件、分支预测部件、乱序执行部件、访存部件(LSU）等模块的设计优化工作\r\n-基于simulator和emulator平台，通过benchmark分析架构瓶颈，提出性能优化方案\r\n-同验证、实现团队紧密合作，保证设计交付质量，持续优化PPA",
+   "require": "-微电子、计算机、通信、自动化专业硕士及以上学历\r\n-熟悉数字电路前端设计流程\r\n-有体系结构方向高水平论文和专利者优先",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103234",
+   "source": "zhiye",
+   "key": "229d28ead255",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-芯片硅后验证工程师",
+   "city": "",
+   "duty": "-从系统设计和调试以及产品应用的角度，参与芯片功能定义\r\n-根据芯片定义和应用场景在回片前制定validation plan\r\n-负责芯片回片后的bring up和validation\r\n-完成板卡的功能验证、性能评估、压力测试等\r\n-分析并解决从bring up到最终量产落地发现的各种软硬件问题",
+   "require": "-电子、计算机、通信、控制等相关专业，研究生学历\r\n-熟悉计算机体系结构，有数字电路、模拟电路等硬件基础\r\n-熟悉示波器、信号发生器、万用表等实验室常用仪器\r\n-至少掌握一门编程语言，包括但不限于C、C++、C#、Python等\r\n-具有较强的学习能力、动手能力和独立思考的能力\r\n-有高速数字接口调试经验（DDR/PCIe/SerDes）优先\r\n有Linux服务器使用经验优先",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103233",
+   "source": "zhiye",
+   "key": "21b522f90560",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-DFT工程师",
+   "city": "",
+   "duty": "-负责soc芯片中的DFT相关设计工作，包括MBIST，Scan，Boundary Scan等等\r\n-提高测试覆盖率，产生测试向量并进行仿真，解决前后仿中遇到的问题\r\n-协助其他团队完成芯片设计中DFT相关的Timing/Power-IR分析和收敛",
+   "require": "-硕士学位及以上，微电子/电子信息等相关专业\r\n-熟悉DFT原理和方法；了解静态时序分析以及仿真基础知识\r\n-良好的团队合作精神；良好的沟通能力；英语读写顺畅",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103232",
+   "source": "zhiye",
+   "key": "7f6ef7c5f695",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AI Infra 研发工程师",
+   "city": "",
+   "duty": "-负责AI模型对昆仑芯AI芯片的适配和性能优化工作，完成客户需求的落地任务\n-为昆仑芯AI芯片各系列高性能加速芯片提供推理软件栈，包括框架，图编译器以及周边产品的技术落地\n-支持主流框架的模型对接，算法优化，组网开发，算子开发，上线部署，并探索新一代AI芯片编程模型和架构\n-昆仑芯AI芯片技术栈相关的研发工作",
+   "require": "-计算机及计算机相关专业，硕士及以上学历 \n-熟悉Python/C/C++，良好的编程习惯，熟悉计算机基础算法和数据结构，熟悉 Linux 开发环境  \n-熟悉深度学习相关知识，有框架(vllm、sglang、Pytorch, PaddlePaddle，TVM，MLIR，ONNX等)开发或使用经验优先 \n-有模型推理、性能调优，大模型等等经验优先",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103231",
+   "source": "zhiye",
+   "key": "0242da98893c",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AI高性能计算研发工程师",
+   "city": "",
+   "duty": "-负责昆仑芯AI芯片性能深度学习高性能计算库开发，支持各种AI场景\n-探索新一代AI芯片编程模型和架构\n-深度学习框架PaddlePaddle图性能优化\n-大规模分布式训练性能优化，AI芯片通信库开发，探索高效的芯片互联架构",
+   "require": "-计算机相关专业，有C/C++/Python基础，熟悉linux开发环境\n-有深度学习框架(Pytorch, Tensorflow, PaddlePaddle等)使用经验优先\n-熟悉CUDA，OpenCL等高性能计算编程经验优先\n-有推荐系统，语音，自然语言处理，视觉等应用系统优化经验优先",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103229",
+   "source": "zhiye",
+   "key": "d2271c3157c7",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AI分布式通信库研发工程师",
+   "city": "",
+   "duty": "-设计和实现昆仑芯通信库，支持千卡以上大模型训练 \r\n-分析&定位大模型训练过程中相关网络问题，快速定位故障和恢复 \r\n-调研下一代互连结构&方案\r\n-指导新一代芯片互连设计",
+   "require": "-计算机相关专业\n-深度学习分布式训练经验 \n-熟悉NCCL或相关通信库开发经验",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103228",
+   "source": "zhiye",
+   "key": "6fd0e21a256b",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-模拟器开发工程师",
+   "city": "",
+   "duty": "-参与AI通用处理器或者AI芯片SoC各种抽象层级的建模，包括但不限于（功能/性能）建模\n-支持各种性能分析/功耗分析工具开发，并参与性能分析\n-与硬件团队合作，进行功能/性能验证\n-与软件/编译器团队合作，进行系统软硬件协同优化",
+   "require": "-集成电路/微电子/计算机相关专业\n-熟练掌握C/C++，熟悉python\n-熟悉计算机体系结构，有硬件建模经验优先\n-有良好独立工作，团队协作与沟通能力\n-有处理器(包括但不限于 CPU/DSP/GPU/DSA) 开发或性能分析经验优先",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103227",
+   "source": "zhiye",
+   "key": "be9976f4bc36",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-编译器研发工程师",
+   "city": "",
+   "duty": "-以编译器技术为核心，优化软件生态，支持业务项目\n-负责编译器产品的构建，优化和周边生态的开发\n-业务涉及训练，推理和算子开发",
+   "require": "-熟悉编译原理以及相关编译优化技术\n-熟悉NPU/GPGPU体系结构以及基本的编程模式\n-熟悉C++和LINUX底层编程\n-有以下经验者优先：\n（1）熟悉LLVM编译器开发经验优先\n（2）熟悉PTX, CUTLASS编程开发经验优先\n（3）有CUDA编译器和框架实现经验者优先",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103224",
+   "source": "zhiye",
+   "key": "adfb1dd21b50",
+   "family": "AI推理部署"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AI软件测试开发工程师",
+   "city": "",
+   "duty": "-根据产品需求对昆仑芯片软件产品进行测试，包括深度学习框架，模型适配等\r\n-了解客户习惯和业务场景，能创测试场景\r\n-开发和维护高效的持续集成\r\n-开发测试工具和自动测试框架，进行自动化测试",
+   "require": "-本科及以上学历，计算机相关专业优先\n-熟练使用Python, Shell,以及版本控制工具、自动化流水线工具\n-有C/C++代码的构建经验优先\n-对QA流程和Agile开发模式有实际经验\n-具有AI模型测试经验，包括AI芯片和深度学习框架\n-学习能力强，工作积极主动，具备良好的协作沟通能力和团队合作精神",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103223",
+   "source": "zhiye",
+   "key": "ac1edaa89886",
+   "family": "嵌入式/控制"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AIGC视觉多模态大模型架构工程师",
+   "city": "",
+   "duty": "-负责AIGC视觉多模态大模型训练业务适配，包括不限于图像生成/编辑，视频生成/编辑\r\n-负责视觉Agent调研和开发\r\n-负责视觉多模态训练精度分析，性能、显存优化\r\n-跟踪AI领域前沿技术，通过技术可行性分析及原型验证，将论文成果转化为下一代产品能力",
+   "require": "-精通PyTorch框架，精通分布式训练框架（如DeepSpeed/Megatron/Fsdp）\r\n-熟悉模型量化、蒸馏等小型化技术，熟悉MOE、强化学习框架，有算法调优实战经验\r\n-熟悉Agent Framework，有Agent开发经验者优先\r\n-能快速解读AI顶会论文，判断技术落地潜力，主导技术选型攻关",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103222",
+   "source": "zhiye",
+   "key": "edd05771c506",
+   "family": "VLM/VLA/视觉算法"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AI Infra 训练研发工程师",
+   "city": "",
+   "duty": "-负责 PyTorch 基础设施在昆仑芯 AI 芯片上的适配与优化，涵盖算子、分布式训练、编译及运行时等基础能力\n-负责 Megatron、DeepSpeed、Ray、verl、slime、Swift+TRL 等训练及强化学习框架、产品，以及 vLLM、SGLang 等推理框架的适配、调试与落地\n-面向大模型训练和推理场景，开展算子、显存、并行策略、通信与计算融合及端到端性能优化\n-负责模型精度、性能和稳定性分析，支持千卡、万卡规模集群调试及客户需求落地",
+   "require": "-计算机、软件工程、电子信息等相关专业，本科及以上学历\n-熟练掌握 Python、C/C++，熟悉 Linux 开发环境，具备良好的编程和问题分析能力\n-熟练掌握 PyTorch 框架本身，能够独立完成模型接入、调试、扩展和性能优化\n-掌握深度学习基础理论，了解 Transformer、大语言模型的训练与推理流程\n加分项\n-了解 TensorFlow，熟悉 torch.compile、TF XLA、Triton 等 AI 编译技术\n-熟悉 Mega Kernel、Flux 等通信与计算融合技术\n-熟悉 CUDA 算子编写及性能优化\n-熟悉数据并行、张量并行、流水线并行、序列并行、专家并行等并行策略\n-具备精度调试、性能 Profiling 或千卡、万卡规模集群调试经验",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103221",
+   "source": "zhiye",
+   "key": "57e9b9502333",
+   "family": "其他"
+  },
+  {
+   "company": "昆仑芯",
+   "title": "2027届-AI芯片驱动开发工程师",
+   "city": "",
+   "duty": "-昆仑芯AI芯片系统软件设计、开发、调试等工作，用户态runtime等研发方向\r\n-设计高性能、高可靠性的软件，协同硬件和业务团队打造AI芯片的生态\r\n-打造AI芯片软件生态，支持云，端等多种场景，服务众多内外部AI芯片用户\r\n-参与AI芯片需求分析、架构迭代及优化，打造性能强、体验优良的AI芯片",
+   "require": "-精通C/C++编程，熟悉Python/Perl等\n-熟悉Linux kernel, 有实际问题解决经验者为佳\n-有GPU使用经验，理解AI芯片常用机制如异步launch.、异步DMA、多stream、事件event等\n-熟悉计算机组成原理和x8-arm体系结构，有AI芯片驱动开发或硬件调试经验者为佳",
+   "url": "https://kunlunxin1.zhiye.com/campusxq?jobId=621103220",
+   "source": "zhiye",
+   "key": "68051ff3a181",
+   "family": "嵌入式/控制"
   },
   {
    "company": "后摩智能",
@@ -27885,5 +28583,5 @@
    "family": "机器人软件/ROS2"
   }
  ],
- "job_count": 2513
+ "job_count": 2575
 }
