@@ -279,7 +279,11 @@ def main() -> int:
         pg.evaluate("document.getElementById('radarbox').open = true"); pg.wait_for_timeout(150)
         n_cards = pg.evaluate("document.querySelectorAll('#radarlist .cshell').length")
         ok.append(("雷达按公司折叠", 0 < n_cards <= 200))
+        ok.append(("雷达今日速报条", pg.evaluate("!!document.querySelector('#radarlist .rquick') && document.querySelectorAll('#radarlist .rquick .qstat').length === 3")))
+        ok.append(("雷达命中数可见", "命中" in pg.eval_on_selector("#radarlist .rquick", "el => el.innerText")))
         pg.click('#radarlist .cshell summary'); pg.wait_for_timeout(200)
+        pg.click('#radarlist [data-openall]'); pg.wait_for_timeout(200)
+        ok.append(("雷达展开全部公司", pg.evaluate("document.querySelectorAll('#radarlist .cshell').length > 0 && [...document.querySelectorAll('#radarlist .cshell')].every(d => d.open)")))
         pg.click('#radarlist [data-rcollect]'); pg.wait_for_timeout(200)
         ok.append(("收藏转正进正式列表", pg.evaluate(
             "loadJobs().some(j => j.id && j.id.startsWith('radar_'))")))

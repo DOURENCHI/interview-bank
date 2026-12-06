@@ -986,6 +986,15 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 body.train-open{overflow:hidden}
 html[data-theme=dark] #view-train.drawer{background:#14171b}
 @media (max-width:720px){#view-train.drawer{width:100%}}
+
+/* M2 雷达速报条（2026-12-06） */
+.rquick{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 10px;margin-bottom:8px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
+.rquick .rnum{font-size:12px;color:var(--muted)}
+.rquick .qstat{font-size:13px;color:var(--tx)}
+.rquick .qstat b{color:var(--accent);font-variant-numeric:tabular-nums}
+.rquick button{margin-left:auto}
+
+#ov_filter{position:sticky;top:0;z-index:3;background:var(--paper);padding:8px 0 10px;border-radius:8px}
 </style>
 </head>
 <body>
@@ -3669,11 +3678,13 @@ function renderHome(){
   const ps = RADAR.pool_stats || {};
   const openN = all.filter(x => x.status === 'open').length;
   const targetN = all.filter(x => x.status === 'open' && (x.families || []).some(f => f !== '其他')).length;
+  const todayS = new Date().toISOString().slice(0, 10);
+  const newTodayN = all.filter(x => String(x.first_seen || '').slice(0, 10) === todayS).length;
   const csx = RADAR.class_stats || {}, bsx = RADAR.class_basis_stats || {};
   const clsLine = `招聘性质：<b>校招 ${csx['校招'] || 0}</b> · <b>实习 ${csx['实习'] || 0}</b> · 社招 ${csx['社招'] || 0} · 未标明 ${csx['未标明'] || 0} · 入口推定待核实 ${bsx['校园招聘入口推定'] || 0}<br>` +
     `<button class="mini" id="h_allco">🏢 查看全部 ${allCompanies().length} 家公司 / 全部 ${all.length} 岗（按校招 · 实习分类）→</button>`;
   $('h_radar').innerHTML = srcs.length
-    ? `🛰 岗位雷达：<b>${srcs.length}</b> 个官方源（成功 ${okN}）· 最近实际扫描 <b>${esc((RADAR.updated || '—').replace('T', ' ').slice(0, 16))}</b> · 官方在招 <b>${openN}</b>（可关注 ${canGo} · 技能参考 ${refN} · 待核实 ${suspectN}）· 目标方向命中 <b>${targetN}</b> · 目标届别 <b>${USER_GRAD} 届</b><br>` +
+    ? `🛰 岗位雷达：<b>${srcs.length}</b> 个官方源（成功 ${okN}）· 最近实际扫描 <b>${esc((RADAR.updated || '—').replace('T', ' ').slice(0, 16))}</b> · 官方在招 <b>${openN}</b>（可关注 ${canGo} · 技能参考 ${refN} · 待核实 ${suspectN}）· 目标方向命中 <b>${targetN}</b> · 目标届别 <b>${USER_GRAD} 届</b> · 今日新增 <b>${newTodayN}</b><br>` +
       `公司池 <b>${ps.pool_total || '—'}</b> 家（启用 ${ps.enabled || 0} · 本次成功 ${ps.scanned_ok || 0} · ATS：${Object.entries(ps.ats_dist || {}).map(([k, v]) => k + ' ' + v).join('、') || '—'}）· 岗位族：${Object.entries(RADAR.family_stats || {}).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, v]) => `${k} ${v}`).join(' · ')}<br>` +
       clsLine
     : '🛰 岗位雷达尚未运行（GitHub Actions 每日 09:30 自动扫描官方招聘门户）';
@@ -4592,12 +4603,24 @@ function renderRadar(){
   const have = new Set(loadJobs().map(j => j.key).filter(Boolean));
   radarOptions(jobs);
   const rows = radarRows();
-  const show = rows.slice(0, radarLimit);
   const groups = {};
-  show.forEach(j => (groups[j.company] = groups[j.company] || []).push(j));
+  rows.forEach(j => (groups[j.company] = groups[j.company] || []).push(j));
   const todoN = rows.filter(j => !dis.has(j.key) && !have.has(j.key)).length;
   $('radar_meta').textContent = `${rows.length} 岗 · 待处理 ${todoN} · 快照 ${(RADAR.updated || '').slice(0, 10)}`;
-  $('radarlist').innerHTML = show.length ? Object.keys(groups).map(co => {
+  const todayS = String(RADAR.updated || '').slice(0, 10) || new Date().toISOString().slice(0, 10);
+  const newToday = rows.filter(j => String(j.first_seen || '').slice(0, 10) === todayS).length;
+  const newWeek = rows.filter(j => isNewJob(j)).length;
+  const TM = tierMap();
+  const quick = `<div class="rquick">
+    <b>📣 今日速报</b><span class="rnum">09:30 快照 diff，A 类置顶</span>
+    <span class="qstat"><b>${newToday}</b> 本次新增</span>
+    <span class="qstat"><b>${newWeek}</b> 本周新增</span>
+    <span class="qstat"><b>${rows.length}</b> 命中</span>
+    <button class="mini" data-openall="1">展开全部公司</button>
+  </div>`;
+  const order = Object.keys(groups).sort((a, b) =>
+    tierRank(TM[a] || '?') - tierRank(TM[b] || '?') || groups[b].length - groups[a].length);
+  const groupsHtml = order.map(co => {
     const list = groups[co];
     const cities = [...new Set(list.map(j => dispCity(j).c))].slice(0, 3).join('/');
     const body = list.map(j => {
@@ -4615,11 +4638,12 @@ function renderRadar(){
     }).join('');
     return `<details class="cshell"><summary><b>${esc(co)}</b><span class="rnum">${list.length} 岗 · ${esc(cities)}</span></summary>
       <div class="cbody">${body}</div></details>`;
-  }).join('') + (rows.length > show.length
-      ? `<div class="hempty">还有 ${rows.length - show.length} 条未展开<button class="mini" data-rmore="1" style="margin-left:8px">再看 ${Math.min(rows.length - show.length, 18)} 条 →</button></div>` : '')
-    : '<div class="hempty">当前筛选下没有岗位。切到「全部在招状态」并清空筛选试试；雷达由 GitHub Actions 每日 09:30 自动扫描。</div>';
+  }).join('');
+  $('radarlist').innerHTML = quick + (rows.length ? groupsHtml
+    : '<div class="hempty">当前筛选下没有岗位。切到「全部在招状态」并清空筛选试试；雷达由 GitHub Actions 每日 09:30 自动扫描。</div>');
 }
 $('radarlist').addEventListener('click', e => {
+  if (e.target.closest('[data-openall]')) { document.querySelectorAll('#radarlist details').forEach(d => d.open = true); return; }
   if (e.target.closest('[data-rmore]')) { radarLimit += 18; renderRadar(); return; }
   const jc = e.target.closest('[data-jdco]');
   if (jc) {
