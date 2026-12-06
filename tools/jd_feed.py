@@ -38,6 +38,24 @@ SEARCH_LINKS = {
 }
 
 
+FAM_KEYS = [
+    ("AI Infra", ("serving", "推理服务", "mlops", "ml platform", "集群", "调度", "模型平台", "模型部署", "平台研发")),
+    ("AI推理部署", ("推理", "量化", "tensorrt", "trt", "部署", "算子", "cuda", "模型优化", "编译")),
+    ("VLM/VLA/视觉算法", ("视觉", "图像", "算法", "vlm", "vla", "检测", "识别", "感知算法", "多模态", "生成")),
+    ("机器人软件/ROS2", ("ros", "机器人软件", "运动控制", "规划", "slam", "导航", "机械臂", "具身")),
+    ("嵌入式/控制", ("嵌入式", "单片机", "mcu", "驱动", "电子", "电气", "电控", "硬件", "控制", "测试", "fpga", "电源")),
+    ("C++ SDK/系统软件", ("c++", "cpp", "系统软件", "sdk", "后端", "内核", "基础架构", "中间件")),
+]
+
+
+def family_of(title):
+    t = (title or "").lower()
+    for fam, keys in FAM_KEYS:
+        if any(k in t for k in keys):
+            return fam
+    return "其他"
+
+
 def load_pool() -> list[dict]:
     data = json.loads(POOL.read_text(encoding="utf-8"))
     return data["companies"]
@@ -250,6 +268,7 @@ def scan(sources: list[dict], only: str | None = None) -> dict:
             continue
         seen.add(key)
         j["key"] = hashlib.sha1(f"{key}".encode()).hexdigest()[:12]
+        j["family"] = family_of(j.get("title"))
         uniq.append(j)
     result["jobs"] = uniq
     result["job_count"] = len(uniq)

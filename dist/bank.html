@@ -2495,6 +2495,12 @@ document.addEventListener('click', e => {
 });
 let renderT = 0;
 ['jd_q'].forEach(id => { const el = $(id); if (el) el.addEventListener('input', () => { clearTimeout(renderT); renderT = setTimeout(renderJD, 180); }); });
+const _jdList = $('jd_list');
+if (_jdList) _jdList.addEventListener('click', function(e) {
+  var b = e.target.closest('[data-jdsave]'); if (!b) return;
+  var job = (JDFEED.jobs || []).find(function(j) { return (j.c + '|' + j.t) === b.dataset.jdsave; });
+  if (job) saveJD(job);
+});
 const _jdSrc = $('jd_src'); if (_jdSrc) _jdSrc.addEventListener('change', renderJD);
 const _jdFam = $('jd_fam'); if (_jdFam) _jdFam.addEventListener('change', renderJD);
 ['q','mod','pri','st','sub','co','rl','wrong','hidepred','selftest','rev','prof','dif','qsort'].forEach(id =>
@@ -3926,10 +3932,29 @@ function renderJD(){
       list.slice(0, 60).map(function(j) {
         return '<div class="jdrow"><span class="jt">' + esc(j.t) + '</span>' +
           (j.ci ? '<span class="jc">' + esc(j.ci) + '</span>' : '') +
-          (j.u ? ' <a href="' + esc(j.u) + '" target="_blank" rel="noopener">去看原文 ↗</a>' : '') + '</div>';
+          (j.u ? ' <a href="' + esc(j.u) + '" target="_blank" rel="noopener">去看原文 ↗</a>' : '') +
+          '<button class="mini" data-jdsave="' + esc(j.c + '|' + j.t) + '">' + (jdSaved(j) ? '✓ 已收藏' : '⭐ 收藏') + '</button></div>';
       }).join('') + (list.length > 60 ? '<div class="cnote">还有 ' + (list.length - 60) + ' 条，用搜索缩小</div>' : '') +
       '</div></details>';
   }).join('');
+}
+function jdSaved(j){
+  var id = 'jd_' + j.c + '|' + j.t;
+  try {
+    var local = JSON.parse(localStorage.getItem(LOCAL_JOBS_KEY) || '[]');
+    return local.some(function(x) { return x.id === id; });
+  } catch (e) { return false; }
+}
+function saveJD(j){
+  var id = 'jd_' + j.c + '|' + j.t;
+  var local = [];
+  try { local = JSON.parse(localStorage.getItem(LOCAL_JOBS_KEY) || '[]'); } catch (e) {}
+  if (local.some(function(x) { return x.id === id; })) return;
+  local.push({id: id, key: id, company: j.c, title: j.t, city: j.ci || '', url: j.u || '',
+              links: j.u ? [j.u] : [], families: j.f ? [j.f] : [], family: j.f || '',
+              status: '待核实', src: 'local', source: j.s || ''});
+  localStorage.setItem(LOCAL_JOBS_KEY, JSON.stringify(local));
+  renderJD(); renderJobs();
 }
 function renderDecide(){
   const jobs = loadJobs();

@@ -522,6 +522,17 @@ def main() -> int:
         pg.wait_for_timeout(420)
         ok.append(("JD 库岗位族筛选生效", pg.evaluate(
             "document.querySelectorAll('#jd_list .jdrow').length") > 5))
+        # JD 收藏 → 投递决策
+        before = pg.evaluate("JSON.parse(localStorage.getItem('ib_jobs_v1')||'[]').length")
+        pg.evaluate("document.querySelector('#jd_list [data-jdsave]').click()")
+        pg.wait_for_timeout(400)
+        after = pg.evaluate("JSON.parse(localStorage.getItem('ib_jobs_v1')||'[]').length")
+        ok.append(("JD 收藏进投递决策", after == before + 1))
+        pg.evaluate("document.getElementById('jdbox').open = false")
+        pg.evaluate("document.getElementById('decidebox').open = true")
+        pg.wait_for_timeout(400)
+        ok.append(("收藏的 JD 出现在岗位列表", pg.evaluate(
+            "document.querySelectorAll('#joblist .jcard').length") > 0))
 
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_home.png"))
         b.close()
