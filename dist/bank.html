@@ -1297,9 +1297,13 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
         <span class="csep"></span><span class="flab">JD 数据</span>
         <button class="chip on" data-k="cov" data-v="all">全部</button>
         <button class="chip" data-k="cov" data-v="jd">有 JD 直抓 <b>0</b></button>
-        <button class="chip" data-k="cov" data-v="entry">仅入口 <b>0</b></button>
+        <button class="chip" data-k="cov" data-v="entry">无 JD 直抓 <b>0</b></button>
         <button class="chip" data-k="src" data-v="unset">未接入</button>
         <button class="chip" data-k="src" data-v="targets">仅目标池</button>
+        <span class="csep"></span><span class="flab">入口</span>
+        <button class="chip on" data-k="entry" data-v="all">全部</button>
+        <button class="chip" data-k="entry" data-v="site">有官网入口 <b>0</b></button>
+        <button class="chip" data-k="entry" data-v="plat">仅平台链接 <b>0</b></button>
       </div>
       <details class="moref" id="comp_more">
         <summary>⚙ 更多筛选（岗位状态 / 城市）<span class="fc" id="comp_more_n" hidden>0</span></summary>
@@ -4276,6 +4280,7 @@ function renderJD(){
         return '<div class="jdrow"><span class="jt">' + esc(j.t) + '</span>' +
           (j.ci ? '<span class="jc">' + esc(j.ci) + '</span>' : '') +
           (j.u ? ' <a href="' + esc(j.u) + '" target="_blank" rel="noopener">去看原文 ↗</a>' : '') +
+          ' <a class="jz" href="https://www.zhipin.com/web/geek/job?query=' + encodeURIComponent(j.c + ' ' + j.t) + '" target="_blank" rel="noopener">BOSS↗</a>' +
           '<button class="mini" data-jdsave="' + esc(j.c + '|' + j.t) + '">' + (jdSaved(j) ? '✓ 已收藏' : '⭐ 收藏') + '</button></div>';
       }).join('') + (list.length > 60 ? '<div class="cnote">还有 ' + (list.length - 60) + ' 条，用搜索缩小</div>' : '') +
       '</div></details>';
@@ -4795,7 +4800,7 @@ function handleOf(j, dis, have){
   if (have.has(j.key)) return ['已收藏', 'hs-saved'];
   return ['待处理', 'hs-todo'];
 }
-let compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', fam: 'all', cov: 'all', q: ''};
+let compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', fam: 'all', cov: 'all', entry: 'all', q: ''};
 // 城市归一：岗位 city 串（「北京、苏州、上海」「广东·深圳市」「上海等」）→ 命中的重点城市列表
 const CITY_LIST = ['苏州', '南京', '无锡', '常州', '合肥', '上海', '北京', '深圳', '广州',
   '杭州', '成都', '西安', '武汉', '宁波', '天津', '重庆', '东莞', '佛山', '珠海',
@@ -4886,11 +4891,17 @@ function renderCompanies(){
   const hasDirect = (e) => e.pool.some(c => c.enabled && c.source && DIRECT_ATS.indexOf(c.ats_type) >= 0);
   const covJdN = cos.filter(e => hasDirect(e)).length;
   const covEntryN = cos.length - covJdN;
+  const hasSite = (e) => (e.pool || []).some(c => (c.career_url || '').trim());
+  const siteN = cos.filter(hasSite).length;
   try {
     const cj = document.querySelector('#comp_chips_main [data-k="cov"][data-v="jd"] b');
     if (cj) cj.textContent = covJdN;
     const ce = document.querySelector('#comp_chips_main [data-k="cov"][data-v="entry"] b');
     if (ce) ce.textContent = covEntryN;
+    const cs2 = document.querySelector('#comp_chips_main [data-k="entry"][data-v="site"] b');
+    if (cs2) cs2.textContent = siteN;
+    const cp2 = document.querySelector('#comp_chips_main [data-k="entry"][data-v="plat"] b');
+    if (cp2) cp2.textContent = cos.length - siteN;
   } catch (e) {}
   const famSeen = {};
   all.forEach(j => (j.families || []).forEach(f => famSeen[f] = (famSeen[f] || 0) + 1));
@@ -4913,6 +4924,8 @@ function renderCompanies(){
     }
     if (compFilter.cov === 'jd' && !hasDirect(e)) return false;
     if (compFilter.cov === 'entry' && hasDirect(e)) return false;
+    if (compFilter.entry === 'site' && !hasSite(e)) return false;
+    if (compFilter.entry === 'plat' && hasSite(e)) return false;
     const s = compFilter.src;
     if (s === 'pool') return e.pool.length > 0;
     if (s === 'enabled') return enabled > 0;
@@ -5222,7 +5235,7 @@ document.addEventListener('click', e => {
   renderCompanies();
 });
 function updateReset(){
-  const n = ['cls', 'src', 'st', 'city', 'fam', 'cov'].filter(k => compFilter[k] !== 'all').length
+  const n = ['cls', 'src', 'st', 'city', 'fam', 'cov', 'entry'].filter(k => compFilter[k] !== 'all').length
             + (compFilter.q ? 1 : 0);
   const btn = $('comp_reset');
   btn.classList.toggle('act', n > 0);
@@ -5233,7 +5246,7 @@ function updateReset(){
   more.textContent = String(mn);
 }
 $('comp_reset').addEventListener('click', () => {
-  compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', fam: 'all', cov: 'all', q: ''};
+  compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', fam: 'all', cov: 'all', entry: 'all', q: ''};
   radarFilter = {q: '', fam: 'all', city: 'all', batch: 'all', st: 'all', tier: 'all'};
   ['ov_q'].forEach(id => { const el = $(id); if (el) el.value = ''; });
   ['ov_fam', 'ov_city', 'ov_batch', 'ov_st', 'ov_tier'].forEach(id => { const el = $(id); if (el) el.value = 'all'; });

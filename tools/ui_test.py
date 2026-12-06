@@ -337,6 +337,15 @@ def main() -> int:
         n_entry_co = pg.evaluate("document.querySelectorAll('#comp_tiers tbody tr[data-coname]').length")
         ok.append(("仅入口筛选互补", n_jd_co + n_entry_co == n_all_co))
         pg.click('.chip[data-k="cov"][data-v="all"]'); pg.wait_for_timeout(200)
+        pg.click('.chip[data-k="entry"][data-v="site"]'); pg.wait_for_timeout(250)
+        n_site_co = pg.evaluate("document.querySelectorAll('#comp_tiers tbody tr[data-coname]').length")
+        ok.append(("官网入口筛选生效", 0 < n_site_co < n_all_co and pg.evaluate("compFilter.entry === 'site'")))
+        pg.click('.chip[data-k="entry"][data-v="plat"]'); pg.wait_for_timeout(250)
+        n_plat_co = pg.evaluate("document.querySelectorAll('#comp_tiers tbody tr[data-coname]').length")
+        ok.append(("仅平台筛选互补", n_site_co + n_plat_co == n_all_co))
+        pg.click('.chip[data-k="entry"][data-v="all"]'); pg.wait_for_timeout(200)
+        ok.append(("JD 行有 BOSS 直达链接", pg.evaluate(
+            "document.querySelectorAll('#jd_list a.jz[href*=\"zhipin.com\"]').length") > 0))
         pg.click('.chip[data-k="cls"][data-v="all"]'); pg.wait_for_timeout(200)
         n_dis = pg.evaluate("[...loadDismiss()].length")
         pg.click('#comp_more summary'); pg.wait_for_timeout(150)   # 展开「更多筛选」
