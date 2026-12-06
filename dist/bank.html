@@ -725,8 +725,11 @@ html[data-theme=dark] .jdrow .jf{color:#cfe3ef;background:#1f2a33;border-color:#
 
 /* 岗位进度单行紧凑 */
 /* 首页两列独立栈：左「任务+面经」/ 右「进度+记录」，卡片各自自然高度，不再互相拉伸 */
-#view-home .hgrid.hstack{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:12px;align-items:start;margin:8px 0}
+#view-home .hgrid.hstack{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:12px;align-items:stretch;margin:8px 0}
 #view-home .hcol{display:flex;flex-direction:column;gap:12px;min-width:0}
+#view-home .hcol>.panel:last-child{flex:1}
+#h_hist{display:flex;flex-direction:column;flex:1}
+#h_hist .hempty{flex:1;margin:0}
 #view-home .prow{display:grid;grid-template-columns:minmax(96px,132px) minmax(0,1fr);align-items:center;column-gap:10px;padding:5px 2px}
 #view-home .prow>b{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0}
 #view-home .pmet{display:flex;align-items:center;gap:10px;min-width:0;flex-wrap:nowrap}
@@ -740,6 +743,25 @@ html[data-theme=dark] .jdrow .jf{color:#cfe3ef;background:#1f2a33;border-color:#
 @media(max-width:900px){#view-home .hgrid.hstack{grid-template-columns:1fr}}
 @media(max-width:520px){#view-home .prow{grid-template-columns:minmax(84px,1fr) minmax(0,1.4fr)}#view-home .pm .pbar{width:44px;flex:0 0 44px}}
 
+/* ===== 首页静默升级（2026-12-06）：去冗余 + 发丝线 + 冷调 muted + 图版 ===== */
+#stat{display:none}
+#view-home .panel{border-color:var(--hair);border-radius:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.025)}
+#view-home .prow,#view-home .hitem,#view-home .hweek{border-bottom:1px solid var(--hair)}
+#view-home .prow:last-child,#view-home .hitem:last-child{border-bottom:0}
+#view-home .rnum,#view-home .pnum,#h_hist .pid,#view-home .tstat{font-variant-numeric:tabular-nums}
+#home_tut{display:none}
+#h_hist .hempty,#h_nc .hempty{min-height:96px;display:grid;place-items:center;border:1px solid var(--hair);border-radius:10px;padding:12px}
+#view-home .pbar i{box-shadow:none}
+#hmetrics .mv{text-shadow:0 0 12px rgba(34,211,238,.28)}
+.body img{max-width:100%;height:auto;display:block;margin:8px 0}
+html[data-theme=dark]{--muted:#9AA7B4}
+html[data-theme=dark] .body img{background:#F4F4F4;padding:4px;border-radius:8px}
+html[data-theme=dark] .body pre{background:#151A21;border-color:#2A333D;color:#D7E2EA}
+html[data-theme=dark] .body code{background:#151A21;border-color:#2A333D;color:#9BE7F3}
+html[data-theme=dark] .body pre code{background:none;border:0;color:inherit}
+html[data-theme=dark] .body th{background:#1B222B;border-color:#2A333D;color:#D7E2EA}
+html[data-theme=dark] .body td{background:#12171D;border-color:#2A333D;color:var(--tx)}
+html[data-theme=dark] .body tbody tr:nth-child(even) td{background:#171D24}
 /* M1 训练合并：题库页常驻训练条 + 右侧训练抽屉（2026-12-06） */
 .trainbar{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;margin:8px 0 4px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
 .trainbar .tblab{font-weight:700;margin-right:4px}
@@ -2020,6 +2042,7 @@ function qText(q){  // 检索文本（build 期生成，首次搜索时加载一
     + `已答 ${DATA.filter(q=>q.status==='answered'||q.status==='verified').length} ｜ 草稿 ${DATA.filter(q=>q.status==='draft').length} ｜ 错题 ${wrong.size} ｜ `
     + `有出现记录 ${DATA.filter(q=>(q.appearances||[]).length).length} ｜ `
     + `已自测 ${Object.keys(review).length} ｜ 今日该复习 ${dueCnt}`;
+  $('scards').title = $('stat').textContent;
   syncChips(); syncPills(); renderScards(); syncNavSel();
 
   // 宝典章节筛选提示条（从「分析 → 考点地图」跳进来时显示）
