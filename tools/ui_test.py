@@ -505,7 +505,12 @@ def main() -> int:
             ok.append(("雷达按 A 类优先排序", first_co == 'A'))
             pg.select_option('#ov_tier', 'A'); pg.wait_for_timeout(300)
             n_tier_a = pg.evaluate("document.querySelectorAll('#radarlist .cshell').length")
-            ok.append(("雷达按公司等级筛选", pg.evaluate("radarFilter.tier === 'A'") and n_tier_a > 0 and n_tier_a < 40))
+            ok.append(("雷达按公司等级筛选", pg.evaluate("""(() => {
+                if (radarFilter.tier !== 'A') return false;
+                const tm = tierMap();
+                const rows = radarRows();
+                return rows.length > 0 && rows.every(j => (tm[coKey(j.company)] || '?') === 'A');
+            })()""")))
             pg.select_option('#ov_tier', 'all'); pg.wait_for_timeout(200)
             pg.select_option('#ov_fam', "all"); pg.wait_for_timeout(300)
         pg.click('#ov_tabs [data-ov=co]'); pg.wait_for_timeout(800)

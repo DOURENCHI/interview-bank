@@ -4724,6 +4724,7 @@ function radarRows(){
   const jobs = allRadarJobs(), dis = loadDismiss();
   const have = new Set(loadJobs().map(j => j.key).filter(Boolean));
   const f = radarFilter, q = (f.q || '').toLowerCase();
+  const TM0 = tierMap();
   return jobs.filter(j => {
     const dish = dis.has(j.key), hv = have.has(j.key);
     if (f.st === 'open' && j.status !== 'open') return false;
@@ -4735,6 +4736,7 @@ function radarRows(){
     if (f.fam !== 'all' && (j.families || []).indexOf(f.fam) < 0) return false;
     if (f.city !== 'all' && dispCity(j).c !== f.city) return false;
     if (f.batch !== 'all' && (j.batch || '未标注') !== f.batch) return false;
+    if (f.tier !== 'all' && (TM0[coKey(j.company)] || '?') !== f.tier) return false;
     if (q) {
       const hay = (j.company + ' ' + j.title + ' ' + (j.families || []).join(' ') + ' '
         + (j.duty || '') + ' ' + (j.require || '') + ' ' + (j.jd || '')).toLowerCase();
