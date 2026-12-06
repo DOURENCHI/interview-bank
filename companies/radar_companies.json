@@ -1738,13 +1738,18 @@
         "算子"
       ],
       "tier": "C",
-      "career_url": "",
-      "ats_type": "unknown",
+      "career_url": "https://hm.zhiye.com/campus",
+      "ats_type": "zhiye",
       "source": {
-        "type": "inferred"
+        "type": "inferred",
+        "base": "https://hm.zhiye.com",
+        "portal_id": "01ed6a97-2f30-4a24-8f03-d9a1dae5de16",
+        "category": "2",
+        "label": "校园招聘"
       },
       "enabled": true,
-      "note": "官网入口待核实；方向来自公开业务线"
+      "note": "官网入口待核实；方向来自公开业务线",
+      "career_note": "北森门户，实测 45 岗（2026-12-06 核验）"
     },
     {
       "company_id": "影石创新",
@@ -2312,14 +2317,18 @@
         "工艺"
       ],
       "tier": "A",
-      "career_url": "https://career.naura.com/",
-      "ats_type": "官网",
+      "career_url": "https://bfhc.zhiye.com/campus",
+      "ats_type": "zhiye",
       "source": {
-        "type": "inferred"
+        "type": "inferred",
+        "base": "https://bfhc.zhiye.com",
+        "portal_id": "0126e69a-de32-41f0-ac1a-f654e6a999ff",
+        "category": "2",
+        "label": "校园招聘"
       },
       "enabled": true,
       "note": "官网入口待核实；方向来自公开业务线",
-      "career_note": "北方华创招聘官网",
+      "career_note": "北森门户，实测 2 岗（2026-12-06 核验）",
       "career_checked_at": "2026-12-05"
     },
     {
@@ -2406,13 +2415,18 @@
         "IP"
       ],
       "tier": "B",
-      "career_url": "",
-      "ats_type": "unknown",
+      "career_url": "https://xinyuan.zhiye.com/campus",
+      "ats_type": "zhiye",
       "source": {
-        "type": "inferred"
+        "type": "inferred",
+        "base": "https://xinyuan.zhiye.com",
+        "portal_id": "02c8da72-0fe3-4757-8656-f91dda8c2966",
+        "category": "2",
+        "label": "校园招聘"
       },
       "enabled": true,
-      "note": "官网入口待核实；方向来自公开业务线"
+      "note": "官网入口待核实；方向来自公开业务线",
+      "career_note": "北森门户，实测 3 岗（2026-12-06 核验）"
     },
     {
       "company_id": "零跑汽车",

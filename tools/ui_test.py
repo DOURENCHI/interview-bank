@@ -508,6 +508,15 @@ def main() -> int:
         tab("jobs")
         ok.append(("岗位页含公司表", pg.evaluate(
             "document.querySelectorAll('#jobs_comp #comp_tiers tbody tr').length") > 0))
+        pg.evaluate("document.getElementById('jdbox').open = true")
+        pg.wait_for_timeout(600)
+        ok.append(("校招 JD 库有数据", pg.evaluate(
+            "document.querySelectorAll('#jd_list .jdrow').length") > 20))
+        n_all = pg.evaluate("document.querySelectorAll('#jd_list .jdrow').length")
+        pg.fill('#jd_q', '嵌入式')
+        pg.wait_for_timeout(420)
+        n_kw = pg.evaluate("document.querySelectorAll('#jd_list .jdrow').length")
+        ok.append(("JD 库关键词筛选生效", 0 < n_kw < n_all))
 
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_home.png"))
         b.close()

@@ -717,6 +717,12 @@ html[data-theme=dark] .recitem{background:#191d22;border-color:#2a3038}
 .cshell[open]>summary{border-bottom:1px dashed var(--line)}
 .cshell[open]>summary::after{transform:rotate(180deg)}
 .cshell>.cbody{padding:10px 14px 12px}
+.jdrow{display:flex;gap:8px;align-items:baseline;padding:3px 0;border-bottom:1px dashed #e6eaef;font-size:12px}
+.jdrow .jt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#2b3440}
+.jdrow .jc{color:#8a93a0;flex:0 0 auto}
+.jdrow a{color:#1a6ed8;flex:0 0 auto;text-decoration:none}
+.jco>summary{cursor:pointer;font-weight:600;padding:4px 0;font-size:12.5px}
+html[data-theme=dark] .jdrow{border-color:#2a3038} html[data-theme=dark] .jdrow .jt{color:#cfd6de}
 .jjrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:7px 0;border-bottom:1px dashed var(--line)}
 /* 总览卡：两个视图 + 共享筛选 */
 .ovtabs{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 0 10px;border-bottom:1px dashed var(--line);margin-bottom:10px}
@@ -1161,6 +1167,17 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
       <div class="cnote">筛选在总览顶部，雷达与公司视图共用。</div>
       <div class="cnote">雷达每天 09:30 由 GitHub Actions 自动扫描官方招聘页；这里是「自动发现的新岗位」，收藏后进「投递决策」里的岗位列表。</div>
       <div id="radarlist"></div>
+    </div>
+  </details>
+  <details id="jdbox" class="cshell">
+    <summary>🏢 校招 JD 库 · 公司池直抓 <span class="rnum" id="jd_meta"></span></summary>
+    <div class="cbody">
+      <div class="mnote">直接抓自公司官方招聘门户（北森 / Moka / 飞书招聘 / hotjob），每天随雷达快照刷新；只放标题与链接，正文请点「去看原文」。</div>
+      <div class="jfilter">
+        <input id="jd_q" placeholder="搜公司 / 岗位（如 C++、嵌入式、算法）">
+        <select id="jd_src"><option value="all">全部来源</option></select>
+      </div>
+      <div id="jd_list"></div>
     </div>
   </details>
   <details id="decidebox" class="cshell">
@@ -2579,6 +2596,8 @@ document.addEventListener('click', e => {
   if (e.target.closest('#loadmore')) { e.preventDefault(); renderMore(); }
 });
 let renderT = 0;
+['jd_q'].forEach(id => { const el = $(id); if (el) el.addEventListener('input', () => { clearTimeout(renderT); renderT = setTimeout(renderJD, 180); }); });
+const _jdSrc = $('jd_src'); if (_jdSrc) _jdSrc.addEventListener('change', renderJD);
 ['q','mod','pri','st','sub','co','rl','wrong','hidepred','selftest','rev','prof','dif','qsort'].forEach(id =>
   $(id).addEventListener('input', () => {
     if (id === 'co') corpFilter = '';
@@ -2861,6 +2880,7 @@ function ensureChunksFor(ids){
 
 // 岗位雷达（RADAR）体积最大且只有首页/岗位页用，延迟到需要时再注入 radar-data.js
 var RADAR = {updated: null, sources: [], pool_stats: {}, family_stats: {}, class_stats: {}, class_basis_stats: {}, jobs: []};
+var JDFEED = {updated: null, jobs: []};
 var _radarState = 'idle';
 function ensureRadar(){
   if (_radarState !== 'idle') return;
@@ -2869,6 +2889,7 @@ function ensureRadar(){
   s.src = 'radar-data.js';
   s.onload = function(){
     Object.assign(RADAR, window.__RADAR__ || {});
+    Object.assign(JDFEED, window.__JDFEED__ || {});
     _radarState = 'ready';
     repaintForRadar();
   };
@@ -2876,7 +2897,7 @@ function ensureRadar(){
   document.head.appendChild(s);
 }
 function repaintForRadar(){
-  if (curView === 'jobs') { renderRadar(); renderCompanies(); renderJobs(); }
+  if (curView === 'jobs') { renderRadar(); renderCompanies(); renderJobs(); renderJD(); }
   if (curView === 'home') { renderHome(); renderAnalysisSum(); }
 }
 const isDue = id => {
@@ -3352,7 +3373,7 @@ function showView(v){
     t.classList.toggle('on', t.dataset.v === v));
   if (v === 'home') { renderHome(); ensureRadar(); }
   if (v === 'train') renderTrain();
-  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); ensureRadar(); }
+  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); renderJD(); ensureRadar(); }
   if (v === 'rep') { renderRep(); renderTut(); renderLoop(); renderProj(); renderHealth(); }
   if (v === 'home') { renderAnalysisSum(); }
   // 回到题库时保留筛选（syncURL 负责序列化），其它视图只留 #视图名
@@ -3967,6 +3988,41 @@ function famStats(){
   return rows;
 }
 
+function renderJD(){
+  var box = $('jd_list'); if (!box) return;
+  var meta = $('jd_meta');
+  var jobs = JDFEED.jobs || [];
+  if (meta) meta.textContent = jobs.length ? (jobs.length + ' 个在招岗位 · ' + (JDFEED.updated || '').slice(0, 10)) : '等待数据…';
+  if (!jobs.length) { box.innerHTML = '<div class="cempty">JD 库还没生成：跑 tools/jd_feed.py --scan</div>'; return; }
+  var srcs = {}; jobs.forEach(function(j) { if (j.s) srcs[j.s] = 1; });
+  var sel = $('jd_src');
+  if (sel && sel.options.length === 1) {
+    Object.keys(srcs).forEach(function(k) {
+      var o = document.createElement('option'); o.value = k; o.textContent = k; sel.appendChild(o);
+    });
+  }
+  var kw = (($('jd_q') && $('jd_q').value) || '').trim().toLowerCase();
+  var src = (sel && sel.value) || 'all';
+  var hit = jobs.filter(function(j) {
+    if (src !== 'all' && j.s !== src) return false;
+    if (!kw) return true;
+    return (j.c + ' ' + j.t + ' ' + j.ci).toLowerCase().indexOf(kw) >= 0;
+  });
+  var byCo = {};
+  hit.forEach(function(j) { (byCo[j.c] = byCo[j.c] || []).push(j); });
+  var names = Object.keys(byCo).sort(function(a, b) { return byCo[b].length - byCo[a].length; });
+  box.innerHTML = names.map(function(co) {
+    var list = byCo[co];
+    return '<details class="jco' + (names.length <= 6 ? '" open="' : '') + '"><summary>' + esc(co) +
+      ' <span class="rnum">' + list.length + '</span></summary><div class="jbody">' +
+      list.slice(0, 60).map(function(j) {
+        return '<div class="jdrow"><span class="jt">' + esc(j.t) + '</span>' +
+          (j.ci ? '<span class="jc">' + esc(j.ci) + '</span>' : '') +
+          (j.u ? ' <a href="' + esc(j.u) + '" target="_blank" rel="noopener">去看原文 ↗</a>' : '') + '</div>';
+      }).join('') + (list.length > 60 ? '<div class="cnote">还有 ' + (list.length - 60) + ' 条，用搜索缩小</div>' : '') +
+      '</div></details>';
+  }).join('');
+}
 function renderDecide(){
   const jobs = loadJobs();
   const cnt = {apply: 0, watch: 0, ref: 0, no: 0};
@@ -5053,9 +5109,23 @@ def main() -> int:
         (DIST / ("bank-cards-%d.js" % ci)).write_text(
             "// 由 tools/build.py 生成，勿手改\n" + body, encoding="utf-8")
     # 岗位雷达单独一个文件：题库首屏不依赖它，进入首页/岗位页时再注入
+    jd_src = ROOT / "sources" / "jd_feed.json"
+    jdfeed = {"updated": None, "jobs": []}
+    if jd_src.exists():
+        try:
+            raw = json.loads(jd_src.read_text(encoding="utf-8"))
+            jdfeed = {"updated": raw.get("updated") or raw.get("built_at") or raw.get("generated_at"),
+                      "jobs": [{"c": j.get("company") or "", "t": j.get("title") or "",
+                                "ci": j.get("city") or "", "u": j.get("url") or "",
+                                "s": j.get("source") or ""} for j in raw.get("jobs") or []
+                               if j.get("title")]}
+        except Exception:
+            pass
     (DIST / "radar-data.js").write_text(
         "// 由 tools/build.py 生成，勿手改\nwindow.__RADAR__ = "
-        + json.dumps(radar, ensure_ascii=False, separators=(",", ":")) + ";\n",
+        + json.dumps(radar, ensure_ascii=False, separators=(",", ":")) + ";\n"
+        + "window.__JDFEED__ = "
+        + json.dumps(jdfeed, ensure_ascii=False, separators=(",", ":")) + ";\n",
         encoding="utf-8")
     # A1 FSRS：vendored ts-fsrs 5.4.2 UMD 进 dist（window.FSRS），bank.html 在 bank-data.js 之前加载
     shutil.copy2(Path(__file__).resolve().parent.parent / "vendor" / "ts-fsrs" / "dist_index.umd.js",
