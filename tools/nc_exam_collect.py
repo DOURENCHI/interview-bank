@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 牛客 C++ 专项题采集（本机私有，输出不进公开仓库）。
