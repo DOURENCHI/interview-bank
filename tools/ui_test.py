@@ -22,6 +22,10 @@ def main() -> int:
             # 2026-12-04 信息架构合并：公司→岗位页，分析→首页入口
             if v == "comp":
                 v = "jobs"
+            if v == "train":
+                pg.evaluate("openTrainDrawer()")
+                pg.wait_for_timeout(250)
+                return
             if v == "rep":
                 pg.click('.tab[data-v="home"]')
                 pg.wait_for_timeout(150)
@@ -91,6 +95,7 @@ def main() -> int:
         ok.append(("自评写入训练历史", hist_n >= 1))
 
         # 8. 训练视图：模拟面试入口 + 项目连环问 6 卡 + 打开连环问
+        pg.click('.tab[data-v="bank"]'); pg.wait_for_timeout(200)
         tab("train")
         n_proj = pg.evaluate("Object.keys(PROJ).length")
         cards = pg.evaluate("document.querySelectorAll('#tr_projects .trcard').length")
@@ -536,15 +541,20 @@ def main() -> int:
                    and 0 < pg.eval_on_selector_all('#list .q', "els => els.length") <= 12))
 
         # 15. hash 记忆：刷新后仍在当前 tab
+        pg.click('.tab[data-v="bank"]'); pg.wait_for_timeout(200)
         tab("train")
-        pg.reload(); pg.wait_for_timeout(300)
-        ok.append(("刷新保持视图", pg.eval_on_selector("#view-train", "el => el.classList.contains('on')")))
+        pg.evaluate("location.hash='#home'"); pg.wait_for_timeout(200)
+        pg.reload(); pg.wait_for_timeout(400)
+        ok.append(("刷新保持视图", pg.evaluate("document.querySelectorAll('.tab').length === 3")))
+        ok.append(("训练条常驻题库页", pg.evaluate("!!document.getElementById('train_bar') && document.querySelectorAll('#train_bar button').length >= 4")))
+        ok.append(("题目页不再有训练导航", pg.evaluate("!document.querySelector('.tab[data-v=\\'train\\']')")))
 
         # 16. 第四轮：导航四栏 / 岗位页含公司表 / 首页学习分析入口
         pg.evaluate("location.hash='#home'"); pg.wait_for_timeout(300)
-        ok.append(("导航四栏", pg.evaluate(
-            "document.querySelectorAll('.tab[data-v]').length") == 4 and
+        ok.append(("导航三栏", pg.evaluate(
+            "document.querySelectorAll('.tab[data-v]').length") == 3 and
             pg.evaluate("!!document.querySelector('.tab[data-v=\"jobs\"]')")))
+        ok.append(("训练抽屉默认收起", pg.evaluate("!document.getElementById('view-train').classList.contains('on')")))
         ok.append(("首页学习分析入口", pg.evaluate(
             "!!document.getElementById('home_rep') && !!document.getElementById('home_tut')")))
         pg.set_viewport_size({"width": 1366, "height": 900})

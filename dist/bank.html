@@ -704,6 +704,19 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 #view-home .pmet .pbar{width:72px;flex:0 0 72px;height:6px}
 #view-home .pmet .rnum{font-size:11px;white-space:nowrap}
 #view-home .pmet .pn{color:#9a917d}
+
+/* M1 训练合并：题库页常驻训练条 + 右侧训练抽屉（2026-12-06） */
+.trainbar{position:sticky;top:0;z-index:6;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;margin:8px 0 4px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
+.trainbar .tblab{font-weight:700;margin-right:4px}
+.trainbar .tbhint{margin-left:auto;font-size:12px;color:var(--muted)}
+#view-train.drawer{display:block;position:fixed;top:0;right:0;bottom:0;width:min(640px,100%);background:var(--bg);border-left:1px solid var(--line);box-shadow:-10px 0 30px rgba(0,0,0,.16);transform:translateX(103%);transition:transform .2s ease;overflow:auto;padding:14px 16px 40px;z-index:40}
+#view-train.drawer.on{transform:none}
+.drawerhd{display:flex;align-items:center;gap:10px;position:sticky;top:-14px;z-index:2;background:var(--bg);padding:6px 0 10px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.drawerhd .rnum{font-size:12px;color:var(--muted)}
+.drawerhd button{margin-left:auto}
+body.train-open{overflow:hidden}
+html[data-theme=dark] #view-train.drawer{background:#14171b}
+@media (max-width:720px){#view-train.drawer{width:100%}}
 </style>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1f4e79">
@@ -716,7 +729,6 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
   <nav class="tabs">
     <button class="tab" data-v="home">🏠 首页</button>
     <button class="tab" data-v="bank">📚 题库</button>
-    <button class="tab" data-v="train">🎯 训练</button>
     <button class="tab" data-v="jobs">💼 岗位与公司</button>
   </nav>
 </header>
@@ -973,6 +985,15 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
   <label hidden><input type="checkbox" id="hidepred"></label>
   <label hidden><input type="checkbox" id="selftest"></label>
 </div>
+<div class="trainbar" id="train_bar">
+  <span class="tblab">🎯 训练</span>
+  <button class="mini" id="tb_mock" title="按当前筛选/岗位模板抽题，逐题作答">🎤 模拟面试</button>
+  <button class="mini" id="tb_due" title="按间隔复习到期抽题">📋 今日该复习 <b id="tb_due_n">0</b></button>
+  <button class="mini" id="tb_wrong" title="错题重练">❌ 错题本</button>
+  <button class="mini" id="tb_weak" title="自评≤2 的薄弱题">🩹 薄弱</button>
+  <button class="mini" id="tb_anchor" title="考前快速过记忆锚点">⚡ 锚点速记</button>
+  <span class="tbhint" id="tb_hint">当前筛选直接喂给抽题</span>
+</div>
 <div class="navwrap" id="banknav">
   <div class="navtabs">
     <button class="ntab on" data-nt="topic">📚 按考点刷题<span class="ntn" id="nt_topic"></span></button>
@@ -1015,7 +1036,8 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 <div class="keys">快捷键：<kbd>Ctrl+K</kbd>/<kbd>/</kbd> 搜索 · <kbd>J</kbd>/<kbd>K</kbd> 上下题 · <kbd>空格</kbd> 展开收起 · <kbd>1</kbd>–<kbd>4</kbd> 自评 · <kbd>W</kbd> 标错 · <kbd>Esc</kbd> 关闭弹层 ｜ 训练卡内：<kbd>1</kbd>–<kbd>4</kbd> 自评 · <kbd>空格</kbd> 揭示 · <kbd>←</kbd>/<kbd>→</kbd> 切题</div>
 </section>
 
-<section id="view-train" class="view">
+<section id="view-train" class="view drawer">
+  <div class="drawerhd"><b>🎯 训练台</b><span class="rnum" id="dr_hint">按当前筛选抽题，随时收起</span><button class="mini" id="drawer_close">收起 ✕</button></div>
   <div class="hgrid">
     <div class="panel">
       <h3>🎤 模拟面试</h3>
@@ -1983,6 +2005,8 @@ function applyURL(){
 }
 window.addEventListener('hashchange', () => {
   const h = location.hash || '';
+  const _v = h.slice(1).split('?')[0];
+  if (['home', 'bank', 'jobs', 'comp', 'rep'].includes(_v)) { showView(_v); return; }
   if (/^#[Qq]-\d{3,4}$/.test(h) || h.startsWith('#bank?')) applyURL();
 });
 
@@ -3392,6 +3416,8 @@ function jdResumeHTML(job, m){
 }
 function showView(v){
   if (v === 'comp') v = 'jobs';          // 公司已并入岗位页
+  if (v === 'train') { openTrainDrawer(); return; }
+  { const _d = document.getElementById('view-train'); if (_d) _d.classList.remove('on'); document.body.classList.remove('train-open'); }
   if (v === 'rep') v = 'rep';
   curView = v;
   document.querySelectorAll('.view').forEach(s =>
@@ -3404,7 +3430,7 @@ function showView(v){
   if (v === 'rep') { renderRep(); renderTut(); renderLoop(); renderProj(); renderHealth(); }
   if (v === 'home') { renderAnalysisSum(); }
   // 回到题库时保留筛选（syncURL 负责序列化），其它视图只留 #视图名
-  if (v === 'bank') { syncURL(); }
+  if (v === 'bank') { syncURL(); paintTrainBar(); }
   else { try { history.replaceState(null, '', '#' + v); } catch {} }
 }
 
@@ -3698,6 +3724,23 @@ function renderAnchors(){
     `</div>`).join('');
 }
 
+function paintTrainBar(){
+  const dueN = $('tb_due_n'); if (!dueN) return;
+  const tested = Object.keys(review).filter(id => QBY[id]);
+  dueN.textContent = tested.filter(id => isDue(id)).length;
+  const wn = $('tb_weak'); if (wn) wn.title = `薄弱 ${tested.filter(id => review[id].g <= 2).length} 题`;
+}
+function openTrainDrawer(){
+  const d = $('view-train'); if (!d) return;
+  d.classList.add('on'); document.body.classList.add('train-open');
+  renderTrain(); paintTrainBar();
+  try { history.replaceState(null, '', '#train'); } catch (e) {}
+}
+function closeTrainDrawer(){
+  const d = $('view-train'); if (!d) return;
+  d.classList.remove('on'); document.body.classList.remove('train-open');
+  try { history.replaceState(null, '', '#' + curView); } catch (e) {}
+}
 function renderTrain(){
   const subs = Object.keys(PROJ).sort((a, b) => PROJ[b].length - PROJ[a].length);
   $('tr_projects').innerHTML = subs.map(s => {
@@ -3722,6 +3765,14 @@ $('tr_wrong').addEventListener('click', () => {
   $('wrong').checked = true; showView('bank'); render();
 });
 $('tr_wrongdrill').addEventListener('click', wrongDrill);
+// M1 训练条 → 抽屉
+if ($('drawer_close')) $('drawer_close').addEventListener('click', closeTrainDrawer);
+if ($('tb_mock')) $('tb_mock').addEventListener('click', () => { openTrainDrawer(); const m = $('tr_mock'); if (m) m.click(); });
+if ($('tb_due')) $('tb_due').addEventListener('click', () => { openTrainDrawer(); const b = $('tr_due'); if (b) b.click(); });
+if ($('tb_weak')) $('tb_weak').addEventListener('click', () => { openTrainDrawer(); const b = $('tr_weak'); if (b) b.click(); });
+if ($('tb_wrong')) $('tb_wrong').addEventListener('click', () => { closeTrainDrawer(); $('wrong').checked = true; showView('bank'); render(); });
+if ($('tb_anchor')) $('tb_anchor').addEventListener('click', () => { openTrainDrawer(); const ab = $('anchorbox'); if (ab) { ab.open = true; ab.scrollIntoView({ block: 'start' }); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('view-train') && $('view-train').classList.contains('on')) closeTrainDrawer(); });
 $('anchor_body').addEventListener('click', e => {
   const r = e.target.closest('[data-aid]'); if (!r) return;
   $('q').value = r.dataset.aid; showView('bank'); render();
