@@ -560,6 +560,21 @@ def main() -> int:
         ok.append(("收藏的 JD 出现在岗位列表", pg.evaluate(
             "document.querySelectorAll('#joblist .jcard').length") > 0))
 
+        # 局部重绘：repaintCards 只替换目标卡，不整页重建
+        pg.evaluate("showView('bank')")
+        pg.wait_for_timeout(400)
+        pg.evaluate("$('q').value = ''; render();")
+        pg.wait_for_timeout(400)
+        res = pg.evaluate("""(() => {
+          const arr = [...document.querySelectorAll('#list article')];
+          arr.forEach(a => a.__keep = 1);
+          const target = arr[0].getAttribute('data-id');
+          repaintCards([target]);
+          const after = [...document.querySelectorAll('#list article')];
+          return {n: arr.length, kept: after.filter(a => a.__keep === 1).length};
+        })()""")
+        ok.append(("局部重绘只换目标卡", res["n"] >= 3 and res["kept"] == res["n"] - 1))
+
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_home.png"))
         b.close()
 

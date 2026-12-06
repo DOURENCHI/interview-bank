@@ -2900,6 +2900,24 @@ function qHtml(q){
   var h = CARDS[q.id];
   return h != null ? h : '<div class="cload">正文载入中…</div>';
 }
+function repaintCards(ids){
+  var list = $("list");
+  if (!list) return;
+  ids.forEach(function(id){
+    var q = QBY[id];
+    if (!q) return;
+    var el = list.querySelector('article[data-id="' + id + '"]');
+    if (!el) return;
+    var det = el.querySelector("details");
+    var wasOpen = !!(det && det.open);
+    var tmp = document.createElement("div");
+    tmp.innerHTML = card(q);
+    var neu = tmp.firstElementChild;
+    if (!neu) return;
+    if (wasOpen) { var d2 = neu.querySelector("details"); if (d2) d2.open = true; }
+    el.replaceWith(neu);
+  });
+}
 function ensureChunksFor(ids){
   var need = {};
   ids.forEach(function(id){
@@ -2908,16 +2926,31 @@ function ensureChunksFor(ids){
   });
   Object.keys(need).forEach(function(ci){
     _chunkState[ci] = "loading";
-    var s = document.createElement("script");
-    s.src = "bank-cards-" + ci + ".js";
-    s.onload = function(){
-      Object.assign(CARDS, window.__CARDS__ || {});
-      _chunkState[ci] = "ready";
-      if (typeof render === "function") render();
-    };
-    s.onerror = function(){ delete _chunkState[ci]; };
-    document.head.appendChild(s);
+    loadChunk(ci, 0);
   });
+}
+function loadChunk(ci, attempt){
+  var s = document.createElement("script");
+  s.src = "bank-cards-" + ci + ".js";
+  s.onload = function(){
+    var batch = Object.keys(window.__CARDS__ || {});
+    Object.assign(CARDS, window.__CARDS__ || {});
+    _chunkState[ci] = "ready";
+    // 只重绘这一块里的卡，不整页重建（保留其它卡的展开状态与滚动位置）
+    repaintCards(batch.filter(function(id){ return QBY[id] && QBY[id]._c === ci; }).concat(
+      Object.keys(QBY).filter(function(id){ return QBY[id]._c === ci && CARDS[id] != null && batch.indexOf(id) < 0; })));
+  };
+  s.onerror = function(){
+    if (attempt < 2) { setTimeout(function(){ loadChunk(ci, attempt + 1); }, 800 * (attempt + 1)); return; }
+    delete _chunkState[ci];
+    var ids = Object.keys(QBY).filter(function(id){ return QBY[id]._c === ci; });
+    var list = $("list");
+    if (list) ids.forEach(function(id){
+      var el = list.querySelector('article[data-id="' + id + '"] .cload');
+      if (el) el.textContent = "正文加载失败，刷新页面重试";
+    });
+  };
+  document.head.appendChild(s);
 }
 
 // 岗位雷达（RADAR）体积最大且只有首页/岗位页用，延迟到需要时再注入 radar-data.js
@@ -5043,6 +5076,101 @@ def _jd_family(title):
     return "其他"
 
 
+def _write_anki(qs: list):
+    """B3 Anki 导出：TSV（制表符分隔、允许 HTML；正面=题干+ID，背面=口述答案+追问+锚点）。"""
+    # B3 Anki 导出：TSV（Anki 导入选「制表符分隔 / 允许 HTML」；正面=题干+ID，背面=口述答案+追问+锚点）
+    def _anki(s):
+        return (s or "").replace("\r", "").replace("\n", "<br>").replace("\t", "　")
+    tsv = ["#separator:tab", "#html:true", "#tags column:3"]
+    for q in qs:
+        back = q.get("talk") or "(卡内无口述答案节，请回网页查看全文)"
+        if q.get("follows"):
+            back += "\n\n高频追问：\n" + "\n".join("- " + x for x in q["follows"])
+        if q.get("anchor"):
+            back += "\n\n记忆锚点：" + q["anchor"]
+        back += f"\n\n题库定位：dist/bank.html#Q-{q['id'][2:]}"
+        tsv.append("\t".join([
+            _anki(q["title"]),
+            _anki(back),
+            _anki(" ".join([q["module"], q.get("sub") or "", q["priority"],
+                            q["id"]]).strip()),
+        ]))
+    anki_path = DIST / "anki_export.tsv"
+    anki_path.write_text("\n".join(tsv), encoding="utf-8")
+    return anki_path
+
+
+def _write_pwa(out: str, target, data_js: str, qs: list, radar) -> str:
+    """PWA：写 manifest.json / sw.js，并把 manifest 与注册脚本注入 bank.html（file:// 下静默跳过）。"""
+    # B4 PWA：manifest + Service Worker（仅 http(s) 下注册；file:// 本地打开不受影响）
+    ver = "bank-" + hashlib.sha256((out + data_js + str(len(qs)) + str(radar and radar.get("updated") or "")).encode("utf-8")).hexdigest()[:8]
+    manifest = {
+        "name": "面试题库 · CareerOS",
+        "short_name": "面试题库",
+        "start_url": "./bank.html",
+        "scope": "./",
+        "display": "standalone",
+        "background_color": "#fbf4e2",
+        "theme_color": "#1f4e79",
+    }
+    try:  # 图标：Pillow 画 192/512 两档（无 Pillow 时跳过，manifest 仍可用）
+        from PIL import Image, ImageDraw, ImageFont
+        for size in (192, 512):
+            img = Image.new("RGB", (size, size), "#1f4e79")
+            d = ImageDraw.Draw(img)
+            r = size // 5
+            d.rounded_rectangle([size//10, size//10, size*9//10, size*9//10],
+                                radius=r, fill="#1f4e79")
+            f = None
+            for fp in ("C:/Windows/Fonts/msyhbd.ttc", "C:/Windows/Fonts/msyh.ttc"):
+                try:
+                    f = ImageFont.truetype(fp, size // 2)
+                    break
+                except OSError:
+                    continue
+            d.text((size/2, size/2), "面", font=f, fill="#fbf4e2", anchor="mm")
+            img.save(DIST / f"icon-{size}.png")
+        manifest["icons"] = [{"src": f"icon-{s}.png", "sizes": f"{s}x{s}", "type": "image/png"}
+                             for s in (192, 512)]
+    except Exception as e:
+        print(f"  (PWA 图标跳过：{e})")
+    (DIST / "manifest.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    sw = f"""// 由 tools/build.py 生成，勿手改；版本 {ver}
+const V = "{ver}";
+self.addEventListener("install", e => {{
+  e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./fsrs-5.4.2.umd.js"])));
+  self.skipWaiting();
+}});
+self.addEventListener("activate", e => {{
+  e.waitUntil(caches.keys().then(ks =>
+    Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+}});
+// network-first：每次联网都拿最新 bank.html 并更新缓存；断网时回退缓存
+self.addEventListener("fetch", e => {{
+  if (e.request.method !== "GET") return;
+  e.respondWith(fetch(e.request).then(r => {{
+    if (r.ok && new URL(e.request.url).origin === location.origin) {{
+      const cp = r.clone();
+      caches.open(V).then(c => c.put(e.request, cp));
+    }}
+    return r;
+  }}).catch(() => caches.match(e.request, {{ignoreSearch: true}})));
+}});
+"""
+    (DIST / "sw.js").write_text(sw, encoding="utf-8")
+    # 注册代码：只在 http(s) 环境生效（file:// 打开静默跳过）
+    out = out.replace("</head>",
+        '<link rel="manifest" href="manifest.json">\n'
+        '<meta name="theme-color" content="#1f4e79">\n</head>', 1)
+    out = out.replace("</body>",
+        "<script>if('serviceWorker' in navigator && /^https?:$/.test(location.protocol))"
+        "{addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}</script>\n</body>", 1)
+    target.write_text(out, encoding="utf-8")  # 重写：带 manifest/SW 注册的最终版
+    print(f"PWA manifest.json / sw.js ({ver}) 已生成")
+    return out
+
+
 def main() -> int:
     qs = load_questions()
     if not qs:
@@ -5244,25 +5372,8 @@ def main() -> int:
     health = {"built_at": __import__("datetime").datetime.now().strftime("%Y-%m-%d %H:%M"),
               "q": hq, "job": hjob, "co": hco, "nc": hnc, "checks": checks}
 
-    # B3 Anki 导出：TSV（Anki 导入选「制表符分隔 / 允许 HTML」；正面=题干+ID，背面=口述答案+追问+锚点）
-    def _anki(s):
-        return (s or "").replace("\r", "").replace("\n", "<br>").replace("\t", "　")
-    tsv = ["#separator:tab", "#html:true", "#tags column:3"]
-    for q in qs:
-        back = q.get("talk") or "(卡内无口述答案节，请回网页查看全文)"
-        if q.get("follows"):
-            back += "\n\n高频追问：\n" + "\n".join("- " + x for x in q["follows"])
-        if q.get("anchor"):
-            back += "\n\n记忆锚点：" + q["anchor"]
-        back += f"\n\n题库定位：dist/bank.html#Q-{q['id'][2:]}"
-        tsv.append("\t".join([
-            _anki(q["title"]),
-            _anki(back),
-            _anki(" ".join([q["module"], q.get("sub") or "", q["priority"],
-                            q["id"]]).strip()),
-        ]))
-    anki_path = DIST / "anki_export.tsv"
-    anki_path.write_text("\n".join(tsv), encoding="utf-8")
+    anki_path = _write_anki(qs)
+
 
     # 剥离仅 Anki 需要的大字段，防止 bank-data.js 膨胀（口述答案全文 1.7MB 级）
     for q in qs:
@@ -5342,72 +5453,8 @@ def main() -> int:
 
     target = DIST / "bank.html"
 
-    # B4 PWA：manifest + Service Worker（仅 http(s) 下注册；file:// 本地打开不受影响）
-    ver = "bank-" + hashlib.sha256((out + data_js + str(len(qs)) + str(radar and radar.get("updated") or "")).encode("utf-8")).hexdigest()[:8]
-    manifest = {
-        "name": "面试题库 · CareerOS",
-        "short_name": "面试题库",
-        "start_url": "./bank.html",
-        "scope": "./",
-        "display": "standalone",
-        "background_color": "#fbf4e2",
-        "theme_color": "#1f4e79",
-    }
-    try:  # 图标：Pillow 画 192/512 两档（无 Pillow 时跳过，manifest 仍可用）
-        from PIL import Image, ImageDraw, ImageFont
-        for size in (192, 512):
-            img = Image.new("RGB", (size, size), "#1f4e79")
-            d = ImageDraw.Draw(img)
-            r = size // 5
-            d.rounded_rectangle([size//10, size//10, size*9//10, size*9//10],
-                                radius=r, fill="#1f4e79")
-            f = None
-            for fp in ("C:/Windows/Fonts/msyhbd.ttc", "C:/Windows/Fonts/msyh.ttc"):
-                try:
-                    f = ImageFont.truetype(fp, size // 2)
-                    break
-                except OSError:
-                    continue
-            d.text((size/2, size/2), "面", font=f, fill="#fbf4e2", anchor="mm")
-            img.save(DIST / f"icon-{size}.png")
-        manifest["icons"] = [{"src": f"icon-{s}.png", "sizes": f"{s}x{s}", "type": "image/png"}
-                             for s in (192, 512)]
-    except Exception as e:
-        print(f"  (PWA 图标跳过：{e})")
-    (DIST / "manifest.json").write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
-    sw = f"""// 由 tools/build.py 生成，勿手改；版本 {ver}
-const V = "{ver}";
-self.addEventListener("install", e => {{
-  e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./fsrs-5.4.2.umd.js"])));
-  self.skipWaiting();
-}});
-self.addEventListener("activate", e => {{
-  e.waitUntil(caches.keys().then(ks =>
-    Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
-}});
-// network-first：每次联网都拿最新 bank.html 并更新缓存；断网时回退缓存
-self.addEventListener("fetch", e => {{
-  if (e.request.method !== "GET") return;
-  e.respondWith(fetch(e.request).then(r => {{
-    if (r.ok && new URL(e.request.url).origin === location.origin) {{
-      const cp = r.clone();
-      caches.open(V).then(c => c.put(e.request, cp));
-    }}
-    return r;
-  }}).catch(() => caches.match(e.request, {{ignoreSearch: true}})));
-}});
-"""
-    (DIST / "sw.js").write_text(sw, encoding="utf-8")
-    # 注册代码：只在 http(s) 环境生效（file:// 打开静默跳过）
-    out = out.replace("</head>",
-        '<link rel="manifest" href="manifest.json">\n'
-        '<meta name="theme-color" content="#1f4e79">\n</head>', 1)
-    out = out.replace("</body>",
-        "<script>if('serviceWorker' in navigator && /^https?:$/.test(location.protocol))"
-        "{addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}</script>\n</body>", 1)
-    target.write_text(out, encoding="utf-8")  # 重写：带 manifest/SW 注册的最终版
-    print(f"PWA manifest.json / sw.js ({ver}) 已生成")
+    out = _write_pwa(out, target, data_js, qs, radar)
+
 
     from collections import Counter
     c_mod = Counter(q["module"] for q in qs)

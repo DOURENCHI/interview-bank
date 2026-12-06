@@ -1,5 +1,13 @@
 # Changelog
 
+## V2.38 — 2026-12-06（题库 P1 收尾：局部重绘、分块重试、构建拆分）
+
+- **题卡分块到达只局部重绘**：`ensureChunksFor` 不再 `render()` 整页，新增 `repaintCards(ids)` 只替换目标 `article[data-id]`，其它卡节点与展开状态、滚动位置都保留。
+- **分块加载失败重试**：`loadChunk` 失败按 800ms/1600ms 退避重试 2 次，仍失败则把该块卡片正文位置显示「正文加载失败，刷新页面重试」，并清状态允许后续再触发。
+- **Service Worker 对 chunk 的离线兜底**：既有 sw.js 是 network-first + 成功后 `caches.put`，`bank-cards-*.js`/`bank-search.js`/`radar-data.js` 首次请求后自动进缓存，断网命中 `caches.match`——无需额外改动，已在 CHANGELOG 记明口径。
+- **构建脚本拆分（第一步）**：从 `tools/build.py` 的 `main()` 抽出 `_write_pwa(out, target, data_js, qs, radar)`（manifest/图标/sw/注册注入）与 `_write_anki(qs)`（Anki TSV），行为与输出不变。
+- ui_test 新增「局部重绘只换目标卡」断言。
+
 ## V2.37 — 2026-12-06（投递漏斗导出 → 日报）
 
 - 投递决策区加「⬇ 导出投递进度.json」：`pipelineExportData()` 输出 `{exported_at, total_saved, total_in_pipeline, counts{6阶段}, jobs[{company,title,city,stage,stage_label,events}]}`，文件 `pipeline_YYYY-MM-DD.json`。

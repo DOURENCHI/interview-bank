@@ -2796,6 +2796,24 @@ function qHtml(q){
   var h = CARDS[q.id];
   return h != null ? h : '<div class="cload">正文载入中…</div>';
 }
+function repaintCards(ids){
+  var list = $("list");
+  if (!list) return;
+  ids.forEach(function(id){
+    var q = QBY[id];
+    if (!q) return;
+    var el = list.querySelector('article[data-id="' + id + '"]');
+    if (!el) return;
+    var det = el.querySelector("details");
+    var wasOpen = !!(det && det.open);
+    var tmp = document.createElement("div");
+    tmp.innerHTML = card(q);
+    var neu = tmp.firstElementChild;
+    if (!neu) return;
+    if (wasOpen) { var d2 = neu.querySelector("details"); if (d2) d2.open = true; }
+    el.replaceWith(neu);
+  });
+}
 function ensureChunksFor(ids){
   var need = {};
   ids.forEach(function(id){
@@ -2804,16 +2822,31 @@ function ensureChunksFor(ids){
   });
   Object.keys(need).forEach(function(ci){
     _chunkState[ci] = "loading";
-    var s = document.createElement("script");
-    s.src = "bank-cards-" + ci + ".js";
-    s.onload = function(){
-      Object.assign(CARDS, window.__CARDS__ || {});
-      _chunkState[ci] = "ready";
-      if (typeof render === "function") render();
-    };
-    s.onerror = function(){ delete _chunkState[ci]; };
-    document.head.appendChild(s);
+    loadChunk(ci, 0);
   });
+}
+function loadChunk(ci, attempt){
+  var s = document.createElement("script");
+  s.src = "bank-cards-" + ci + ".js";
+  s.onload = function(){
+    var batch = Object.keys(window.__CARDS__ || {});
+    Object.assign(CARDS, window.__CARDS__ || {});
+    _chunkState[ci] = "ready";
+    // 只重绘这一块里的卡，不整页重建（保留其它卡的展开状态与滚动位置）
+    repaintCards(batch.filter(function(id){ return QBY[id] && QBY[id]._c === ci; }).concat(
+      Object.keys(QBY).filter(function(id){ return QBY[id]._c === ci && CARDS[id] != null && batch.indexOf(id) < 0; })));
+  };
+  s.onerror = function(){
+    if (attempt < 2) { setTimeout(function(){ loadChunk(ci, attempt + 1); }, 800 * (attempt + 1)); return; }
+    delete _chunkState[ci];
+    var ids = Object.keys(QBY).filter(function(id){ return QBY[id]._c === ci; });
+    var list = $("list");
+    if (list) ids.forEach(function(id){
+      var el = list.querySelector('article[data-id="' + id + '"] .cload');
+      if (el) el.textContent = "正文加载失败，刷新页面重试";
+    });
+  };
+  document.head.appendChild(s);
 }
 
 // 岗位雷达（RADAR）体积最大且只有首页/岗位页用，延迟到需要时再注入 radar-data.js
