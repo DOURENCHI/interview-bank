@@ -451,6 +451,17 @@ def main() -> int:
             pg.select_option('#ov_fam', fam_opt); pg.wait_for_timeout(350)
             ok.append(("雷达岗位族筛选", pg.evaluate("document.querySelectorAll('#radarlist .cshell').length") > 0))
             pg.select_option('#ov_fam', "all"); pg.wait_for_timeout(300)
+        pg.click('#ov_tabs [data-ov=co]'); pg.wait_for_timeout(800)
+        ok.append(("按公司一屏有公司卡", pg.evaluate("document.querySelectorAll('#ov_co details.jco').length") > 0))
+        ok.append(("一屏含雷达与JD小节", pg.evaluate("document.querySelectorAll('#ov_co .cosub').length") >= 2))
+        pg.evaluate("document.querySelectorAll('#ov_co details.jco').forEach(d => d.open = true)")
+        pg.wait_for_timeout(300)
+        before_n = pg.evaluate("loadJobs().length")
+        saved = pg.evaluate("(() => { const b = document.querySelector('#ov_co [data-cosave]'); if (!b) return null; b.click(); return b.dataset.cosave; })()")
+        if saved:
+            pg.wait_for_timeout(400)
+            ok.append(("一屏收藏JD进投递决策", pg.evaluate("loadJobs().length") == before_n + 1))
+        pg.click('#ov_tabs [data-ov=radar]'); pg.wait_for_timeout(500)
         btn = pg.evaluate("(() => { const b = document.querySelector('#radarlist [data-jdco]'); if (!b) return null; const co = b.dataset.jdco; b.click(); return co; })()")
         if btn:
             pg.wait_for_timeout(500)

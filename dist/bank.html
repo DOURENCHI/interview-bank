@@ -448,6 +448,8 @@ html[data-theme=dark] .recitem{background:#191d22;border-color:#2a3038}
 .cshell[open]>summary{border-bottom:1px dashed var(--line)}
 .cshell[open]>summary::after{transform:rotate(180deg)}
 .cshell>.cbody{padding:10px 14px 12px}
+.cosub{margin:8px 0 4px;font-size:12px;font-weight:700;color:var(--dim)}
+html[data-theme=dark] .cosub{color:#9aa7b4}
 .rnew{margin-left:6px;font-size:10px;font-weight:700;color:#0a7a3d;background:#daf3e3;border-radius:8px;padding:1px 5px;letter-spacing:.5px}
 html[data-theme=dark] .rnew{color:#8fe0b0;background:#173a26}
 .jdrow{display:flex;gap:8px;align-items:baseline;padding:3px 0;border-bottom:1px dashed #e6eaef;font-size:12px}
@@ -1120,10 +1122,12 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
       <div class="ovtabs" id="ov_tabs">
         <button class="chip on" data-ov="comp">🏢 公司视图</button>
         <button class="chip" data-ov="radar">📡 雷达视图</button>
+        <button class="chip" data-ov="co">🏢 按公司一屏</button>
         <span class="rnum" id="ov_tip">雷达=按公司分组的自动发现；公司视图=公司表 + 按性质分组的岗位表；同一份快照，筛选共用。</span>
       </div>
       <div id="ov_comp" class="ovpane on"></div>
       <div id="ov_radar" class="ovpane"></div>
+      <div id="ov_co" class="ovpane"></div>
     </div>
   </details>
 
@@ -4160,6 +4164,89 @@ function loadDismiss(){
 }
 let radarFilter = {q: '', fam: 'all', city: 'all', batch: 'all', st: 'all'};
 let radarOptsReady = false;
+function coKey(name){ return 'ib_co_open'; }
+function coPickRadar(){
+  const jobs = allRadarJobs(), dis = loadDismiss();
+  const have = new Set(loadJobs().map(j => j.key).filter(Boolean));
+  const f = radarFilter, q = (f.q || '').toLowerCase();
+  return jobs.filter(j => {
+    const dish = dis.has(j.key), hv = have.has(j.key);
+    if (f.st === 'open' && j.status !== 'open') return false;
+    if (f.st === 'suspect' && j.status !== 'suspect') return false;
+    if (f.st === 'todo' && (dish || hv)) return false;
+    if (f.st === 'saved' && !hv) return false;
+    if (f.st === 'dismissed' && !dish) return false;
+    if (f.st === 'new' && !isNewJob(j)) return false;
+    if (f.fam !== 'all' && (j.families || []).indexOf(f.fam) < 0) return false;
+    if (f.city !== 'all' && dispCity(j).c !== f.city) return false;
+    if (f.batch !== 'all' && (j.batch || '未标注') !== f.batch) return false;
+    if (q) {
+      const hay = (j.company + ' ' + j.title + ' ' + (j.families || []).join(' ') + ' ' + (j.duty || '')).toLowerCase();
+      if (hay.indexOf(q) < 0) return false;
+    }
+    return true;
+  });
+}
+function coPickJD(){
+  const f = radarFilter, q = (f.q || '').toLowerCase();
+  return (JDFEED.jobs || []).filter(j => {
+    if (f.fam !== 'all' && j.f !== f.fam) return false;
+    if (f.city !== 'all' && (j.ci || '') !== f.city) return false;
+    if (q) {
+      const hay = (j.c + ' ' + j.t + ' ' + (j.f || '')).toLowerCase();
+      if (hay.indexOf(q) < 0) return false;
+    }
+    return true;
+  });
+}
+function renderCo(){
+  const box = $('ov_co'); if (!box) return;
+  const meta = $('ov_tip');
+  const rJobs = coPickRadar(), jJobs = coPickJD();
+  const co = {};
+  rJobs.forEach(j => { (co[j.company] = co[j.company] || {r: [], j: []}).r.push(j); });
+  jJobs.forEach(j => { (co[j.c] = co[j.c] || {r: [], j: []}).j.push(j); });
+  const names = Object.keys(co).sort((a, b) => (co[b].r.length + co[b].j.length) - (co[a].r.length + co[a].j.length) || a.localeCompare(b, 'zh'));
+  if (meta) meta.textContent = `${rJobs.length} 个雷达岗位 + ${jJobs.length} 条 JD，覆盖 ${names.length} 家公司；点公司看两边的岗位。`;
+  const have = new Set(loadJobs().map(j => j.key).filter(Boolean));
+  const savedCo = (function(){ try { return JSON.parse(localStorage.getItem(coKey()) || '{}'); } catch (e) { return {}; } })();
+  const rowsHtml = (list, dis) => list.slice(0, 40).map(j => {
+    const h = handleOf(j, dis, have);
+    const link = (j.links || []).length && safeUrl(j.links[0])
+      ? `<a class="tag jlink" href="${esc(safeUrl(j.links[0]))}" target="_blank" rel="noopener">原文 ↗</a>` : '';
+    return `<div class="jjrow"><span class="jh"><b>${esc(j.title)}</b>${isNewJob(j) ? '<span class="rnew">NEW</span>' : ''}
+      <span class="rnum">${esc(dispCity(j).c)} ｜ ${esc((j.families || []).join('/'))}</span>
+      <span class="tstat ${h[1]}">${h[0]}</span>${link}</span>
+      <button class="mini" data-rcollect="${esc(j.key)}">${h[1] === 'hs-save' ? '⭐ 收藏' : h[0]}</button></div>`;
+  }).join('');
+  const jdHtml = (list) => list.slice(0, 40).map(j => `<div class="jjrow"><span class="jh"><b>${esc(j.t)}</b>
+      <span class="rnum">${esc(j.ci || '')} ｜ ${esc(j.f || '')}</span>
+      ${j.u ? `<a class="tag jlink" href="${esc(safeUrl(j.u))}" target="_blank" rel="noopener">原文 ↗</a>` : ''}</span>
+      <button class="mini" data-cosave="${esc(j.c)}|${esc(j.t)}|${esc(j.ci || '')}|${esc(j.u || '')}">⭐ 收藏</button></div>`).join('');
+  box.innerHTML = names.length ? names.map((name, i) => {
+    const g = co[name];
+    const open = savedCo[name] !== false && i < 3 ? ' open' : '';
+    return `<details class="cshell jco"${open}><summary><b>${esc(name)}</b>
+      <span class="rnum">雷达 ${g.r.length} ｜ JD ${g.j.length}</span></summary>
+      <div class="cbody">${g.r.length ? `<div class="cosub">📡 雷达发现</div>${rowsHtml(g.r, loadDismiss())}` : ''}
+      ${g.j.length ? `<div class="cosub">🏢 官网 JD</div>${jdHtml(g.j)}` : ''}</div></details>`;
+  }).join('') : '<div class="cempty">当前筛选下没有公司</div>';
+}
+document.addEventListener('click', function (e) {
+  var cs = e.target.closest('[data-cosave]');
+  if (!cs) return;
+  var parts = cs.dataset.cosave.split('|');
+  var c = parts[0] || '', t = parts[1] || '', ci = parts[2] || '', u = parts[3] || '';
+  var id = 'jd_' + c + '|' + t;
+  var local = [];
+  try { local = JSON.parse(localStorage.getItem(LOCAL_JOBS_KEY) || '[]'); } catch (err) {}
+  if (!local.some(function (x) { return x.id === id; })) {
+    local.push({id: id, key: id, company: c, title: t, city: ci, url: u, links: u ? [u] : [], families: [], family: '', status: '待核实', src: 'local'});
+    lsSet(LOCAL_JOBS_KEY, local);
+  }
+  cs.textContent = '✓ 已收藏'; cs.disabled = true;
+  renderJobs();
+});
 function radarOptions(jobs){
   if (radarOptsReady) return;
   radarOptsReady = true;
@@ -4284,7 +4371,8 @@ $('ov_tabs').addEventListener('click', e => {
   document.querySelectorAll('#ov_tabs [data-ov]').forEach(x => x.classList.toggle('on', x === b));
   $('ov_comp').classList.toggle('on', v === 'comp');
   $('ov_radar').classList.toggle('on', v === 'radar');
-  if (v === 'radar') renderRadar(); else renderCompanies();
+  $('ov_co').classList.toggle('on', v === 'co');
+  if (v === 'radar') renderRadar(); else if (v === 'co') renderCo(); else renderCompanies();
 });
 // 把雷达卡与公司内容搬进总览卡的两个视图
 (function mountOverview(){
