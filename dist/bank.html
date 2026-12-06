@@ -726,6 +726,54 @@ html[data-theme=dark] #view-train.drawer{background:#14171b}
 .rquick button{margin-left:auto}
 
 #ov_filter{position:sticky;top:0;z-index:3;background:var(--paper);padding:8px 0 10px;border-radius:8px}
+
+/* M3 Dark Tech P1（2026-12-06）：分层背景 + 单一强调色 + 描边微光 */
+:root{
+  --bg-0:var(--bg); --bg-1:var(--paper); --bg-2:var(--soft);
+  --hair:rgba(0,0,0,.08); --accent-tech:var(--blue);
+  --glow:0 0 12px rgba(27,94,140,.22);
+}
+html[data-theme=dark]{
+  --bg-0:#0B0F14; --bg-1:rgba(255,255,255,.04); --bg-2:rgba(255,255,255,.07);
+  --hair:rgba(255,255,255,.08); --accent-tech:#22D3EE;
+  --glow:0 0 12px rgba(34,211,238,.25);
+}
+html[data-theme=dark] body{
+  background:radial-gradient(1200px 520px at 50% -12%, rgba(34,211,238,.10), transparent 62%), var(--bg-0);
+}
+html[data-theme=dark] .tabs{
+  background:rgba(11,15,20,.72); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--hair); box-shadow:0 1px 0 rgba(34,211,238,.22);
+}
+html[data-theme=dark] .tab.on{
+  color:var(--accent-tech); background:rgba(34,211,238,.08);
+  box-shadow:inset 0 -2px 0 var(--accent-tech);
+}
+html[data-theme=dark] .panel,
+html[data-theme=dark] .cshell,
+html[data-theme=dark] .qcard,
+html[data-theme=dark] .jcard,
+html[data-theme=dark] .stat,
+html[data-theme=dark] .navwrap,
+html[data-theme=dark] .bar,
+html[data-theme=dark] .trainbar,
+html[data-theme=dark] .rquick{
+  background:var(--bg-1); border-color:var(--hair); border-radius:12px;
+}
+html[data-theme=dark] .panel:hover,
+html[data-theme=dark] .qcard:hover,
+html[data-theme=dark] .jcard:hover{
+  border-color:rgba(34,211,238,.30);
+}
+html[data-theme=dark] .chip{ border-color:var(--hair); background:transparent; }
+html[data-theme=dark] .chip.on{
+  border-color:var(--accent-tech); background:rgba(34,211,238,.10); color:var(--accent-tech);
+}
+html[data-theme=dark] .mini{ border-color:var(--hair); }
+.rnum,.qstat b,.tblab{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important; transition:none!important}
+}
 </style>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1f4e79">

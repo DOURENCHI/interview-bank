@@ -613,6 +613,11 @@ def main() -> int:
         })()""")
         ok.append(("局部重绘只换目标卡", res["n"] >= 3 and res["kept"] == res["n"] - 1))
 
+        # Dark Tech P1：暗色 token、分层背景、导航玻璃拟态
+        pg.evaluate("document.getElementById('theme').click()"); pg.wait_for_timeout(300)
+        ok.append(("暗色 token 生效", pg.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--bg-0').trim()") == "#0B0F14"))
+        ok.append(("分层背景与强调色", pg.evaluate("(() => { const b = getComputedStyle(document.body); const a = getComputedStyle(document.documentElement).getPropertyValue('--accent-tech').trim(); return b.backgroundImage.includes('radial-gradient') && a === '#22D3EE'; })()")))
+        ok.append(("暗色导航玻璃拟态", pg.evaluate("getComputedStyle(document.querySelector('.tabs')).backdropFilter.includes('blur')")))
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_home.png"))
         b.close()
 
