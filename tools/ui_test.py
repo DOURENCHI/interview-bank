@@ -97,6 +97,9 @@ def main() -> int:
         # 8. 训练视图：模拟面试入口 + 项目连环问 6 卡 + 打开连环问
         pg.click('.tab[data-v="bank"]'); pg.wait_for_timeout(200)
         tab("train")
+        ok.append(("抽屉层级高于吸顶栏（z-index 40 > 9）", pg.evaluate(
+            "(() => { const z = id => Number(getComputedStyle(document.getElementById(id)).zIndex) || 0;"
+            " return z('view-train') > 9 && z('view-train') === 40; })()")))
         n_proj = pg.evaluate("Object.keys(PROJ).length")
         cards = pg.evaluate("document.querySelectorAll('#tr_projects .trcard').length")
         # 项目数量随题库增删变化（2026-12-04 删掉云台项目后为 5），断言「有项目且卡片一一对应」

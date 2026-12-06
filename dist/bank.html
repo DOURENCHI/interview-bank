@@ -737,6 +737,8 @@ html[data-theme=dark] #view-train.drawer .panel{background:#191c21}
 .rquick{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 10px;margin-bottom:8px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
 .rquick .rnum{font-size:12px;color:var(--muted)}
 .rquick .qstat{font-size:13px;color:var(--tx)}
+.qstat.bad{color:#ff7a70;border-color:rgba(255,122,112,.45);background:rgba(255,122,112,.10)}
+html[data-theme=dark] .qstat.bad{color:#ff9a92}
 .rquick .qstat b{color:var(--accent);font-variant-numeric:tabular-nums}
 .rquick button{margin-left:auto}
 
@@ -3574,8 +3576,11 @@ function renderAnalysisSum(){
 }
 function recJobs(n){
   const pipe = loadPipe();
+  const NON_TECH_TITLE = /(专员|助理|商务|品牌|编辑|咨询|培训|人力|财务|法务|运营|销售|产品经理|市场|行政|采购|供应链|售后|UI设计)/i;
   const jobs = (RADAR.jobs || []).filter(j => j.status === "open" && !pipe[jobKeyOf(j)]
-    && (j.families || []).some(f => f && f !== "其他"));
+    && j.tech_relevant !== false
+    && (j.families || []).some(f => f && f !== "其他")
+    && !NON_TECH_TITLE.test(j.title || ""));
   const _tm = tierMap();
   jobs.sort((a, b) => (tierRank(_tm[coKey(a.company)] || '?') - tierRank(_tm[coKey(b.company)] || '?'))
     || (((b.req && b.req.skill_match) || 0) - ((a.req && a.req.skill_match) || 0)));
@@ -4661,6 +4666,8 @@ function renderRadar(){
     <span class="qstat"><b>${newToday}</b> 本次新增</span>
     <span class="qstat"><b>${newWeek}</b> 本周新增</span>
     <span class="qstat"><b>${rows.length}</b> 命中</span>
+    ${(() => { const s = RADAR.sources || []; const ok = s.filter(x => x.status === "success").length;
+      return s.length > 0 && ok < s.length * 0.9 ? `<span class="qstat bad">⚠ 仅 ${ok}/${s.length} 源成功，数据可能陈旧</span>` : ''; })()}
     <button class="mini" data-openall="1">展开全部公司</button>
   </div>`;
   const order = Object.keys(groups).sort((a, b) =>
