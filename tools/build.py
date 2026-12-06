@@ -3679,7 +3679,7 @@ function renderAnalysisSum(){
 }
 function recJobs(n){
   const pipe = loadPipe();
-  const NON_TECH_TITLE = /(专员|助理|商务|品牌|编辑|咨询|培训|人力|财务|法务|运营|销售|产品经理|市场|行政|采购|供应链|售后|UI设计)/i;
+  const NON_TECH_TITLE = /(专员|助理|商务|品牌|编辑|咨询|培训|人力|财务|法务|运营|销售|产品经理|市场|行政|采购|供应链|售后|UI设计|技术员[（(])/i;
   const jobs = (RADAR.jobs || []).filter(j => j.status === "open" && !pipe[jobKeyOf(j)]
     && j.tech_relevant !== false
     && (j.families || []).some(f => f && f !== "其他")
