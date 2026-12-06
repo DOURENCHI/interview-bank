@@ -766,6 +766,10 @@ html[data-theme=dark] .cshell .cstat b{color:#eaf1f8}
 html[data-theme=dark] .ovtabs{border-bottom-color:#262c34}
 
 .jjrow:last-child{border-bottom:none}
+.cofilter{display:flex;gap:8px;margin:4px 0 10px;flex-wrap:wrap}
+.cofilter input{flex:1 1 220px;min-width:140px;padding:6px 10px;border:1px solid var(--hair);border-radius:8px;background:#fff;color:var(--tx);font-size:13px}
+.cofilter select{padding:6px 10px;border:1px solid var(--hair);border-radius:8px;background:#fff;color:var(--tx);font-size:13px}
+html[data-theme=dark] .cofilter input,html[data-theme=dark] .cofilter select{background:#15181d;color:var(--tx);border-color:var(--hair)}
 .jjrow .jh{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 /* ---- 学习分析（平铺视图） ---- */
 .rpanel{width:min(900px,94vw);max-height:88vh;overflow:auto;background:var(--bg);
@@ -4644,6 +4648,7 @@ function coPickJD(){
     return true;
   });
 }
+var coFilter = {q: '', tier: 'all'};
 function renderCo(){
   const box = $('ov_co'); if (!box) return;
   const meta = $('ov_tip');
@@ -4651,7 +4656,23 @@ function renderCo(){
   const co = {};
   rJobs.forEach(j => { (co[j.company] = co[j.company] || {r: [], j: []}).r.push(j); });
   jJobs.forEach(j => { (co[j.c] = co[j.c] || {r: [], j: []}).j.push(j); });
-  const names = Object.keys(co).sort((a, b) => (co[b].r.length + co[b].j.length) - (co[a].r.length + co[a].j.length) || a.localeCompare(b, 'zh'));
+  const tierM = tierMap();
+  const qco = (coFilter.q || '').trim().toLowerCase();
+  let names = Object.keys(co).sort((a, b) => (co[b].r.length + co[b].j.length) - (co[a].r.length + co[a].j.length) || a.localeCompare(b, 'zh'));
+  names = names.filter(name => {
+    if (coFilter.tier !== 'all' && (tierM[coKey(name)] || '—') !== coFilter.tier) return false;
+    if (!qco) return true;
+    const g = co[name] || {r: [], j: []};
+    const hay = (name + ' ' + g.r.map(j => j.title).join(' ') + ' ' + g.j.map(j => j.t).join(' ')).toLowerCase();
+    return hay.indexOf(qco) >= 0;
+  });
+  const tierCnt = {all: Object.keys(co).length};
+  Object.keys(co).forEach(nm => { const t = tierM[coKey(nm)] || '—'; tierCnt[t] = (tierCnt[t] || 0) + 1; });
+  const bar = '<div class="cofilter">' +
+    '<input id="co_q" placeholder="公司 / 岗位关键词" value="' + esc(coFilter.q) + '">' +
+    '<select id="co_tier"><option value="all">全部等级（' + tierCnt.all + '）</option>' +
+    ['A', 'B', 'C', '—'].filter(t => tierCnt[t]).map(t => '<option value="' + t + '"' + (coFilter.tier === t ? ' selected' : '') + '>' + (t === '—' ? '未定级' : t + ' 类') + '（' + tierCnt[t] + '）</option>').join('') +
+    '</select></div>';
   if (meta) meta.textContent = `${rJobs.length} 个雷达岗位 + ${jJobs.length} 条 JD，覆盖 ${names.length} 家公司；点公司看两边的岗位。`;
   const have = new Set(loadJobs().map(j => j.key).filter(Boolean));
   const savedCo = (function(){ try { return JSON.parse(localStorage.getItem(coKey()) || '{}'); } catch (e) { return {}; } })();
@@ -4668,15 +4689,25 @@ function renderCo(){
       <span class="rnum">${esc(j.ci || '')} ｜ ${esc(j.f || '')}</span>
       ${j.u ? `<a class="tag jlink" href="${esc(safeUrl(j.u))}" target="_blank" rel="noopener">原文 ↗</a>` : ''}</span>
       <button class="mini" data-cosave="${esc(j.c)}|${esc(j.t)}|${esc(j.ci || '')}|${esc(j.u || '')}">⭐ 收藏</button></div>`).join('');
-  box.innerHTML = names.length ? names.map((name, i) => {
+  box.innerHTML = bar + (names.length ? names.map((name, i) => {
     const g = co[name];
     const open = savedCo[name] !== false && i < 3 ? ' open' : '';
     return `<details class="cshell jco"${open}><summary><b>${esc(name)}</b>
       <span class="rnum">雷达 ${g.r.length} ｜ JD ${g.j.length}</span></summary>
       <div class="cbody">${g.r.length ? `<div class="cosub">📡 雷达发现</div>${rowsHtml(g.r, loadDismiss())}` : ''}
       ${g.j.length ? `<div class="cosub">🏢 官网 JD</div>${jdHtml(g.j)}` : ''}</div></details>`;
-  }).join('') : '<div class="cempty">当前筛选下没有公司</div>';
+  }).join('') : '<div class="cempty">当前筛选下没有公司</div>');
 }
+document.addEventListener('input', function (e) {
+  if (e.target && e.target.id === 'co_q') {
+    if (e.isComposing) return;
+    var v = e.target.value; clearTimeout(window.__coT);
+    window.__coT = setTimeout(function(){ coFilter.q = v; renderCo(); var el = $('co_q'); if (el) { el.focus(); el.selectionStart = el.value.length; } }, 180);
+  }
+});
+document.addEventListener('change', function (e) {
+  if (e.target && e.target.id === 'co_tier') { coFilter.tier = e.target.value; renderCo(); var sel = document.getElementById('co_tier'); if (sel) sel.focus(); }
+});
 document.addEventListener('click', function (e) {
   var cs = e.target.closest('[data-cosave]');
   if (!cs) return;
