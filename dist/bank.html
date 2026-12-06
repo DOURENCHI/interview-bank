@@ -724,12 +724,21 @@ html[data-theme=dark] .jdrow .jf{color:#cfe3ef;background:#1f2a33;border-color:#
 .hwb span{font-size:10px;color:var(--muted)}
 
 /* 岗位进度单行紧凑 */
-#view-home .prow{display:flex;align-items:center;gap:10px;padding:5px 2px}
-#view-home .prow>b{flex:0 0 178px;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0}
-#view-home .pmet{display:flex;align-items:center;gap:6px;flex:1;min-width:0}
-#view-home .pmet .pbar{width:72px;flex:0 0 72px;height:6px}
-#view-home .pmet .rnum{font-size:11px;white-space:nowrap}
-#view-home .pmet .pn{color:#9a917d}
+/* 首页两列独立栈：左「任务+面经」/ 右「进度+记录」，卡片各自自然高度，不再互相拉伸 */
+#view-home .hgrid.hstack{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:12px;align-items:start;margin:8px 0}
+#view-home .hcol{display:flex;flex-direction:column;gap:12px;min-width:0}
+#view-home .prow{display:grid;grid-template-columns:minmax(96px,132px) minmax(0,1fr);align-items:center;column-gap:10px;padding:5px 2px}
+#view-home .prow>b{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0}
+#view-home .pmet{display:flex;align-items:center;gap:10px;min-width:0;flex-wrap:nowrap}
+#view-home .pm{display:flex;align-items:center;gap:5px;min-width:0}
+#view-home .pm .rnum{font-size:11px;color:var(--muted);white-space:nowrap}
+#view-home .pm .pbar{width:64px;flex:0 0 64px;height:6px}
+#view-home .pmet .pn{font-size:11px;color:var(--muted);white-space:nowrap;margin-left:auto}
+#view-home #h_profs.clamp{max-height:126px;overflow:hidden}
+#view-home #h_profs.clamp.open{max-height:none}
+#view-home .pmore{float:right;margin-top:-2px;padding:1px 8px;font-size:11px;border-radius:999px;line-height:1.6}
+@media(max-width:900px){#view-home .hgrid.hstack{grid-template-columns:1fr}}
+@media(max-width:520px){#view-home .prow{grid-template-columns:minmax(84px,1fr) minmax(0,1.4fr)}#view-home .pm .pbar{width:44px;flex:0 0 44px}}
 
 /* M1 训练合并：题库页常驻训练条 + 右侧训练抽屉（2026-12-06） */
 .trainbar{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;margin:8px 0 4px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
@@ -858,14 +867,17 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
   </div>
   <div id="h_radar" class="hradar"></div>
   <div class="quick" id="h_quick"></div>
-  <div class="hgrid">
-    <div class="panel"><h3>今日训练任务 <span class="hint2" id="h_task_meta" style="font-weight:400"></span></h3>
-      <div id="h_rec"></div><div id="h_tasks"></div><div id="h_week" class="hweek"></div></div>
-    <div class="panel"><h3>岗位训练进度 <span class="hint2" style="font-weight:400">按真实校招 JD 模板</span></h3><div id="h_profs"></div></div>
-  </div>
-  <div class="hgrid">
-    <div class="panel"><h3>📰 真实面经 <span class="hint2" id="h_nc_meta" style="font-weight:400"></span></h3><div id="h_nc"></div></div>
-    <div class="panel"><h3>最近训练记录</h3><div id="h_hist"></div></div>
+  <div class="hgrid hstack">
+    <div class="hcol">
+      <div class="panel"><h3>今日训练任务 <span class="hint2" id="h_task_meta" style="font-weight:400"></span></h3>
+        <div id="h_rec"></div><div id="h_tasks"></div><div id="h_week" class="hweek"></div></div>
+      <div class="panel"><h3>📰 真实面经 <span class="hint2" id="h_nc_meta" style="font-weight:400"></span></h3><div id="h_nc"></div></div>
+    </div>
+    <div class="hcol">
+      <div class="panel"><h3 title="按真实校招 JD 模板">岗位训练进度<button class="mini pmore" id="h_profs_more" type="button">展开全部 8</button></h3>
+        <div id="h_profs" class="clamp"></div></div>
+      <div class="panel"><h3>最近训练记录</h3><div id="h_hist"></div></div>
+    </div>
   </div>
 </section>
 
@@ -3781,11 +3793,21 @@ function renderHome(){
     const mas = done.length ? Math.round(done.filter(q => review[q.id].g >= 3).length / done.length * 100) : 0;
     return `<div class="prow" data-p="${esc(p.id)}" title="${esc(p.name)}：覆盖 ${cov}% · 掌握 ${mas}%（自评≥3） · 对口 ${pool.length} 题">
       <b>${esc(p.name)}</b>
-      <span class="pmet"><span class="pbar"><i style="width:${cov}%"></i></span><span class="rnum">覆盖 ${cov}%</span>
-      <span class="pbar mas"><i style="width:${mas}%"></i></span><span class="rnum">掌握 ${mas}%</span>
-      <span class="rnum pn">${pool.length} 题</span></span>
+      <span class="pmet">
+        <span class="pm"><span class="rnum">覆盖 ${cov}%</span><span class="pbar"><i style="width:${cov}%"></i></span></span>
+        <span class="pm"><span class="rnum">掌握 ${mas}%</span><span class="pbar mas"><i style="width:${mas}%"></i></span></span>
+        <span class="rnum pn">${pool.length} 题</span>
+      </span>
     </div>`;
   }).join('');
+  const pmBtn = $('h_profs_more');
+  if (pmBtn && !pmBtn.dataset.bound) {
+    pmBtn.dataset.bound = '1';
+    pmBtn.addEventListener('click', () => {
+      const bx = $('h_profs'); bx.classList.toggle('open');
+      pmBtn.textContent = bx.classList.contains('open') ? '收起' : ('展开全部 ' + PROFILES.length);
+    });
+  }
   // 最近训练记录：有 hist 用 hist，没有就用 review 最新时间兜底
   let items;
   if (hist.length) {
