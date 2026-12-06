@@ -285,6 +285,15 @@ def main() -> int:
         ok.append(("雷达按公司折叠", 0 < n_cards <= 200))
         ok.append(("雷达今日速报条", pg.evaluate("!!document.querySelector('#radarlist .rquick') && document.querySelectorAll('#radarlist .rquick .qstat').length === 3")))
         ok.append(("雷达命中数可见", "命中" in pg.eval_on_selector("#radarlist .rquick", "el => el.innerText")))
+        ok.append(("速报口径与首页一致", pg.evaluate("""(() => {
+            const q = document.querySelector('#radarlist .rquick').innerText;
+            const m = q.match(/(\\d+)\\s*本次新增（未筛选）/);
+            if (!m) return false;
+            const n = parseInt(m[1], 10);
+            const home = document.getElementById('h_radar').innerText;
+            const m2 = home.match(/本次新增 (\\d+)/);
+            return n === radarNewN() && !!m2 && parseInt(m2[1], 10) === n;
+        })()""")))
         pg.click('#radarlist .cshell summary'); pg.wait_for_timeout(200)
         pg.click('#radarlist [data-openall]'); pg.wait_for_timeout(200)
         ok.append(("雷达展开全部公司", pg.evaluate("document.querySelectorAll('#radarlist .cshell').length > 0 && [...document.querySelectorAll('#radarlist .cshell')].every(d => d.open)")))
