@@ -1535,10 +1535,14 @@
     "车载软件"
    ],
    "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://sokon.zhiye.com/campus",
+   "ats_type": "zhiye",
    "source": {
-    "type": "inferred"
+    "type": "zhiye",
+    "base": "https://sokon.zhiye.com",
+    "portal_id": "8de029e9-8d08-404d-a829-81e5b79f42cb",
+    "category": "2",
+    "label": "校招"
    },
    "enabled": true,
    "note": "官网入口待核实；方向来自公开业务线"
@@ -1789,10 +1793,12 @@
     "云台"
    ],
    "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://arashivision.jobs.feishu.cn/campus",
+   "ats_type": "feishu",
    "source": {
-    "type": "inferred"
+    "type": "feishu",
+    "url": "https://arashivision.jobs.feishu.cn/campus",
+    "label": "校招"
    },
    "enabled": true,
    "note": "官网入口待核实；方向来自公开业务线"
@@ -1933,10 +1939,12 @@
     "算法"
    ],
    "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://app.mokahr.com/apply/infervision/2064",
+   "ats_type": "moka",
    "source": {
-    "type": "inferred"
+    "type": "moka",
+    "url": "https://app.mokahr.com/apply/infervision/2064#/job/",
+    "label": "社招"
    },
    "enabled": true,
    "note": "官网入口待核实；方向来自公开业务线"
@@ -1988,10 +1996,12 @@
     "嵌入式"
    ],
    "tier": "B",
-   "career_url": "",
-   "ats_type": "unknown",
+   "career_url": "https://app.mokahr.com/social-recruitment/microport/46967",
+   "ats_type": "moka",
    "source": {
-    "type": "inferred"
+    "type": "moka",
+    "url": "https://app.mokahr.com/social-recruitment/microport/46967#/job/",
+    "label": "社招"
    },
    "enabled": true,
    "note": "官网入口待核实；方向来自公开业务线"
@@ -2145,7 +2155,7 @@
    "source": {
     "base": "https://vivo.zhiye.com",
     "portal_id": "18bea182-fcc3-462d-b161-af42a1674a2f",
-    "category": "2"
+    "category": "campus"
    },
    "enabled": true,
    "note": "招聘入口已核验（2026-12-05）；方向来自公开业务线"
