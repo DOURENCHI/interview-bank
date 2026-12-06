@@ -223,7 +223,7 @@ def main() -> int:
 
     n = 0
     for r in picked:
-        num = next(i for i in range(1, 500) if i not in used)
+        num = next(i for i in range(1, 2000) if i not in used)
         used.add(num)
         fp = OUT / f"Q-{BASE + num:04d}.md"
         if a.dry:

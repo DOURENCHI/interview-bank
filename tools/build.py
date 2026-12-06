@@ -230,6 +230,20 @@ def load_questions() -> list[dict]:
                 re.findall(r"^\d+\.\s+(.+)$", _section(body, "高频追问"), re.M)]
         # 出现记录表的日期列（C2 近 30 天加权 / E4 按最近出现排序用）
         _dates = re.findall(r"^\|\s*(\d{4}-\d{2}-\d{2})", _section(body, "出现记录"), re.M)
+        # 选择题：抽选项与正确项；答案区（口述答案起）包一层 .ansbox，供前端自测时折叠
+        _choice = None
+        _html = render_md(body)
+        if meta.get("qtype") == "choice":
+            _opts = re.findall(r"^-\s+\*\*([A-H])\.\*\*\s+(.+)$", body, re.M)
+            _m = re.search(r"正确选项[：:]\s*([A-H](?:[\s/、]*[A-H])*)", body)
+            if len(_opts) >= 2 and _m:
+                _ok = re.findall(r"[A-H]", _m.group(1))
+                _cut = _html.find("<h2>口述答案</h2>")
+                if _cut > 0 and _ok:
+                    _html = _html[:_cut] + '<div class="ansbox">' + _html[_cut:] + "</div>"
+                    _choice = {"opts": [{"k": k, "t": t.strip()} for k, t in _opts], "ok": _ok}
+                    # 题面里的纯选项列表加标记，自测卡在列表里隐藏它（选项由按钮接管）
+                    _html = _html.replace("<ul>", '<ul class="plainopts">', 1)
         qs.append({
             "id": meta["id"],
             "title": meta.get("title", "(无标题)"),
@@ -253,7 +267,8 @@ def load_questions() -> list[dict]:
                 "self_doc": "S2", "self_exp": "S2",
                 "nowcoder": "S3", "video": "S3", "douyin": "S3",
             }.get(meta.get("source_type", "inferred"), "S4"),
-            "html": render_md(body),
+            "html": _html,
+            "choice": _choice,
             # 搜索用纯文本
             "plain": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body)).strip(),
             # A2 锚点背诵：提取卡内的「记忆锚点/锚点」句（行首锚定，排除正文里的术语误命中）
@@ -499,6 +514,25 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
   border-radius:6px;cursor:pointer;color:var(--muted)}
 .mini:hover{color:var(--accent);border-color:var(--accent)}
 .selftest .body{border-left:3px solid var(--accent)}
+#list .q.quiz:not(.done) .ansbox{display:none}
+#list .q.quiz .plainopts{display:none}
+.quizbox{margin:10px 0;padding:10px 12px;border:1px dashed var(--line);border-radius:10px;background:var(--soft)}
+.quizbox .qhint{font-size:12px;color:var(--muted)}
+.quizbox .qopts{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+.quizbox .qopt{text-align:left;font:14px/1.6 inherit;color:var(--tx);background:var(--paper);
+  border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
+.quizbox .qopt:hover{border-color:var(--accent)}
+.quizbox .qopt.pick{border-color:var(--accent);background:var(--hover2)}
+.quizbox .qopt.good{border-color:var(--green);background:rgba(46,107,62,.10)}
+.quizbox .qopt.bad{border-color:var(--red);background:rgba(166,58,46,.10)}
+.quizbox .qopt[disabled]{cursor:default;opacity:.92}
+.quizbox .qact{display:flex;gap:8px;flex-wrap:wrap}
+.quizbox .qact button{font:13px/1.6 inherit;border:1px solid var(--line);border-radius:8px;
+  background:var(--paper);color:var(--tx);padding:4px 10px;cursor:pointer}
+.quizbox .qmsg{margin-top:6px;font-size:13px;color:var(--muted)}
+.quizbox .qok{color:var(--green);font-weight:700}
+.quizbox .qno{color:var(--red);font-weight:700}
+.quizbox .qans{margin-left:10px;color:var(--tx);font-weight:600}
 .hint{font-size:12.5px;color:var(--muted);padding:8px 0 0}
 .hint b{color:var(--blue)}
 .hint .warn{color:var(--red)}
@@ -1818,6 +1852,32 @@ function gradeBar(q){
 const ST_NAME = {official: '官方文档', upstream: '上游项目', self_doc: '本人项目文档',
   self_exp: '本人实测', nowcoder: '牛客面经', video: '视频面经', inferred: '岗位推导'};
 
+const QUIZ_KEY = 'ib_quiz_v1';
+let QUIZ = {};
+try { QUIZ = JSON.parse(localStorage.getItem(QUIZ_KEY) || '{}') || {}; } catch (e) { QUIZ = {}; }
+function saveQuiz(){ try { localStorage.setItem(QUIZ_KEY, JSON.stringify(QUIZ)); } catch (e) {} }
+function quizHtml(q){
+  const c = q.choice; if (!c) return '';
+  const st = QUIZ[q.id] || { p: [], d: 0, c: 0 };
+  const pick = new Set(st.p || []);
+  const btns = c.opts.map(o => {
+    let cls = 'qopt';
+    if (st.d){ if (c.ok.indexOf(o.k) >= 0) cls += ' good'; else if (pick.has(o.k)) cls += ' bad'; }
+    else if (pick.has(o.k)) cls += ' pick';
+    return `<button type="button" class="${cls}" data-qk="${o.k}" ${st.d ? 'disabled' : ''}><b>${o.k}.</b> ${esc(o.t)}</button>`;
+  }).join('');
+  const msg = st.d
+    ? (st.c ? '<span class="qok">✓ 答对了</span>' : '<span class="qno">✗ 答错了</span>')
+      + `<span class="qans">正确答案：${c.ok.join(' / ')}</span>`
+    : '先自己选（可多选），再点「对答案」。';
+  return `<div class="quizbox"><div class="qhint">选择题自测 · ${c.opts.length} 选 ${c.ok.length}</div>`
+    + `<div class="qopts">${btns}</div>`
+    + `<div class="qact"><button type="button" class="qsub"${st.d ? ' disabled' : ''}>对答案</button>`
+    + `<button type="button" class="qshuf">打乱选项</button>`
+    + (st.d ? '<button type="button" class="qagain">再试一次</button>' : '')
+    + `</div><div class="qmsg">${msg}</div></div>`;
+}
+
 function card(q){
   const isW = wrong.has(q.id);
   const st = q.status === 'indexed' ? '<span class="tag">待补充</span>' : '';
@@ -1847,9 +1907,14 @@ function card(q){
         : '') +
       `</div>`
     : '';
+  let body = qHtml(q);
+  if (q.choice) {
+    const qi = body.indexOf('<div class="ansbox">');
+    body = qi >= 0 ? body.slice(0, qi) + quizHtml(q) + body.slice(qi) : quizHtml(q) + body;
+  }
   const df = q.difficulty || 2;
   const stars = '★'.repeat(df) + '☆'.repeat(Math.max(0, 3 - df));
-  return `<article class="q" data-id="${q.id}">
+  return `<article class="q${q.choice ? ' quiz' : ''}${q.choice && (QUIZ[q.id] || {}).d ? ' done' : ''}" data-id="${q.id}">
     <div class="qh">
       <input type="checkbox" class="qsel" data-sel="${q.id}" title="选中后可批量操作"
         ${batchSel.has(q.id) ? 'checked' : ''}>
@@ -1862,7 +1927,7 @@ function card(q){
       <button class="wrongmark ${isW?'on':''}" data-w="${q.id}">${isW?'已标错':'标错'}</button>
     </div>
     ${fq}
-    <div class="body">${qHtml(q)}${qmeta}${relq(q)}${gradeBar(q)}</div>
+    <div class="body">${body}${qmeta}${relq(q)}${gradeBar(q)}</div>
   </article>`;
 }
 
@@ -2464,6 +2529,46 @@ $('mfilter').addEventListener('click', () => {
 });
 
 list.addEventListener('click', e => {
+  const qopt = e.target.closest('.qopt');
+  if (qopt) {
+    const art = qopt.closest('article'), id = art && art.dataset.id, q = id && QBY[id];
+    if (!q || !q.choice) return;
+    const st = QUIZ[id] || (QUIZ[id] = { p: [], d: 0, c: 0 });
+    if (st.d) return;
+    const k = qopt.dataset.qk, at = st.p.indexOf(k);
+    at >= 0 ? st.p.splice(at, 1) : st.p.push(k);
+    saveQuiz(); repaintCards([id]);
+    return;
+  }
+  const qsub = e.target.closest('.qsub');
+  if (qsub) {
+    const art = qsub.closest('article'), id = art && art.dataset.id, q = id && QBY[id];
+    if (!q || !q.choice) return;
+    const st = QUIZ[id] || (QUIZ[id] = { p: [], d: 0, c: 0 });
+    if (st.d) return;
+    const a = st.p.slice().sort().join(','), b = q.choice.ok.slice().sort().join(',');
+    st.d = 1; st.c = (a === b && a !== '') ? 1 : 0;
+    saveQuiz(); repaintCards([id]);
+    return;
+  }
+  const qshuf = e.target.closest('.qshuf');
+  if (qshuf) {
+    const box = qshuf.closest('.quizbox'), wrap = box && box.querySelector('.qopts');
+    if (wrap) {
+      const kids = [...wrap.children];
+      for (let i = kids.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        wrap.appendChild(kids[j]); kids.splice(j, 1);
+      }
+    }
+    return;
+  }
+  const qagain = e.target.closest('.qagain');
+  if (qagain) {
+    const art = qagain.closest('article'), id = art && art.dataset.id;
+    if (id) { delete QUIZ[id]; saveQuiz(); repaintCards([id]); }
+    return;
+  }
   // 批量勾选：只切选中态，不触发展开
   const sel = e.target.closest('.qsel');
   if (sel) {
@@ -3172,12 +3277,15 @@ function repaintCards(ids){
     var el = list.querySelector('article[data-id="' + id + '"]');
     if (!el) return;
     var det = el.querySelector("details");
-    var wasOpen = !!(det && det.open);
+    var wasOpen = el.classList.contains("open") || !!(det && det.open);
     var tmp = document.createElement("div");
     tmp.innerHTML = card(q);
     var neu = tmp.firstElementChild;
     if (!neu) return;
-    if (wasOpen) { var d2 = neu.querySelector("details"); if (d2) d2.open = true; }
+    if (wasOpen) {
+      neu.classList.add("open");
+      var d2 = neu.querySelector("details"); if (d2) d2.open = true;
+    }
     el.replaceWith(neu);
   });
 }
@@ -5598,14 +5706,19 @@ def _write_anki(qs: list):
         return (s or "").replace("\r", "").replace("\n", "<br>").replace("\t", "　")
     tsv = ["#separator:tab", "#html:true", "#tags column:3"]
     for q in qs:
+        front = q["title"]
         back = q.get("talk") or "(卡内无口述答案节，请回网页查看全文)"
+        if q.get("choice"):
+            front += "<br>" + "<br>".join(
+                f"&nbsp;&nbsp;{o['k']}. {o['t']}" for o in q["choice"]["opts"])
+            back = "**正确选项：" + " / ".join(q["choice"]["ok"]) + "**<br><br>" + back
         if q.get("follows"):
             back += "\n\n高频追问：\n" + "\n".join("- " + x for x in q["follows"])
         if q.get("anchor"):
             back += "\n\n记忆锚点：" + q["anchor"]
         back += f"\n\n题库定位：dist/bank.html#Q-{q['id'][2:]}"
         tsv.append("\t".join([
-            _anki(q["title"]),
+            _anki(front),
             _anki(back),
             _anki(" ".join([q["module"], q.get("sub") or "", q["priority"],
                             q["id"]]).strip()),

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CareerOS 求职功能台 · 2583 题</title>
+<title>CareerOS 求职功能台 · 2678 题</title>
 <style>
 :root{
   --bg:#faf3e2; --soft:#f3e9d2; --paper:#fffcf3; --line:#dbcba5;
@@ -223,6 +223,25 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
   border-radius:6px;cursor:pointer;color:var(--muted)}
 .mini:hover{color:var(--accent);border-color:var(--accent)}
 .selftest .body{border-left:3px solid var(--accent)}
+#list .q.quiz:not(.done) .ansbox{display:none}
+#list .q.quiz .plainopts{display:none}
+.quizbox{margin:10px 0;padding:10px 12px;border:1px dashed var(--line);border-radius:10px;background:var(--soft)}
+.quizbox .qhint{font-size:12px;color:var(--muted)}
+.quizbox .qopts{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+.quizbox .qopt{text-align:left;font:14px/1.6 inherit;color:var(--tx);background:var(--paper);
+  border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
+.quizbox .qopt:hover{border-color:var(--accent)}
+.quizbox .qopt.pick{border-color:var(--accent);background:var(--hover2)}
+.quizbox .qopt.good{border-color:var(--green);background:rgba(46,107,62,.10)}
+.quizbox .qopt.bad{border-color:var(--red);background:rgba(166,58,46,.10)}
+.quizbox .qopt[disabled]{cursor:default;opacity:.92}
+.quizbox .qact{display:flex;gap:8px;flex-wrap:wrap}
+.quizbox .qact button{font:13px/1.6 inherit;border:1px solid var(--line);border-radius:8px;
+  background:var(--paper);color:var(--tx);padding:4px 10px;cursor:pointer}
+.quizbox .qmsg{margin-top:6px;font-size:13px;color:var(--muted)}
+.quizbox .qok{color:var(--green);font-weight:700}
+.quizbox .qno{color:var(--red);font-weight:700}
+.quizbox .qans{margin-left:10px;color:var(--tx);font-weight:600}
 .hint{font-size:12.5px;color:var(--muted);padding:8px 0 0}
 .hint b{color:var(--blue)}
 .hint .warn{color:var(--red)}
@@ -1106,7 +1125,7 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
 <option value="ai_infra" data-count="76">AI Infra</option>
 <option value="stm32h747" data-count="25">车载中控</option>
 <option value="cs_basics" data-count="24">计算机基础</option>
-<option value="nc_cpp" data-count="400">牛客选择题</option></select>
+<option value="nc_cpp" data-count="495">牛客选择题</option></select>
 <div class="modchips" id="modchips" aria-label="模块筛选"></div>
       <select id="sub"><option value="">全部子方向</option></select>
       <select id="dif" title="难度"><option value="">全部难度</option>
@@ -1709,6 +1728,32 @@ function gradeBar(q){
 const ST_NAME = {official: '官方文档', upstream: '上游项目', self_doc: '本人项目文档',
   self_exp: '本人实测', nowcoder: '牛客面经', video: '视频面经', inferred: '岗位推导'};
 
+const QUIZ_KEY = 'ib_quiz_v1';
+let QUIZ = {};
+try { QUIZ = JSON.parse(localStorage.getItem(QUIZ_KEY) || '{}') || {}; } catch (e) { QUIZ = {}; }
+function saveQuiz(){ try { localStorage.setItem(QUIZ_KEY, JSON.stringify(QUIZ)); } catch (e) {} }
+function quizHtml(q){
+  const c = q.choice; if (!c) return '';
+  const st = QUIZ[q.id] || { p: [], d: 0, c: 0 };
+  const pick = new Set(st.p || []);
+  const btns = c.opts.map(o => {
+    let cls = 'qopt';
+    if (st.d){ if (c.ok.indexOf(o.k) >= 0) cls += ' good'; else if (pick.has(o.k)) cls += ' bad'; }
+    else if (pick.has(o.k)) cls += ' pick';
+    return `<button type="button" class="${cls}" data-qk="${o.k}" ${st.d ? 'disabled' : ''}><b>${o.k}.</b> ${esc(o.t)}</button>`;
+  }).join('');
+  const msg = st.d
+    ? (st.c ? '<span class="qok">✓ 答对了</span>' : '<span class="qno">✗ 答错了</span>')
+      + `<span class="qans">正确答案：${c.ok.join(' / ')}</span>`
+    : '先自己选（可多选），再点「对答案」。';
+  return `<div class="quizbox"><div class="qhint">选择题自测 · ${c.opts.length} 选 ${c.ok.length}</div>`
+    + `<div class="qopts">${btns}</div>`
+    + `<div class="qact"><button type="button" class="qsub"${st.d ? ' disabled' : ''}>对答案</button>`
+    + `<button type="button" class="qshuf">打乱选项</button>`
+    + (st.d ? '<button type="button" class="qagain">再试一次</button>' : '')
+    + `</div><div class="qmsg">${msg}</div></div>`;
+}
+
 function card(q){
   const isW = wrong.has(q.id);
   const st = q.status === 'indexed' ? '<span class="tag">待补充</span>' : '';
@@ -1738,9 +1783,14 @@ function card(q){
         : '') +
       `</div>`
     : '';
+  let body = qHtml(q);
+  if (q.choice) {
+    const qi = body.indexOf('<div class="ansbox">');
+    body = qi >= 0 ? body.slice(0, qi) + quizHtml(q) + body.slice(qi) : quizHtml(q) + body;
+  }
   const df = q.difficulty || 2;
   const stars = '★'.repeat(df) + '☆'.repeat(Math.max(0, 3 - df));
-  return `<article class="q" data-id="${q.id}">
+  return `<article class="q${q.choice ? ' quiz' : ''}${q.choice && (QUIZ[q.id] || {}).d ? ' done' : ''}" data-id="${q.id}">
     <div class="qh">
       <input type="checkbox" class="qsel" data-sel="${q.id}" title="选中后可批量操作"
         ${batchSel.has(q.id) ? 'checked' : ''}>
@@ -1753,7 +1803,7 @@ function card(q){
       <button class="wrongmark ${isW?'on':''}" data-w="${q.id}">${isW?'已标错':'标错'}</button>
     </div>
     ${fq}
-    <div class="body">${qHtml(q)}${qmeta}${relq(q)}${gradeBar(q)}</div>
+    <div class="body">${body}${qmeta}${relq(q)}${gradeBar(q)}</div>
   </article>`;
 }
 
@@ -2355,6 +2405,46 @@ $('mfilter').addEventListener('click', () => {
 });
 
 list.addEventListener('click', e => {
+  const qopt = e.target.closest('.qopt');
+  if (qopt) {
+    const art = qopt.closest('article'), id = art && art.dataset.id, q = id && QBY[id];
+    if (!q || !q.choice) return;
+    const st = QUIZ[id] || (QUIZ[id] = { p: [], d: 0, c: 0 });
+    if (st.d) return;
+    const k = qopt.dataset.qk, at = st.p.indexOf(k);
+    at >= 0 ? st.p.splice(at, 1) : st.p.push(k);
+    saveQuiz(); repaintCards([id]);
+    return;
+  }
+  const qsub = e.target.closest('.qsub');
+  if (qsub) {
+    const art = qsub.closest('article'), id = art && art.dataset.id, q = id && QBY[id];
+    if (!q || !q.choice) return;
+    const st = QUIZ[id] || (QUIZ[id] = { p: [], d: 0, c: 0 });
+    if (st.d) return;
+    const a = st.p.slice().sort().join(','), b = q.choice.ok.slice().sort().join(',');
+    st.d = 1; st.c = (a === b && a !== '') ? 1 : 0;
+    saveQuiz(); repaintCards([id]);
+    return;
+  }
+  const qshuf = e.target.closest('.qshuf');
+  if (qshuf) {
+    const box = qshuf.closest('.quizbox'), wrap = box && box.querySelector('.qopts');
+    if (wrap) {
+      const kids = [...wrap.children];
+      for (let i = kids.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        wrap.appendChild(kids[j]); kids.splice(j, 1);
+      }
+    }
+    return;
+  }
+  const qagain = e.target.closest('.qagain');
+  if (qagain) {
+    const art = qagain.closest('article'), id = art && art.dataset.id;
+    if (id) { delete QUIZ[id]; saveQuiz(); repaintCards([id]); }
+    return;
+  }
   // 批量勾选：只切选中态，不触发展开
   const sel = e.target.closest('.qsel');
   if (sel) {
@@ -3063,12 +3153,15 @@ function repaintCards(ids){
     var el = list.querySelector('article[data-id="' + id + '"]');
     if (!el) return;
     var det = el.querySelector("details");
-    var wasOpen = !!(det && det.open);
+    var wasOpen = el.classList.contains("open") || !!(det && det.open);
     var tmp = document.createElement("div");
     tmp.innerHTML = card(q);
     var neu = tmp.firstElementChild;
     if (!neu) return;
-    if (wasOpen) { var d2 = neu.querySelector("details"); if (d2) d2.open = true; }
+    if (wasOpen) {
+      neu.classList.add("open");
+      var d2 = neu.querySelector("details"); if (d2) d2.open = true;
+    }
     el.replaceWith(neu);
   });
 }
