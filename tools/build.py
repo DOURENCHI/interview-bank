@@ -1009,7 +1009,13 @@ html[data-theme=dark] .jdrow .jf{color:#cfe3ef;background:#1f2a33;border-color:#
 /* 首页两列独立栈：左「任务+面经」/ 右「进度+记录」，卡片各自自然高度，不再互相拉伸 */
 #view-home .hgrid.hstack{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:12px;align-items:stretch;margin:8px 0}
 #view-home .hcol{display:flex;flex-direction:column;gap:12px;min-width:0}
-#view-home .hcol>.panel:last-child{flex:1}
+.hwk{display:flex;align-items:flex-end;gap:6px;justify-content:space-between;padding:10px 2px 2px;border-top:1px solid var(--line);margin-top:10px}
+.hwk .wcol{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px}
+.hwk i{display:block;width:100%;max-width:34px;border-radius:3px;background:var(--line)}
+.hwk i.on{background:var(--accent)}
+.hwk em{font-style:normal;font-size:11px;color:var(--muted)}
+.hcta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:var(--muted)}
+#view-home .hcol>.panel{flex:0 0 auto}
 #h_hist{display:flex;flex-direction:column;flex:1}
 #h_hist .hempty{flex:1;margin:0}
 #view-home .prow{display:grid;grid-template-columns:minmax(96px,132px) minmax(0,1fr);align-items:center;column-gap:10px;padding:5px 2px}
@@ -1176,8 +1182,8 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
       <div class="panel"><h3>📰 真实面经 <span class="hint2" id="h_nc_meta" style="font-weight:400"></span></h3><div id="h_nc"></div></div>
     </div>
     <div class="hcol">
-      <div class="panel"><h3 title="按真实校招 JD 模板">岗位训练进度<button class="mini pmore" id="h_profs_more" type="button">展开全部 8</button></h3>
-        <div id="h_profs" class="clamp"></div></div>
+      <div class="panel"><h3 title="按真实校招 JD 模板">岗位训练进度</h3>
+        <div id="h_profs"></div></div>
       <div class="panel"><h3>最近训练记录</h3><div id="h_hist"></div></div>
     </div>
   </div>
@@ -3974,7 +3980,19 @@ function renderHome(){
       : ['<div class="hempty">还没有训练记录。去题库页给题目打自评分，或开一场模拟面试，这里会开始积累。</div>'];
     if (recent.length) items.push('<div class="hempty" style="margin-top:6px">（升级前只有每题最新一次自评；从现在起每次训练都会留痕）</div>');
   }
+  const hbwDays = Array.from({ length: 7 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - (6 - i)); return d; });
+  const hbwLbl = ['一', '二', '三', '四', '五', '六', '日'];
+  const hbwCnt = d => hist.filter(h => new Date(h.t).toDateString() === d.toDateString()).length;
+  const hbwSum = hbwDays.reduce((n, d) => n + hbwCnt(d), 0);
+  const hbwMax = Math.max(1, ...hbwDays.map(d => hbwCnt(d)));
+  items.push('<div class="hwk">' + hbwDays.map((d, i) => {
+    const n = hbwCnt(d), hgt = 6 + Math.round(26 * n / hbwMax);
+    return '<span class="wcol" title="' + (d.getMonth() + 1) + '/' + d.getDate() + ' 训练 ' + n + ' 次"><i style="height:' + hgt + 'px"' + (n ? ' class="on"' : '') + '></i><em>' + hbwLbl[i] + '</em></span>';
+  }).join('') + '</div>');
+  items.push('<div class="hcta"><span>本周训练 ' + hbwSum + ' 次</span><button class="mini" type="button" data-go="bank">去练一题 →</button></div>');
   $('h_hist').innerHTML = items.join('');
+  const hbwGo = $('h_hist').querySelector('[data-go="bank"]');
+  if (hbwGo) hbwGo.addEventListener('click', () => { showView('bank'); window.scrollTo(0, 0); });
 }
 $('h_quick').addEventListener('click', e => {
   const c = e.target.closest('.qcard'); if (!c) return;
