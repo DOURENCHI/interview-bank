@@ -706,7 +706,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 #view-home .pmet .pn{color:#9a917d}
 
 /* M1 训练合并：题库页常驻训练条 + 右侧训练抽屉（2026-12-06） */
-.trainbar{position:sticky;top:0;z-index:6;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;margin:8px 0 4px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
+.trainbar{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;margin:8px 0 4px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
 .trainbar .tblab{font-weight:700;margin-right:4px}
 .trainbar .tbhint{margin-left:auto;font-size:12px;color:var(--muted)}
 #view-train.drawer{display:block;position:fixed;top:0;right:0;bottom:0;width:min(640px,100%);background:var(--bg);border-left:1px solid var(--line);box-shadow:-10px 0 30px rgba(0,0,0,.16);transform:translateX(103%);transition:transform .2s ease;overflow:auto;padding:14px 16px 40px;z-index:40}
@@ -755,10 +755,12 @@ html[data-theme=dark] .qcard,
 html[data-theme=dark] .jcard,
 html[data-theme=dark] .stat,
 html[data-theme=dark] .navwrap,
-html[data-theme=dark] .bar,
 html[data-theme=dark] .trainbar,
 html[data-theme=dark] .rquick{
   background:var(--bg-1); border-color:var(--hair); border-radius:12px;
+}
+html[data-theme=dark] .bar{
+  background:var(--bg-0); border-bottom:1px solid var(--hair);
 }
 html[data-theme=dark] .panel:hover,
 html[data-theme=dark] .qcard:hover,
@@ -774,6 +776,25 @@ html[data-theme=dark] .mini{ border-color:var(--hair); }
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation:none!important; transition:none!important}
 }
+
+/* M4 Dark Tech P2：表格 / 图表 / 空态 / 等宽数字 */
+html[data-theme=dark] .rtable,html[data-theme=dark] .body table{background:transparent}
+html[data-theme=dark] .rtable th,html[data-theme=dark] .body th{background:rgba(255,255,255,.06);color:#cfd6dd;border-color:var(--hair)}
+html[data-theme=dark] .rtable td,html[data-theme=dark] .body td{color:var(--tx);border-color:var(--hair)}
+html[data-theme=dark] .rtable tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+html[data-theme=dark] .hempty{display:block;border:1px dashed rgba(255,255,255,.16);border-radius:10px;padding:12px;color:var(--muted)}
+html[data-theme=dark] .cempty{border:1px dashed rgba(255,255,255,.16);border-radius:10px;padding:12px;color:var(--muted)}
+html[data-theme=dark] .pbar{background:rgba(255,255,255,.10)}
+html[data-theme=dark] .pbar i{background:var(--accent-tech);box-shadow:0 0 8px rgba(34,211,238,.35)}
+html[data-theme=dark] .hwb i{background:var(--accent-tech)}
+html[data-theme=dark] .arow:hover{background:rgba(255,255,255,.04)}
+td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
+/* M5 Dark Tech P3：入场与数据更新动效 */
+.view.on{animation:fadeUp .18s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.q,.jcard,.cshell,.rcard2{transition:border-color .12s ease, background-color .12s ease, transform .12s ease}
+.q:hover,.jcard:hover{transform:translateY(-1px)}
+.rnum,.qstat b,.pbar i{transition:transform .3s ease, width .3s ease}
 </style>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1f4e79">
@@ -793,8 +814,8 @@ html[data-theme=dark] .mini{ border-color:var(--hair); }
 <section id="view-boot" class="view on">
   <div style="text-align:center;padding:90px 20px">
     <div class="bootspin"></div>
-    <p id="boot-msg" style="margin-top:18px;font-size:14px;color:#665c49">题库数据载入中（约 12 MB）…</p>
-    <p style="margin-top:6px;font-size:12px;color:#9a917d">网络较慢时可能需要一点时间，请勿关闭页面</p>
+    <p id="boot-msg" style="margin-top:18px;font-size:14px;color:var(--muted)">题库数据载入中（约 12 MB）…</p>
+    <p style="margin-top:6px;font-size:12px;color:var(--muted)">网络较慢时可能需要一点时间，请勿关闭页面</p>
   </div>
 </section>
 
@@ -3652,6 +3673,7 @@ function renderHome(){
     <div class="qcard" data-a="drill"><b>🎯 岗位专项训练</b><small>按真实 JD 模板选题训练</small></div>
     <div class="qcard" data-a="mock"><b>🎤 模拟面试</b><small>连续答题、追问揭示、训练总结</small></div>
     <div class="qcard" data-a="tut"><b>📚 宝典考点地图</b><small>牛客 C++ / 算法两套宝典 × 题库覆盖与缺口</small></div>
+    <div class="qcard" data-a="radar"><b>📡 雷达速报</b><small>本次新增 ${(() => { const all = RADAR.jobs || []; const d = String(RADAR.updated || '').slice(0, 10); const n = all.filter(j => String(j.first_seen || '').slice(0, 10) === d).length; const open = all.filter(j => j.status === 'open').length; return `${n} 新增 · 在招 ${open}`; })()}</small></div>
     <div class="qcard" data-a="bank"><b>📚 全部题库</b><small>搜索与筛选全部 ${DATA.length} 题</small></div>`;
   // 今日任务：need 为今日目标量，done 从训练历史统计
   const t0 = new Date(); t0.setHours(0, 0, 0, 0);
@@ -3737,7 +3759,8 @@ function renderHome(){
 $('h_quick').addEventListener('click', e => {
   const c = e.target.closest('.qcard'); if (!c) return;
   const a = c.dataset.a;
-  if (a === 'bank') { showView('bank'); window.scrollTo(0, 0); }
+  if (a === 'radar') { showView('jobs'); const ov = $('ovbox'); if (ov) ov.open = true; const t = document.querySelector('#ov_tabs [data-ov="radar"]'); if (t) t.click(); const box = $('ov_radar'); if (box) box.scrollIntoView({ block: 'start' }); }
+  else if (a === 'bank') { showView('bank'); window.scrollTo(0, 0); }
   else if (a === 'tut') {
     showView('rep'); renderTut();
     const el = $('tutbox'); if (el) el.scrollIntoView({block: 'start'});

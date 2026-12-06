@@ -34,13 +34,13 @@ def main() -> int:
                 pg.click(f'.tab[data-v="{v}"]')
             pg.wait_for_timeout(200)
 
-        # 1. 默认首页：数据卡 4 张 + 快速入口 4 + 今日任务 4 + 岗位进度 8
+        # 1. 默认首页：数据卡 4 张 + 快速入口 6（含雷达速报）+ 今日任务 4 + 岗位进度 8
         n_cards = pg.evaluate("document.querySelectorAll('#scards .scard').length")
         n_quick = pg.evaluate("document.querySelectorAll('#h_quick .qcard').length")
         n_tasks = pg.evaluate("document.querySelectorAll('#h_tasks .titem').length")
         n_profs = pg.evaluate("document.querySelectorAll('#h_profs .prow').length")
         ok.append(("首页默认视图", pg.eval_on_selector("#view-home", "el => el.classList.contains('on')")))
-        ok.append(("数据卡/快速入口/任务/岗位进度", n_cards == 4 and n_quick == 5 and n_tasks == 4 and n_profs == 8))
+        ok.append(("数据卡/快速入口/任务/岗位进度", n_cards == 4 and n_quick == 6 and n_tasks == 4 and n_profs == 8))
 
         # 2. 最近记录兜底（无 hist 无 review → 引导文案）
         empty_hist = pg.eval_on_selector("#h_hist", "el => el.innerText.includes('还没有训练记录')")
@@ -618,6 +618,9 @@ def main() -> int:
         ok.append(("暗色 token 生效", pg.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--bg-0').trim()") == "#0B0F14"))
         ok.append(("分层背景与强调色", pg.evaluate("(() => { const b = getComputedStyle(document.body); const a = getComputedStyle(document.documentElement).getPropertyValue('--accent-tech').trim(); return b.backgroundImage.includes('radial-gradient') && a === '#22D3EE'; })()")))
         ok.append(("暗色导航玻璃拟态", pg.evaluate("getComputedStyle(document.querySelector('.tabs')).backdropFilter.includes('blur')")))
+        # 首页雷达速报小卡 + Dark Tech P3 入场动效
+        ok.append(("首页雷达速报卡", pg.eval_on_selector("#h_quick", "el => el.innerText.includes('雷达速报')")))
+        ok.append(("视图入场动效", pg.evaluate("getComputedStyle(document.querySelector('.view.on')).animationName") == "fadeUp"))
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_home.png"))
         b.close()
 
