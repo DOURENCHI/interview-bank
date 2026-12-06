@@ -680,21 +680,32 @@ def main() -> int:
         ok.append(("视图入场动效", pg.evaluate("getComputedStyle(document.querySelector('.view.on')).animationName") == "fadeUp"))
         # —— 验收门禁（WB 建议）：对比度 ≥4.5、z-index 层级、双主题+滚动截图 ——
         pg.evaluate("window.scrollTo(0, 0)")
-        dark = pg.evaluate(r"""(() => {
-          const lum = c => { const m = c.match(/[\d.]+/g).map(Number); 
-            const f = v => { v/=255; return v<=0.03928 ? v/12.92 : Math.pow((v+0.055)/1.055,2.4); };
-            return 0.2126*f(m[0])+0.7152*f(m[1])+0.0722*f(m[2]); };
-          const bgOf = el => { let n = el; while (n && n !== document.documentElement) {
-              const b = getComputedStyle(n).backgroundColor;
-              if (b && b !== 'rgba(0, 0, 0, 0)' && b !== 'transparent') return b; n = n.parentElement; }
-            return getComputedStyle(document.body).backgroundColor; };
-          const min = sel => { const els = [...document.querySelectorAll(sel)]; if (!els.length) return -1;
-            return Math.min(...els.map(el => { const a = lum(getComputedStyle(el).color), b = lum(bgOf(el));
-              return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05); })); };
-          return {t: min('.tcard .tn'), c: min('.ccard .cn')};
-        })()""")
-        ok.append(("暗色考点标题对比度 ≥4.5", dark["t"] >= 4.5))
-        ok.append(("暗色公司卡标题对比度 ≥4.5", dark["c"] >= 4.5))
+        GATE = r"""(() => {
+          const parse = c => { const m = c.match(/[\d.]+/g).map(Number); return {r:m[0],g:m[1],b:m[2],a:m.length>3?m[3]:1}; };
+          const bgOf = el => { const stack=[]; let n=el;
+            while (n && n!==document.documentElement) { const p=parse(getComputedStyle(n).backgroundColor);
+              if (p.a>0) { stack.push(p); if (p.a>=1) break; } n=n.parentElement; }
+            if (!stack.length || stack[stack.length-1].a<1) { const b=parse(getComputedStyle(document.body).backgroundColor); stack.push({...b,a:1}); }
+            let out=stack[stack.length-1];
+            for (let i=stack.length-2;i>=0;i--) { const t=stack[i],a=t.a;
+              out={r:t.r*a+out.r*(1-a),g:t.g*a+out.g*(1-a),b:t.b*a+out.b*(1-a),a:1}; }
+            return out; };
+          const lum = c => { const f=v=>{v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);};
+            return 0.2126*f(c.r)+0.7152*f(c.g)+0.0722*f(c.b); };
+          const min = sel => { const els=[...document.querySelectorAll(sel)]; if(!els.length) return -1;
+            return Math.min(...els.map(el => { const bg=bgOf(el); let fg=parse(getComputedStyle(el).color);
+              if (fg.a<1) fg={r:fg.r*fg.a+bg.r*(1-fg.a),g:fg.g*fg.a+bg.g*(1-fg.a),b:fg.b*fg.a+bg.b*(1-fg.a),a:1};
+              const a=lum(fg),b=lum(bg); return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05); })); };
+          return {t:min('.tcard .tn'), c:min('.ccard .cn'), pre:min('.body pre'), th:min('.body th'), td:min('.body td'), code:min('.body code')};
+        })()"""
+        pg.evaluate("showView('bank')"); pg.wait_for_timeout(200)
+        pg.evaluate("(() => { const a=document.querySelector('#list article'); if (a && !a.classList.contains('open')) a.click(); })()")
+        pg.wait_for_timeout(300)
+        dark = pg.evaluate(GATE)
+        ok.append(("暗色考点/公司卡标题对比度 ≥4.5", dark["t"] >= 4.5 and dark["c"] >= 4.5))
+        _dv = [dark[k] for k in ("pre", "th", "td", "code") if dark[k] > 0]
+        ok.append(("暗色代码/表格对比度 ≥4.5", (not _dv) or min(_dv) >= 4.5))
+
         zi = pg.evaluate("""(() => { const z = s => { const el = document.querySelector(s);
             return el ? parseInt(getComputedStyle(el).zIndex) || 0 : -1; };
           return {mock: z('#mockov'), drawer: z('#view-train'), bar: z('.bar')}; })()""")
@@ -702,23 +713,31 @@ def main() -> int:
         pg.evaluate("showView('bank'); window.scrollTo(0, 260)"); pg.wait_for_timeout(500)
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_dark_bank_scroll.png"))
         pg.click('#theme'); pg.wait_for_timeout(400)
-        light = pg.evaluate(r"""(() => {
-          const lum = c => { const m = c.match(/[\d.]+/g).map(Number);
-            const f = v => { v/=255; return v<=0.03928 ? v/12.92 : Math.pow((v+0.055)/1.055,2.4); };
-            return 0.2126*f(m[0])+0.7152*f(m[1])+0.0722*f(m[2]); };
-          const bgOf = el => { let n = el; while (n && n !== document.documentElement) {
-              const b = getComputedStyle(n).backgroundColor;
-              if (b && b !== 'rgba(0, 0, 0, 0)' && b !== 'transparent') return b; n = n.parentElement; }
-            return getComputedStyle(document.body).backgroundColor; };
-          const min = sel => { const els = [...document.querySelectorAll(sel)]; if (!els.length) return -1;
-            return Math.min(...els.map(el => { const a = lum(getComputedStyle(el).color), b = lum(bgOf(el));
-              return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05); })); };
-          return {t: min('.tcard .tn'), c: min('.ccard .cn')};
-        })()""")
+        light = pg.evaluate(GATE)
         ok.append(("浅色考点/公司卡标题对比度 ≥4.5", light["t"] >= 4.5 and light["c"] >= 4.5))
+        _lv = [light[k] for k in ("pre", "th", "td", "code") if light[k] > 0]
+        ok.append(("浅色代码/表格对比度 ≥4.5", (not _lv) or min(_lv) >= 4.5))
+
         pg.evaluate("window.scrollTo(0, 260)"); pg.wait_for_timeout(400)
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_light_bank_scroll.png"))
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_home.png"))
+        # 首页两列等高收口（右列末卡与左列底边对齐）
+        pg.evaluate("showView('home')"); pg.wait_for_timeout(400)
+        cols = pg.evaluate("""(() => { const c=[...document.querySelectorAll('#view-home .hcol')];
+          if (c.length < 2) return null; const r=c.map(e=>e.getBoundingClientRect());
+          return {d: Math.abs(r[0].bottom - r[1].bottom), h: r.map(x=>Math.round(x.height))}; })()""")
+        ok.append(("首页两列等高收口", cols is not None and cols["d"] <= 4))
+        # 移动端：无横向溢出、代码块可横滑
+        pg.click('#theme'); pg.wait_for_timeout(300)
+        pg.set_viewport_size({"width": 375, "height": 812}); pg.wait_for_timeout(500)
+        pg.evaluate("showView('bank')"); pg.wait_for_timeout(300)
+        pg.evaluate("(() => { const a=document.querySelector('#list article'); if (a && !a.classList.contains('open')) a.click(); })()")
+        pg.wait_for_timeout(400)
+        mob = pg.evaluate("""(() => { const de=document.documentElement; const pre=document.querySelector('#list article.open pre');
+          return {sw:de.scrollWidth, cw:de.clientWidth, pre: pre ? {cw:pre.clientWidth, sw:pre.scrollWidth, ox:getComputedStyle(pre).overflowX} : null}; })()""")
+        ok.append(("移动端无横向溢出", mob["sw"] <= mob["cw"] + 1))
+        ok.append(("移动端代码块可横滑", mob["pre"] is None or (mob["pre"]["sw"] > mob["pre"]["cw"] and mob["pre"]["ox"] in ("auto", "scroll"))))
+        pg.screenshot(path=str(ROOT / "_cache" / "ui2_mobile_dark.png"))
         b.close()
 
     ok.append(("无 JS 运行时错误", not js_errors))
