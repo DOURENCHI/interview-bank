@@ -717,6 +717,8 @@ html[data-theme=dark] .recitem{background:#191d22;border-color:#2a3038}
 .cshell[open]>summary{border-bottom:1px dashed var(--line)}
 .cshell[open]>summary::after{transform:rotate(180deg)}
 .cshell>.cbody{padding:10px 14px 12px}
+.rnew{margin-left:6px;font-size:10px;font-weight:700;color:#0a7a3d;background:#daf3e3;border-radius:8px;padding:1px 5px;letter-spacing:.5px}
+html[data-theme=dark] .rnew{color:#8fe0b0;background:#173a26}
 .jdrow{display:flex;gap:8px;align-items:baseline;padding:3px 0;border-bottom:1px dashed #e6eaef;font-size:12px}
 .jdrow .jt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#2b3440}
 .jdrow .jc{color:#8a93a0;flex:0 0 auto}
@@ -1210,6 +1212,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
         <select id="ov_batch" title="批次"><option value="all">全部批次</option></select>
         <select id="ov_st" title="在招状态">
           <option value="all">全部在招状态</option>
+          <option value="new">本周新增</option>
           <option value="open">在招</option>
           <option value="suspect">疑似下线</option>
           <option value="todo">待处理</option>
@@ -4280,6 +4283,14 @@ function radarOptions(jobs){
   fill('ov_city', cities, '全部城市');
   fill('ov_batch', batches, '全部批次');
 }
+function jdCountOf(co){
+  var n = 0; (JDFEED.jobs || []).forEach(function(j) { if (j.c === co) n++; });
+  return n;
+}
+function isNewJob(j){
+  const t = Date.parse(j.first_seen || '') || 0;
+  return t > 0 && (Date.now() - t) <= 7 * 864e5;
+}
 function radarRows(){
   const jobs = allRadarJobs(), dis = loadDismiss();
   const have = new Set(loadJobs().map(j => j.key).filter(Boolean));
@@ -4291,6 +4302,7 @@ function radarRows(){
     if (f.st === 'todo' && (dish || hv)) return false;
     if (f.st === 'saved' && !hv) return false;
     if (f.st === 'dismissed' && !dish) return false;
+    if (f.st === 'new' && !isNewJob(j)) return false;
     if (f.fam !== 'all' && (j.families || []).indexOf(f.fam) < 0) return false;
     if (f.city !== 'all' && dispCity(j).c !== f.city) return false;
     if (f.batch !== 'all' && (j.batch || '未标注') !== f.batch) return false;
@@ -4322,7 +4334,7 @@ function renderRadar(){
       return `<div class="jjrow">
         <span class="jh"><b>${esc(j.title)}</b>${cbadge(jobClass(j))}
           <span class="rscore ${m.relevance.cls}" title="${esc(m.relevance.why)}">${esc(m.relevance.lvl)}</span>
-          <span class="rscore ${m.cover >= 60 ? 'hi' : m.cover >= 30 ? 'mid' : 'lo'}" title="知识覆盖 ${m.cover}% ｜ 资格 ${esc(m.eligibility.txt)}">覆盖 ${m.cover}%</span></span>
+          <span class="rscore ${m.cover >= 60 ? 'hi' : m.cover >= 30 ? 'mid' : 'lo'}" title="知识覆盖 ${m.cover}% ｜ 资格 ${esc(m.eligibility.txt)}">覆盖 ${m.cover}%</span>${isNewJob(j) ? '<span class="rnew">NEW</span>' : ''}</span>
         <span class="rnum">${esc(dispCity(j).c)} ｜ ${esc((j.families || []).join('/'))}${j.family_conf === 'low' ? '（待复核）' : ''} ｜ 资格 ${esc(m.eligibility.txt)} ｜ ${esc(j.class_basis || '分类待重算')}</span>
         <span class="tstat ${h[1]}">${h[0]}</span>
         <button class="mini" data-rcollect="${esc(j.key)}">${h[1] === 'hs-saved' ? '✓ 已收藏' : '⭐ 收藏转正'}</button>
@@ -4336,6 +4348,16 @@ function renderRadar(){
 }
 $('radarlist').addEventListener('click', e => {
   if (e.target.closest('[data-rmore]')) { radarLimit += 18; renderRadar(); return; }
+  const jc = e.target.closest('[data-jdco]');
+  if (jc) {
+    const box = $('jdbox'); if (box) box.open = true;
+    const qi = $('jd_q'); if (qi) qi.value = jc.dataset.jdco;
+    const fs = $('jd_fam'); if (fs) fs.value = 'all';
+    const ss = $('jd_src'); if (ss) ss.value = 'all';
+    renderJD();
+    if (box) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return;
+  }
   const c = e.target.closest('[data-rcollect], [data-rdismiss]'); if (!c) return;
   const key = c.dataset.rcollect ?? c.dataset.rdismiss;
   const j = allRadarJobs().find(x => x.key === key); if (!j) return;

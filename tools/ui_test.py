@@ -451,6 +451,15 @@ def main() -> int:
             pg.select_option('#ov_fam', fam_opt); pg.wait_for_timeout(350)
             ok.append(("雷达岗位族筛选", pg.evaluate("document.querySelectorAll('#radarlist .cshell').length") > 0))
             pg.select_option('#ov_fam', "all"); pg.wait_for_timeout(300)
+        btn = pg.evaluate("(() => { const b = document.querySelector('#radarlist [data-jdco]'); if (!b) return null; const co = b.dataset.jdco; b.click(); return co; })()")
+        if btn:
+            pg.wait_for_timeout(500)
+            ok.append(("雷达→该公司JD联动", pg.evaluate("document.getElementById('jd_q').value") == btn and pg.evaluate("document.querySelectorAll('#jd_list .jdrow').length") > 0))
+            pg.fill('#jd_q', ''); pg.wait_for_timeout(300)
+        pg.select_option('#ov_st', 'new'); pg.wait_for_timeout(400)
+        ok.append(("雷达本周新增筛选", pg.evaluate("document.querySelectorAll('#radarlist .jjrow').length") > 0))
+        ok.append(("雷达 NEW 徽标存在", pg.evaluate("document.querySelectorAll('#radarlist .rnew').length") > 0))
+        pg.select_option('#ov_st', 'all'); pg.wait_for_timeout(300)
         ok.append(("备份版本 v2", pg.evaluate("backupPayload().schema_version === 2")))
         ok.append(("备份拒绝非法 JSON", pg.evaluate("parseBackup('{oops').errs.length > 0")))
         ok.append(("备份跳过无效题号", pg.evaluate("""() => {
