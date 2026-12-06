@@ -186,7 +186,13 @@ def render_md(md: str) -> str:
             # 兜底：孤儿表格行（上一行非表格、自身被段落正则排除）等
             # 未被任何分支消费的行，强制前进一行，防止外层 while 死循环
             i += 1
-    return "\n".join(out)
+    body_html = "\n".join(out)
+    if "<svg" in body_html:
+        # 题卡内联示意图：包一层可横向滚动的框，移动端按原尺寸(860)渲染，避免字号被缩到看不清
+        body_html = re.sub(r"<svg\b.*?</svg>",
+                      lambda m: '<div class="svgwrap">' + m.group(0) + "</div>",
+                      body_html, flags=re.S)
+    return body_html
 
 
 # ------------------------------------------------------------------ 装载
@@ -369,6 +375,13 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
   padding:12px;overflow:auto}
 .body pre code{background:none;border:0;padding:0}
 .body table{border-collapse:collapse;width:100%;margin:8px 0;font-size:14px}
+.body .svgwrap{overflow-x:auto;margin:8px 0;border-radius:10px;-webkit-overflow-scrolling:touch}
+.body .svgwrap svg{display:block;width:100%;height:auto;margin:0;padding:0;border:0;background:transparent;border-radius:8px}
+@media (max-width:700px){
+  .body .svgwrap{border:1px solid var(--hair);background:#FFFCF3;padding:0 0 4px}
+  .body .svgwrap::before{content:"← 左右滑动看图 →";display:block;position:sticky;left:0;width:100%;padding:5px 10px;font-size:11px;color:#8a8375;background:#FFFCF3;border-bottom:1px solid #efe6d2}
+  .body .svgwrap svg{width:860px;max-width:none;padding:6px;background:#FFFCF3}
+}
 .body th,.body td{border:1px solid var(--line);padding:6px 9px;text-align:left}
 .body th{background:var(--soft)}
 .body svg{width:100%;height:auto;display:block;margin:14px 0;

@@ -100,6 +100,13 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
   padding:12px;overflow:auto}
 .body pre code{background:none;border:0;padding:0}
 .body table{border-collapse:collapse;width:100%;margin:8px 0;font-size:14px}
+.body .svgwrap{overflow-x:auto;margin:8px 0;border-radius:10px;-webkit-overflow-scrolling:touch}
+.body .svgwrap svg{display:block;width:100%;height:auto;margin:0;padding:0;border:0;background:transparent;border-radius:8px}
+@media (max-width:700px){
+  .body .svgwrap{border:1px solid var(--hair);background:#FFFCF3;padding:0 0 4px}
+  .body .svgwrap::before{content:"← 左右滑动看图 →";display:block;position:sticky;left:0;width:100%;padding:5px 10px;font-size:11px;color:#8a8375;background:#FFFCF3;border-bottom:1px solid #efe6d2}
+  .body .svgwrap svg{width:860px;max-width:none;padding:6px;background:#FFFCF3}
+}
 .body th,.body td{border:1px solid var(--line);padding:6px 9px;text-align:left}
 .body th{background:var(--soft)}
 .body svg{width:100%;height:auto;display:block;margin:14px 0;

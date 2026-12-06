@@ -731,12 +731,18 @@ def main() -> int:
         pg.click('#theme'); pg.wait_for_timeout(300)
         pg.set_viewport_size({"width": 375, "height": 812}); pg.wait_for_timeout(500)
         pg.evaluate("showView('bank')"); pg.wait_for_timeout(300)
-        pg.evaluate("(() => { const a=document.querySelector('#list article'); if (a && !a.classList.contains('open')) a.click(); })()")
-        pg.wait_for_timeout(400)
-        mob = pg.evaluate("""(() => { const de=document.documentElement; const pre=document.querySelector('#list article.open pre');
-          return {sw:de.scrollWidth, cw:de.clientWidth, pre: pre ? {cw:pre.clientWidth, sw:pre.scrollWidth, ox:getComputedStyle(pre).overflowX} : null}; })()""")
+        pg.fill('#q', '四段链路'); pg.wait_for_timeout(900)
+        pg.evaluate("document.querySelector('#list article').click()"); pg.wait_for_timeout(600)
+        mob = pg.evaluate("""(() => { const de=document.documentElement;
+          const pre=document.querySelector('#list article.open pre');
+          const wrap=document.querySelector('#list article.open .svgwrap');
+          const svg=wrap && wrap.querySelector('svg');
+          return {sw:de.scrollWidth, cw:de.clientWidth,
+            pre: pre ? {cw:pre.clientWidth, sw:pre.scrollWidth, ox:getComputedStyle(pre).overflowX} : null,
+            svg: (wrap && svg) ? {cw:wrap.clientWidth, sw:wrap.scrollWidth, w:Math.round(svg.getBoundingClientRect().width)} : null}; })()""")
         ok.append(("移动端无横向溢出", mob["sw"] <= mob["cw"] + 1))
         ok.append(("移动端代码块可横滑", mob["pre"] is None or (mob["pre"]["sw"] > mob["pre"]["cw"] and mob["pre"]["ox"] in ("auto", "scroll"))))
+        ok.append(("移动端示意图可横滑且按原尺寸", mob["svg"] is not None and mob["svg"]["w"] >= 700 and mob["svg"]["sw"] > mob["svg"]["cw"]))
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_mobile_dark.png"))
         b.close()
 
