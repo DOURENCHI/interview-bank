@@ -122,7 +122,9 @@ def fetch_zhiye(src: dict) -> list[dict]:
     import requests
     body = {"JobAdId": None}
     url = f"{src['base']}/api/Jobad/GetJobAdPageList"
-    resp = requests.post(url, json={"Category": [src["category"]], "PageIndex": 0, "PageSize": 100,
+    _cat = src["category"]
+    _cat = [_cat] if str(_cat).isdigit() else _cat  # zhiye：数字分类传数组，campus 等字符串原样传
+    resp = requests.post(url, json={"Category": _cat, "PageIndex": 0, "PageSize": 100,
                                     "KeyWords": "", "SpecialType": 0,
                                     "PortalId": src["portal_id"], "DisplayFields": []},
                          timeout=25, headers={"User-Agent": "Mozilla/5.0"})
