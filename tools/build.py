@@ -5587,6 +5587,75 @@ self.addEventListener("fetch", e => {{
     return out
 
 
+def _write_card_js(qs, targets, profiles, jobs, hqc, pool, nc, tut, proj, health):
+    """bank-data.js（元数据）+ bank-cards-<n>.js（正文分块）。返回 data_js 供 PWA 版本号使用。"""
+    CHUNK = 200
+    for i, q in enumerate(qs):
+        q["_c"] = i // CHUNK
+    shipped = [{k: v for k, v in q.items() if k not in ("html", "plain")} for q in qs]
+    data = json.dumps(shipped, ensure_ascii=False, separators=(",", ":"))
+    _pairs = [("DATA", data),
+              ("TARGETS", json.dumps(targets, ensure_ascii=False, separators=(",", ":"))),
+              ("PROFILES", json.dumps(profiles, ensure_ascii=False, separators=(",", ":"))),
+              ("JOBS_SEED", json.dumps(jobs, ensure_ascii=False, separators=(",", ":"))),
+              ("HQ_CITY", json.dumps(hqc, ensure_ascii=False, separators=(",", ":"))),
+              ("POOL", json.dumps(pool, ensure_ascii=False, separators=(",", ":"))),
+              ("NC", json.dumps(nc, ensure_ascii=False, separators=(",", ":"))),
+              ("TUT", json.dumps(tut, ensure_ascii=False, separators=(",", ":"))),
+              ("PROJD", json.dumps(proj, ensure_ascii=False, separators=(",", ":"))),
+              ("HEALTH", json.dumps(health, ensure_ascii=False, separators=(",", ":")))]
+    data_js = "// 由 tools/build.py 生成，勿手改\n" + \
+              "\n".join("const %s = %s;" % (k, v) for k, v in _pairs) + "\n"
+    (DIST / "bank-data.js").write_text(data_js, encoding="utf-8")
+
+    chunks = {}
+    for i, q in enumerate(qs):
+        chunks.setdefault(i // CHUNK, {})[q["id"]] = q.get("html") or ""
+    for ci, mp in chunks.items():
+        body = "window.__CARDS__ = Object.assign(window.__CARDS__ || {}, %s);\n" % json.dumps(
+            mp, ensure_ascii=False, separators=(",", ":"))
+        (DIST / ("bank-cards-%d.js" % ci)).write_text(
+            "// 由 tools/build.py 生成，勿手改\n" + body, encoding="utf-8")
+    (DIST / "bank-data.js").open("a", encoding="utf-8").write(
+        "window.__CHUNK_COUNT__ = %d;\n" % len(chunks))
+    return data_js
+
+
+def _write_radar_js(radar):
+    """岗位雷达 + 校招 JD 库（按需加载，题库首屏不依赖）。"""
+    jd_src = ROOT / "sources" / "jd_feed.json"
+    jdfeed = {"updated": None, "jobs": []}
+    if jd_src.exists():
+        try:
+            raw = json.loads(jd_src.read_text(encoding="utf-8"))
+            jdfeed = {"updated": raw.get("updated") or raw.get("built_at") or raw.get("generated_at"),
+                      "jobs": [{"c": j.get("company") or "", "t": j.get("title") or "",
+                                "ci": j.get("city") or "", "u": j.get("url") or "",
+                                "s": j.get("source") or "",
+                                "f": _jd_family(j.get("title") or "")} for j in raw.get("jobs") or []
+                               if j.get("title")]}
+        except Exception:
+            pass
+    (DIST / "radar-data.js").write_text(
+        "// 由 tools/build.py 生成，勿手改\nwindow.__RADAR__ = "
+        + json.dumps(radar, ensure_ascii=False, separators=(",", ":")) + ";\n"
+        + "window.__JDFEED__ = "
+        + json.dumps(jdfeed, ensure_ascii=False, separators=(",", ":")) + ";\n",
+        encoding="utf-8")
+
+
+def _write_search_js(qs):
+    """检索文本（搜索与 html 分块解耦，首次搜索时加载）。"""
+    search_map = {}
+    for q in qs:
+        txt = " ".join([q.get("title") or "", q["id"], " ".join(q.get("tags") or []),
+                        q.get("sub") or "", q.get("moduleName") or "", q.get("plain") or ""])
+        search_map[q["id"]] = " ".join(txt.split()).lower()
+    (DIST / "bank-search.js").write_text(
+        "// 由 tools/build.py 生成，勿手改\nwindow.__SEARCH__ = %s;\n" % json.dumps(
+            search_map, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def main() -> int:
     qs = load_questions()
     if not qs:
@@ -5795,71 +5864,14 @@ def main() -> int:
     for q in qs:
         q.pop("talk", None)
         q.pop("follows", None)
-
-    # 导出剔除 plain：正文纯文本改由前端从 html 现场去标签生成，省 ~4.7MB 下载
-    CHUNK = 200
-    for i, q in enumerate(qs):
-        q["_c"] = i // CHUNK
-    shipped = [{k: v for k, v in q.items() if k not in ("html", "plain")} for q in qs]
-    data = json.dumps(shipped, ensure_ascii=False, separators=(",", ":"))
-    # 数据常量进独立 bank-data.js：壳（头部/导航/加载屏）先渲染，12MB 数据单独加载；
-    # 慢网络下显示「载入中」加载屏，而不是空白内容区。序列化口径与原内联版一致。
-    _pairs = [("DATA", data),
-              ("TARGETS", json.dumps(targets, ensure_ascii=False, separators=(",", ":"))),
-              ("PROFILES", json.dumps(profiles, ensure_ascii=False, separators=(",", ":"))),
-              ("JOBS_SEED", json.dumps(jobs, ensure_ascii=False, separators=(",", ":"))),
-              ("HQ_CITY", json.dumps(hqc, ensure_ascii=False, separators=(",", ":"))),
-              ("POOL", json.dumps(pool, ensure_ascii=False, separators=(",", ":"))),
-              ("NC", json.dumps(nc, ensure_ascii=False, separators=(",", ":"))),
-              ("TUT", json.dumps(tut, ensure_ascii=False, separators=(",", ":"))),
-              ("PROJD", json.dumps(proj, ensure_ascii=False, separators=(",", ":"))),
-              ("HEALTH", json.dumps(health, ensure_ascii=False, separators=(",", ":")))]
-    data_js = "// 由 tools/build.py 生成，勿手改\n" + \
-              "\n".join("const %s = %s;" % (k, v) for k, v in _pairs) + "\n"
-    (DIST / "bank-data.js").write_text(data_js, encoding="utf-8")
-    # 题卡正文分块：bank-cards-<n>.js，前端按需注入（首屏只带元数据 + 纯文本）
-    chunks = {}
-    for i, q in enumerate(qs):
-        chunks.setdefault(i // CHUNK, {})[q["id"]] = q.get("html") or ""
-    for ci, mp in chunks.items():
-        body = "window.__CARDS__ = Object.assign(window.__CARDS__ || {}, %s);\n" % json.dumps(
-            mp, ensure_ascii=False, separators=(",", ":"))
-        (DIST / ("bank-cards-%d.js" % ci)).write_text(
-            "// 由 tools/build.py 生成，勿手改\n" + body, encoding="utf-8")
-    # 岗位雷达单独一个文件：题库首屏不依赖它，进入首页/岗位页时再注入
-    jd_src = ROOT / "sources" / "jd_feed.json"
-    jdfeed = {"updated": None, "jobs": []}
-    if jd_src.exists():
-        try:
-            raw = json.loads(jd_src.read_text(encoding="utf-8"))
-            jdfeed = {"updated": raw.get("updated") or raw.get("built_at") or raw.get("generated_at"),
-                      "jobs": [{"c": j.get("company") or "", "t": j.get("title") or "",
-                                "ci": j.get("city") or "", "u": j.get("url") or "",
-                                "s": j.get("source") or "",
-                                "f": _jd_family(j.get("title") or "")} for j in raw.get("jobs") or []
-                               if j.get("title")]}
-        except Exception:
-            pass
-    (DIST / "radar-data.js").write_text(
-        "// 由 tools/build.py 生成，勿手改\nwindow.__RADAR__ = "
-        + json.dumps(radar, ensure_ascii=False, separators=(",", ":")) + ";\n"
-        + "window.__JDFEED__ = "
-        + json.dumps(jdfeed, ensure_ascii=False, separators=(",", ":")) + ";\n",
-        encoding="utf-8")
+    # 数据落盘拆成三个纯函数（P1 拆分 main）：数据/分块、雷达+JD、检索文本
+    data_js = _write_card_js(qs, targets, profiles, jobs, hqc, pool, nc, tut, proj, health)
+    _write_radar_js(radar)
     # A1 FSRS：vendored ts-fsrs 5.4.2 UMD 进 dist（window.FSRS），bank.html 在 bank-data.js 之前加载
     shutil.copy2(Path(__file__).resolve().parent.parent / "vendor" / "ts-fsrs" / "dist_index.umd.js",
                  DIST / "fsrs-5.4.2.umd.js")
-    # 检索文本单独成文件：第一次搜索时加载一次，搜索与 html 分块解耦
-    search_map = {}
-    for q in qs:
-        txt = " ".join([q.get("title") or "", q["id"], " ".join(q.get("tags") or []),
-                        q.get("sub") or "", q.get("moduleName") or "", q.get("plain") or ""])
-        search_map[q["id"]] = " ".join(txt.split()).lower()
-    (DIST / "bank-search.js").write_text(
-        "// 由 tools/build.py 生成，勿手改\nwindow.__SEARCH__ = %s;\n" % json.dumps(
-            search_map, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    (DIST / "bank-data.js").open("a", encoding="utf-8").write(
-        "window.__CHUNK_COUNT__ = %d;\n" % len(chunks))
+    _write_search_js(qs)
+
     out = (PAGE
                 .replace("__PROFOPTS__", profopts)
                 .replace("__COOPTS__", coopts)
