@@ -281,9 +281,10 @@ def main() -> int:
         pid = d["id"]
         if pid in manifest:
             continue
-        if "笔试" in d["title"]:      # 笔试解析帖行级噪声大，机考题由人工批次处理
+        if "笔试" in d["title"] or "机考真题" in d["title"] or "机考" in d["title"] and "解析" in d["title"]:
+            # 笔试/机考真题解析帖行级噪声大，且试卷题干/答案/解析属合规红线，整帖跳过由人工批次处理
             manifest[pid] = {"company": "", "url": d["url"], "cards": [],
-                             "seeded_at": TODAY, "note": "笔试解析帖，跳过"}
+                             "seeded_at": TODAY, "note": "笔试/机考真题解析帖，合规红线跳过"}
             continue
         # 公司归属：fetch 阶段已用干净标题+摘要匹配并存入 company（优先信任）；
         # 缺失时才回退正文匹配，且先滤掉侧栏噪音行（历史 6 次误配皆因侧栏公司名）

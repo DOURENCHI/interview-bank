@@ -155,6 +155,7 @@ def cmd_feed(pages: int) -> int:
             append_jsonl(FEED, items)
             new += len(items)
             for it in items:
+                known[it["id"]] = it   # 页与页会重叠返回，本轮内也要去重（2026-12-06 缓存被清后实测 40 页重复 append 同批帖）
                 if match_company(it["title"] + " " + it["snippet"]):
                     matched += 1
         print(f"  第 {p:3d} 页：{len(recs):2d} 条，新 {len(items):2d}，命中 {sum(1 for it in items if match_company(it['title']+' '+it['snippet']))}")
