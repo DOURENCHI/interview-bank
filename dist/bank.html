@@ -2875,11 +2875,13 @@ function ensureChunksFor(ids){
     if (q && CARDS[id] == null && !_chunkState[q._c]) need[q._c] = 1;
   });
   Object.keys(need).forEach(function(ci){
+    ci = Number(ci);            // 关键：Object.keys 给的是字符串，_c 是数字，别拿 === 比
     _chunkState[ci] = "loading";
     loadChunk(ci, 0);
   });
 }
 function loadChunk(ci, attempt){
+  ci = Number(ci);
   var s = document.createElement("script");
   s.src = "bank-cards-" + ci + ".js";
   s.onload = function(){

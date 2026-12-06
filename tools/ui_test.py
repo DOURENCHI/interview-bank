@@ -206,6 +206,10 @@ def main() -> int:
         # 投递漏斗：6 个阶段 + 打一个「已投」后计数与筛选生效
         n_pipe = pg.evaluate("document.querySelectorAll('#decide_pipe .ps').length")
         ok.append(("投递漏斗 6 阶段", n_pipe == 6))
+        pg.evaluate("showView('bank')"); pg.wait_for_timeout(1500)
+        ok.append(("题卡正文已加载（无「正文载入中」）", pg.evaluate(
+            "document.querySelectorAll('#list .cload').length") == 0))
+        pg.evaluate("showView('jobs')"); pg.wait_for_timeout(400)
         ok.append(("漏斗导出与目录连接按钮存在", pg.evaluate(
             "!!document.getElementById('pipe_export') && !!document.getElementById('pipe_link')")))
         pg.click('#joblist .jcard .qh')  # 展开第一张（桥介数物 C++ SDK）
