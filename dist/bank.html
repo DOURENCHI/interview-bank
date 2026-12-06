@@ -1113,6 +1113,12 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
         <select id="ov_fam" title="岗位族"><option value="all">全部岗位族</option></select>
         <select id="ov_city" title="城市"><option value="all">全部城市</option></select>
         <select id="ov_batch" title="批次"><option value="all">全部批次</option></select>
+        <select id="ov_tier" title="公司等级（雷达）">
+          <option value="all">全部公司等级</option>
+          <option value="A">A 类（重点投）</option>
+          <option value="B">B 类（对口有波动）</option>
+          <option value="C">C 类（观察池）</option>
+        </select>
         <select id="ov_st" title="在招状态">
           <option value="all">全部在招状态</option>
           <option value="new">本周新增</option>
@@ -4262,7 +4268,7 @@ function loadDismiss(){
   try { return new Set(JSON.parse(localStorage.getItem(DISMISS_KEY) || '[]')); }
   catch { return new Set(); }
 }
-let radarFilter = {q: '', fam: 'all', city: 'all', batch: 'all', st: 'all'};
+let radarFilter = {q: '', fam: 'all', city: 'all', batch: 'all', st: 'all', tier: 'all'};
 let radarOptsReady = false;
 function coKey(name){ return 'ib_co_open'; }
 function coPickRadar(){
@@ -4280,6 +4286,7 @@ function coPickRadar(){
     if (f.fam !== 'all' && (j.families || []).indexOf(f.fam) < 0) return false;
     if (f.city !== 'all' && dispCity(j).c !== f.city) return false;
     if (f.batch !== 'all' && (j.batch || '未标注') !== f.batch) return false;
+    if (f.tier !== 'all' && (tierMap()[coKey(j.company)] || '?') !== f.tier) return false;
     if (q) {
       const hay = (j.company + ' ' + j.title + ' ' + (j.families || []).join(' ') + ' ' + (j.duty || '')).toLowerCase();
       if (hay.indexOf(q) < 0) return false;
@@ -4370,6 +4377,13 @@ function jdCountOf(co){
   var n = 0; (JDFEED.jobs || []).forEach(function(j) { if (j.c === co) n++; });
   return n;
 }
+var CO_TIER = null;
+function tierMap(){
+  if (CO_TIER) return CO_TIER;
+  CO_TIER = {};
+  (POOL || []).forEach(e => { CO_TIER[coKey(e.name)] = String(e.tier || '').toUpperCase() || '?'; });
+  return CO_TIER;
+}
 function isNewJob(j){
   const t = Date.parse(j.first_seen || '') || 0;
   return t > 0 && (Date.now() - t) <= 7 * 864e5;
@@ -4459,7 +4473,7 @@ $('radarlist').addEventListener('click', e => {
 $('ov_q').addEventListener('input', e => {
   radarFilter.q = compFilter.q = e.target.value.trim(); radarLimit = 18; renderRadar(); renderCompanies();
 });
-['ov_fam', 'ov_city', 'ov_batch', 'ov_st'].forEach(id =>
+['ov_fam', 'ov_city', 'ov_batch', 'ov_st', 'ov_tier'].forEach(id =>
   $(id).addEventListener('change', e => {
     radarFilter[id.slice(3)] = e.target.value; radarLimit = 18;
     if (id.slice(3) === 'fam') compFilter.fam = e.target.value;
@@ -4967,9 +4981,9 @@ function updateReset(){
 }
 $('comp_reset').addEventListener('click', () => {
   compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', fam: 'all', cov: 'all', q: ''};
-  radarFilter = {q: '', fam: 'all', city: 'all', batch: 'all', st: 'all'};
+  radarFilter = {q: '', fam: 'all', city: 'all', batch: 'all', st: 'all', tier: 'all'};
   ['ov_q'].forEach(id => { const el = $(id); if (el) el.value = ''; });
-  ['ov_fam', 'ov_city', 'ov_batch', 'ov_st'].forEach(id => { const el = $(id); if (el) el.value = 'all'; });
+  ['ov_fam', 'ov_city', 'ov_batch', 'ov_st', 'ov_tier'].forEach(id => { const el = $(id); if (el) el.value = 'all'; });
   ncFilter = {co: 'all', round: 'all', role: 'all', onlyRef: false, limit: 10};
   paperFilter = {q: '', co: 'all', fam: 'all'};
   if ($('ov_q')) $('ov_q').value = '';

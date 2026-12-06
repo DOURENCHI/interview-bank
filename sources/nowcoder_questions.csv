@@ -522,6 +522,7 @@ RPC 框架是怎么实现异步调用的？多个请求同时发送，如何保�
 Linux的platform总线、设备和驱动之间是什么关系？设备怎么和驱动匹配？,1,question,OPPO,C++,二面,1.0,Linux的platform总线、设备和驱动之间是什么关系？设备怎么和驱动匹配？,https://www.nowcoder.com/discuss/949597050885120000
 Cache miss是什么意思？怎么判断程序是不是存在比较明显的Cache问题？,1,question,OPPO,C++,二面,1.0,Cache miss是什么意思？怎么判断程序是不是存在比较明显的Cache问题？,https://www.nowcoder.com/discuss/949597050885120000
 perf工具用过吗？cycles、instructions这些统计值是什么意思？,1,question,OPPO,C++,二面,1.0,perf工具用过吗？cycles、instructions这些统计值是什么意思？,https://www.nowcoder.com/discuss/949597050885120000
+：大 PR 编号大于小 PR 编号时，验证最终结果行内 PR 编号是否升序排列。,1,question,华为,,,0.11,最终产出的结果只是文本，是否会执行真实任务？哪些环节需要人工确认？,https://www.nowcoder.com/discuss/958760957226815488
 SocketCAN 中用户空间怎么收发 CAN 报文？CAN 过滤器怎么设置？,1,question,地平线,嵌入式,,0.85,SocketCAN 在用户空间怎么收发 CAN 报文？过滤器怎么设？,https://www.nowcoder.com/discuss/945100814861815808
 讲一下从复位到 main 的启动过程，你项目里 Boot 和应用是怎么衔接的？,1,question,奇瑞集团,嵌入式,,1.0,讲一下从复位到 main 的启动过程，你项目里 Boot 和应用是怎么衔接的？,https://www.nowcoder.com/discuss/945246824707739648
 如何你现在归档了一个长期记忆，其中的字段是随时间衰减的，那么衰减的策略是什么呢,1,question,百度,后端,,0.19,短期、长期记忆各存什么？,https://www.nowcoder.com/discuss/945429221868904448
@@ -1182,6 +1183,7 @@ chain 和 graph 范式的区别？你们用的是什么？,1,question,腾讯,后
 讲讲你做的 Netty 优化，以及当时是怎么发现问题的？,1,question,小红书,,,0.21,你的 letterbox 预处理其实从没执行过，怎么发现的？,https://www.nowcoder.com/discuss/955964419811311616
 介绍一下你做过的项目，游戏服务端的整体架构是怎么设计的？,1,question,网易,C++,,0.34,介绍一下你项目中的 RAG 是怎么搭的？,https://www.nowcoder.com/discuss/958439292802547712
 游戏服务端的元数据表应该怎么设计？设计过程中有哪些难点？,1,question,网易,C++,,1.0,游戏服务端的元数据表应该怎么设计？设计过程中有哪些难点？,https://www.nowcoder.com/discuss/958439844802301952
+大模型这一侧依然要靠 Tool Calling 提出请求,1,question,美团,,,0.27,Function Calling 如何理解用户意图？,https://www.nowcoder.com/discuss/959049834269282304
 为什么引入Redis以后，业务接口响应不一定明显变快？,1,question,字节跳动,后端,,0.83,为什么引入 Redis 之后接口响应不一定明显变快？,https://www.nowcoder.com/discuss/945001410880442368
 05 Tool由谁选择，实际执行前如何校验权限和参数？,1,question,字节跳动,后端,,0.18,用户输入不完整的信息，系统如何校验、补全参数并继续执行？哪些参数必须用户确认？,https://www.nowcoder.com/discuss/945001410880442368
 12 如果现在删掉一半技术组件，你会保留哪些？为什么？,1,question,字节跳动,后端,,0.18,Redis 的过期删除策略有哪些，为什么不全用惰性删除？,https://www.nowcoder.com/discuss/945001410880442368
@@ -1433,6 +1435,7 @@ page cache、脏页和后台回写大概是什么关系,1,question,华为,驱动
 讲下这个项目是干什么的？RAG的完整流程怎么做的？,1,question,滴滴,,二面,0.31,Function Calling 的完整流程是什么？在你的项目里怎么用？,https://www.nowcoder.com/discuss/958066244794564608
 游戏网络通信协议应该怎么设计？如何考虑协议兼容性？,1,question,网易,C++,,0.27,自定义通信协议帧如何设计？如何保障无线通信链路的可靠性？,https://www.nowcoder.com/discuss/958439292802547712
 C++ 线程池应该怎么设计？如何处理任务队列堆积？,1,question,网易,C++,,0.28,线程池是怎么设计出来的？关键参数有哪些？,https://www.nowcoder.com/discuss/958439292802547712
+MCP 和 Tool Calling 有什么区别？,1,question,美团,,,0.35,epoll 的 LT 和 ET 有什么区别？,https://www.nowcoder.com/discuss/959049834269282304
 06 Tool调用超时、失败或者重复执行怎么办？,1,question,字节跳动,后端,,0.29,并发聚合中某服务失败或超时怎么办？,https://www.nowcoder.com/discuss/945001410880442368
 09 Agent如何防止无限循环和无效工具调用？,1,question,字节跳动,后端,,0.36,如何限制 Agent 在某些步骤不调用工具？,https://www.nowcoder.com/discuss/945001410880442368
 第二，哪些地方我只回答了概念，没有结合项目说明？,1,question,字节跳动,后端,,0.15,系统偶发卡顿或者性能下降，你会先从哪些地方排查？,https://www.nowcoder.com/discuss/945001410880442368
@@ -2450,6 +2453,7 @@ TCP 粘包是怎么产生的？,1,question,海康威视,嵌入式,二面,0.87,TC
 你为什么没有留在实习公司？,1,question,华为,,主管面,0.33,这个项目为什么没有自动化测试？,https://www.nowcoder.com/discuss/954333813201502208
 讲讲你对 ddd 的理解？,1,question,腾讯,后端,,1.0,讲讲你对 ddd 的理解？,https://www.nowcoder.com/discuss/955961652292132864
 codex 是如何充值的？,1,question,滴滴,,一面,0.25,为什么说 decode 是访存密集型？,https://www.nowcoder.com/discuss/958066244794564608
+，检查累计负载相加后是否被,1,question,华为,,,0.1,晶振的负载电容怎么定,https://www.nowcoder.com/discuss/958760957226815488
 你平时使用哪种AI工具？,1,question,网易,结构,,0.27,你平时开发常用哪些 C/C++ 标准？,https://www.nowcoder.com/discuss/944979238002733056
 为什么这样切Chunk？,1,question,字节跳动,后端,,0.38,Chunk 怎么切，效果怎么测？,https://www.nowcoder.com/discuss/945001410880442368
 State里到底存什么？,1,question,字节跳动,后端,,0.36,KV Cache 里到底存了什么？显存怎么估？,https://www.nowcoder.com/discuss/945001410880442368
