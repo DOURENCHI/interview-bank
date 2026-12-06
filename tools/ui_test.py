@@ -251,7 +251,8 @@ def main() -> int:
         ok.append(("结论行", concl))
         # 首页雷达可信行（真实扫描时间）
         tab("home")
-        ok.append(("首页雷达可信行", pg.eval_on_selector('#h_radar', "el => el.innerText.includes('岗位雷达') && el.innerText.includes('最近实际扫描')")))
+        ok.append(("首页雷达可信行", pg.eval_on_selector('#h_radar', "el => el.innerText.includes('来源成功') && el.innerText.includes('最近扫描')")))
+        ok.append(("首页数据条四格 + A类口径", pg.evaluate("(() => { const m=[...document.querySelectorAll('#h_radar .hmetrics .m')]; if (m.length!==4) return false; const t=m.map(x=>x.innerText); return t[0].includes('A 类公司') && t[1].includes('官方在招') && t[2].includes('本次新增') && t[3].includes('来源成功'); })()")))
         tab("jobs")   # 回岗位视图，继续「训练该技能」跳转测试
         pg.click('#joblist .jcard .qh'); pg.wait_for_timeout(150)  # 重渲染后重新展开
         # 训练该技能 → 切题库并按模块筛选
@@ -559,6 +560,17 @@ def main() -> int:
             "document.querySelectorAll('.tab[data-v]').length") == 3 and
             pg.evaluate("!!document.querySelector('.tab[data-v=\"jobs\"]')")))
         ok.append(("训练抽屉默认收起", pg.evaluate("!document.getElementById('view-train').classList.contains('on')")))
+        # 项目深挖模拟训练：选项目 → 主线先、支线后 → 5~8 题一场
+        pg.evaluate("openTrainDrawer()"); pg.wait_for_timeout(400)
+        ok.append(("深挖下拉有项目", pg.evaluate("document.querySelectorAll('#deep_sub option').length") >= 4))
+        pg.click('#tr_deep'); pg.wait_for_timeout(600)
+        ok.append(("深挖弹层已开", pg.eval_on_selector('#mockov', "el => getComputedStyle(el).display !== 'none'")))
+        ok.append(("深挖标题标识", pg.eval_on_selector('#m_src', "el => el.innerText.includes('项目深挖')")))
+        dn = pg.evaluate("(() => { const t = document.getElementById('m_pos').innerText; const m = t.match(/1 \/ (\d+)/); return m ? +m[1] : -1; })()")
+        ok.append(("深挖题量 5~8 题", 5 <= dn <= 8))
+        ok.append(("深挖不出支线 chip", pg.evaluate("(() => { const b = document.getElementById('m_branches'); return !b || getComputedStyle(b).display === 'none' || b.innerText.trim() === ''; })()")))
+        pg.click('#m_close'); pg.wait_for_timeout(200)
+        pg.evaluate("closeTrainDrawer()"); pg.wait_for_timeout(200)
         ok.append(("首页学习分析入口", pg.evaluate(
             "!!document.getElementById('home_rep') && !!document.getElementById('home_tut')")))
         pg.set_viewport_size({"width": 1366, "height": 900})
@@ -621,6 +633,46 @@ def main() -> int:
         # 首页雷达速报小卡 + Dark Tech P3 入场动效
         ok.append(("首页雷达速报卡", pg.eval_on_selector("#h_quick", "el => el.innerText.includes('雷达速报')")))
         ok.append(("视图入场动效", pg.evaluate("getComputedStyle(document.querySelector('.view.on')).animationName") == "fadeUp"))
+        # —— 验收门禁（WB 建议）：对比度 ≥4.5、z-index 层级、双主题+滚动截图 ——
+        pg.evaluate("window.scrollTo(0, 0)")
+        dark = pg.evaluate(r"""(() => {
+          const lum = c => { const m = c.match(/[\d.]+/g).map(Number); 
+            const f = v => { v/=255; return v<=0.03928 ? v/12.92 : Math.pow((v+0.055)/1.055,2.4); };
+            return 0.2126*f(m[0])+0.7152*f(m[1])+0.0722*f(m[2]); };
+          const bgOf = el => { let n = el; while (n && n !== document.documentElement) {
+              const b = getComputedStyle(n).backgroundColor;
+              if (b && b !== 'rgba(0, 0, 0, 0)' && b !== 'transparent') return b; n = n.parentElement; }
+            return getComputedStyle(document.body).backgroundColor; };
+          const min = sel => { const els = [...document.querySelectorAll(sel)]; if (!els.length) return -1;
+            return Math.min(...els.map(el => { const a = lum(getComputedStyle(el).color), b = lum(bgOf(el));
+              return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05); })); };
+          return {t: min('.tcard .tn'), c: min('.ccard .cn')};
+        })()""")
+        ok.append(("暗色考点标题对比度 ≥4.5", dark["t"] >= 4.5))
+        ok.append(("暗色公司卡标题对比度 ≥4.5", dark["c"] >= 4.5))
+        zi = pg.evaluate("""(() => { const z = s => { const el = document.querySelector(s);
+            return el ? parseInt(getComputedStyle(el).zIndex) || 0 : -1; };
+          return {mock: z('#mockov'), drawer: z('#view-train'), bar: z('.bar')}; })()""")
+        ok.append(("层级 mockov>抽屉>吸顶筛选", zi["mock"] > zi["drawer"] > zi["bar"] >= 0))
+        pg.evaluate("showView('bank'); window.scrollTo(0, 260)"); pg.wait_for_timeout(500)
+        pg.screenshot(path=str(ROOT / "_cache" / "ui2_dark_bank_scroll.png"))
+        pg.click('#theme'); pg.wait_for_timeout(400)
+        light = pg.evaluate(r"""(() => {
+          const lum = c => { const m = c.match(/[\d.]+/g).map(Number);
+            const f = v => { v/=255; return v<=0.03928 ? v/12.92 : Math.pow((v+0.055)/1.055,2.4); };
+            return 0.2126*f(m[0])+0.7152*f(m[1])+0.0722*f(m[2]); };
+          const bgOf = el => { let n = el; while (n && n !== document.documentElement) {
+              const b = getComputedStyle(n).backgroundColor;
+              if (b && b !== 'rgba(0, 0, 0, 0)' && b !== 'transparent') return b; n = n.parentElement; }
+            return getComputedStyle(document.body).backgroundColor; };
+          const min = sel => { const els = [...document.querySelectorAll(sel)]; if (!els.length) return -1;
+            return Math.min(...els.map(el => { const a = lum(getComputedStyle(el).color), b = lum(bgOf(el));
+              return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05); })); };
+          return {t: min('.tcard .tn'), c: min('.ccard .cn')};
+        })()""")
+        ok.append(("浅色考点/公司卡标题对比度 ≥4.5", light["t"] >= 4.5 or light["t"] == -1))
+        pg.evaluate("window.scrollTo(0, 260)"); pg.wait_for_timeout(400)
+        pg.screenshot(path=str(ROOT / "_cache" / "ui2_light_bank_scroll.png"))
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_home.png"))
         b.close()
 

@@ -633,7 +633,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
   border:1px solid var(--line);border-radius:9px;padding:9px 11px;cursor:pointer;transition:.12s}
 .tcard:hover{border-color:var(--accent);background:var(--hover2);transform:translateY(-1px)}
 .tcard.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--hover2)}
-.tcard .tn{font-size:13px;font-weight:600;color:#26231b;line-height:1.35}
+.tcard .tn{font-size:13px;font-weight:600;color:var(--tx);line-height:1.35}
 .tcard .tm{font-size:11px;color:var(--muted)}
 .tcard .tc{font-size:11.5px;color:var(--accent);font-variant-numeric:tabular-nums}
 .corgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(236px,1fr));gap:8px;
@@ -642,7 +642,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
   border:1px solid var(--line);border-radius:9px;padding:10px 12px;cursor:pointer;transition:.12s}
 .ccard:hover{border-color:var(--accent);background:var(--hover2);transform:translateY(-1px)}
 .ccard.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--hover2)}
-.ccard .cn{font-size:13.5px;font-weight:600;color:#26231b}
+.ccard .cn{font-size:13.5px;font-weight:600;color:var(--tx)}
 .ccard .cm{font-size:11.5px;color:var(--muted)}
 .ccard .cm b{color:var(--accent);font-weight:600}
 .dbar2{display:flex;height:6px;border-radius:3px;overflow:hidden;background:var(--soft)}
@@ -674,8 +674,20 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 .hstrip{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
 .hstrip #h_analysis_sum{flex:1;min-width:260px}
 .hstrip .mini{padding:3px 10px;font-size:12px}
-.hradar{font-size:12.5px;line-height:1.75;margin:2px 0 6px;color:var(--muted)}
-.hradar b{color:var(--ink)}
+.hradar{margin:2px 0 8px}
+.hmetrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--hair);
+  border-radius:10px;background:var(--soft);overflow:hidden}
+.hmetrics .m{padding:9px 14px;border-left:1px solid var(--hair);min-width:0}
+.hmetrics .m:first-child{border-left:0}
+.hmetrics .ml{display:block;font-size:11px;color:var(--muted);letter-spacing:.02em;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis}
+.hmetrics .mv{display:block;margin-top:2px;font-size:17px;font-weight:700;color:var(--accent-tech);
+  font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.hmetrics .mv small{font-size:11px;font-weight:500;color:var(--muted);margin-left:3px}
+.hrfoot{margin-top:5px;font-size:11.5px;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+@media(max-width:520px){.hmetrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hmetrics .m{border-left:0;border-top:1px solid var(--hair)} .hmetrics .m:nth-child(1),.hmetrics .m:nth-child(2){border-top:0}
+  .hmetrics .mv{font-size:15px}}
 #view-home .quick{gap:8px;margin:6px 0 8px}
 #view-home .qcard{padding:8px 12px;flex:1 1 160px}
 #view-home .qcard b{font-size:13.5px;margin-bottom:1px}
@@ -716,6 +728,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 .drawerhd button{margin-left:auto}
 body.train-open{overflow:hidden}
 html[data-theme=dark] #view-train.drawer{background:#14171b}
+html[data-theme=dark] #view-train.drawer .panel{background:#191c21}
 @media (max-width:720px){#view-train.drawer{width:100%}}
 
 /* M2 雷达速报条（2026-12-06） */
@@ -807,7 +820,7 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
   <nav class="tabs">
     <button class="tab" data-v="home">🏠 首页</button>
     <button class="tab" data-v="bank">📚 题库</button>
-    <button class="tab" data-v="jobs">💼 岗位与公司</button>
+    <button class="tab" data-v="jobs">💼 求职</button>
   </nav>
 </header>
 
@@ -1069,6 +1082,7 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
   <button class="mini" id="tb_due" title="按间隔复习到期抽题">📋 今日该复习 <b id="tb_due_n">0</b></button>
   <button class="mini" id="tb_wrong" title="错题重练">❌ 错题本</button>
   <button class="mini" id="tb_weak" title="自评≤2 的薄弱题">🩹 薄弱</button>
+  <button class="mini" id="tb_deep" title="按项目主线→支线抽 5–8 题模拟深挖">🧭 项目深挖</button>
   <button class="mini" id="tb_anchor" title="考前快速过记忆锚点">⚡ 锚点速记</button>
   <span class="tbhint" id="tb_hint">当前筛选直接喂给抽题</span>
 </div>
@@ -1132,6 +1146,12 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
         <button class="mini" id="tr_wrongdrill" title="错题全部拉进模拟面试模式：先口述完整回答 → 揭示高频追问 → 自评，不限时">🔁 错题重练</button>
       </div>
     </div>
+  </div>
+  <div class="panel" id="deepbox">
+    <h3>🧭 项目深挖模拟训练 <span class="hint2" style="font-weight:400">主线先答 · 支线后挖 · 一场 6 题</span></h3>
+    <div class="hempty">按「项目主线叙事 → 支线追问」抽 5–8 题，模拟面试官连问节奏：先口述完整答案，再揭示追问，最后自评。</div>
+    <div class="mrow"><select id="deep_sub" style="padding:6px 10px"></select>
+      <button id="tr_deep" style="padding:8px 22px">开始深挖</button></div>
   </div>
   <div class="panel">
     <h3>📚 项目连环问（顺序过题 · 不限时 · 面试官就是这个问法）</h3>
@@ -2729,6 +2749,7 @@ function openMock(){
   $('m_end').style.display = 'none';
   $('mockov').style.display = 'block';
   MOCK.pool = pool;
+  MOCK.mode = null;
 }
 $('mock').addEventListener('click', openMock);
 $('m_close').addEventListener('click', () => {
@@ -2751,7 +2772,7 @@ function openDrill(sub){
   if (!qs.length) return;
   MOCK.branchPool = qs.slice();
   MOCK.list = qs; MOCK.i = 0; MOCK.graded = []; MOCK.notes = {};
-  MOCK.secs = 0; MOCK.live = true; MOCK.drill = sub;
+  MOCK.secs = 0; MOCK.live = true; MOCK.drill = sub; MOCK.mode = null;
   $('m_src').textContent = `项目连环问 · ${sub} · 顺序 ${qs.length} 题 · 不限时`;
   $('m_conf').textContent = '';
   $('m_setup').style.display = 'none';
@@ -2828,7 +2849,7 @@ $('m_start').addEventListener('click', () => {
   MOCK.secs = +$('m_sec').value;
   MOCK.list = weightedPick(MOCK.pool, prof, n);
   if (!MOCK.list.length) { alert('题池为空：先调整筛选或选择岗位模板'); return; }
-  MOCK.i = 0; MOCK.graded = []; MOCK.notes = {}; MOCK.live = true; MOCK.drill = null;
+  MOCK.i = 0; MOCK.graded = []; MOCK.notes = {}; MOCK.live = true; MOCK.drill = null; MOCK.mode = null;
   $('m_setup').style.display = 'none';
   $('m_run').style.display = 'block';
   showQ();
@@ -2845,6 +2866,7 @@ function isMainCard(q){ return Array.isArray(q.tags) && q.tags.indexOf('主线�
 function renderBranches(q){
   const br = $('m_branches');
   if (!br) return;
+  if (MOCK.mode === 'deep') { br.innerHTML = ''; br.style.display = 'none'; return; }
   const specs = Array.isArray(q.branches) ? q.branches : [];
   if (!specs.length) { br.innerHTML = ''; br.style.display = 'none'; return; }
   if (isMainCard(q) && !mainDone(q.id)){
@@ -2932,7 +2954,8 @@ function nextQ(){
     <div class="mrow"><button class="mini" id="m_again">再来一场</button>
     <button class="mini" id="m_done">关闭</button></div>`;
   $('m_again').addEventListener('click', () =>
-    MOCK.drill ? openDrill(MOCK.drill) : openMock());
+    MOCK.mode === 'deep' ? openDeepDrill(MOCK.deepSub)
+      : MOCK.drill ? openDrill(MOCK.drill) : openMock());
   $('m_done').addEventListener('click', () => { $('mockov').style.display = 'none'; render(); });
 }
 // ---- 学习报告：自测覆盖 / 节奏 / 模块掌握度 / 错题本健康度 ----
@@ -3649,11 +3672,23 @@ function renderHome(){
   const csx = RADAR.class_stats || {}, bsx = RADAR.class_basis_stats || {};
   const clsLine = `招聘性质：<b>校招 ${csx['校招'] || 0}</b> · <b>实习 ${csx['实习'] || 0}</b> · 社招 ${csx['社招'] || 0} · 未标明 ${csx['未标明'] || 0} · 入口推定待核实 ${bsx['校园招聘入口推定'] || 0}<br>` +
     `<button class="mini" id="h_allco">🏢 查看全部 ${allCompanies().length} 家公司 / 全部 ${all.length} 岗（按校招 · 实习分类）→</button>`;
-  $('h_radar').innerHTML = srcs.length
-    ? `🛰 岗位雷达：<b>${srcs.length}</b> 个官方源（成功 ${okN}）· 最近实际扫描 <b>${esc((RADAR.updated || '—').replace('T', ' ').slice(0, 16))}</b> · 官方在招 <b>${openN}</b>（可关注 ${canGo} · 技能参考 ${refN} · 待核实 ${suspectN}）· 目标方向命中 <b>${targetN}</b> · 目标届别 <b>${USER_GRAD} 届</b> · 今日新增 <b>${newTodayN}</b><br>` +
-      `公司池 <b>${ps.pool_total || '—'}</b> 家（启用 ${ps.enabled || 0} · 本次成功 ${ps.scanned_ok || 0} · ATS：${Object.entries(ps.ats_dist || {}).map(([k, v]) => k + ' ' + v).join('、') || '—'}）· 岗位族：${Object.entries(RADAR.family_stats || {}).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, v]) => `${k} ${v}`).join(' · ')}<br>` +
-      clsLine
-    : '🛰 岗位雷达尚未运行（GitHub Actions 每日 09:30 自动扫描官方招聘门户）';
+  if (!srcs.length) {
+    $('h_radar').innerHTML = '<div class="hempty">🛰 岗位雷达尚未运行（GitHub Actions 每日 09:30 自动扫描官方招聘门户）</div>';
+  } else {
+    const snapDay = String(RADAR.updated || '').slice(0, 10);
+    const newSnapN = snapDay ? all.filter(x => String(x.first_seen || '').slice(0, 10) === snapDay).length : 0;
+    const aN = allCompanies().filter(e => e.tier === 'A').length;
+    const okRate = `${okN}/${srcs.length}`;
+    $('h_radar').innerHTML =
+      '<div class="hmetrics">' +
+        `<div class="m"><span class="ml">A 类公司</span><span class="mv">${aN}<small>/ ${allCompanies().length}</small></span></div>` +
+        `<div class="m"><span class="ml">官方在招</span><span class="mv">${openN}<small>/ ${all.length}</small></span></div>` +
+        `<div class="m"><span class="ml">本次新增</span><span class="mv">${newSnapN}</span></div>` +
+        `<div class="m"><span class="ml">来源成功</span><span class="mv">${okRate}</span></div>` +
+      '</div>' +
+      `<div class="hrfoot"><span>最近扫描 ${esc((RADAR.updated || '—').replace('T', ' ').slice(0, 16))} · 目标方向命中 ${targetN} · 目标届别 ${USER_GRAD}</span>` +
+      `<button class="mini" id="h_allco">🏢 全部 ${allCompanies().length} 家公司 / ${all.length} 岗 →</button></div>`;
+  }
   // 首页：最近真实面经（3 条）+ 全部入口
   const exps = (NC.experiences || []).slice()
     .sort((a, b) => (b.collected_at || '').localeCompare(a.collected_at || ''));
@@ -3778,12 +3813,42 @@ $('h_profs').addEventListener('click', e => {
 });
 
 // ---- 训练视图：入口 + 项目连环问列表 ----
+function fillDeepSubs(){
+  const sel = $('deep_sub'); if (!sel) return;
+  const subs = Object.keys(PROJ).sort((a, b) => PROJ[b].length - PROJ[a].length);
+  const cur = sel.value;
+  sel.innerHTML = subs.map(s => `<option value="${esc(s)}">${esc(s)}（${PROJ[s].length} 题）</option>`).join('');
+  if (cur && subs.indexOf(cur) >= 0) sel.value = cur;
+}
+
+function openDeepDrill(sub){
+  const all = (PROJ[sub] || []).slice().sort((a, b) =>
+    (isMainCard(b) ? 1 : 0) - (isMainCard(a) ? 1 : 0) || (a.id < b.id ? -1 : 1));
+  if (!all.length) return;
+  const mains = all.filter(isMainCard), rest = all.filter(q => !isMainCard(q));
+  let picked = mains.slice(0, 3).concat(rest.slice(0, 3));
+  if (picked.length < 5) picked = all.slice(0, Math.min(6, all.length));
+  picked = picked.slice(0, 8);
+  ensureChunksFor(picked.map(q => q.id));
+  MOCK.branchPool = picked.slice();
+  MOCK.list = picked; MOCK.i = 0; MOCK.graded = []; MOCK.notes = {};
+  MOCK.secs = 0; MOCK.live = true; MOCK.drill = null;
+  MOCK.mode = 'deep'; MOCK.deepSub = sub;
+  $('m_src').textContent = `项目深挖 · ${sub} · ${picked.length} 题 · 主线先答、支线后挖`;
+  $('m_conf').textContent = '';
+  $('m_setup').style.display = 'none';
+  $('m_run').style.display = 'block';
+  $('m_end').style.display = 'none';
+  $('mockov').style.display = 'block';
+  showQ();
+}
+
 function wrongDrill(){
   // B5+G6 错题重练：错题本整体拉进模拟面试流——先口述完整回答，再揭示高频追问自评
   const qs = shuffle([...wrong].map(id => DATA.find(q => q.id === id)).filter(Boolean));
   if (!qs.length) { alert('错题本是空的，没有需要重练的题。\n（自评 1~2 分的题会自动进错题本）'); return; }
   MOCK.list = qs; MOCK.i = 0; MOCK.graded = []; MOCK.notes = {};
-  MOCK.secs = 0; MOCK.live = true; MOCK.drill = '错题重练';
+  MOCK.secs = 0; MOCK.live = true; MOCK.drill = '错题重练'; MOCK.mode = null;
   $('m_src').textContent = `错题重练 · ${qs.length} 题 · 不限时 · 先口述再揭示追问`;
   $('m_conf').textContent = '';
   $('m_setup').style.display = 'none';
@@ -3824,6 +3889,7 @@ function closeTrainDrawer(){
   try { history.replaceState(null, '', '#' + curView); } catch (e) {}
 }
 function renderTrain(){
+  fillDeepSubs();
   const subs = Object.keys(PROJ).sort((a, b) => PROJ[b].length - PROJ[a].length);
   $('tr_projects').innerHTML = subs.map(s => {
     const qs = PROJ[s];
@@ -3841,6 +3907,14 @@ $('tr_projects').addEventListener('click', e => {
   openDrill(c.dataset.s);
 });
 $('tr_mock').addEventListener('click', () => { showView('bank'); openMock(); });
+if ($('tr_deep')) $('tr_deep').addEventListener('click', () => {
+  const sub = $('deep_sub') && $('deep_sub').value;
+  if (sub) openDeepDrill(sub);
+});
+if ($('tb_deep')) $('tb_deep').addEventListener('click', () => {
+  openTrainDrawer();
+  const box = $('deepbox'); if (box) box.scrollIntoView({ block: 'center' });
+});
 $('tr_due').addEventListener('click', () => runAct('due'));
 $('tr_weak').addEventListener('click', () => runAct('weak'));
 $('tr_wrong').addEventListener('click', () => {
