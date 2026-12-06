@@ -311,6 +311,13 @@ def main() -> int:
             "document.querySelectorAll('#comp_tiers tbody tr[data-coname]').length") == n_all_co))
         ok.append(("公司表按 tier 分组", pg.evaluate(
             "document.querySelectorAll('#comp_tiers details.cshell').length") >= 2))
+        pg.click('.chip[data-k="cov"][data-v="jd"]'); pg.wait_for_timeout(250)
+        n_jd_co = pg.evaluate("document.querySelectorAll('#comp_tiers tbody tr[data-coname]').length")
+        ok.append(("JD 直抓筛选生效", 0 < n_jd_co < n_all_co and pg.evaluate("compFilter.cov === 'jd'")))
+        pg.click('.chip[data-k="cov"][data-v="entry"]'); pg.wait_for_timeout(250)
+        n_entry_co = pg.evaluate("document.querySelectorAll('#comp_tiers tbody tr[data-coname]').length")
+        ok.append(("仅入口筛选互补", n_jd_co + n_entry_co == n_all_co))
+        pg.click('.chip[data-k="cov"][data-v="all"]'); pg.wait_for_timeout(200)
         pg.click('.chip[data-k="cls"][data-v="all"]'); pg.wait_for_timeout(200)
         n_dis = pg.evaluate("[...loadDismiss()].length")
         pg.click('#comp_more summary'); pg.wait_for_timeout(150)   # 展开「更多筛选」
