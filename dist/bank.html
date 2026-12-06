@@ -452,6 +452,7 @@ html[data-theme=dark] .recitem{background:#191d22;border-color:#2a3038}
 .jdrow .jt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#2b3440}
 .jdrow .jc{color:#8a93a0;flex:0 0 auto}
 .jdrow a{color:#1a6ed8;flex:0 0 auto;text-decoration:none}
+.jdrow .jf{flex:0 0 auto;font-size:11px;color:#5b6b7c;background:#eef2f7;border-radius:9px;padding:1px 6px}
 .jco>summary{cursor:pointer;font-weight:600;padding:4px 0;font-size:12.5px}
 html[data-theme=dark] .jdrow{border-color:#2a3038} html[data-theme=dark] .jdrow .jt{color:#cfd6de}
 .jjrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:7px 0;border-bottom:1px dashed var(--line)}
@@ -1072,6 +1073,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
       <div class="jfilter">
         <input id="jd_q" placeholder="搜公司 / 岗位（如 C++、嵌入式、算法）">
         <select id="jd_src"><option value="all">全部来源</option></select>
+        <select id="jd_fam"><option value="all">全部岗位族</option></select>
       </div>
       <div id="jd_list"></div>
     </div>
@@ -2494,6 +2496,7 @@ document.addEventListener('click', e => {
 let renderT = 0;
 ['jd_q'].forEach(id => { const el = $(id); if (el) el.addEventListener('input', () => { clearTimeout(renderT); renderT = setTimeout(renderJD, 180); }); });
 const _jdSrc = $('jd_src'); if (_jdSrc) _jdSrc.addEventListener('change', renderJD);
+const _jdFam = $('jd_fam'); if (_jdFam) _jdFam.addEventListener('change', renderJD);
 ['q','mod','pri','st','sub','co','rl','wrong','hidepred','selftest','rev','prof','dif','qsort'].forEach(id =>
   $(id).addEventListener('input', () => {
     if (id === 'co') corpFilter = '';
@@ -3898,9 +3901,18 @@ function renderJD(){
     });
   }
   var kw = (($('jd_q') && $('jd_q').value) || '').trim().toLowerCase();
+  var fams = {}; jobs.forEach(function(j) { if (j.f) fams[j.f] = (fams[j.f] || 0) + 1; });
+  var famSel = $('jd_fam');
+  if (famSel && famSel.options.length === 1) {
+    Object.keys(fams).sort(function(a, b) { return fams[b] - fams[a]; }).forEach(function(k) {
+      var o = document.createElement('option'); o.value = k; o.textContent = k + '（' + fams[k] + '）'; famSel.appendChild(o);
+    });
+  }
   var src = (sel && sel.value) || 'all';
+  var fam = (famSel && famSel.value) || 'all';
   var hit = jobs.filter(function(j) {
     if (src !== 'all' && j.s !== src) return false;
+    if (fam !== 'all' && j.f !== fam) return false;
     if (!kw) return true;
     return (j.c + ' ' + j.t + ' ' + j.ci).toLowerCase().indexOf(kw) >= 0;
   });

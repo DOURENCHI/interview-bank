@@ -517,6 +517,11 @@ def main() -> int:
         pg.wait_for_timeout(420)
         n_kw = pg.evaluate("document.querySelectorAll('#jd_list .jdrow').length")
         ok.append(("JD 库关键词筛选生效", 0 < n_kw < n_all))
+        pg.fill('#jd_q', '')
+        pg.select_option('#jd_fam', '嵌入式/控制')
+        pg.wait_for_timeout(420)
+        ok.append(("JD 库岗位族筛选生效", pg.evaluate(
+            "document.querySelectorAll('#jd_list .jdrow').length") > 5))
 
         pg.screenshot(path=str(ROOT / "_cache" / "ui2_home.png"))
         b.close()

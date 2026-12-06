@@ -721,6 +721,7 @@ html[data-theme=dark] .recitem{background:#191d22;border-color:#2a3038}
 .jdrow .jt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#2b3440}
 .jdrow .jc{color:#8a93a0;flex:0 0 auto}
 .jdrow a{color:#1a6ed8;flex:0 0 auto;text-decoration:none}
+.jdrow .jf{flex:0 0 auto;font-size:11px;color:#5b6b7c;background:#eef2f7;border-radius:9px;padding:1px 6px}
 .jco>summary{cursor:pointer;font-weight:600;padding:4px 0;font-size:12.5px}
 html[data-theme=dark] .jdrow{border-color:#2a3038} html[data-theme=dark] .jdrow .jt{color:#cfd6de}
 .jjrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:7px 0;border-bottom:1px dashed var(--line)}
@@ -1176,6 +1177,7 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
       <div class="jfilter">
         <input id="jd_q" placeholder="搜公司 / 岗位（如 C++、嵌入式、算法）">
         <select id="jd_src"><option value="all">全部来源</option></select>
+        <select id="jd_fam"><option value="all">全部岗位族</option></select>
       </div>
       <div id="jd_list"></div>
     </div>
@@ -2598,6 +2600,7 @@ document.addEventListener('click', e => {
 let renderT = 0;
 ['jd_q'].forEach(id => { const el = $(id); if (el) el.addEventListener('input', () => { clearTimeout(renderT); renderT = setTimeout(renderJD, 180); }); });
 const _jdSrc = $('jd_src'); if (_jdSrc) _jdSrc.addEventListener('change', renderJD);
+const _jdFam = $('jd_fam'); if (_jdFam) _jdFam.addEventListener('change', renderJD);
 ['q','mod','pri','st','sub','co','rl','wrong','hidepred','selftest','rev','prof','dif','qsort'].forEach(id =>
   $(id).addEventListener('input', () => {
     if (id === 'co') corpFilter = '';
@@ -4002,9 +4005,18 @@ function renderJD(){
     });
   }
   var kw = (($('jd_q') && $('jd_q').value) || '').trim().toLowerCase();
+  var fams = {}; jobs.forEach(function(j) { if (j.f) fams[j.f] = (fams[j.f] || 0) + 1; });
+  var famSel = $('jd_fam');
+  if (famSel && famSel.options.length === 1) {
+    Object.keys(fams).sort(function(a, b) { return fams[b] - fams[a]; }).forEach(function(k) {
+      var o = document.createElement('option'); o.value = k; o.textContent = k + '（' + fams[k] + '）'; famSel.appendChild(o);
+    });
+  }
   var src = (sel && sel.value) || 'all';
+  var fam = (famSel && famSel.value) || 'all';
   var hit = jobs.filter(function(j) {
     if (src !== 'all' && j.s !== src) return false;
+    if (fam !== 'all' && j.f !== fam) return false;
     if (!kw) return true;
     return (j.c + ' ' + j.t + ' ' + j.ci).toLowerCase().indexOf(kw) >= 0;
   });
@@ -4852,6 +4864,24 @@ applyURL();
 """
 
 
+_JD_FAM = [
+    ("AI Infra", ("serving", "推理服务", "mlops", "ml platform", "集群", "调度", "模型平台", "模型部署", "平台研发")),
+    ("AI推理部署", ("推理", "量化", "tensorrt", "trt", "部署", "算子", "cuda", "模型优化", "编译")),
+    ("VLM/VLA/视觉算法", ("视觉", "图像", "算法", "vlm", "vla", "检测", "识别", "感知算法", "多模态", "生成")),
+    ("机器人软件/ROS2", ("ros", "机器人软件", "运动控制", "规划", "slam", "导航", "机械臂", "具身")),
+    ("嵌入式/控制", ("嵌入式", "单片机", "mcu", "驱动", "电子", "电气", "电控", "硬件", "控制", "测试", "fpga", "电源")),
+    ("C++ SDK/系统软件", ("c++", "cpp", "系统软件", "sdk", "后端", "内核", "基础架构", "中间件")),
+]
+
+
+def _jd_family(title):
+    t = (title or "").lower()
+    for fam, keys in _JD_FAM:
+        if any(k in t for k in keys):
+            return fam
+    return "其他"
+
+
 def main() -> int:
     qs = load_questions()
     if not qs:
@@ -5117,7 +5147,8 @@ def main() -> int:
             jdfeed = {"updated": raw.get("updated") or raw.get("built_at") or raw.get("generated_at"),
                       "jobs": [{"c": j.get("company") or "", "t": j.get("title") or "",
                                 "ci": j.get("city") or "", "u": j.get("url") or "",
-                                "s": j.get("source") or ""} for j in raw.get("jobs") or []
+                                "s": j.get("source") or "",
+                                "f": _jd_family(j.get("title") or "")} for j in raw.get("jobs") or []
                                if j.get("title")]}
         except Exception:
             pass
