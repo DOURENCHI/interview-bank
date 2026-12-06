@@ -1,5 +1,12 @@
 # Changelog
 
+## V2.37 — 2026-12-06（投递漏斗导出 → 日报）
+
+- 投递决策区加「⬇ 导出投递进度.json」：`pipelineExportData()` 输出 `{exported_at, total_saved, total_in_pipeline, counts{6阶段}, jobs[{company,title,city,stage,stage_label,events}]}`，文件 `pipeline_YYYY-MM-DD.json`。
+- 每日工作文档（`C:\Users\DOUDOU\.agent-autoloop\scripts\daily-report.mjs`）自动读 `D:\工程\面试题库\sources\pipeline.json` 或 `%USERPROFILE%\Downloads\pipeline_*.json`（取最新、≤7 天），在「数据快照」写漏斗计数、新增「三·五、投递漏斗明细」（前 12 个在流程岗 + 最近事件日期）；没有导出文件时提示去点按钮。
+- ui_test 加「导出投递进度按钮」「导出数据结构」两条断言。
+- 修导出 bug：`pipeOf()` 返回的是阶段字符串而非对象，首版导出 `stage` 为空、`counts` 全 0。
+
 ## V2.36 — 2026-12-06（直抓 67 家 / 2720 条 JD）
 
 - 接入赛力斯（sokon.zhiye.com，99 岗）、影石创新（飞书，20 岗）、微创医疗、推想医疗（moka，当前 0 岗，保留入口）。

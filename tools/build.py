@@ -1192,6 +1192,8 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
       <div class="mnote">资格先出局 → 再看相关度 → 最后看证据，不做「匹配度 75%」这种加权。
         四类卡片只统计<b>已收藏岗位</b>（想去投的才值得决策）；点卡片筛下方列表。</div>
       <div class="pipe" id="decide_pipe"></div>
+      <div class="mnote">进程数据只在本机浏览器里；点「导出投递进度」会把漏斗快照存成 JSON，日报脚本会读 `sources/pipeline.json` 并写进飞书文档。
+        <button class="chip" id="pipe_export" title="导出投递漏斗快照，给每日文档用">⬇ 导出投递进度.json</button></div>
       <div class="dgrid" id="decide_cards"></div>
       <div id="decide_fams"></div>
       <div class="jfilter" id="jobfilter">
@@ -2175,6 +2177,30 @@ function exportReviewMarkdown(){
   setTimeout(() => URL.revokeObjectURL(a.href), 3000);
 }
 $('exp_md').addEventListener('click', exportReviewMarkdown);
+function pipelineExportData(){
+  const jobs = loadJobs();
+  const rows = jobs.map(j => {
+    const stage = pipeOf(j);
+    if (!stage) return null;
+    return {company: j.company || '', title: j.title || '', city: j.city || '',
+            stage: stage, stage_label: (PIPE_STAGES.find(s => s.k === stage) || {}).label || stage,
+            events: pipeEvents(j)};
+  }).filter(Boolean);
+  const counts = {};
+  PIPE_STAGES.forEach(s => counts[s.k] = rows.filter(r => r.stage === s.k).length);
+  return {exported_at: new Date().toISOString(), total_saved: jobs.length, total_in_pipeline: rows.length,
+          counts: counts, jobs: rows};
+}
+function exportPipeline(){
+  const data = pipelineExportData();
+  const blob = new Blob([JSON.stringify(data, null, 2)], {type: 'application/json;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `pipeline_${new Date().toISOString().slice(0, 10)}.json`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+}
+$('pipe_export').addEventListener('click', exportPipeline);
 $('home_rep').addEventListener('click', () => showView('rep'));
 $('home_tut').addEventListener('click', () => { showView('rep'); renderTut(); $('tutbox').scrollIntoView({ block: 'center' }); });
 $('rep_back').addEventListener('click', () => showView('home'));

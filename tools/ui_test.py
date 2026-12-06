@@ -216,6 +216,12 @@ def main() -> int:
         pg.click('#decide_pipe .ps[data-pfilter="applied"]'); pg.wait_for_timeout(200)
         only_applied = pg.evaluate("document.querySelectorAll('#joblist .jcard').length")
         ok.append(("按阶段筛选岗位", only_applied == 1))
+        # 导出投递进度：按钮存在 + 数据结构可用（不真的下载）
+        has_btn = pg.evaluate("!!document.getElementById('pipe_export')")
+        ok.append(("导出投递进度按钮", has_btn))
+        shape = pg.evaluate("(() => { const d = pipelineExportData(); return {keys: Object.keys(d).sort(), n: d.jobs.length, counts: d.counts}; })()")
+        ok.append(("导出数据结构", shape.get("n") == 1 and shape.get("counts", {}).get("applied") == 1
+                   and "exported_at" in shape.get("keys", [])))
         pg.click('#decide_pipe .ps[data-pfilter="applied"]'); pg.wait_for_timeout(200)
         pg.click('#joblist .jcard .qh')  # 重新展开（setPipe 重渲染后卡片是收起的）
         pg.wait_for_timeout(150)
