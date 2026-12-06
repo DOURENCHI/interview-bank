@@ -502,11 +502,12 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .hint b{color:var(--blue)}
 .hint .warn{color:var(--red)}
 /* ---- 顶部学习数据 ---- */
-.scards{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
-.scard{flex:1 1 140px;background:var(--paper);border:1px solid var(--line);
+.scards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 0}
+.scard{background:var(--paper);border:1px solid var(--line);
   border-radius:10px;padding:8px 12px;cursor:pointer;transition:border-color .15s}
 .scard:hover{border-color:var(--accent)}
-.scard b{display:block;font-size:20px;line-height:1.25}
+.scard b{display:block;font-size:20px;line-height:1.25;font-variant-numeric:tabular-nums}
+.rnum,.hitem .rscore,.prow .rnum,.mv b,.hmetrics b,#h_profs .rnum{font-variant-numeric:tabular-nums}
 .scard small{font-size:12px;color:var(--muted)}
 .scard.warn b{color:var(--red)}
 .scard.good b{color:var(--green)}
@@ -574,8 +575,8 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 @keyframes bootspin{to{transform:rotate(360deg)}}
 /* ---- 首页 / 训练视图面板 ---- */
 .hdate{font-size:13px;color:var(--muted);margin:14px 0 8px}
-.quick{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 14px}
-.qcard{flex:1 1 200px;background:var(--paper);border:1px solid var(--line);border-radius:10px;
+.quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 14px}
+.qcard{background:var(--paper);border:1px solid var(--line);border-radius:10px;
   padding:14px 16px;cursor:pointer;transition:border-color .15s}
 .qcard:hover{border-color:var(--accent)}
 .qcard b{display:block;font-size:15px;margin-bottom:3px}
@@ -1014,8 +1015,9 @@ html[data-theme=dark] .jdrow .jf{color:#cfe3ef;background:#1f2a33;border-color:#
 .hwk i{display:block;width:100%;max-width:34px;border-radius:3px;background:var(--line)}
 .hwk i.on{background:var(--accent)}
 .hwk em{font-style:normal;font-size:11px;color:var(--muted)}
-.hcta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:var(--muted)}
-#view-home .hcol>.panel{flex:0 0 auto}
+#h_hist{display:flex;flex-direction:column}
+.hcta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:8px;font-size:12px;color:var(--muted)}
+#view-home .hcol>.panel:last-child{flex:1}
 #h_hist{display:flex;flex-direction:column;flex:1}
 #h_hist .hempty{flex:1;margin:0}
 #view-home .prow{display:grid;grid-template-columns:minmax(96px,132px) minmax(0,1fr);align-items:center;column-gap:10px;padding:5px 2px}
@@ -1028,6 +1030,10 @@ html[data-theme=dark] .jdrow .jf{color:#cfe3ef;background:#1f2a33;border-color:#
 #view-home #h_profs.clamp{max-height:126px;overflow:hidden}
 #view-home #h_profs.clamp.open{max-height:none}
 #view-home .pmore{float:right;margin-top:-2px;padding:1px 8px;font-size:11px;border-radius:999px;line-height:1.6}
+body{background-image:radial-gradient(circle at 1px 1px, rgba(70,58,36,.05) 1px, transparent 0);background-size:16px 16px}
+html[data-theme=dark] body{background-image:radial-gradient(circle at 1px 1px, rgba(255,255,255,.05) 1px, transparent 0)}
+@media(max-width:900px){.scards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.quick{grid-template-columns:repeat(2,minmax(0,1fr))}body{background-image:none}}
 @media(max-width:900px){#view-home .hgrid.hstack{grid-template-columns:1fr}}
 @media(max-width:520px){#view-home .prow{grid-template-columns:minmax(84px,1fr) minmax(0,1.4fr)}#view-home .pm .pbar{width:44px;flex:0 0 44px}}
 
