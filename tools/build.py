@@ -1182,6 +1182,12 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
         <input id="jd_q" placeholder="搜公司 / 岗位（如 C++、嵌入式、算法）">
         <select id="jd_src"><option value="all">全部来源</option></select>
         <select id="jd_fam"><option value="all">全部岗位族</option></select>
+        <select id="jd_tier" title="公司等级">
+          <option value="all">全部公司等级</option>
+          <option value="A">A 类（重点投）</option>
+          <option value="B">B 类</option>
+          <option value="C">C 类</option>
+        </select>
       </div>
       <div id="jd_list"></div>
     </div>
@@ -2685,6 +2691,7 @@ if (_jdList) _jdList.addEventListener('click', function(e) {
   if (job) saveJD(job);
 });
 const _jdSrc = $('jd_src'); if (_jdSrc) _jdSrc.addEventListener('change', renderJD);
+const _jdTier = $('jd_tier'); if (_jdTier) _jdTier.addEventListener('change', renderJD);
 const _jdFam = $('jd_fam'); if (_jdFam) _jdFam.addEventListener('change', renderJD);
 ['q','mod','pri','st','sub','co','rl','wrong','hidepred','selftest','rev','prof','dif','qsort'].forEach(id =>
   $(id).addEventListener('input', () => {
@@ -4132,9 +4139,13 @@ function renderJD(){
   }
   var src = (sel && sel.value) || 'all';
   var fam = (famSel && famSel.value) || 'all';
+  var tierSel2 = $('jd_tier');
+  var tier = (tierSel2 && tierSel2.value) || 'all';
+  var tMap = tierMap();
   var hit = jobs.filter(function(j) {
     if (src !== 'all' && j.s !== src) return false;
     if (fam !== 'all' && j.f !== fam) return false;
+    if (tier !== 'all' && (tMap[coKey(j.c)] || '?') !== tier) return false;
     if (!kw) return true;
     return (j.c + ' ' + j.t + ' ' + j.ci).toLowerCase().indexOf(kw) >= 0;
   });
@@ -4484,7 +4495,7 @@ var CO_TIER = null;
 function tierMap(){
   if (CO_TIER) return CO_TIER;
   CO_TIER = {};
-  (POOL || []).forEach(e => { CO_TIER[coKey(e.name)] = String(e.tier || '').toUpperCase() || '?'; });
+  allCompanies().forEach(e => { CO_TIER[e.name] = String(e.tier || '').toUpperCase() || '?'; });
   return CO_TIER;
 }
 function isNewJob(j){
@@ -4554,6 +4565,7 @@ $('radarlist').addEventListener('click', e => {
     const qi = $('jd_q'); if (qi) qi.value = jc.dataset.jdco;
     const fs = $('jd_fam'); if (fs) fs.value = 'all';
     const ss = $('jd_src'); if (ss) ss.value = 'all';
+    const st = $('jd_tier'); if (st) st.value = 'all';
     renderJD();
     if (box) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
     return;

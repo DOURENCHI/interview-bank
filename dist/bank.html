@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CareerOS 求职功能台 · 2143 题</title>
+<title>CareerOS 求职功能台 · 2177 题</title>
 <style>
 :root{
   --bg:#faf3e2; --soft:#f3e9d2; --paper:#fffcf3; --line:#dbcba5;
@@ -923,10 +923,10 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 <option value="imaging" data-count="12">医学影像</option>
 <option value="robot" data-count="21">机器人学</option>
 <option value="hardware" data-count="658">硬件嵌入式</option>
-<option value="cv_pytorch" data-count="211">深度学习</option>
+<option value="cv_pytorch" data-count="218">深度学习</option>
 <option value="python" data-count="45">Python</option>
-<option value="backend" data-count="93">后端基础</option>
-<option value="agent" data-count="38">Agent 应用</option>
+<option value="backend" data-count="98">后端基础</option>
+<option value="agent" data-count="60">Agent 应用</option>
 <option value="scene" data-count="4">场景系统设计</option>
 <option value="ai_native" data-count="7">AI-Native 能力</option>
 <option value="career" data-count="36">薪资和路线分享</option>
@@ -1079,6 +1079,12 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
         <input id="jd_q" placeholder="搜公司 / 岗位（如 C++、嵌入式、算法）">
         <select id="jd_src"><option value="all">全部来源</option></select>
         <select id="jd_fam"><option value="all">全部岗位族</option></select>
+        <select id="jd_tier" title="公司等级">
+          <option value="all">全部公司等级</option>
+          <option value="A">A 类（重点投）</option>
+          <option value="B">B 类</option>
+          <option value="C">C 类</option>
+        </select>
       </div>
       <div id="jd_list"></div>
     </div>
@@ -2582,6 +2588,7 @@ if (_jdList) _jdList.addEventListener('click', function(e) {
   if (job) saveJD(job);
 });
 const _jdSrc = $('jd_src'); if (_jdSrc) _jdSrc.addEventListener('change', renderJD);
+const _jdTier = $('jd_tier'); if (_jdTier) _jdTier.addEventListener('change', renderJD);
 const _jdFam = $('jd_fam'); if (_jdFam) _jdFam.addEventListener('change', renderJD);
 ['q','mod','pri','st','sub','co','rl','wrong','hidepred','selftest','rev','prof','dif','qsort'].forEach(id =>
   $(id).addEventListener('input', () => {
@@ -4029,9 +4036,13 @@ function renderJD(){
   }
   var src = (sel && sel.value) || 'all';
   var fam = (famSel && famSel.value) || 'all';
+  var tierSel2 = $('jd_tier');
+  var tier = (tierSel2 && tierSel2.value) || 'all';
+  var tMap = tierMap();
   var hit = jobs.filter(function(j) {
     if (src !== 'all' && j.s !== src) return false;
     if (fam !== 'all' && j.f !== fam) return false;
+    if (tier !== 'all' && (tMap[coKey(j.c)] || '?') !== tier) return false;
     if (!kw) return true;
     return (j.c + ' ' + j.t + ' ' + j.ci).toLowerCase().indexOf(kw) >= 0;
   });
@@ -4381,7 +4392,7 @@ var CO_TIER = null;
 function tierMap(){
   if (CO_TIER) return CO_TIER;
   CO_TIER = {};
-  (POOL || []).forEach(e => { CO_TIER[coKey(e.name)] = String(e.tier || '').toUpperCase() || '?'; });
+  allCompanies().forEach(e => { CO_TIER[e.name] = String(e.tier || '').toUpperCase() || '?'; });
   return CO_TIER;
 }
 function isNewJob(j){
@@ -4451,6 +4462,7 @@ $('radarlist').addEventListener('click', e => {
     const qi = $('jd_q'); if (qi) qi.value = jc.dataset.jdco;
     const fs = $('jd_fam'); if (fs) fs.value = 'all';
     const ss = $('jd_src'); if (ss) ss.value = 'all';
+    const st = $('jd_tier'); if (st) st.value = 'all';
     renderJD();
     if (box) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
     return;

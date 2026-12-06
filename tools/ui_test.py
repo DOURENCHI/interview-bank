@@ -557,6 +557,10 @@ def main() -> int:
         pg.fill('#jd_q', '')
         pg.select_option('#jd_fam', '嵌入式/控制')
         pg.wait_for_timeout(420)
+        pg.select_option('#jd_tier', 'A'); pg.wait_for_timeout(320)
+        n_tier_jd = pg.evaluate("document.querySelectorAll('#jd_list .jdrow').length")
+        ok.append(("JD 库公司等级筛选", pg.evaluate("document.getElementById('jd_tier').value") == 'A' and 0 < n_tier_jd))
+        pg.select_option('#jd_tier', 'all'); pg.wait_for_timeout(280)
         ok.append(("JD 库岗位族筛选生效", pg.evaluate(
             "document.querySelectorAll('#jd_list .jdrow').length") > 5))
         # JD 收藏 → 投递决策
