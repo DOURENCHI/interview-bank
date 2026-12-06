@@ -175,16 +175,20 @@ def main() -> int:
     ap.add_argument("--in", dest="src", default="_scratch/nc_cpp_q.jsonl")
     ap.add_argument("--limit", type=int, default=150)
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--skip", default="")
+    ap.add_argument("--reset", action="store_true")
     a = ap.parse_args()
 
     rows = [json.loads(l) for l in Path(a.src).read_text(encoding="utf-8").splitlines()
             if l.strip()]
     picked: list[dict] = []
     per_topic: dict[str, int] = {}
-    seen: list[str] = []
-
     def norm(s: str) -> str:
         return re.sub(r"[\s\W]+", "", clean(s))
+
+    seen: list[str] = []
+    if a.skip:
+        seen = [norm(t) for t in json.loads(Path(a.skip).read_text(encoding="utf-8"))]
 
     for r in rows:
         if not r.get("analysis") or len(clean(r["analysis"])) < 40:
@@ -198,7 +202,7 @@ def main() -> int:
         topic = topic_of(clean(r["title"]) + " " + clean(r["analysis"])[:400])
         if per_topic.get(topic, 0) >= int(a.limit * 0.16) + 3:
             continue
-        nt = norm(r["title"])
+        nt = norm(r["title"]) + "|" + norm(r.get("content") or "")[:120]
         if any(nt == x or (len(nt) > 20 and nt[:20] == x[:20]) for x in seen):
             continue
         seen.append(nt)
@@ -208,6 +212,9 @@ def main() -> int:
             break
 
     OUT.mkdir(parents=True, exist_ok=True)
+    if a.reset:
+        for old in OUT.glob("Q-*.md"):
+            old.unlink()
     used: set[int] = set()
     for p in OUT.glob("Q-*.md"):
         m = re.match(r"Q-(\d+)$", p.stem)
