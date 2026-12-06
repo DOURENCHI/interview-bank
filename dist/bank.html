@@ -497,6 +497,11 @@ html[data-theme=dark] .cshell .cstat b{color:#eaf1f8}
 html[data-theme=dark] .ovtabs{border-bottom-color:#262c34}
 
 .jjrow:last-child{border-bottom:none}
+.ovbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.ovbar .oseg{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border:1px solid var(--hair);border-radius:999px;background:var(--panel,#fff);font-size:12px;color:var(--muted);cursor:pointer}
+.ovbar .oseg b{color:var(--tx);font-variant-numeric:tabular-nums}
+.ovbar .oseg:hover{border-color:var(--accent)}
+html[data-theme=dark] .ovbar .oseg{background:#15181d;color:var(--muted)}
 .cofilter{display:flex;gap:8px;margin:4px 0 10px;flex-wrap:wrap}
 .cofilter input{flex:1 1 220px;min-width:140px;padding:6px 10px;border:1px solid var(--hair);border-radius:8px;background:#fff;color:var(--tx);font-size:13px}
 .cofilter select{padding:6px 10px;border:1px solid var(--hair);border-radius:8px;background:#fff;color:var(--tx);font-size:13px}
@@ -1242,6 +1247,7 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
   <details id="ovbox" class="cshell" open>
     <summary>🗂 岗位总览 <span class="rnum" id="ov_meta"></span></summary>
     <div class="cbody">
+      <div class="ovbar" id="ov_bar"></div>
       <div class="jfilter" id="ov_filter">
         <input type="search" id="ov_q" placeholder="搜公司 / 岗位 / 岗位族 / 关键词（两个视图共用）">
         <select id="ov_fam" title="岗位族"><option value="all">全部岗位族</option></select>
@@ -3542,7 +3548,7 @@ function showView(v){
     t.classList.toggle('on', t.dataset.v === v));
   if (v === 'home') { renderHome(); ensureRadar(); }
   if (v === 'train') renderTrain();
-  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); renderJD(); ensureRadar(); }
+  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); renderJD(); ensureRadar(); paintOvBar(); }
   if (v === 'rep') { renderRep(); renderTut(); renderLoop(); renderProj(); renderHealth(); }
   if (v === 'home') { renderAnalysisSum(); }
   // 回到题库时保留筛选（syncURL 负责序列化），其它视图只留 #视图名
@@ -4343,6 +4349,7 @@ function renderDecide(){
 }
 
 function renderJobs(){
+  paintOvBar();
   renderDecide();
   const all = loadJobs();
   const jobs = all.filter(j => {
@@ -4546,6 +4553,32 @@ function coPickJD(){
   });
 }
 var coFilter = {q: '', tier: 'all'};
+function paintOvBar(){
+  const bar = $('ov_bar'); if (!bar) return;
+  const jobs = allRadarJobs();
+  const tM = tierMap();
+  const openJ = jobs.filter(j => (j.status || 'open') === 'open');
+  const aOpen = openJ.filter(j => (tM[coKey(j.company)] || '—') === 'A').length;
+  const nw = openJ.filter(isNewJob).length;
+  const jd = (window.__JDFEED__ && JDFEED.jobs) ? JDFEED.jobs.length : 0;
+  const jdCo = (window.__JDFEED__ && JDFEED.jobs) ? new Set(JDFEED.jobs.map(j => j.c)).size : 0;
+  const saved = loadJobs().length;
+  let pipeN = 0; try { pipeN = jobs.filter(j => !!pipeOf(j)).length; } catch (e) {}
+  bar.innerHTML =
+    '<span class="oseg" data-obar="radar">📡 雷达总量 <b>' + jobs.length + '</b></span>' +
+    '<span class="oseg" data-obar="radar">A 类在招 <b>' + aOpen + '</b></span>' +
+    '<span class="oseg" data-obar="radar">本周新增 <b>' + nw + '</b></span>' +
+    '<span class="oseg" data-obar="jd">🏢 JD 库 <b>' + jd + '</b> 条 · 覆盖 <b>' + jdCo + '</b> 家（按 JD 去重）</span>' +
+    '<span class="oseg" data-obar="decide">⭐ 收藏 <b>' + saved + '</b></span>' +
+    '<span class="oseg" data-obar="decide">📮 在流程 <b>' + pipeN + '</b></span>';
+}
+document.addEventListener('click', function (e) {
+  const seg = e.target.closest('[data-obar]'); if (!seg) return;
+  const t = seg.dataset.obar;
+  if (t === 'radar') { const b = document.querySelector('#ov_tabs [data-ov=radar]'); if (b) b.click(); }
+  else if (t === 'jd') { const d = $('jdbox'); if (d) { d.open = true; d.scrollIntoView({behavior:'smooth', block:'start'}); } }
+  else if (t === 'decide') { const d = $('decidebox'); if (d) { d.open = true; d.scrollIntoView({behavior:'smooth', block:'start'}); } }
+});
 function renderCo(){
   const box = $('ov_co'); if (!box) return;
   const meta = $('ov_tip');
@@ -4572,7 +4605,7 @@ function renderCo(){
     '</select></div>';
   if (meta) meta.textContent = `${rJobs.length} 个雷达岗位 + ${jJobs.length} 条 JD，覆盖 ${names.length} 家公司；点公司看两边的岗位。`;
   const have = new Set(loadJobs().map(j => j.key).filter(Boolean));
-  const savedCo = (function(){ try { return JSON.parse(localStorage.getItem(coKey()) || '{}'); } catch (e) { return {}; } })();
+  const savedCo = (function(){ try { return JSON.parse(localStorage.getItem('ib_co_open_v1') || '{}'); } catch (e) { return {}; } })();
   const rowsHtml = (list, dis) => list.slice(0, 40).map(j => {
     const h = handleOf(j, dis, have);
     const link = (j.links || []).length && safeUrl(j.links[0])
