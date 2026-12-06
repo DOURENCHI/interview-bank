@@ -766,6 +766,9 @@ html[data-theme=dark] .cshell .cstat b{color:#eaf1f8}
 html[data-theme=dark] .ovtabs{border-bottom-color:#262c34}
 
 .jjrow:last-child{border-bottom:none}
+.tierb{display:inline-block;min-width:18px;padding:0 5px;margin-left:6px;border-radius:5px;background:#e8f0fb;color:#1f3a5f;font-size:11px;font-weight:700;text-align:center}
+html[data-theme=dark] .tierb{background:#16324a;color:#8fc8ff}
+.coact{margin-left:8px;display:inline-flex;gap:6px}
 .ovbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
 .ovbar .oseg{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border:1px solid var(--hair);border-radius:999px;background:var(--panel,#fff);font-size:12px;color:var(--muted);cursor:pointer}
 .ovbar .oseg b{color:var(--tx);font-variant-numeric:tabular-nums}
@@ -1374,14 +1377,14 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
         <button class="chip rst" id="comp_reset" title="清空全部筛选条件（两个视图一起重置）">↩ 重置</button>
       </div>
       <div class="ovtabs" id="ov_tabs">
-        <button class="chip on" data-ov="comp">🏢 公司视图</button>
-        <button class="chip" data-ov="radar">📡 雷达视图</button>
-        <button class="chip" data-ov="co">🏢 按公司一屏</button>
-        <span class="rnum" id="ov_tip">雷达=按公司分组的自动发现；公司视图=公司表 + 按性质分组的岗位表；同一份快照，筛选共用。</span>
+        <button class="chip on" data-ov="co">🧩 公司一屏（推荐）</button>
+        <button class="chip" data-ov="radar">📡 雷达列表</button>
+        <button class="chip" data-ov="comp">📋 公司表 / 岗位表</button>
+        <span class="rnum" id="ov_tip">同一份快照、同一套筛选；一屏=每家公司「雷达发现 + 官网 JD」放一起，公司表=老式表格。</span>
       </div>
-      <div id="ov_comp" class="ovpane on"></div>
+      <div id="ov_comp" class="ovpane"></div>
       <div id="ov_radar" class="ovpane"></div>
-      <div id="ov_co" class="ovpane"></div>
+      <div id="ov_co" class="ovpane on"></div>
     </div>
   </details>
 
@@ -3173,7 +3176,7 @@ function ensureRadar(){
   document.head.appendChild(s);
 }
 function repaintForRadar(){
-  if (curView === 'jobs') { renderRadar(); renderCompanies(); renderJobs(); renderJD(); }
+  if (curView === 'jobs') { renderRadar(); renderCompanies(); renderJobs(); renderJD(); paintOvBar(); if (typeof renderCo === 'function') renderCo(); }
   if (curView === 'home') { renderHome(); renderAnalysisSum(); }
 }
 const isDue = id => {
@@ -3651,7 +3654,7 @@ function showView(v){
     t.classList.toggle('on', t.dataset.v === v));
   if (v === 'home') { renderHome(); ensureRadar(); }
   if (v === 'train') renderTrain();
-  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); renderJD(); ensureRadar(); paintOvBar(); }
+  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); renderJD(); ensureRadar(); paintOvBar(); if (typeof renderCo === 'function') renderCo(); }
   if (v === 'rep') { renderRep(); renderTut(); renderLoop(); renderProj(); renderHealth(); }
   if (v === 'home') { renderAnalysisSum(); }
   // 回到题库时保留筛选（syncURL 负责序列化），其它视图只留 #视图名
@@ -4676,6 +4679,10 @@ function paintOvBar(){
     '<span class="oseg" data-obar="decide">📮 在流程 <b>' + pipeN + '</b></span>';
 }
 document.addEventListener('click', function (e) {
+  const a = e.target.closest('.coact a'); if (!a) return;
+  e.stopPropagation();
+});
+document.addEventListener('click', function (e) {
   const seg = e.target.closest('[data-obar]'); if (!seg) return;
   const t = seg.dataset.obar;
   if (t === 'radar') { const b = document.querySelector('#ov_tabs [data-ov=radar]'); if (b) b.click(); }
@@ -4709,6 +4716,16 @@ function renderCo(){
   if (meta) meta.textContent = `${rJobs.length} 个雷达岗位 + ${jJobs.length} 条 JD，覆盖 ${names.length} 家公司；点公司看两边的岗位。`;
   const have = new Set(loadJobs().map(j => j.key).filter(Boolean));
   const savedCo = (function(){ try { return JSON.parse(localStorage.getItem('ib_co_open_v1') || '{}'); } catch (e) { return {}; } })();
+  const CO_ENTRY = new Map();
+  allCompanies().forEach(x => CO_ENTRY.set(coKey(x.name), x));
+  const coLinks = (name) => {
+    const e = CO_ENTRY.get(coKey(name)) || null;
+    const c = e && (e.pool || []).find(x => (x.career_url || '').trim());
+    const url = c ? safeUrl(c.career_url) : '';
+    const boss = 'https://www.zhipin.com/web/geek/job?query=' + encodeURIComponent(name);
+    return (url ? `<a class="tag jlink" href="${esc(url)}" target="_blank" rel="noopener">官网 ↗</a>` : '') +
+           `<a class="tag jlink" href="${esc(boss)}" target="_blank" rel="noopener">BOSS↗</a>`;
+  };
   const rowsHtml = (list, dis) => list.slice(0, 40).map(j => {
     const h = handleOf(j, dis, have);
     const link = (j.links || []).length && safeUrl(j.links[0])
@@ -4725,8 +4742,10 @@ function renderCo(){
   box.innerHTML = bar + (names.length ? names.map((name, i) => {
     const g = co[name];
     const open = savedCo[name] !== false && i < 3 ? ' open' : '';
-    return `<details class="cshell jco"${open}><summary><b>${esc(name)}</b>
-      <span class="rnum">雷达 ${g.r.length} ｜ JD ${g.j.length}</span></summary>
+    const t = tierM[coKey(name)] || '—';
+    return `<details class="cshell jco"${open}><summary><b>${esc(name)}</b>${t !== '—' ? `<span class="tierb">${esc(t)}</span>` : ''}
+      <span class="rnum">雷达 ${g.r.length} ｜ JD ${g.j.length}</span>
+      <span class="coact">${coLinks(name)}</span></summary>
       <div class="cbody">${g.r.length ? `<div class="cosub">📡 雷达发现</div>${rowsHtml(g.r, loadDismiss())}` : ''}
       ${g.j.length ? `<div class="cosub">🏢 官网 JD</div>${jdHtml(g.j)}` : ''}</div></details>`;
   }).join('') : '<div class="cempty">当前筛选下没有公司</div>');
