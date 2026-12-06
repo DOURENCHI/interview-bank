@@ -1,4 +1,7 @@
-# Changelog
+## V2.39 — 2026-12-06（漏斗自动落盘）
+
+- 投递决策加「🔗 连接题库目录（自动保存）」：Edge/Chrome 下选一次 `sources` 目录，之后漏斗任何变化自动写 `pipeline.json`（File System Access API + IndexedDB 记住句柄），日报不必再等你手点导出。
+- `pipeline.json` 与手动导出格式一致（`pipelineExportData()`）。
 
 ## V2.38 — 2026-12-06（题库 P1 收尾：局部重绘、分块重试、构建拆分）
 
