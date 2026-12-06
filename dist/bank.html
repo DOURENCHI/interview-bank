@@ -1150,8 +1150,8 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
     </div>
   </div>
   <div class="panel" id="deepbox">
-    <h3>🧭 项目深挖模拟训练 <span class="hint2" style="font-weight:400">主线先答 · 支线后挖 · 一场 6 题</span></h3>
-    <div class="hempty">按「项目主线叙事 → 支线追问」抽 5–8 题，模拟面试官连问节奏：先口述完整答案，再揭示追问，最后自评。</div>
+    <h3>🧭 项目深挖模拟训练 <span class="hint2" style="font-weight:400">主线先答 · 支线后挖 · 一场 6–8 题</span></h3>
+    <div class="hempty">按「项目主线叙事 → 支线追问」抽 6–8 题，模拟面试官连问节奏：先口述完整答案，再揭示追问，最后自评。</div>
     <div class="mrow"><select id="deep_sub" style="padding:6px 10px"></select>
       <button id="tr_deep" style="padding:8px 22px">开始深挖</button></div>
   </div>
@@ -3829,9 +3829,9 @@ function openDeepDrill(sub){
     (isMainCard(b) ? 1 : 0) - (isMainCard(a) ? 1 : 0) || (a.id < b.id ? -1 : 1));
   if (!all.length) return;
   const mains = all.filter(isMainCard), rest = all.filter(q => !isMainCard(q));
-  let picked = mains.slice(0, 3).concat(rest.slice(0, 5));
+  let picked = mains.slice(0, 3);
+  for (const q of rest) { if (picked.length >= 8) break; picked.push(q); }
   if (picked.length < 5) picked = all.slice(0, Math.min(8, all.length));
-  picked = picked.slice(0, 8);
   ensureChunksFor(picked.map(q => q.id));
   MOCK.branchPool = picked.slice();
   MOCK.list = picked; MOCK.i = 0; MOCK.graded = []; MOCK.notes = {};
