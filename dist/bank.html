@@ -3442,7 +3442,9 @@ function recJobs(n){
   const pipe = loadPipe();
   const jobs = (RADAR.jobs || []).filter(j => j.status === "open" && !pipe[jobKeyOf(j)]
     && (j.families || []).some(f => f && f !== "其他"));
-  jobs.sort((a, b) => ((b.req && b.req.skill_match) || 0) - ((a.req && a.req.skill_match) || 0));
+  const _tm = tierMap();
+  jobs.sort((a, b) => (tierRank(_tm[coKey(a.company)] || '?') - tierRank(_tm[coKey(b.company)] || '?'))
+    || (((b.req && b.req.skill_match) || 0) - ((a.req && a.req.skill_match) || 0)));
   // 同一家公司最多 1 条，避免推荐全是同一家的相近岗位
   const seen = new Set(), out = [];
   for (const j of jobs) {
@@ -4420,6 +4422,13 @@ function radarRows(){
       if (hay.indexOf(q) < 0) return false;
     }
     return true;
+  }).sort((a, b) => {
+    const tm = tierMap();
+    const r = tierRank(tm[coKey(a.company)] || '?') - tierRank(tm[coKey(b.company)] || '?');
+    if (r) return r;
+    const sa = a.status === 'open' ? 0 : 1, sb = b.status === 'open' ? 0 : 1;
+    if (sa !== sb) return sa - sb;
+    return String(b.first_seen || '').localeCompare(String(a.first_seen || ''));
   });
 }
 function renderRadar(){

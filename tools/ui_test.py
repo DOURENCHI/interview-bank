@@ -463,6 +463,9 @@ def main() -> int:
         if fam_opt:
             pg.select_option('#ov_fam', fam_opt); pg.wait_for_timeout(350)
             ok.append(("雷达岗位族筛选", pg.evaluate("document.querySelectorAll('#radarlist .cshell').length") > 0))
+            first_co = pg.evaluate("""() => { const tm = tierMap(); const r = radarRows()[0];
+                return r ? (tm[coKey(r.company)] || '?') : ''; }""")
+            ok.append(("雷达按 A 类优先排序", first_co == 'A'))
             pg.select_option('#ov_tier', 'A'); pg.wait_for_timeout(300)
             n_tier_a = pg.evaluate("document.querySelectorAll('#radarlist .cshell').length")
             ok.append(("雷达按公司等级筛选", pg.evaluate("radarFilter.tier === 'A'") and n_tier_a > 0 and n_tier_a < 40))
