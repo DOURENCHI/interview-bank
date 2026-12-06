@@ -502,11 +502,11 @@ html[data-theme=dark] mark{background:#6b5a20;color:#fff}
 .hint b{color:var(--blue)}
 .hint .warn{color:var(--red)}
 /* ---- 顶部学习数据 ---- */
-.scards{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 2px}
-.scard{flex:1 1 150px;background:var(--paper);border:1px solid var(--line);
-  border-radius:10px;padding:10px 14px;cursor:pointer;transition:border-color .15s}
+.scards{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.scard{flex:1 1 140px;background:var(--paper);border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;cursor:pointer;transition:border-color .15s}
 .scard:hover{border-color:var(--accent)}
-.scard b{display:block;font-size:22px;line-height:1.3}
+.scard b{display:block;font-size:20px;line-height:1.25}
 .scard small{font-size:12px;color:var(--muted)}
 .scard.warn b{color:var(--red)}
 .scard.good b{color:var(--green)}
