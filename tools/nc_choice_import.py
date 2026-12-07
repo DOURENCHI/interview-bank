@@ -1,0 +1,355 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""牛客选择题（任意方向）→ 题库卡，append-only。
+
+新增卡只追加到末尾，不重排旧 ID（旧卡被 Anki / 深链引用，重排会错位）。
+
+用法：
+  python tools/nc_choice_import.py --in _scratch/nc_cs_q.jsonl --module nc_os --limit 80
+  python tools/nc_choice_import.py --in _scratch/nc_cpp2_q.jsonl --module nc_cpp --limit 200
+"""
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CONTENT = ROOT / "content"
+LETTERS = "ABCDEFGH"
+
+# 每个模块：标题、号段基址、来源名、主题规则、追问模板、兜底主题
+CONFIG = {
+    "nc_cpp": {
+        "title": "牛客选择题", "base": 10200, "source": "牛客 C++ 专项",
+        "fallback": "C++ 语法基础",
+        "topics": [
+            ("内存管理", ("内存", "指针", "delete", "new ", "堆", "泄露", "malloc", "free")),
+            ("面向对象", ("虚函数", "多态", "继承", "重载", "覆盖", "抽象类")),
+            ("STL 容器", ("STL", "容器", "迭代器", "vector", "map", "list", "queue", "stack")),
+            ("模板与泛型", ("模板", "泛型", "特化", "元编程")),
+            ("并发与线程", ("线程", "并发", "锁", "原子", "同步", "互斥")),
+            ("编译与链接", ("编译", "链接", "宏", "头文件", "预处理", "static")),
+            ("位运算与类型", ("位", "进制", "溢出", "移位", "补码", "类型转换", "无符号")),
+            ("异常安全", ("异常", "try", "catch", "throw", "noexcept")),
+            ("对象生命周期", ("构造", "析构", "拷贝", "移动", "生命周期", "RAII", "智能指针")),
+            ("数组与字符串", ("数组", "字符串", "char", "strlen", "sizeof")),
+            ("const 与引用", ("const", "引用", "指针常量", "常量")),
+            ("函数与参数", ("函数", "参数", "返回值", "inline")),
+        ],
+        "asks": {
+            "内存管理": "真实代码里最容易在什么场景踩到这个坑？说出一种你见过的写法。",
+            "面向对象": "如果这里的对象改成栈上对象（而不是指针），多态还能生效吗？为什么？",
+            "STL 容器": "换个容器（比如从 vector 换到 list）这题的行为会怎么变？",
+            "模板与泛型": "把这里的类型换成自定义类，编译期会报什么类型的错误？",
+            "并发与线程": "这段代码在多线程下还成立吗？要加什么才安全？",
+            "编译与链接": "这题在「声明放头文件、定义放 .cpp」的工程结构下会有什么不同？",
+            "位运算与类型": "换成无符号类型或更宽的整型，结果会变吗？",
+            "异常安全": "如果这里抛异常，资源会泄露吗？析构顺序是什么？",
+            "对象生命周期": "用 unique_ptr 改写这段代码，还需不需要手写释放？为什么？",
+            "数组与字符串": "把数组换成 std::string 或 std::array，这题还成立吗？",
+            "const 与引用": "加上 const 或改成引用传递之后，答案会变吗？分别说说。",
+            "函数与参数": "如果参数改成传值/传引用，这段代码的语义有什么不同？",
+        },
+    },
+    "nc_os": {
+        "title": "牛客操作系统", "base": 12200, "source": "牛客 操作系统",
+        "fallback": "操作系统基础",
+        "topics": [
+            ("进程与线程", ("进程", "线程", "协程", "fork", "PCB", "上下文切换")),
+            ("CPU 调度", ("调度", "时间片", "优先级", "抢占", "多级队列", "多道", "资源利用率", "吞吐", "并发执行")),
+            ("内存管理", ("内存", "分页", "分段", "页表", "缺页", "虚拟内存", "物理内存", "碎片", "TLB")),
+            ("同步与死锁", ("锁", "互斥", "信号量", "死锁", "同步", "条件变量", "原子", "临界区", "PV 操作", "PV操作")),
+            ("文件系统", ("文件", "inode", "目录", "磁盘", "文件系统", "FAT", "RAID", "记录式")),
+            ("IO 与中断", ("IO", "中断", "DMA", "缓冲", "设备", "驱动", "传送方式")),
+            ("体系结构与指令", ("流水线", "Cache", "缓存", "主存", "RAM", "指令", "地址空间", "32 位", "32位", "机器字长", "总线", "字符编码")),
+            ("系统调用与内核", ("系统调用", "内核", "用户态", "特权", "shell")),
+        ],
+        "asks": {
+            "进程与线程": "同一个进程里两个线程共享哪些资源、哪些是私有的？举一个踩过的例子。",
+            "CPU 调度": "换成多核 + 抢占式调度，这题结论会变吗？",
+            "内存管理": "页表大了怎么办？多级页表 / TLB 各解决什么问题？",
+            "同步与死锁": "四个必要条件里去掉哪一个，这题就不会死锁？实际代码里怎么破？",
+            "文件系统": "同样是读文件，顺序读和随机读的差异从文件系统哪一层来？",
+            "IO 与中断": "中断和轮询各适合什么场景？DMA 把 CPU 的什么工作接管了？",
+            "系统调用与内核": "一次 read() 从用户态到内核态，中间经过哪几步？",
+            "体系结构与指令": "这条指令在流水线里会卡在哪个阶段？Cache 未命中时会发生什么？",
+        },
+    },
+    "nc_net": {
+        "title": "牛客计算机网络", "base": 12700, "source": "牛客 网络基础",
+        "fallback": "网络基础",
+        "topics": [
+            ("TCP 与 UDP", ("TCP", "UDP", "三次握手", "四次挥手", "拥塞", "流量控制", "重传", "粘包")),
+            ("HTTP 与 Web", ("HTTP", "HTTPS", "cookie", "session", "状态码", "请求头", "HTTP/2")),
+            ("IP 与路由", ("IP", "子网", "路由", "CIDR", "网关", "NAT", "掩码")),
+            ("链路与局域网", ("以太网", "MAC", "ARP", "交换机", "集线器", "冲突域")),
+            ("DNS 与 CDN", ("DNS", "CDN", "域名", "解析")),
+            ("网络安全", ("加密", "证书", "SSL", "TLS", "攻击", "防火墙", "DDoS", "XSS")),
+            ("网络编程", ("socket", "epoll", "select", "端口", "阻塞", "非阻塞", "I/O 多路复用")),
+        ],
+        "asks": {
+            "TCP 与 UDP": "这题换成 UDP 会怎样？需要可靠时上层的代价是什么？",
+            "HTTP 与 Web": "同样的语义放进 HTTP/2 或 HTTP/3 会有什么变化？",
+            "IP 与路由": "跨网段访问时，一个包从 A 到 B 会经历哪些设备？",
+            "链路与局域网": "交换机和路由器分别在哪一层工作？这题换成二层/三层会怎么变？",
+            "DNS 与 CDN": "一次域名解析要经过哪些缓存？TTL 设短了有什么副作用？",
+            "网络安全": "中间人攻击在这题的场景里怎么发生？证书链怎么挡住它？",
+            "网络编程": "边缘触发和水平触发在这个场景下各有什么坑？",
+        },
+    },
+    "nc_dl": {
+        "title": "牛客深度学习", "base": 13700, "source": "牛客 深度学习", "fallback": "深度学习基础",
+        "topics": [
+            ("神经网络基础", ("神经网络", "反向传播", "梯度", "激活", "损失函数", "全连接", "MLP")),
+            ("卷积与图像", ("卷积", "CNN", "池化", "感受野", "ResNet", "图像", "BatchNorm")),
+            ("Transformer 与注意力", ("Transformer", "注意力", "Self-Attention", "attention", "位置编码", "GPT", "BERT")),
+            ("损失与优化", ("优化器", "SGD", "Adam", "学习率", "过拟合", "正则", "dropout", "归一化")),
+            ("目标检测与分割", ("检测", "YOLO", "RCNN", "分割", "IoU", "mAP", "NMS")),
+            ("训练与调参", ("训练", "预训练", "微调", "数据增强", "epoch", "batch")),
+        ],
+        "asks": {
+            "神经网络基础": "这个梯度流在 PyTorch 里怎么验证？手动算一遍和 autograd 对过吗？",
+            "卷积与图像": "换成 3×3、stride 2 的卷积，输出尺寸怎么算？FLOPs 大概多少？",
+            "Transformer 与注意力": "把 attention 的复杂度从 O(n²) 降下来，有哪些工程做法？",
+            "损失与优化": "同样的学习率换成 AdamW 会有什么变化？怎么判断是过拟合？",
+            "目标检测与分割": "mAP 从 0.68 提到 0.7，你最先调哪个环节？为什么？",
+            "训练与调参": "数据少的情况下，冻结骨干还是全量微调，怎么选？",
+        },
+    },
+    "nc_llm": {
+        "title": "牛客大模型", "base": 14200, "source": "牛客 大模型应用", "fallback": "大模型应用基础",
+        "topics": [
+            ("RAG 与检索", ("RAG", "检索", "向量", "embedding", "召回", "rerank", "知识库")),
+            ("Agent 与工具调用", ("Agent", "工具调用", "function call", "MCP", "规划", "多智能体")),
+            ("提示词工程", ("提示词", "prompt", "few-shot", "CoT", "思维链", "系统提示")),
+            ("推理优化", ("推理", "量化", "KV Cache", "显存", "vLLM", "吞吐", "INT8")),
+            ("微调与训练", ("微调", "LoRA", "SFT", "RLHF", "DPO", "全量微调")),
+            ("服务与工程化", ("部署", "服务", "并发", "缓存", "评测", "幻觉")),
+        ],
+        "asks": {
+            "RAG 与检索": "召回率上不去时你按什么顺序排查（切分/embedding/rerank）？",
+            "Agent 与工具调用": "工具调错参数时怎么让模型自纠？失败重试的上限怎么定？",
+            "提示词工程": "同一个 prompt 在换模型后失效，你怎么迁移？",
+            "推理优化": "这题里的优化能带来多少吞吐提升？代价是什么？",
+            "微调与训练": "LoRA 的 rank 和 alpha 怎么选？小数据下过拟合怎么发现？",
+            "服务与工程化": "上线后怎么发现幻觉？人工评测怎么抽样？",
+        },
+    },
+    "nc_db": {
+        "title": "牛客数据库", "base": 13200, "source": "牛客 数据库",
+        "fallback": "数据库基础",
+        "topics": [
+            ("索引", ("索引", "B+树", "B树", "聚簇", "回表", "覆盖索引", "联合索引")),
+            ("事务", ("事务", "ACID", "隔离级别", "MVCC", "脏读", "幻读", "不可重复读")),
+            ("锁与并发", ("锁", "死锁", "并发", "乐观锁", "悲观锁", "间隙锁")),
+            ("SQL 与优化", ("SQL", "查询", "join", "子查询", "执行计划", "慢查询", "group by")),
+            ("存储引擎与日志", ("InnoDB", "MyISAM", "存储引擎", "页", "日志", "redo", "undo", "binlog")),
+            ("设计与范式", ("范式", "表设计", "主键", "外键", "分库分表", "冗余")),
+        ],
+        "asks": {
+            "索引": "这条 SQL 走不走索引？用 explain 看哪几个字段能判断？",
+            "事务": "把隔离级别换成可重复读/读已提交，这题结论怎么变？",
+            "锁与并发": "两个事务并发执行这题的业务，会锁哪一行？怎么避免死锁？",
+            "SQL 与优化": "把子查询改成 join 或加索引，执行计划会有什么不同？",
+            "存储引擎与日志": "崩溃恢复时 redo 和 undo 分别起什么作用？",
+            "设计与范式": "为了查询性能可以反范式到什么程度？代价是什么？",
+        },
+    },
+}
+
+
+def clean(s: str) -> str:
+    s = html.unescape(s or "")
+    s = re.sub(r"<br\s*/?>", "\n", s)
+    s = re.sub(r"</p>", "\n", s)
+    s = re.sub(r"<[^>]+>", "", s)
+    return s.replace("\u00a0", " ").strip()
+
+
+def one_line(s: str, n: int = 90) -> str:
+    return re.sub(r"\s+", " ", clean(s))[:n]
+
+
+def norm(s: str) -> str:
+    return re.sub(r"[\s\W]+", "", clean(s))
+
+
+def topic_of(text: str, rules) -> str:
+    low = text.lower()
+    for name, keys in rules:
+        if any(k.lower() in low for k in keys):
+            return name
+    return None
+
+
+def to_md(r: dict, module: str, num: int) -> str:
+    cfg = CONFIG[module]
+    base = cfg["base"]
+    title = re.sub(r"\s+", " ", clean(r["title"]).split("\n")[0]).strip()
+    if not title.endswith(("？", "?")):
+        title = title.rstrip("。.；;") + "？"
+    if len(title) > 78:
+        title = title[:76].rstrip("，,、 ") + "…？"
+
+    opts = r["options"]
+    if len(opts) == 2 and any(clean(o["text"]) in ("对", "正确", "错", "错误") for o in opts):
+        title = "判断：" + title
+    correct = [i for i, o in enumerate(opts) if o["correct"]]
+    letters = [LETTERS[i] for i in correct if i < len(LETTERS)] or ["（题目未给出）"]
+    correct_text = "；".join(clean(opts[i]["text"])[:90] for i in correct) or "—"
+
+    tags = [t for t in (r.get("tags") or []) if t][:4]
+    topic = topic_of(clean(r["title"]) + " " + clean(r.get("content") or "") + " " + clean(r["analysis"])[:500], cfg["topics"]) or cfg["fallback"]
+
+    body = clean(r["analysis"])
+    paras = [p.strip() for p in re.split(r"\n\s*\n", body) if p.strip()]
+    if not paras:
+        paras = ["牛客未给解析，答案以官方正确项为准。"]
+    md_paras = []
+    for p in paras:
+        p = re.sub(r"\s*\n\s*", " ", p)
+        if not p:
+            continue
+        md_paras.append("- " + p if re.match(r"^选项\s*[A-H]", p) else p)
+
+    wrong = [f"{LETTERS[i]}（{one_line(o['text'], 40)}）" for i, o in enumerate(opts)
+             if not o["correct"]]
+    err = ("本题最容易错在把 " + "、".join(wrong[:3]) + " 当成答案。") if wrong else \
+        "选择题的坑通常在条件细节（类型、符号、生命周期），读题时先圈出这几个词。"
+
+    qid = r["qid"]
+    url = f"https://www.nowcoder.com/questionTerminal/{qid}"
+    opt_lines = "\n".join(f"- **{LETTERS[i]}.** {clean(o['text'])}" for i, o in enumerate(opts))
+    ask = cfg.get("asks", {}).get(topic) or "这题背后的知识点，在真实项目里最容易在什么场景踩到？"
+
+    return f"""---
+id: Q-{base + num:04d}
+title: {title}
+module: {module}
+sub: {topic}
+priority: {"P1" if len(tags) >= 1 else "P2"}
+difficulty: 2
+roles: []
+companies: []
+qtype: choice
+status: answered
+source_type: nowcoder
+source_ref: {url}
+verified_at: 2026-12-07
+tags: [{", ".join(tags)}]
+auto: true
+from_extract: true
+---
+
+## 题目
+
+**问**：{clean(r['title'])}
+
+{opt_lines}
+
+## 口述答案
+
+> **正确选项：{" / ".join(letters)}。** {correct_text}
+>
+> 一句话：{one_line(paras[0], 110)}
+
+## 讲深一层
+
+{chr(10).join(md_paras)}
+
+## 高频追问
+
+{ask}
+
+## 易错点
+
+{err}
+
+## 关联项目
+
+—（{cfg['source']}选择题，暂无对应项目文档）
+
+## 来源
+
+{cfg['source']} #{qid} · [原题]({url})
+"""
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--in", dest="src", required=True)
+    ap.add_argument("--module", required=True, choices=sorted(CONFIG))
+    ap.add_argument("--limit", type=int, default=100)
+    ap.add_argument("--dry", action="store_true")
+    a = ap.parse_args()
+
+    cfg = CONFIG[a.module]
+    out = CONTENT / a.module
+    out.mkdir(parents=True, exist_ok=True)
+
+    rows = []
+    with open(a.src, encoding="utf-8") as fh:
+        for line in fh:  # 按行读，避免 U+2028 之类被 splitlines 拆断
+            if line.strip():
+                rows.append(json.loads(line))
+
+    # 已有卡：ID 与标题（append-only）
+    used: set[int] = set()
+    existing: set[str] = set()
+    for p in out.glob("Q-*.md"):
+        m = re.match(r"Q-(\d+)$", p.stem)
+        if m:
+            used.add(int(m.group(1)) - cfg["base"])
+        txt = p.read_text(encoding="utf-8")
+        t = re.search(r"^title:\s*(.+)$", txt, re.M)
+        if t:
+            existing.add(norm(t.group(1))[:24])
+
+    picked: list[dict] = []
+    per_topic: dict[str, int] = {}
+    for r in rows:
+        if not r.get("analysis") or len(clean(r["analysis"])) < 40:
+            continue
+        if not r.get("options") or not any(o["correct"] for o in r["options"]):
+            continue
+        if len(r["options"]) > 8:
+            continue
+        if "<img" in (r.get("title") or "") + (r.get("content") or ""):
+            continue
+        key = norm(r["title"])[:24]
+        if key in existing:
+            continue
+        topic = topic_of(clean(r["title"]) + " " + clean(r.get("content") or "") + " " + clean(r["analysis"])[:500], cfg["topics"]) or cfg["fallback"]
+        cap = int(a.limit * 0.2) + 3
+        if per_topic.get(topic, 0) >= cap:
+            continue
+        existing.add(key)
+        per_topic[topic] = per_topic.get(topic, 0) + 1
+        picked.append(r)
+        if len(picked) >= a.limit:
+            break
+
+    nxt = max(used, default=0) + 1
+    n = 0
+    for r in picked:
+        while nxt in used:
+            nxt += 1
+        used.add(nxt)
+        fp = out / f"Q-{cfg['base'] + nxt:04d}.md"
+        if a.dry:
+            print("WOULD", fp.name, r["qid"], topic_of(clean(r["title"]), cfg["topics"]), one_line(r["title"], 36))
+        else:
+            fp.write_text(to_md(r, a.module, nxt), encoding="utf-8", newline="\n")
+        nxt += 1
+        n += 1
+    print(f"{'dry-run' if a.dry else 'wrote'} {n} cards → {out}")
+
+    # 同步登记模块名，避免 build/校验漏认
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
