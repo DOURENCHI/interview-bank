@@ -32,7 +32,7 @@ SPANS = {
     "nc_db": [(13200, 500), (16200, 500)],
     "nc_dl": [(13700, 500), (16700, 500)],
     "nc_llm": [(14200, 500), (17200, 500), (17700, 500)],
-    "hardware": [(4100, 500), (6100, 500), (1100, 500), (19600, 400), (21500, 500), (22000, 500), (22500, 500), (23000, 500)],
+    "hardware": [(4100, 500), (6100, 500), (19600, 400), (21500, 500), (22000, 500), (22500, 500), (23000, 500), (24000, 500)],
     "mech_auto": [(20000, 500), (20500, 500), (21000, 500)],
 }
 
@@ -354,12 +354,15 @@ def main() -> int:
 
     n = 0
     for r in picked:
-        nxt = spans[0][0] + 1
-        for _ in range(200000):
-            if nxt not in used and allowed(nxt):
+        nxt = None
+        for b, sp in spans:
+            for cand in range(b + 1, b + sp):
+                if cand not in used:
+                    nxt = cand
+                    break
+            if nxt is not None:
                 break
-            nxt += 1
-        else:
+        if nxt is None:
             raise SystemExit("号段用尽: %s" % (spans,))
         used.add(nxt)
         fp = out / f"Q-{nxt:04d}.md"
