@@ -1195,6 +1195,7 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
     <button class="tab" data-v="home">🏠 首页</button>
     <button class="tab" data-v="bank">📚 题库</button>
     <button class="tab" data-v="jobs">💼 求职</button>
+    <a class="tab" href="experiences.html" style="text-decoration:none">🗂 面经速览</a>
   </nav>
 </header>
 
@@ -5683,6 +5684,8 @@ document.addEventListener('click', e => {
 });
 
 function __bootApp(){
+  const sp = new URLSearchParams(location.search);
+  const qq = sp.get('q');
   refreshSubs();
   refreshPresets();
   render();
@@ -5690,6 +5693,7 @@ function __bootApp(){
   showView(['home', 'bank', 'train', 'jobs', 'comp', 'rep'].includes(location.hash.slice(1).split('?')[0])
     ? location.hash.slice(1).split('?')[0] : 'home');
   applyURL();
+  if (qq){ $('q').value = qq; showView('bank'); render(); }
 }
 window.__bootApp = __bootApp;
 if (window.__META_DONE__) __bootApp();
@@ -6138,6 +6142,11 @@ def main() -> int:
     for m in MODULE_ORDER:
         if c_mod.get(m):
             print(f"  {MODULE_NAME[m]:<8}{c_mod[m]:>4}")
+    try:
+        import experiences  # 同目录：面经速览页
+        experiences.gen()
+    except Exception as exc:  # 面经源缺失不应阻断题库构建
+        print(f"面经速览页生成跳过：{exc}")
     return 0
 
 

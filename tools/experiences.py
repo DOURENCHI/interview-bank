@@ -1,0 +1,166 @@
+# -*- coding: utf-8 -*-
+"""生成 dist/experiences.html：牛客面经题目速览（题面+来源+库内对应，无答案）。"""
+import csv, io, json, html
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "sources" / "nowcoder_questions.csv"
+OUT = ROOT / "dist" / "experiences.html"
+
+
+def load_title_index():
+    """题干标题 -> 题号（用于把面经里的「库内对应」变成可点的深链）。"""
+    idx = {}
+    import re, glob
+    for p in glob.glob(str(ROOT / "content" / "*" / "Q-*.md")):
+        t = io.open(p, encoding="utf-8").read()
+        mid = re.search(r"^id:\s*(Q-\d+)", t, re.M)
+        mt = re.search(r"^title:\s*(.+)$", t, re.M)
+        if mid and mt:
+            idx.setdefault(mt.group(1).strip(), mid.group(1))
+    return idx
+
+
+def norm(s):
+    import re
+    return re.sub(r"[\s，。？！、：；（）()\[\]【】“”\"'—·.?!,:;]+", "", s or "")
+
+
+def load():
+    title_idx = load_title_index()
+    norm_idx = {norm(k): v for k, v in title_idx.items()}
+    rows = []
+    with io.open(SRC, encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            q = (r.get("题目摘要") or "").strip()
+            if not q:
+                continue
+            try:
+                sim = float(r.get("与库内最高相似") or 0)
+            except ValueError:
+                sim = 0.0
+            try:
+                cnt = int(r.get("出现次数") or 0)
+            except ValueError:
+                cnt = 0
+            ref = (r.get("库内题号对应") or "").strip()
+            refid = title_idx.get(ref) or norm_idx.get(norm(ref)) or ""
+            rows.append({
+                "q": q,
+                "n": cnt,
+                "t": (r.get("类型") or "").strip(),
+                "co": (r.get("公司") or "").strip(),
+                "job": (r.get("岗位") or "").strip(),
+                "round": (r.get("轮次") or "").strip(),
+                "sim": round(sim, 2),
+                "ref": ref,
+                "refid": refid,
+                "url": (r.get("原帖链接") or "").strip(),
+            })
+    return rows
+
+
+PAGE = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>面经速览 · 牛客题面</title>
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--bg:#f7f5f0;--fg:#1d2430;--card:#fffdf8;--line:#e3ddd1;--muted:#7c8189;--soft:#efe9dd;--acc:#2f6fb2;--chip:#eef3f9;}
+html[data-theme=dark]{--bg:#11151b;--fg:#e6e9ee;--card:#171c24;--line:#2a3039;--muted:#9aa7b4;--soft:#1d232c;--acc:#6aa9e9;--chip:#1b2430;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px clamp(12px,4vw,32px)}
+h1{font-size:18px;margin:0 0 2px}
+.sub{font-size:12.5px;color:var(--muted)}
+.wrap{padding:14px clamp(12px,4vw,32px) 60px;max-width:1100px;margin:0 auto}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0 6px}
+input[type=search],select{font:13.5px inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+input[type=search]{min-width:250px;flex:1 1 260px}
+label.chk{font-size:13px;display:flex;gap:6px;align-items:center;color:var(--muted);cursor:pointer}
+.stat{font-size:12.5px;color:var(--muted);margin:4px 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 10px}
+.q{font-weight:600;font-size:14.5px;margin:0 0 8px;white-space:pre-wrap;word-break:break-word}
+.meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tag{font-size:11.5px;padding:1px 8px;border-radius:999px;background:var(--chip);color:var(--acc);border:1px solid color-mix(in srgb,var(--acc) 25%,transparent)}
+.tag.nt{background:transparent;color:var(--muted);border-color:var(--line)}
+.tag.co{color:var(--fg);background:var(--soft);border-color:var(--line)}
+a{color:var(--acc)}
+a.mini{font-size:12px;text-decoration:none;border-bottom:1px dashed color-mix(in srgb,var(--acc) 50%,transparent)}
+.empty{color:var(--muted);text-align:center;padding:50px 0}
+#theme{position:fixed;right:16px;bottom:16px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:8px 12px;font:13px inherit;cursor:pointer}
+</style></head><body>
+<header>
+  <h1>🗂 面经速览（牛客）</h1>
+  <div class="sub">题面来自公开面经帖，只做索引：没有答案，答案在题库里；点「库内第 X 题」跳转。</div>
+</header>
+<div class="wrap">
+  <div class="tools">
+    <input type="search" id="q" placeholder="搜题面 / 公司 / 岗位，如 中断、大疆、嵌入式">
+    <select id="co"><option value="">全部公司</option></select>
+    <select id="job"><option value="">全部岗位</option></select>
+    <select id="round"><option value="">全部轮次</option></select>
+    <select id="sort">
+      <option value="n">按出现次数</option>
+      <option value="sim">按相似度</option>
+      <option value="q">按字面</option>
+    </select>
+    <label class="chk"><input type="checkbox" id="newonly"> 只看库里没有的</label>
+  </div>
+  <div class="stat" id="stat"></div>
+  <div id="list"></div>
+</div>
+<button id="theme">🌙 深色</button>
+<script>
+const DATA = __DATA__;
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function opt(id, key){ const vals=[...new Set(DATA.map(d=>d[key]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"zh"));
+  const el=$(id); el.innerHTML='<option value="">'+el.options[0].textContent+'</option>'+vals.map(v=>`<option>${esc(v)}</option>`).join(''); }
+function draw(){
+  const kw=$('q').value.trim().toLowerCase(), co=$('co').value, job=$('job').value, round=$('round').value, sort=$('sort').value, newonly=$('newonly').checked;
+  let rows=DATA.filter(d=>{
+    if(co && d.co!==co) return false;
+    if(job && d.job!==job) return false;
+    if(round && d.round!==round) return false;
+    if(newonly && d.sim>=0.9) return false;
+    if(kw){ const t=(d.q+' '+d.co+' '+d.job+' '+d.round+' '+d.t).toLowerCase(); if(!t.includes(kw)) return false; }
+    return true;
+  });
+  if(sort==='n') rows.sort((a,b)=>b.n-a.n||b.sim-a.sim);
+  else if(sort==='sim') rows.sort((a,b)=>b.sim-a.sim||b.n-a.n);
+  else rows.sort((a,b)=>a.q.localeCompare(b.q,'zh'));
+  $('stat').textContent = `共 ${rows.length} 道题面（库内 ${DATA.length} 道，来源 ${new Set(DATA.map(d=>d.url)).size} 篇面经帖）`;
+  $('list').innerHTML = rows.length ? rows.map(d=>{
+    const inner = d.refid ? `<a class="mini" href="bank.html?q=${esc(d.refid)}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
+                        : (d.sim>=0.9 && d.ref ? `<span class="tag nt" title="${esc(d.ref)}">库里已有相似题</span>` : `<span class="tag nt">库里暂无</span>`);
+    return `<article class="card"><p class="q">${esc(d.q)}</p><div class="meta">
+      <span class="tag">出现 ${d.n} 次</span>
+      ${d.sim?`<span class="tag">${d.sim>=0.9?'已覆盖':'相似 '+d.sim.toFixed(2)}</span>`:''}
+      ${d.co?`<span class="tag co">${esc(d.co)}</span>`:''}
+      ${d.job?`<span class="tag co">${esc(d.job)}</span>`:''}
+      ${d.round?`<span class="tag co">${esc(d.round)}</span>`:''}
+      ${inner}
+      ${d.url?`<a class="mini" href="${esc(d.url)}" target="_blank" rel="noopener">原帖 ↗</a>`:''}
+    </div></article>`;
+  }).join('') : '<div class="empty">没有匹配的题面</div>';
+}
+['q','co','job','round','sort','newonly'].forEach(id=>$(id).addEventListener('input',draw));
+$('theme').onclick=()=>{ const d=document.documentElement.getAttribute('data-theme')==='dark';
+  document.documentElement.setAttribute('data-theme', d?'light':'dark');
+  localStorage.setItem('exp_theme', d?'light':'dark'); $('theme').textContent = d?'🌙 深色':'☀️ 浅色'; };
+const t0=localStorage.getItem('exp_theme'); if(t0==='dark'){document.documentElement.setAttribute('data-theme','dark');$('theme').textContent='☀️ 浅色';}
+opt('co','co');opt('job','job');opt('round','round');draw();
+</script></body></html>"""
+
+
+def gen():
+    rows = load()
+    data = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    io.open(OUT, "w", encoding="utf-8", newline="\n").write(PAGE.replace("__DATA__", data))
+    print(f"生成 {OUT.name}  ({OUT.stat().st_size/1024:.0f} KB, {len(rows)} 条)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(gen())
