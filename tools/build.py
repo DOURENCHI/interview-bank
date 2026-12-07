@@ -31,9 +31,6 @@ MODULE_NAME = {
     "scene": "场景系统设计", "ai_native": "AI-Native 能力",
     "career": "薪资和路线分享", "embodied": "具身智能",
     "ai_infra": "AI Infra", "stm32h747": "车载中控", "cs_basics": "计算机基础",
-    "nc_cpp": "牛客选择题", "nc_os": "牛客操作系统",
-    "nc_net": "牛客计算机网络", "nc_db": "牛客数据库",
-    "nc_dl": "牛客深度学习", "nc_llm": "牛客大模型",
 }
 MODULE_ORDER = list(MODULE_NAME)
 PRI_ORDER = {"P0": 0, "P1": 1, "P2": 2}
@@ -1679,6 +1676,20 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
 
 <script src="fsrs-5.4.2.umd.js"></script>
 <script src="bank-data.js"></script>
+<script>
+(function(){
+  var files = (typeof MODFILES !== 'undefined') ? MODFILES : [];
+  var left = files.length, done = false;
+  function finish(){ if (done) return; done = true; window.__META_DONE__ = true; if (window.__bootApp) window.__bootApp(); }
+  if (!left) { finish(); return; }
+  files.forEach(function(f){
+    var s = document.createElement('script');
+    s.src = f;
+    s.onload = s.onerror = function(){ if (--left <= 0) finish(); };
+    document.head.appendChild(s);
+  });
+})();
+</script>
 <script>
 // 壳层错误提示：数据就绪前脚本报错 → 加载屏显示原因（不再一片空白）
 window.addEventListener('error', function(){
@@ -5670,13 +5681,17 @@ document.addEventListener('click', e => {
   }
 });
 
-refreshSubs();
-refreshPresets();
-render();
-renderBankNav();
-showView(['home', 'bank', 'train', 'jobs', 'comp', 'rep'].includes(location.hash.slice(1).split('?')[0])
-  ? location.hash.slice(1).split('?')[0] : 'home');
-applyURL();
+function __bootApp(){
+  refreshSubs();
+  refreshPresets();
+  render();
+  renderBankNav();
+  showView(['home', 'bank', 'train', 'jobs', 'comp', 'rep'].includes(location.hash.slice(1).split('?')[0])
+    ? location.hash.slice(1).split('?')[0] : 'home');
+  applyURL();
+}
+window.__bootApp = __bootApp;
+if (window.__META_DONE__) __bootApp();
 </script>
 </body>
 </html>
@@ -5807,8 +5822,17 @@ def _write_card_js(qs, targets, profiles, jobs, hqc, pool, nc, tut, proj, health
     for i, q in enumerate(qs):
         q["_c"] = i // CHUNK
     shipped = [{k: v for k, v in q.items() if k not in ("html", "plain")} for q in qs]
-    data = json.dumps(shipped, ensure_ascii=False, separators=(",", ":"))
-    _pairs = [("DATA", data),
+    # 分模块懒加载：DATA 置空，按模块写 bank-meta-<mod>.js，页面启动时并行注入
+    meta_by_mod = {}
+    for q in shipped:
+        meta_by_mod.setdefault(q["module"], []).append(q)
+    for mod, rows in meta_by_mod.items():
+        (DIST / ("bank-meta-%s.js" % mod)).write_text(
+            "// 由 tools/build.py 生成，勿手改\nDATA.push(...%s);\n" % json.dumps(
+                rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    mod_files = ["bank-meta-%s.js" % m for m in meta_by_mod]
+    _pairs = [("DATA", "[]"),
+              ("MODFILES", json.dumps(mod_files, ensure_ascii=False)),
               ("TARGETS", json.dumps(targets, ensure_ascii=False, separators=(",", ":"))),
               ("PROFILES", json.dumps(profiles, ensure_ascii=False, separators=(",", ":"))),
               ("JOBS_SEED", json.dumps(jobs, ensure_ascii=False, separators=(",", ":"))),
@@ -5863,7 +5887,7 @@ def _write_search_js(qs):
     search_map = {}
     for q in qs:
         txt = " ".join([q.get("title") or "", q["id"], " ".join(q.get("tags") or []),
-                        q.get("sub") or "", q.get("moduleName") or "", q.get("plain") or ""])
+                        q.get("sub") or "", q.get("moduleName") or "", (q.get("plain") or "")[:300]])
         search_map[q["id"]] = " ".join(txt.split()).lower()
     (DIST / "bank-search.js").write_text(
         "// 由 tools/build.py 生成，勿手改\nwindow.__SEARCH__ = %s;\n" % json.dumps(

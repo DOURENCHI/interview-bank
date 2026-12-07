@@ -23,6 +23,9 @@ LETTERS = "ABCDEFGH"
 # 每个模块：标题、号段基址、来源名、主题规则、追问模板、兜底主题
 # 每模块可用号段：[(base, span), ...]；主段用满后顺延到溢出段
 SPANS = {
+    "cpp": [(600, 500), (16000, 500), (16500, 500)],
+    "cs_basics": [(9800, 500), (12200, 500), (12700, 500), (13200, 500)],
+    "cv_pytorch": [(4600, 500), (18000, 500), (18500, 500), (19000, 500)],
     "nc_cpp": [(10200, 2000)],
     "nc_os": [(12200, 500), (15200, 500)],
     "nc_net": [(12700, 500), (15700, 500)],
@@ -238,8 +241,8 @@ def to_md(r: dict, module: str, num: int) -> str:
     return f"""---
 id: Q-{num:04d}
 title: {title}
-module: {module}
-sub: {topic}
+module: {cfg.get('target') or module}
+sub: {cfg.get('submap', {}).get(topic, topic)}
 priority: {"P1" if len(tags) >= 1 else "P2"}
 difficulty: 2
 roles: []
@@ -297,7 +300,7 @@ def main() -> int:
     a = ap.parse_args()
 
     cfg = CONFIG[a.module]
-    out = CONTENT / a.module
+    out = CONTENT / (cfg.get('target') or a.module)
     out.mkdir(parents=True, exist_ok=True)
 
     rows = []
@@ -310,9 +313,9 @@ def main() -> int:
     used: set[int] = set()
     existing: set[str] = set()
     for p in out.glob("Q-*.md"):
-        m = re.match(r"Q-(\d+)$", p.stem)
-        if m:
-            used.add(int(m.group(1)))
+        mt = re.search(r"^id:\s*Q-(\d+)\s*$", p.read_text(encoding="utf-8", errors="replace"), re.M)
+        if mt:
+            used.add(int(mt.group(1)))
         txt = p.read_text(encoding="utf-8")
         t = re.search(r"^title:\s*(.+)$", txt, re.M)
         if t:
@@ -342,15 +345,19 @@ def main() -> int:
         if len(picked) >= a.limit:
             break
 
-    spans = SPANS[a.module]
+    spans = SPANS[cfg.get('target') or a.module]
     def allowed(num: int) -> bool:
         return any(b < num < b + span for b, span in spans)
 
     n = 0
     for r in picked:
         nxt = spans[0][0] + 1
-        while nxt in used or not allowed(nxt):
+        for _ in range(200000):
+            if nxt not in used and allowed(nxt):
+                break
             nxt += 1
+        else:
+            raise SystemExit("号段用尽: %s" % (spans,))
         used.add(nxt)
         fp = out / f"Q-{nxt:04d}.md"
         if a.dry:
@@ -363,6 +370,41 @@ def main() -> int:
 
     # 同步登记模块名，避免 build/校验漏认
     return 0
+
+
+
+
+# ——— 并入既有模块（用户：牛客题融入已有考点，不另起新模块） ———
+_CPP_SUB = {"内存管理": "指针与内存", "面向对象": "对象模型", "STL 容器": "STL 容器",
+            "模板与泛型": "模板与泛型", "并发与线程": "并发", "编译与链接": "编译链接与预处理",
+            "位运算与类型": "类型与语义", "异常安全": "类型与语义", "对象生命周期": "对象模型",
+            "数组与字符串": "语言基础", "const 与引用": "类型与语义", "函数与参数": "语言基础",
+            "C++ 语法基础": "语言基础"}
+_CS_SUB = {"进程与线程": "操作系统", "CPU 调度": "操作系统", "内存管理": "操作系统",
+           "同步与死锁": "操作系统", "文件系统": "操作系统", "IO 与中断": "操作系统",
+           "体系结构与指令": "操作系统", "系统调用与内核": "操作系统", "操作系统基础": "操作系统",
+           "TCP 与 UDP": "计算机网络", "HTTP 与 Web": "计算机网络", "IP 与路由": "计算机网络",
+           "链路与局域网": "计算机网络", "DNS 与 CDN": "计算机网络", "网络安全": "计算机网络",
+           "网络编程": "计算机网络", "网络基础": "计算机网络",
+           "索引": "数据库", "事务": "数据库", "锁与并发": "数据库", "SQL 与优化": "数据库",
+           "存储引擎与日志": "数据库", "设计与范式": "数据库", "数据库基础": "数据库"}
+_CV_SUB = {"神经网络基础": "基础", "卷积与图像": "基础", "Transformer 与注意力": "大模型与推理",
+           "损失与优化": "训练", "目标检测与分割": "训练", "训练与调参": "训练",
+           "深度学习基础": "基础",
+           "RAG 与检索": "RAG 与检索", "Agent 与工具调用": "Agent 与工具调用",
+           "提示词工程": "LLM 基础与训练", "推理优化": "推理优化",
+           "微调与训练": "LLM 基础与训练", "服务与工程化": "大模型与推理",
+           "大模型应用基础": "大模型与推理"}
+CONFIG["cpp_merge"] = {**CONFIG["nc_cpp"], "base": 600, "target": "cpp",
+                       "title": "C++", "source": "牛客 C++ 专项", "submap": _CPP_SUB}
+CONFIG["cs_merge"] = {**CONFIG["nc_os"], "base": 9800, "target": "cs_basics",
+                      "title": "计算机基础", "source": "牛客 计算机基础",
+                      "topics": CONFIG["nc_os"]["topics"] + CONFIG["nc_net"]["topics"] + CONFIG["nc_db"]["topics"],
+                      "fallback": "操作系统", "submap": _CS_SUB}
+CONFIG["cv_merge"] = {**CONFIG["nc_dl"], "base": 4600, "target": "cv_pytorch",
+                      "title": "CV / PyTorch", "source": "牛客 AI 题库",
+                      "topics": CONFIG["nc_dl"]["topics"] + CONFIG["nc_llm"]["topics"],
+                      "fallback": "基础", "submap": _CV_SUB}
 
 
 if __name__ == "__main__":

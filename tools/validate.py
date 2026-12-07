@@ -26,24 +26,21 @@ ID_BASE = {"project": 100, "cpp": 600, "algo": 1600,
            "python": 5100, "backend": 5600,
            "agent": 6600, "scene": 7100, "ai_native": 7600,
            "career": 8100, "embodied": 8600,
-           "ai_infra": 9100, "stm32h747": 9600, "cs_basics": 9800,
-           "nc_os": 12200, "nc_net": 12700, "nc_db": 13200, "nc_dl": 13700, "nc_llm": 14200,
-           "nc_cpp": 10200}
+           "ai_infra": 9100, "stm32h747": 9600, "cs_basics": 9800}
 # cpp 吸收了旧 linux(1100) 号段；hardware 由 09_hardware 与 13_hardware2 合并而来（保留两段号段），
 # 且原 linux 的内核驱动题（11xx/15xx 段）并入 hardware 时保留原编号（2026-11-24 补）
-ID_EXTRA_BASES = {"hardware": (6100, 1100), "cpp": (1100,),
-                  # 牛客各模块题量超过 500 时溢出的第二段（与主段同宽 500）
-                  "nc_os": (15200,), "nc_net": (15700,), "nc_db": (16200,),
-                  "nc_dl": (16700,), "nc_llm": (17200, 17700)}
+ID_EXTRA_BASES = {"hardware": (6100, 1100),
+                  # 牛客题并入既有模块后，这些模块题量超 500，加溢出段（每段 500）
+                  "cpp": (1100, 16000, 16500), "cs_basics": (12200, 12700, 13200),
+                  "cv_pytorch": (18000, 18500, 19000)}
 SPAN = 500
-ID_SPAN = {"nc_cpp": 2000}  # 牛客 C++ 题量会超 500，单独放宽（用到 12199）
 
 
 def id_in_range(mod: str, num: int) -> bool:
     base = ID_BASE.get(mod)
     if base is None:
         return False
-    span = ID_SPAN.get(mod, SPAN)
+    span = SPAN
     if base < num < base + span:
         return True
     return any(b < num < b + SPAN for b in ID_EXTRA_BASES.get(mod, ()))
@@ -103,7 +100,7 @@ def main() -> int:
                 num = int(m.group(1))
                 if not id_in_range(mod, num):
                     errors.append(
-                        f"{qid}: 编号越界，{mod} 应为 {ID_BASE[mod]+1}~{ID_BASE[mod]+ID_SPAN.get(mod, SPAN)-1}")
+                        f"{qid}: 编号越界，{mod} 应为 {ID_BASE[mod]+1}~{ID_BASE[mod]+SPAN-1}")
 
         # 目录与模块一致
         if f.parent.name != mod:

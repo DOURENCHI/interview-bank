@@ -24,8 +24,6 @@ MODULE_NAME = {
     "scene": "场景系统设计", "ai_native": "AI-Native 能力",
     "career": "薪资和路线分享", "embodied": "具身智能",
     "ai_infra": "AI Infra", "stm32h747": "车载中控", "cs_basics": "计算机基础",
-    "nc_cpp": "牛客选择题", "nc_os": "牛客操作系统",
-    "nc_net": "牛客计算机网络", "nc_db": "牛客数据库",
 }
 BASE = {"project": 100, "cpp": 600, "algo": 1600,
         "deploy": 2100, "ros2": 2600, "imaging": 3100, "robot": 3600,
