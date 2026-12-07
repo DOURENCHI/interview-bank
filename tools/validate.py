@@ -31,7 +31,10 @@ ID_BASE = {"project": 100, "cpp": 600, "algo": 1600,
            "nc_cpp": 10200}
 # cpp 吸收了旧 linux(1100) 号段；hardware 由 09_hardware 与 13_hardware2 合并而来（保留两段号段），
 # 且原 linux 的内核驱动题（11xx/15xx 段）并入 hardware 时保留原编号（2026-11-24 补）
-ID_EXTRA_BASES = {"hardware": (6100, 1100), "cpp": (1100,)}
+ID_EXTRA_BASES = {"hardware": (6100, 1100), "cpp": (1100,),
+                  # 牛客各模块题量超过 500 时溢出的第二段（与主段同宽 500）
+                  "nc_os": (15200,), "nc_net": (15700,), "nc_db": (16200,),
+                  "nc_dl": (16700,), "nc_llm": (17200, 17700)}
 SPAN = 500
 ID_SPAN = {"nc_cpp": 2000}  # 牛客 C++ 题量会超 500，单独放宽（用到 12199）
 

@@ -21,6 +21,16 @@ CONTENT = ROOT / "content"
 LETTERS = "ABCDEFGH"
 
 # 每个模块：标题、号段基址、来源名、主题规则、追问模板、兜底主题
+# 每模块可用号段：[(base, span), ...]；主段用满后顺延到溢出段
+SPANS = {
+    "nc_cpp": [(10200, 2000)],
+    "nc_os": [(12200, 500), (15200, 500)],
+    "nc_net": [(12700, 500), (15700, 500)],
+    "nc_db": [(13200, 500), (16200, 500)],
+    "nc_dl": [(13700, 500), (16700, 500)],
+    "nc_llm": [(14200, 500), (17200, 500), (17700, 500)],
+}
+
 CONFIG = {
     "nc_cpp": {
         "title": "牛客选择题", "base": 10200, "source": "牛客 C++ 专项",
@@ -226,7 +236,7 @@ def to_md(r: dict, module: str, num: int) -> str:
     ask = cfg.get("asks", {}).get(topic) or "这题背后的知识点，在真实项目里最容易在什么场景踩到？"
 
     return f"""---
-id: Q-{base + num:04d}
+id: Q-{num:04d}
 title: {title}
 module: {module}
 sub: {topic}
@@ -302,7 +312,7 @@ def main() -> int:
     for p in out.glob("Q-*.md"):
         m = re.match(r"Q-(\d+)$", p.stem)
         if m:
-            used.add(int(m.group(1)) - cfg["base"])
+            used.add(int(m.group(1)))
         txt = p.read_text(encoding="utf-8")
         t = re.search(r"^title:\s*(.+)$", txt, re.M)
         if t:
@@ -332,13 +342,17 @@ def main() -> int:
         if len(picked) >= a.limit:
             break
 
-    nxt = max(used, default=0) + 1
+    spans = SPANS[a.module]
+    def allowed(num: int) -> bool:
+        return any(b < num < b + span for b, span in spans)
+
     n = 0
     for r in picked:
-        while nxt in used:
+        nxt = spans[0][0] + 1
+        while nxt in used or not allowed(nxt):
             nxt += 1
         used.add(nxt)
-        fp = out / f"Q-{cfg['base'] + nxt:04d}.md"
+        fp = out / f"Q-{nxt:04d}.md"
         if a.dry:
             print("WOULD", fp.name, r["qid"], topic_of(clean(r["title"]), cfg["topics"]), one_line(r["title"], 36))
         else:
