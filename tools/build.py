@@ -5781,10 +5781,12 @@ def _write_pwa(out: str, target, data_js: str, qs: list, radar) -> str:
         print(f"  (PWA 图标跳过：{e})")
     (DIST / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    meta_list = ", ".join('"%s"' % p.name for p in sorted(DIST.glob("bank-meta-*.js")))
     sw = f"""// 由 tools/build.py 生成，勿手改；版本 {ver}
 const V = "{ver}";
 self.addEventListener("install", e => {{
-  e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./fsrs-5.4.2.umd.js"])));
+  const META = [{meta_list}];
+  e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./fsrs-5.4.2.umd.js"].concat(META))));
   self.skipWaiting();
 }});
 self.addEventListener("activate", e => {{
