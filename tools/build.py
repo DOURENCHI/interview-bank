@@ -31,6 +31,7 @@ MODULE_NAME = {
     "scene": "场景系统设计", "ai_native": "AI-Native 能力",
     "career": "薪资和路线分享", "embodied": "具身智能",
     "ai_infra": "AI Infra", "stm32h747": "车载中控", "cs_basics": "计算机基础",
+    "mech_auto": "机械与汽车",
 }
 MODULE_ORDER = list(MODULE_NAME)
 PRI_ORDER = {"P0": 0, "P1": 1, "P2": 2}

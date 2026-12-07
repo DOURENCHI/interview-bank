@@ -24,11 +24,12 @@ MODULE_NAME = {
     "scene": "场景系统设计", "ai_native": "AI-Native 能力",
     "career": "薪资和路线分享", "embodied": "具身智能",
     "ai_infra": "AI Infra", "stm32h747": "车载中控", "cs_basics": "计算机基础",
+    "mech_auto": "机械与汽车",
 }
 BASE = {"project": 100, "cpp": 600, "algo": 1600,
         "deploy": 2100, "ros2": 2600, "imaging": 3100, "robot": 3600,
         "hardware": 4100, "cv_pytorch": 4600, "python": 5100, "backend": 5600,
-        "agent": 6600, "scene": 7100, "ai_native": 7600, "career": 8100,
+        "agent": 6600, "scene": 7100, "ai_native": 7600, "career": 8100, "mech_auto": 20000,
         "embodied": 8600, "ai_infra": 9100, "stm32h747": 9600, "cs_basics": 9800,
         "nc_cpp": 10200, "nc_os": 12200, "nc_net": 12700, "nc_db": 13200,
         "nc_dl": 13700, "nc_llm": 14200}
