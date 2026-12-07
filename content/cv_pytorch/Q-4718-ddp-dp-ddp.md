@@ -2,7 +2,7 @@
 id: Q-4718
 title: "DDP 和 DP 有什么区别？为什么说 DDP 不省显存？"
 module: cv_pytorch
-sub: 训练
+sub: 分布式与显存
 priority: P1
 difficulty: 3
 roles: []

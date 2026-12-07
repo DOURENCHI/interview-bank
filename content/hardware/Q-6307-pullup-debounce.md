@@ -2,7 +2,7 @@
 id: Q-6307
 title: 按键为什么要上拉，抖动怎么处理
 module: hardware
-sub: 数字输入
+sub: 数字电路
 priority: P2
 difficulty: 2
 status: answered

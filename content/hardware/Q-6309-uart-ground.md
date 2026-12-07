@@ -2,7 +2,7 @@
 id: Q-6309
 title: UART 调不通，先查什么
 module: hardware
-sub: 通信总线
+sub: 总线协议
 priority: P1
 difficulty: 1
 status: answered

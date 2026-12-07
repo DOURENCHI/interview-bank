@@ -2,7 +2,7 @@
 id: Q-6303
 title: 晶振的负载电容怎么定
 module: hardware
-sub: 时钟
+sub: 硬件基础
 priority: P2
 difficulty: 2
 status: answered

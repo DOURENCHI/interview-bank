@@ -2,7 +2,7 @@
 id: Q-6308
 title: ADC 读数怎么换算成物理量
 module: hardware
-sub: 模拟量
+sub: 模拟电路
 priority: P1
 difficulty: 2
 status: answered

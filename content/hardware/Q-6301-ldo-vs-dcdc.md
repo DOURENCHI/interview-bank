@@ -2,7 +2,7 @@
 id: Q-6301
 title: LDO 和 DC-DC 怎么选
 module: hardware
-sub: 电源
+sub: 电力电子
 priority: P1
 difficulty: 2
 status: answered

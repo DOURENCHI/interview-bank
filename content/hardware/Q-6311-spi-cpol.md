@@ -2,7 +2,7 @@
 id: Q-6311
 title: SPI 的 CPOL/CPHA 与四种模式
 module: hardware
-sub: 通信总线
+sub: 总线协议
 priority: P1
 difficulty: 2
 status: answered

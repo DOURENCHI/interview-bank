@@ -2,7 +2,7 @@
 id: Q-6322
 title: 板子到手后上电前要做什么检查
 module: hardware
-sub: 调试
+sub: 工程与调试
 priority: P1
 difficulty: 2
 status: answered

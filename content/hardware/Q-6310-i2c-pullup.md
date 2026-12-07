@@ -2,7 +2,7 @@
 id: Q-6310
 title: I²C 为什么需要上拉电阻
 module: hardware
-sub: 通信总线
+sub: 总线协议
 priority: P1
 difficulty: 2
 status: answered

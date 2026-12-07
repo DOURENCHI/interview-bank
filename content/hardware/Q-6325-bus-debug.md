@@ -2,7 +2,7 @@
 id: Q-6325
 title: 总线调不通的三层排查法
 module: hardware
-sub: 通信总线
+sub: 总线协议
 priority: P1
 difficulty: 2
 status: answered

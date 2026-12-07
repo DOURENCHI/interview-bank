@@ -2,7 +2,7 @@
 id: Q-9813
 title: HTTPS 握手怎么保证安全
 module: cs_basics
-sub: 计算机网络
+sub: HTTP 与 Web
 priority: P1
 difficulty: 2
 status: answered

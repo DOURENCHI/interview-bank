@@ -2,7 +2,7 @@
 id: Q-6319
 title: 电源树怎么画，双源怎么合流
 module: hardware
-sub: 电源
+sub: 电池与充电
 priority: P1
 difficulty: 2
 status: answered

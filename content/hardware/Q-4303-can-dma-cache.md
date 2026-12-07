@@ -2,7 +2,7 @@
 id: Q-4303
 title: "CAN 驱动用 DMA 要注意什么？Cache 一致性怎么处理？"
 module: hardware
-sub: 工程与调试
+sub: 调试与排错
 priority: P1
 difficulty: 4
 roles: []

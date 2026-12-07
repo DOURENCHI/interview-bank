@@ -2,7 +2,7 @@
 id: Q-9810
 title: TCP 与 UDP 怎么选
 module: cs_basics
-sub: 计算机网络
+sub: TCP/IP
 priority: P1
 difficulty: 1
 status: answered
