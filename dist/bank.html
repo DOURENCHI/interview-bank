@@ -5562,7 +5562,7 @@ document.addEventListener('click', e => {
 function __bootApp(){
   const sp = new URLSearchParams(location.search);
   let qq = sp.get('q');
-  try{ const so = sessionStorage.getItem('ib_open'); if(so){ qq = so; sessionStorage.removeItem('ib_open'); } }catch(e){}
+  if(!qq){ try{ const so = sessionStorage.getItem('ib_open'); if(so){ qq = so; sessionStorage.removeItem('ib_open'); } }catch(e){} }
   if(!qq){ const m = location.hash.match(/[?&]q=([^&]+)/); if(m){ try{ qq = decodeURIComponent(m[1]); }catch(e){} } }
   refreshSubs();
   refreshPresets();

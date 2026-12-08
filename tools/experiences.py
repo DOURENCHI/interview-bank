@@ -1,3 +1,4 @@
+import re
 # -*- coding: utf-8 -*-
 """生成 dist/experiences.html：牛客面经题目速览（题面+来源+库内对应，无答案）。"""
 import csv, io, json, html
@@ -26,15 +27,14 @@ def norm(s):
     return re.sub(r"[\s，。？！、：；（）()\[\]【】“”\"'—·.?!,:;]+", "", s or "")
 
 
-# 流程题（非知识型）：自我介绍/项目介绍/反问/薪资/规划等，默认不显示
+# 流程题（非知识型）：只按短语级命中（WB 复核后收窄，避免误伤技术题）
 FLOW_KW = [
     "自我介绍", "介绍一下自己", "项目介绍", "介绍一下项目", "介绍一个项目",
-    "为什么选", "为什么选择", "为什么想来", "为什么离职", "职业规划", "规划",
-    "薪资", "期望薪", "待遇", "package", "offer", "反问", "有什么问",
-    "优缺点", "缺点", "优点", "性格", "兴趣爱好", "加班", "压力", "困难",
-    "最有成就", "最失败", "最成功", "学习方法", "学习路线", "怎么学的",
-    "团队协作", "沟通", "冲突", "管理", "带人", "简历", "base 地", "城市",
-    "逆袭", "双非", "秋招", "春招", "求职", "投递", "怎么选", "要不要", "学历",
+    "为什么选这个", "为什么选择这个", "为什么想来", "为什么离职", "职业规划",
+    "期望薪资", "期望薪", "薪资", "待遇", "反问", "有什么问", "优缺点",
+    "最大的缺点", "最大的优点", "性格", "兴趣爱好", "加班", "最有成就感",
+    "最失败", "最成功", "学习方法", "学习路线", "团队协作", "简历",
+    "base 地", "秋招", "春招", "求职", "投递",
 ]
 
 
@@ -116,6 +116,14 @@ label.chk{font-size:13px;display:flex;gap:6px;align-items:center;color:var(--mut
 .tag.nt{background:transparent;color:var(--muted);border-color:var(--line)}
 .tag.co{color:var(--fg);background:var(--soft);border-color:var(--line)}
 a{color:var(--acc)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.modal.on{display:flex}
+.mbox{max-width:760px;width:100%;max-height:84vh;overflow:auto;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 22px;font-size:14.5px}
+.mbox h3{margin:0 0 8px;font-size:16px}
+.mbox .mmeta{font-size:12px;color:var(--muted);margin-bottom:10px}
+.mbox pre{white-space:pre-wrap;font:inherit;margin:0}
+.mbox .mans{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--chip)}
+.mclose{float:right;cursor:pointer;color:var(--muted);font-size:18px;line-height:1}
 a.mini{font-size:12px;text-decoration:none;border-bottom:1px dashed color-mix(in srgb,var(--acc) 50%,transparent)}
 .empty{color:var(--muted);text-align:center;padding:50px 0}
 #theme{position:fixed;right:16px;bottom:16px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:8px 12px;font:13px inherit;cursor:pointer}
@@ -167,8 +175,8 @@ function draw(){
   else if(sort==='sim') rows.sort((a,b)=>b.sim-a.sim||b.n-a.n);
   else rows.sort((a,b)=>a.q.localeCompare(b.q,'zh'));
   $('stat').textContent = `共 ${rows.length} 道题面（库内 ${DATA.length} 道，来源 ${new Set(DATA.map(d=>d.url)).size} 篇面经帖）`;
-  $('list').innerHTML = rows.length ? rows.map(d=>{
-    const inner = d.refid ? `<a class="mini" href="bank.html?v=__VER__&q=${esc(d.refid)}" onclick="try{sessionStorage.setItem('ib_open','${esc(d.refid)}')}catch(e){}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
+  $('list').innerHTML = rows.length ? rows.map((d,idx)=>{
+    const inner = d.refid ? `<a class="mini" data-card="${esc(d.refid)}" data-idx="${idx}" href="bank.html?v=__VER__&q=${esc(d.refid)}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
                         : (d.sim>=0.9 && d.ref ? `<span class="tag nt" title="${esc(d.ref)}">库里已有相似题</span>` : `<span class="tag nt">库里暂无</span>`);
     return `<article class="card"><p class="q">${esc(d.q)}</p>${d.ans?`<details class="ans"><summary>参考答案（模型整理 · 非面经原文）</summary><div class="txt">${esc(d.ans)}</div></details>`:''}<div class="meta">
       <span class="tag">出现 ${d.n} 次</span>
@@ -187,15 +195,53 @@ $('theme').onclick=()=>{ const d=document.documentElement.getAttribute('data-the
   localStorage.setItem('exp_theme', d?'light':'dark'); $('theme').textContent = d?'🌙 深色':'☀️ 浅色'; };
 const t0=localStorage.getItem('exp_theme'); if(t0!=='light'){document.documentElement.setAttribute('data-theme','dark');$('theme').textContent='☀️ 浅色';}
 opt('co','co');opt('job','job');opt('round','round');draw();
-</script></body></html>"""
+</script><div class="modal" id="cardmodal"><div class="mbox" id="cardbox"></div></div>
+<script>
+const CARDS = __CARDS__;
+document.addEventListener('click', e => {
+  const a = e.target.closest('a.mini[data-card]'); if (!a) return;
+  const id = a.getAttribute('data-card'); const C = CARDS[id]; if (!C) return;
+  e.preventDefault();
+  const idx = parseInt(a.getAttribute('data-idx'), 10);
+  const row = (idx >= 0 && DATA[idx] && DATA[idx].refid === id) ? DATA[idx] : null;
+  let h = '<span class="mclose" id="mclose">✕</span><h3>' + esc(C.t) + '</h3>';
+  h += '<div class="mmeta">' + esc(id) + (row && row.co ? ' · ' + esc(row.co) : '') + (row && row.job ? ' · ' + esc(row.job) : '') + '</div>';
+  h += '<pre>' + esc(C.b) + '</pre>';
+  if (row && row.ans) h += '<div class="mans"><b>参考答案（模型整理）</b><br>' + esc(row.ans) + '</div>';
+  document.getElementById('cardbox').innerHTML = h;
+  document.getElementById('cardmodal').classList.add('on');
+});
+document.getElementById('cardmodal').addEventListener('click', e => { if (e.target.id === 'cardmodal') e.currentTarget.classList.remove('on'); });
+document.addEventListener('click', e => { if (e.target.id === 'mclose') document.getElementById('cardmodal').classList.remove('on'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('cardmodal').classList.remove('on'); });
+</script>
+</body></html>"""
 
 
 def gen():
     rows = load()
-    data = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
+    data = json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    refs = {r.get("refid") for r in rows if r.get("refid")}
+    cards = {}
+    for f in (ROOT / "content").glob("*/Q-*.md"):
+        txt = io.open(f, encoding="utf-8").read()
+        mid = re.search(r"^id:\s*(Q-\d+)", txt, re.M)
+        cid = mid.group(1) if mid else f.stem
+        if cid not in refs:
+            continue
+        m = re.search(r"^title:\s*(.+)$", txt, re.M)
+        title = (m.group(1).strip() if m else cid)
+        body = txt.split("---", 2)[2] if txt.lstrip().startswith("---") else txt
+        body = re.sub(r"<!--.*?-->", "", body, flags=re.S)
+        body = re.sub(r"\n{3,}", "\n\n", body).strip()
+        cards[cid] = {"t": title, "b": body[:900]}
+    cardsj = json.dumps(cards, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    missing = sorted(refs - set(cards))
+    if missing:
+        print(f"警告：{len(missing)} 个 refid 无内联卡（降级为整页跳转）")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     import time as _t
-    io.open(OUT, "w", encoding="utf-8", newline="\n").write(PAGE.replace("__DATA__", data).replace("__VER__", str(int(_t.time()))))
+    io.open(OUT, "w", encoding="utf-8", newline="\n").write(PAGE.replace("__DATA__", data).replace("__CARDS__", cardsj).replace("__VER__", str(int(_t.time()))))
     print(f"生成 {OUT.name}  ({OUT.stat().st_size/1024:.0f} KB, {len(rows)} 条)")
     return 0
 
