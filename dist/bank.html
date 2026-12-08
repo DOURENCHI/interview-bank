@@ -1660,7 +1660,7 @@ let wrong = new Set(lsGet(WRONG_KEY, []));
 let review = lsGet(REV_KEY, {});
 
 // 复习/错题只保留两个写入入口，避免四处各写一遍造成不同步
-function saveReview(){ lsSet(REV_KEY, review); _jmV++; }
+function saveReview(){ lsSet(REV_KEY, review); _jmV++; _hitCache.sig = null; }
 function saveWrong(){ lsSet(WRONG_KEY, [...wrong]); }
 function toggleWrong(id){
   if (wrong.has(id)) wrong.delete(id); else wrong.add(id);
@@ -2020,6 +2020,7 @@ $('drill10').addEventListener('click', () => {
   $('m_start').click();
 });
 
+var _hitCache = {sig: null, hit: null};
 function render(){
   paintModChips();
   const kw = $('q').value.trim().toLowerCase();
@@ -2062,7 +2063,24 @@ function qText(q){  // 检索文本（build 期生成，首次搜索时加载一
       (r.aliases || []).some(a => a.toLowerCase().includes(kw)));
   }
 
-  const hit = DATA.filter(q => {
+  const _hidePred = $('hidepred').checked, _revVal = $('rev').value, _profKey = $('prof').value;
+  const _profDef = PROF_BY_ID[_profKey];
+  function hayOf(q) {
+    if (q._hay === undefined) {
+      q._hay = (q.title + ' ' + q.id.toLowerCase() + ' ' + q.tags.join(' ') +
+                ' ' + (q.sub || '') + ' ' + (q.appearances || []).join(' ') +
+                ' ' + qText(q));
+    }
+    return q._hay;
+  }
+  const _sig = kw + '|' + Array.from(ms).sort().join(',') + '|' + (corpFilter || '') + '|' +
+    sub + '|' + pri + '|' + st + '|' + dif + '|' + (onlyW ? 1 : 0) + '|' + wrong.size + '|' +
+    (tutFilter ? tutFilter.ids.size : 0) + '|' + (_hidePred ? 1 : 0) + '|' + _revVal + '|' +
+    (_profDef ? _profKey : '') + '|' + $('co').value + '|' + $('rl').value;
+  let hit;
+  if (_hitCache.sig === _sig && _hitCache.hit) { hit = _hitCache.hit.slice(); }
+  else {
+  hit = DATA.filter(q => {
     if (ms.size && !ms.has(q.module)) return false;
     if (corpFilter && !corpOf(q).includes(corpFilter)) return false;
     if (sub && q.sub !== sub) return false;
@@ -2071,17 +2089,13 @@ function qText(q){  // 检索文本（build 期生成，首次搜索时加载一
     if (st && q.status !== st) return false;
     if (onlyW && !wrong.has(q.id)) return false;
     if (tutFilter && !tutFilter.ids.has(q.id)) return false;
-    if ($('hidepred').checked && q.evidence === 'S4') return false;
-    const rv = $('rev').value;
-    if (rv && revState(q) !== rv) return false;
-    const prof = PROF_BY_ID[$('prof').value];
-    if (prof && (prof.weights[q.module] || 0) <= 0) return false;
+    if (_hidePred && q.evidence === 'S4') return false;
+    if (_revVal && revState(q) !== _revVal) return false;
+    if (_profDef && (_profDef.weights[q.module] || 0) <= 0) return false;
     if (coDef && !coHit(q, coDef)) return false;
     if (rlDef && !roleHit(q, rlDef)) return false;
     if (!kw) return true;
-    const hay = (q.title + ' ' + q.id.toLowerCase() + ' ' + q.tags.join(' ') +
-                 ' ' + (q.sub || '') + ' ' + (q.appearances || []).join(' ') +
-                 ' ' + qText(q));  // qText 已小写
+    const hay = hayOf(q);  // 每题检索串只拼一次
     // 空格分隔 = AND；每个词再按同义词表扩展（2026-12-04）
     const terms = kw.replace(/[，。、；：？！,.;:?!()（）【】\[\]"'“”‘’]/g, ' ')
                      .split(/\s+/).filter(Boolean);
@@ -2091,6 +2105,8 @@ function qText(q){  // 检索文本（build 期生成，首次搜索时加载一
              (kwCo && coHit(q, kwCo)) || (kwRl && roleHit(q, kwRl));
     });
   });
+    _hitCache = {sig: _sig, hit: hit.slice()};
+  }
 
   // E4 排序（默认保持原有顺序；qsort 选择后重排 LASTHIT 前的 hit）
   const qsort = $('qsort').value;
@@ -2122,11 +2138,17 @@ function qText(q){  // 检索文本（build 期生成，首次搜索时加载一
     [...list.querySelectorAll('.q')].slice(0, 20).forEach(el => el.classList.add('open'));
   }
   if (SELFTEST) list.classList.add('selftest'); else list.classList.remove('selftest');
-  const dueCnt = DATA.filter(q => revState(q) === 'due').length;
+  let _nAns = 0, _nDraft = 0, _nApp = 0, _nDue = 0;
+  for (let _i = 0; _i < DATA.length; _i++) {
+    const _q = DATA[_i], _s = _q.status;
+    if (_s === 'answered' || _s === 'verified') _nAns++; else if (_s === 'draft') _nDraft++;
+    if ((_q.appearances || []).length) _nApp++;
+    if (revState(_q) === 'due') _nDue++;
+  }
   $('stat').textContent = `共 ${DATA.length} 题 ｜ 当前 ${hit.length} 题 ｜ `
-    + `已答 ${DATA.filter(q=>q.status==='answered'||q.status==='verified').length} ｜ 草稿 ${DATA.filter(q=>q.status==='draft').length} ｜ 错题 ${wrong.size} ｜ `
-    + `有出现记录 ${DATA.filter(q=>(q.appearances||[]).length).length} ｜ `
-    + `已自测 ${Object.keys(review).length} ｜ 今日该复习 ${dueCnt}`;
+    + `已答 ${_nAns} ｜ 草稿 ${_nDraft} ｜ 错题 ${wrong.size} ｜ `
+    + `有出现记录 ${_nApp} ｜ `
+    + `已自测 ${Object.keys(review).length} ｜ 今日该复习 ${_nDue}`;
   $('scards').title = $('stat').textContent;
   syncChips(); syncPills(); renderScards(); syncNavSel();
 
