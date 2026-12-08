@@ -3239,8 +3239,27 @@ function ensureRadar(){
   s.onerror = function(){ _radarState = 'idle'; };
   document.head.appendChild(s);
 }
+var _jobsSig = null, _jobsTimer = 0;
+function jobsSignature(){
+  try {
+    return JSON.stringify({f: jobFilter, u: RADAR.updated || '', j: (JDFEED && JDFEED.updated) || '',
+      d: loadDismiss().size, s: loadJobs().length, r: review && Object.keys(review).length});
+  } catch (e) { return String(Math.random()); }
+}
+// 岗位页数据量大（2900+ 岗 / 225 公司 / JD 全量），首屏只画雷达与状态条，公司/岗位/JD 列表延后一帧
+function lazyJobs(force){
+  var sig = jobsSignature();
+  if (!force && sig === _jobsSig) { paintOvBar(); return; }
+  _jobsSig = sig;
+  clearTimeout(_jobsTimer);
+  var meta = $('radar_meta'); if (meta && (!RADAR.updated)) meta.textContent = '雷达载入中…';
+  _jobsTimer = setTimeout(function(){
+    renderRadar(); paintOvBar(); renderCompanies(); renderJobs(); renderJD();
+    if (typeof renderCo === 'function') renderCo();
+  }, 0);
+}
 function repaintForRadar(){
-  if (curView === 'jobs') { renderRadar(); renderCompanies(); renderJobs(); renderJD(); paintOvBar(); if (typeof renderCo === 'function') renderCo(); }
+  if (curView === 'jobs') { lazyJobs(false); }
   if (curView === 'home') { renderHome(); renderAnalysisSum(); }
 }
 const isDue = id => {
@@ -3719,7 +3738,7 @@ function showView(v){
   if (v === 'bank') { if (typeof render === 'function') render(); }
   if (v === 'home') { renderHome(); ensureRadar(); }
   if (v === 'train') renderTrain();
-  if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); renderJD(); ensureRadar(); paintOvBar(); if (typeof renderCo === 'function') renderCo(); }
+  if (v === 'jobs') { ensureRadar(); lazyJobs(false); }
   if (v === 'rep') { renderRep(); renderTut(); renderLoop(); renderProj(); renderHealth(); }
   if (v === 'home') { renderAnalysisSum(); }
   // 回到题库时保留筛选（syncURL 负责序列化），其它视图只留 #视图名
