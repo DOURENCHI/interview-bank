@@ -26,6 +26,22 @@ def norm(s):
     return re.sub(r"[\s，。？！、：；（）()\[\]【】“”\"'—·.?!,:;]+", "", s or "")
 
 
+# 流程题（非知识型）：自我介绍/项目介绍/反问/薪资/规划等，默认不显示
+FLOW_KW = [
+    "自我介绍", "介绍一下自己", "项目介绍", "介绍一下项目", "介绍一个项目",
+    "为什么选", "为什么选择", "为什么想来", "为什么离职", "职业规划", "规划",
+    "薪资", "期望薪", "待遇", "package", "offer", "反问", "有什么问",
+    "优缺点", "缺点", "优点", "性格", "兴趣爱好", "加班", "压力", "困难",
+    "最有成就", "最失败", "最成功", "学习方法", "学习路线", "怎么学的",
+    "团队协作", "沟通", "冲突", "管理", "带人", "简历", "base 地", "城市",
+]
+
+
+def is_flow(q):
+    s = (q or "").lower()
+    return any(k in s for k in FLOW_KW)
+
+
 def load():
     title_idx = load_title_index()
     norm_idx = {norm(k): v for k, v in title_idx.items()}
@@ -55,6 +71,7 @@ def load():
                 "sim": round(sim, 2),
                 "ref": ref,
                 "refid": refid,
+                "kind": "flow" if is_flow(q) else "tech",
                 "url": (r.get("原帖链接") or "").strip(),
             })
     return rows
@@ -105,6 +122,7 @@ a.mini{font-size:12px;text-decoration:none;border-bottom:1px dashed color-mix(in
       <option value="q">按字面</option>
     </select>
     <label class="chk"><input type="checkbox" id="newonly"> 只看库里没有的</label>
+    <label class="chk"><input type="checkbox" id="flow"> 含流程题（自我介绍/反问/薪资）</label>
   </div>
   <div class="stat" id="stat"></div>
   <div id="list"></div>
@@ -113,12 +131,12 @@ a.mini{font-size:12px;text-decoration:none;border-bottom:1px dashed color-mix(in
 <script>
 const DATA = __DATA__;
 const $ = id => document.getElementById(id);
-const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function opt(id, key){ const vals=[...new Set(DATA.map(d=>d[key]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"zh"));
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));function opt(id, key){ const vals=[...new Set(DATA.map(d=>d[key]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"zh"));
   const el=$(id); el.innerHTML='<option value="">'+el.options[0].textContent+'</option>'+vals.map(v=>`<option>${esc(v)}</option>`).join(''); }
 function draw(){
-  const kw=$('q').value.trim().toLowerCase(), co=$('co').value, job=$('job').value, round=$('round').value, sort=$('sort').value, newonly=$('newonly').checked;
+  const kw=$('q').value.trim().toLowerCase(), co=$('co').value, job=$('job').value, round=$('round').value, sort=$('sort').value, newonly=$('newonly').checked, showFlow=$('flow').checked;
   let rows=DATA.filter(d=>{
+    if(!showFlow && d.kind==='flow') return false;
     if(co && d.co!==co) return false;
     if(job && d.job!==job) return false;
     if(round && d.round!==round) return false;
@@ -144,11 +162,11 @@ function draw(){
     </div></article>`;
   }).join('') : '<div class="empty">没有匹配的题面</div>';
 }
-['q','co','job','round','sort','newonly'].forEach(id=>$(id).addEventListener('input',draw));
+['q','co','job','round','sort','newonly','flow'].forEach(id=>$(id).addEventListener('input',draw));
 $('theme').onclick=()=>{ const d=document.documentElement.getAttribute('data-theme')==='dark';
   document.documentElement.setAttribute('data-theme', d?'light':'dark');
   localStorage.setItem('exp_theme', d?'light':'dark'); $('theme').textContent = d?'🌙 深色':'☀️ 浅色'; };
-const t0=localStorage.getItem('exp_theme'); if(t0==='dark'){document.documentElement.setAttribute('data-theme','dark');$('theme').textContent='☀️ 浅色';}
+const t0=localStorage.getItem('exp_theme'); if(t0!=='light'){document.documentElement.setAttribute('data-theme','dark');$('theme').textContent='☀️ 浅色';}
 opt('co','co');opt('job','job');opt('round','round');draw();
 </script></body></html>"""
 

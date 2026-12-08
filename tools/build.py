@@ -5693,7 +5693,9 @@ function __bootApp(){
   showView(['home', 'bank', 'train', 'jobs', 'comp', 'rep'].includes(location.hash.slice(1).split('?')[0])
     ? location.hash.slice(1).split('?')[0] : 'home');
   applyURL();
-  if (qq){ $('q').value = qq; showView('bank'); render(); }
+  if (qq){ $('q').value = qq; showView('bank'); render();
+    if (/^[Qq]-\d+$/.test(qq)){ const a = document.querySelector('#list article.q'); if (a){ a.classList.add('open'); a.scrollIntoView({block:'center'}); } }
+  }
 }
 window.__bootApp = __bootApp;
 if (window.__META_DONE__) __bootApp();
