@@ -116,9 +116,9 @@ label.chk{font-size:13px;display:flex;gap:6px;align-items:center;color:var(--mut
 .tag.nt{background:transparent;color:var(--muted);border-color:var(--line)}
 .tag.co{color:var(--fg);background:var(--soft);border-color:var(--line)}
 a{color:var(--acc)}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.74);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
 .modal.on{display:flex}
-.mbox{max-width:760px;width:100%;max-height:84vh;overflow:auto;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 22px;font-size:14.5px}
+.mbox{max-width:760px;width:100%;max-height:84vh;overflow:auto;background:var(--bg2,var(--bg,#11151b));border:1px solid var(--line);border-radius:14px;padding:18px 22px;font-size:14.5px;box-shadow:0 18px 60px rgba(0,0,0,.55)}
 .mbox h3{margin:0 0 8px;font-size:16px}
 .mbox .mmeta{font-size:12px;color:var(--muted);margin-bottom:10px}
 .mbox pre{white-space:pre-wrap;font:inherit;margin:0}
@@ -233,6 +233,9 @@ def gen():
         title = (m.group(1).strip() if m else cid)
         body = txt.split("---", 2)[2] if txt.lstrip().startswith("---") else txt
         body = re.sub(r"<!--.*?-->", "", body, flags=re.S)
+        body = re.sub(r"^#{1,6}\s*", "", body, flags=re.M)
+        body = body.replace("**", "").replace("```", "")
+        body = re.sub(r"^\s*>\s?", "", body, flags=re.M)
         body = re.sub(r"\n{3,}", "\n\n", body).strip()
         cards[cid] = {"t": title, "b": body[:900]}
     cardsj = json.dumps(cards, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
