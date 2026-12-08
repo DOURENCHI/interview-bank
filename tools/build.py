@@ -1784,7 +1784,7 @@ let wrong = new Set(lsGet(WRONG_KEY, []));
 let review = lsGet(REV_KEY, {});
 
 // 复习/错题只保留两个写入入口，避免四处各写一遍造成不同步
-function saveReview(){ lsSet(REV_KEY, review); }
+function saveReview(){ lsSet(REV_KEY, review); _jmV++; }
 function saveWrong(){ lsSet(WRONG_KEY, [...wrong]); }
 function toggleWrong(id){
   if (wrong.has(id)) wrong.delete(id); else wrong.add(id);
@@ -3357,13 +3357,13 @@ function ensureRadar(){
   s.onload = function(){
     Object.assign(RADAR, window.__RADAR__ || {});
     Object.assign(JDFEED, window.__JDFEED__ || {});
-    _radarState = 'ready';
+    _radarState = 'ready'; _arjCache = null;
     repaintForRadar();
   };
   s.onerror = function(){ _radarState = 'idle'; };
   document.head.appendChild(s);
 }
-var _jobsSig = null, _jobsTimer = 0;
+var _jobsSig = null, _jobsTimer = 0, _jobsGen = 0;
 function jobsSignature(){
   try {
     return JSON.stringify({f: jobFilter, u: RADAR.updated || '', j: (JDFEED && JDFEED.updated) || '',
@@ -3377,10 +3377,13 @@ function lazyJobs(force){
   _jobsSig = sig;
   clearTimeout(_jobsTimer);
   var meta = $('radar_meta'); if (meta && (!RADAR.updated)) meta.textContent = '雷达载入中…';
-  _jobsTimer = setTimeout(function(){
-    renderRadar(); paintOvBar(); renderCompanies(); renderJobs(); renderJD();
-    if (typeof renderCo === 'function') renderCo();
-  }, 0);
+  var gen = ++_jobsGen;
+  function stage(fns, delay){
+    setTimeout(function(){ if (gen !== _jobsGen) return; fns.forEach(function(f){ try{ f(); }catch(e){} }); }, delay);
+  }
+  stage([renderRadar], 30);
+  stage([renderCompanies], 140);
+  stage([renderJobs, renderJD, function(){ if (typeof renderCo === 'function') renderCo(); }], 280);
 }
 function repaintForRadar(){
   if (curView === 'jobs') { lazyJobs(false); }
@@ -4491,6 +4494,15 @@ function eligibilityOf(job){
 
 // 岗位适配度：相关度 / 知识覆盖 / 理论掌握 / 工程证据 / 招聘资格 —— 五个维度独立，不合成单一百分比
 function jobMatch(job){
+  var k = job.key || job.id || job.title || '';
+  var sig = _jmV + '|' + (RADAR.updated || '') + '|' + (review ? Object.keys(review).length : 0);
+  if (sig !== _jmSig) { _jmSig = sig; _jmMap = new Map(); }
+  var hit = _jmMap.get(k);
+  if (hit !== undefined) return hit;
+  hit = _jobMatchRaw(job); _jmMap.set(k, hit); return hit;
+}
+var _jmV = 0, _jmSig = null, _jmMap = new Map();
+function _jobMatchRaw(job){
   const hits = jobScore(job);
   const core = hits.filter(h => h.tier === 'core').length;
   const eng = hits.filter(h => h.tier === 'eng').length;
@@ -4664,6 +4676,8 @@ function renderDecide(){
        title="只显示${s.label}的岗位（再点取消）"><b>${cntPipe[s.k]}</b> ${s.label}</span>`).join('')
     + `<span class="pmeta">已进入流程 ${visited} 岗 · 点击阶段筛下方列表</span>`;
   $('decide_meta').textContent = `已收藏 ${jobs.length} 岗 · 已投 ${visited} · Offer ${cntPipe.offer}`;
+  clearTimeout(_famT);
+  _famT = setTimeout(function(){ if (!$('decide_fams')) return;
   const rows = famStats();
   const total = rows.reduce((a, r) => a + r.n, 0) || 1;
   $('decide_fams').innerHTML = `<div class="rsec">${TARGET_FAMS.length} 个目标岗位族 · 市场供给 vs 我的准备（雷达 ${(RADAR.jobs || []).filter(j => j.tech_relevant !== false).length} 个技术岗）</div>
@@ -4681,7 +4695,10 @@ function renderDecide(){
         <td>${r.mastery == null ? '<span class="muted">数据不足</span>' : r.mastery + '/4'}</td>
         <td>${advice}</td></tr>`;
     }).join('') + `</tbody></table>`;
+
+  }, 60);
 }
+var _famT = 0;
 
 function renderJobs(){
   paintOvBar();
@@ -5090,8 +5107,9 @@ function renderRadar(){
   const have = new Set(loadJobs().map(j => j.key).filter(Boolean));
   radarOptions(jobs);
   const rows = radarRows();
+  const shown = rows.slice(0, radarLimit);
   const groups = {};
-  rows.forEach(j => (groups[j.company] = groups[j.company] || []).push(j));
+  shown.forEach(j => (groups[j.company] = groups[j.company] || []).push(j));
   const todoN = rows.filter(j => !dis.has(j.key) && !have.has(j.key)).length;
   $('radar_meta').textContent = `${rows.length} 岗 · 待处理 ${todoN} · 快照 ${(RADAR.updated || '').slice(0, 10)}`;
   const newToday = radarNewN();
@@ -5160,8 +5178,11 @@ $('radarlist').addEventListener('click', e => {
   }
   renderJobs(); renderRadar();
 });
+let _ovT = 0;
 $('ov_q').addEventListener('input', e => {
-  radarFilter.q = compFilter.q = e.target.value.trim(); radarLimit = 18; renderRadar(); renderCompanies();
+  radarFilter.q = compFilter.q = e.target.value.trim(); radarLimit = 18;
+  clearTimeout(_ovT);
+  _ovT = setTimeout(function(){ renderRadar(); renderCompanies(); }, 150);
 });
 ['ov_fam', 'ov_city', 'ov_batch', 'ov_st', 'ov_tier'].forEach(id =>
   $(id).addEventListener('change', e => {
@@ -5202,7 +5223,9 @@ function jobClass(j){
   if (/校招|届/.test((j.title || '') + ' ' + (j.batch || '') + ' ' + (j.type || ''))) return '校招';
   return '未标明';
 }
-function allRadarJobs(){
+var _arjCache = null;
+function allRadarJobs(){ if (_arjCache) return _arjCache; return (_arjCache = _allRadarJobsRaw()); }
+function _allRadarJobsRaw(){
   return (RADAR.jobs || []).map(j => Object.assign({}, j, {
     job_class: jobClass(j),
     class_basis: j.class_basis || '历史快照未分类',
