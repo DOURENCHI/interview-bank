@@ -133,8 +133,12 @@ a.mini{font-size:12px;text-decoration:none;border-bottom:1px dashed color-mix(in
 html[data-theme=dark] .ans summary{color:#7dd3fc}
 .ans .txt{margin:6px 0 0;font-size:14px;line-height:1.65;color:#334155;background:rgba(59,130,246,.06);border-radius:10px;padding:10px 12px}
 html[data-theme=dark] .ans .txt{color:#cbd5e1;background:rgba(125,211,252,.08)}
+.hnav{display:flex;gap:8px;margin:0 0 10px}
+.hnav a{font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted);text-decoration:none;background:var(--soft)}
+.hnav a:hover{color:var(--fg);border-color:var(--accent)}
 </style></head><body>
 <header>
+  <nav class="hnav"><a href="bank.html#home">🏠 首页</a><a href="bank.html#bank">📚 题库</a><a href="bank.html#jobs">💼 岗位</a><a href="experiences.html">🗂 面经</a></nav>
   <h1>🗂 面经速览（牛客）</h1>
   <div class="sub">题面来自公开面经帖，只做索引：没有答案，答案在题库里；点「库内第 X 题」跳转。</div>
 </header>
