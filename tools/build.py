@@ -3272,8 +3272,12 @@ function weekStart(ts){
   d.setDate(d.getDate() - (d.getDay() + 6) % 7);   // 回到本周一 0 点
   return d.getTime();
 }
-const MODQ = {}; DATA.forEach(q => (MODQ[q.module] = MODQ[q.module] || []).push(q));
-const QBY = {}; DATA.forEach(q => QBY[q.id] = q);
+var MODQ = {};
+var QBY = {};
+function rebuildIndex(){
+  QBY = {}; MODQ = {};
+  DATA.forEach(q => { QBY[q.id] = q; (MODQ[q.module] = MODQ[q.module] || []).push(q); });
+}
 
 // 题卡正文分块：首屏只带 metadata + plain，html 在渲染到该批题时才注入
 var CARDS = window.__CARDS__ || {};
@@ -3319,7 +3323,7 @@ function ensureChunksFor(ids){
 function loadChunk(ci, attempt){
   ci = Number(ci);
   var s = document.createElement("script");
-  s.src = "bank-cards-" + ci + ".js";
+  s.src = "bank-cards-" + ci + ".js" + (location.protocol === "file:" ? "" : "?v=" + (window.__DATAV__ || "0"));
   s.onload = function(){
     var batch = Object.keys(window.__CARDS__ || {});
     Object.assign(CARDS, window.__CARDS__ || {});
@@ -3836,6 +3840,7 @@ function showView(v){
     s.classList.toggle('on', s.id === 'view-' + v));
   document.querySelectorAll('.tab').forEach(t =>
     t.classList.toggle('on', t.dataset.v === v));
+  if (v === 'bank') { if (typeof render === 'function') render(); }
   if (v === 'home') { renderHome(); ensureRadar(); }
   if (v === 'train') renderTrain();
   if (v === 'jobs') { renderJobs(); renderRadar(); renderCompanies(); renderJD(); ensureRadar(); paintOvBar(); if (typeof renderCo === 'function') renderCo(); }
@@ -5692,6 +5697,7 @@ function __bootApp(){
   refreshPresets();
   render();
   renderBankNav();
+  rebuildIndex();
   showView(['home', 'bank', 'train', 'jobs', 'comp', 'rep'].includes(location.hash.slice(1).split('?')[0])
     ? location.hash.slice(1).split('?')[0] : 'home');
   applyURL();
@@ -5867,6 +5873,8 @@ def _write_card_js(qs, targets, profiles, jobs, hqc, pool, nc, tut, proj, health
             "// 由 tools/build.py 生成，勿手改\n" + body, encoding="utf-8")
     (DIST / "bank-data.js").open("a", encoding="utf-8").write(
         "window.__CHUNK_COUNT__ = %d;\n" % len(chunks))
+    (DIST / "bank-data.js").open("a", encoding="utf-8").write(
+        "window.__DATAV__ = \"%s\";\n" % hashlib.sha256(data_js.encode("utf-8")).hexdigest()[:8])
     return data_js
 
 
