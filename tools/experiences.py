@@ -86,9 +86,9 @@ def load():
                 amap[a["q"]] = a.get("ans", "")
             except Exception:
                 pass
+    load.ANSWERS = amap
     for r in rows:
-        if r["q"] in amap:
-            r["ans"] = amap[r["q"]]
+        r["hasans"] = r["q"] in amap
     return rows
 
 
@@ -140,7 +140,7 @@ html[data-theme=dark] .ans .txt{color:#cbd5e1;background:rgba(125,211,252,.08)}
 <header>
   <nav class="hnav"><a href="bank.html#home">🏠 首页</a><a href="bank.html#bank">📚 题库</a><a href="bank.html#jobs">💼 岗位</a><a href="experiences.html">🗂 面经</a></nav>
   <h1>🗂 面经速览（牛客）</h1>
-  <div class="sub">题面来自公开面经帖，只做索引：没有答案，答案在题库里；点「库内第 X 题」跳转。</div>
+  <div class="sub">题面来自公开面经帖；「参考答案」为模型按面经题面整理的面试口径（非面经原文、非官方答案），库内已有完整解析的题请点「库内第 X 题」跳转。</div>
 </header>
 <div class="wrap">
   <div class="tools">
@@ -183,7 +183,7 @@ function draw(){
   $('list').innerHTML = rows.length ? rows.map((d,idx)=>{
     const inner = d.refid ? `<a class="mini" data-card="${esc(d.refid)}" data-idx="${idx}" href="bank.html?v=__VER__&q=${esc(d.refid)}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
                         : (d.sim>=0.9 && d.ref ? `<span class="tag nt" title="${esc(d.ref)}">库里已有相似题</span>` : `<span class="tag nt">库里暂无</span>`);
-    return `<article class="card"><p class="q">${esc(d.q)}</p>${d.ans?`<details class="ans"><summary>参考答案（模型整理 · 非面经原文）</summary><div class="txt">${esc(d.ans)}</div></details>`:''}<div class="meta">
+    return `<article class="card"><p class="q">${esc(d.q)}</p>${d.hasans?`<details class="ans" data-q="${esc(d.q)}"><summary>参考答案（模型整理 · 非面经原文）</summary><div class="txt">点开加载参考答案…</div></details>`:''}<div class="meta">
       <span class="tag">出现 ${d.n} 次</span>
       ${d.sim?`<span class="tag">${d.sim>=0.9?'已覆盖':'相似 '+d.sim.toFixed(2)}</span>`:''}
       ${d.co?`<span class="tag co">${esc(d.co)}</span>`:''}
@@ -198,6 +198,20 @@ function draw(){
 $('theme').onclick=()=>{ const d=document.documentElement.getAttribute('data-theme')==='dark';
   document.documentElement.setAttribute('data-theme', d?'light':'dark');
   localStorage.setItem('exp_theme', d?'light':'dark'); $('theme').textContent = d?'🌙 深色':'☀️ 浅色'; };
+let _ansLoading=false,_ansReady=false;
+function loadAns(cb){ if(_ansReady){cb();return;} if(window.EXP_ANS){_ansReady=true;cb();return;}
+  if(_ansLoading){setTimeout(()=>loadAns(cb),150);return;} _ansLoading=true;
+  const sc=document.createElement('script'); sc.src='exp-answers.js?v=__VER__';
+  sc.onload=()=>{_ansReady=true;_ansLoading=false;cb();};
+  sc.onerror=()=>{_ansLoading=false;};
+  document.head.appendChild(sc); }
+document.addEventListener('toggle',e=>{ const d=e.target;
+  if(!d||!d.classList||!d.classList.contains('ans')||!d.open) return;
+  const q=d.getAttribute('data-q'); const box=d.querySelector('.txt');
+  if(!box||box.dataset.filled==='1') return;
+  box.textContent='加载中…';
+  loadAns(()=>{ box.textContent=(window.EXP_ANS||{})[q]||'（暂无参考答案）'; box.dataset.filled='1'; });
+},true);
 const t0=localStorage.getItem('exp_theme'); if(t0!=='light'){document.documentElement.setAttribute('data-theme','dark');$('theme').textContent='☀️ 浅色';}
 opt('co','co');opt('job','job');opt('round','round');draw();
 </script><div class="modal" id="cardmodal"><div class="mbox" id="cardbox"></div></div>
@@ -212,7 +226,7 @@ document.addEventListener('click', e => {
   let h = '<span class="mclose" id="mclose">✕</span><h3>' + esc(C.t) + '</h3>';
   h += '<div class="mmeta">' + esc(id) + (row && row.co ? ' · ' + esc(row.co) : '') + (row && row.job ? ' · ' + esc(row.job) : '') + '</div>';
   h += '<pre>' + esc(C.b) + '</pre>';
-  if (row && row.ans) h += '<div class="mans"><b>参考答案（模型整理）</b><br>' + esc(row.ans) + '</div>';
+  if (row && row.hasans) { h += '<div class="mans"><b>参考答案（模型整理）</b><br><span class="manstxt" data-q="' + esc(row.q) + '">加载中…</span></div>'; setTimeout(()=>loadAns(()=>{ const all=[...document.querySelectorAll('.manstxt')]; const t=all.find(x=>x.getAttribute('data-q')===row.q); if(t) t.textContent=(window.EXP_ANS||{})[row.q]||'（暂无参考答案）'; }),0); }
   document.getElementById('cardbox').innerHTML = h;
   document.getElementById('cardmodal').classList.add('on');
 });
@@ -249,6 +263,9 @@ def gen():
         print(f"警告：{len(missing)} 个 refid 无内联卡（降级为整页跳转）")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     import time as _t
+    AA = getattr(load, "ANSWERS", {})
+    ansj = json.dumps(AA, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    io.open(OUT.parent / "exp-answers.js", "w", encoding="utf-8", newline="\n").write("window.EXP_ANS=" + ansj + ";")
     io.open(OUT, "w", encoding="utf-8", newline="\n").write(PAGE.replace("__DATA__", data).replace("__CARDS__", cardsj).replace("__VER__", str(int(_t.time()))))
     print(f"生成 {OUT.name}  ({OUT.stat().st_size/1024:.0f} KB, {len(rows)} 条)")
     return 0

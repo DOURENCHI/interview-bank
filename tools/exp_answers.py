@@ -113,6 +113,10 @@ def main():
             except Exception:
                 pass
     todo = [g for g in gaps if g["q"] not in done]
+    for a in sys.argv[1:]:
+        if a.startswith("--todo"):
+            n = int(a.split("=")[1] if "=" in a else sys.argv[sys.argv.index(a) + 1])
+            todo = todo[:n]
     print(f"缺口 {len(gaps)} 条，待生成 {len(todo)} 条，模型 {MODEL}")
     io.open(OUT, "a", encoding="utf-8", newline="\n").close()
     lock = threading.Lock()
