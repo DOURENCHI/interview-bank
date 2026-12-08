@@ -5132,6 +5132,13 @@ function handleOf(j, dis, have){
   return ['待处理', 'hs-todo'];
 }
 let compFilter = {cls: 'all', src: 'all', st: 'all', city: 'all', fam: 'all', cov: 'all', entry: 'all', q: ''};
+let compJobLimit = 150;
+document.addEventListener('click', function(e){
+  var b = e.target && e.target.closest && e.target.closest('[data-cjmore]');
+  if (!b) return;
+  compJobLimit += parseInt(b.getAttribute('data-cjmore'), 10) || 150;
+  renderCompanies();
+});
 // 城市归一：岗位 city 串（「北京、苏州、上海」「广东·深圳市」「上海等」）→ 命中的重点城市列表
 const CITY_LIST = ['苏州', '南京', '无锡', '常州', '合肥', '上海', '北京', '深圳', '广州',
   '杭州', '成都', '西安', '武汉', '宁波', '天津', '重庆', '东莞', '佛山', '珠海',
@@ -5346,7 +5353,15 @@ function renderCompanies(){
   });
   const groups = CLASS_ORDER.map(c => ({c: c, list: jobs.filter(j => j.job_class === c)}))
     .filter(g => g.list.length);
-  $('comp_jobs').innerHTML = groups.length ? groups.map(g => {
+  var _budget = compJobLimit;
+  const shownGroups = groups.map(function(g){
+    var take = Math.max(0, Math.min(g.list.length, _budget)); _budget -= take;
+    return {c: g.c, list: g.list.slice(0, take)};
+  }).filter(function(g){ return g.list.length; });
+  var _shownN = shownGroups.reduce(function(a2, g){ return a2 + g.list.length; }, 0);
+  var _moreHtml = jobs.length > _shownN
+    ? '<div class="cempty" style="padding:10px 0"><button class="mini" data-cjmore="150">显示更多岗位（还有 ' + (jobs.length - _shownN) + ' 条）</button></div>' : '';
+  $('comp_jobs').innerHTML = shownGroups.length ? (shownGroups.map(g => {
     const rows = g.list.map(j => {
       const h = handleOf(j, dis, have);
       const gy = j.grad_year ? j.grad_year + '届' : '届别未标注';
@@ -5369,7 +5384,7 @@ function renderCompanies(){
       <table class="rtable ctable"><thead><tr>
         <th>性质</th><th>公司 · 岗位</th><th>批次 / 届别</th><th>判定依据</th><th>状态 · 处理</th><th>入口</th>
       </tr></thead><tbody>${rows}</tbody></table>`;
-  }).join('') : '<div class="cempty">当前筛选下没有岗位（试试切到「全部」或清空搜索）。</div>';
+  }).join('') + _moreHtml) : '<div class="cempty">当前筛选下没有岗位（试试切到「全部」或清空搜索）。</div>';
 
   $('comp_stat').innerHTML = [
     [cos.length, '公司合计（两池去重）', 'sc-co'],
