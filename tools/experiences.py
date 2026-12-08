@@ -34,6 +34,7 @@ FLOW_KW = [
     "优缺点", "缺点", "优点", "性格", "兴趣爱好", "加班", "压力", "困难",
     "最有成就", "最失败", "最成功", "学习方法", "学习路线", "怎么学的",
     "团队协作", "沟通", "冲突", "管理", "带人", "简历", "base 地", "城市",
+    "逆袭", "双非", "秋招", "春招", "求职", "投递", "怎么选", "要不要", "学历",
 ]
 
 
@@ -74,6 +75,19 @@ def load():
                 "kind": "flow" if is_flow(q) else "tech",
                 "url": (r.get("原帖链接") or "").strip(),
             })
+    # 模型整理的参考答案（_scratch/exp_answers.jsonl，按题面原文匹配）
+    amap = {}
+    ansfile = ROOT / "sources" / "exp_answers.jsonl"
+    if ansfile.exists():
+        for line in io.open(ansfile, encoding="utf-8"):
+            try:
+                a = json.loads(line)
+                amap[a["q"]] = a.get("ans", "")
+            except Exception:
+                pass
+    for r in rows:
+        if r["q"] in amap:
+            r["ans"] = amap[r["q"]]
     return rows
 
 
@@ -105,6 +119,11 @@ a{color:var(--acc)}
 a.mini{font-size:12px;text-decoration:none;border-bottom:1px dashed color-mix(in srgb,var(--acc) 50%,transparent)}
 .empty{color:var(--muted);text-align:center;padding:50px 0}
 #theme{position:fixed;right:16px;bottom:16px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:8px 12px;font:13px inherit;cursor:pointer}
+.ans{margin:6px 0 0}
+.ans summary{cursor:pointer;font-size:13px;color:#1d4ed8;user-select:none}
+html[data-theme=dark] .ans summary{color:#7dd3fc}
+.ans .txt{margin:6px 0 0;font-size:14px;line-height:1.65;color:#334155;background:rgba(59,130,246,.06);border-radius:10px;padding:10px 12px}
+html[data-theme=dark] .ans .txt{color:#cbd5e1;background:rgba(125,211,252,.08)}
 </style></head><body>
 <header>
   <h1>🗂 面经速览（牛客）</h1>
@@ -151,7 +170,7 @@ function draw(){
   $('list').innerHTML = rows.length ? rows.map(d=>{
     const inner = d.refid ? `<a class="mini" href="bank.html?q=${esc(d.refid)}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
                         : (d.sim>=0.9 && d.ref ? `<span class="tag nt" title="${esc(d.ref)}">库里已有相似题</span>` : `<span class="tag nt">库里暂无</span>`);
-    return `<article class="card"><p class="q">${esc(d.q)}</p><div class="meta">
+    return `<article class="card"><p class="q">${esc(d.q)}</p>${d.ans?`<details class="ans"><summary>参考答案（模型整理 · 非面经原文）</summary><div class="txt">${esc(d.ans)}</div></details>`:''}<div class="meta">
       <span class="tag">出现 ${d.n} 次</span>
       ${d.sim?`<span class="tag">${d.sim>=0.9?'已覆盖':'相似 '+d.sim.toFixed(2)}</span>`:''}
       ${d.co?`<span class="tag co">${esc(d.co)}</span>`:''}

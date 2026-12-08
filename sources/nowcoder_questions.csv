@@ -611,6 +611,7 @@ Checkpoint 需要保存什么状态，才能让下一个 Agent 继续工作？,1
 Prompt injection，用户让 Agent 忽略之前指令，怎么防。,1,question,阿里巴巴,,,0.48,提示注入攻击（Prompt Injection）如何通过工具调用影响Age？,https://www.nowcoder.com/discuss/947983580246859776
 U-Boot的启动流程大致是什么？进入U-Boot之前还需要完成哪些初始化？,1,question,OPPO,C++,二面,0.34,U-Boot 在 Linux 启动过程中负责哪些工作？典型启动流程是什么？,https://www.nowcoder.com/discuss/949597050885120000
 epoll 中 LT 和 ET 有什么区别？为什么实际开发中经常选择 LT？,1,question,网易,C++,,0.62,epoll 的 LT 和 ET 有什么区别？,https://www.nowcoder.com/discuss/958439844802301952
+4）文档切片策略是什么？chunk size 为什么这么取，有什么指标判断？,1,question,腾讯,,,0.28,文档分块（Chunking）中，chunk_size=512 tokens？,https://www.nowcoder.com/discuss/959764258915454976
 如何让一个线程绑定在一个CPU核心上，使得这个CPU核心一直运行某个线程？,1,question,网易,结构,,1.0,如何让一个线程绑定在一个CPU核心上，使得这个CPU核心一直运行某个线程？,https://www.nowcoder.com/discuss/944979238002733056
 如果在执行某项任务过程中，AI会调用一些工具，但是我不想调用它，该怎么做？,1,question,网易,结构,,0.2,工具调用失败该怎么重试？,https://www.nowcoder.com/discuss/944979238002733056
 是否会在规划阶段使用能力较强的模型，在执行阶段使用成本较低的模型？为什么？,1,question,小红书,,,0.17,什么是 VLA 模型？为什么说它给大模型装上了手,https://www.nowcoder.com/discuss/945056130978394112
@@ -1033,6 +1034,7 @@ CPU访问内存的大致过程是什么？Cache在里面起什么作用？,1,que
 多核CPU下为什么要考虑Cache一致性？硬件一般怎么保证？,1,question,OPPO,C++,二面,1.0,多核CPU下为什么要考虑Cache一致性？硬件一般怎么保证？,https://www.nowcoder.com/discuss/949597050885120000
 在内容类产品实习期间，最有成就感、技术难度最大的需求是什么？,1,question,小红书,,,0.24,在 AI 产品实习期间，你做的 AG-UI 事件流主要是干什么的？,https://www.nowcoder.com/discuss/955964419811311616
 1）如果用 Redisson，业务还没完成但锁过期了怎么办？,1,question,快手,,,0.27,分布式锁用 Redis 怎么实现，会有什么问题？,https://www.nowcoder.com/discuss/959400718627082240
+2）对于线上的元宝内容安全，怎么设计检测指标？评测集怎么做？,1,question,腾讯,,,0.3,意图识别树怎么设计？评测集和指标怎么选？,https://www.nowcoder.com/discuss/959764258915454976
 追问：把在堆内存、栈内存、静态存储区上申请的情况都讲一讲。,1,question,网易,结构,,0.44,堆内存、栈内存、静态存储区分别怎么申请？各自特点是什么？,https://www.nowcoder.com/discuss/944979238002733056
 模型选型是怎么考虑的？为什么不同复杂度的任务使用不同模型？,1,question,小红书,,,0.23,写放大是怎么来的，为什么小数据频繁写特别伤？,https://www.nowcoder.com/discuss/945056130978394112
 fork 创建子进程时，地址空间怎么处理？什么是写时复制？,1,question,地平线,嵌入式,,1.0,fork 创建子进程时地址空间怎么处理？什么是写时复制？,https://www.nowcoder.com/discuss/945100814861815808
