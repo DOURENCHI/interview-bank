@@ -168,7 +168,7 @@ function draw(){
   else rows.sort((a,b)=>a.q.localeCompare(b.q,'zh'));
   $('stat').textContent = `共 ${rows.length} 道题面（库内 ${DATA.length} 道，来源 ${new Set(DATA.map(d=>d.url)).size} 篇面经帖）`;
   $('list').innerHTML = rows.length ? rows.map(d=>{
-    const inner = d.refid ? `<a class="mini" href="bank.html?q=${esc(d.refid)}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
+    const inner = d.refid ? `<a class="mini" href="bank.html?v=__VER__&q=${esc(d.refid)}" onclick="try{sessionStorage.setItem('ib_open','${esc(d.refid)}')}catch(e){}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
                         : (d.sim>=0.9 && d.ref ? `<span class="tag nt" title="${esc(d.ref)}">库里已有相似题</span>` : `<span class="tag nt">库里暂无</span>`);
     return `<article class="card"><p class="q">${esc(d.q)}</p>${d.ans?`<details class="ans"><summary>参考答案（模型整理 · 非面经原文）</summary><div class="txt">${esc(d.ans)}</div></details>`:''}<div class="meta">
       <span class="tag">出现 ${d.n} 次</span>
@@ -194,7 +194,8 @@ def gen():
     rows = load()
     data = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    io.open(OUT, "w", encoding="utf-8", newline="\n").write(PAGE.replace("__DATA__", data))
+    import time as _t
+    io.open(OUT, "w", encoding="utf-8", newline="\n").write(PAGE.replace("__DATA__", data).replace("__VER__", str(int(_t.time()))))
     print(f"生成 {OUT.name}  ({OUT.stat().st_size/1024:.0f} KB, {len(rows)} 条)")
     return 0
 

@@ -5685,7 +5685,8 @@ document.addEventListener('click', e => {
 
 function __bootApp(){
   const sp = new URLSearchParams(location.search);
-  const qq = sp.get('q');
+  let qq = sp.get('q');
+  try{ const so = sessionStorage.getItem('ib_open'); if(so){ qq = so; sessionStorage.removeItem('ib_open'); } }catch(e){}
   refreshSubs();
   refreshPresets();
   render();
