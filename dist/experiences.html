@@ -36,6 +36,9 @@ a.mini{font-size:12px;text-decoration:none;border-bottom:1px dashed color-mix(in
 #theme{position:fixed;right:16px;bottom:16px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:8px 12px;font:13px inherit;cursor:pointer}
 .ans{margin:6px 0 0}
 .ans summary{cursor:pointer;font-size:13px;color:#1d4ed8;user-select:none}
+.more{text-align:center;margin:18px 0 6px}
+.more button{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;padding:9px 18px;font:14px inherit}
+.more button:hover{border-color:var(--acc)}
 html[data-theme=dark] .ans summary{color:#7dd3fc}
 .ans .txt{margin:6px 0 0;font-size:14px;line-height:1.65;color:#334155;background:rgba(59,130,246,.06);border-radius:10px;padding:10px 12px}
 html[data-theme=dark] .ans .txt{color:#cbd5e1;background:rgba(125,211,252,.08)}
@@ -86,10 +89,12 @@ function draw(){
   else if(sort==='sim') rows.sort((a,b)=>b.sim-a.sim||b.n-a.n);
   else rows.sort((a,b)=>a.q.localeCompare(b.q,'zh'));
   $('stat').textContent = `共 ${rows.length} 道题面（库内 ${DATA.length} 道，来源 ${new Set(DATA.map(d=>d.url)).size} 篇面经帖）`;
-  $('list').innerHTML = rows.length ? rows.map((d,idx)=>{
-    const inner = d.refid ? `<a class="mini" data-card="${esc(d.refid)}" data-idx="${idx}" href="bank.html?v=1796741904&q=${esc(d.refid)}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
-                        : (d.sim>=0.9 && d.ref ? `<span class="tag nt" title="${esc(d.ref)}">库里已有相似题</span>` : `<span class="tag nt">库里暂无</span>`);
-    return `<article class="card"><p class="q">${esc(d.q)}</p>${d.hasans?`<details class="ans" data-q="${esc(d.q)}"><summary>参考答案（模型整理 · 非面经原文）</summary><div class="txt">点开加载参考答案…</div></details>`:''}<div class="meta">
+  ROWS = rows; SHOWN = Math.min(PAGE, rows.length); paint();
+}
+function cardHtml(d, idx){
+  const inner = d.refid ? `<a class="mini" data-card="${esc(d.refid)}" data-idx="${idx}" href="bank.html?v=1796781106&q=${esc(d.refid)}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
+                      : (d.sim>=0.9 && d.ref ? `<span class="tag nt" title="${esc(d.ref)}">库里已有相似题</span>` : `<span class="tag nt">库里暂无</span>`);
+  return `<article class="card"><p class="q">${esc(d.q)}</p>${d.hasans?`<details class="ans" data-q="${esc(d.q)}"><summary>参考答案（模型整理 · 非面经原文）</summary><div class="txt">点开加载参考答案…</div></details>`:''}<div class="meta">
       <span class="tag">出现 ${d.n} 次</span>
       ${d.sim?`<span class="tag">${d.sim>=0.9?'已覆盖':'相似 '+d.sim.toFixed(2)}</span>`:''}
       ${d.co?`<span class="tag co">${esc(d.co)}</span>`:''}
@@ -98,8 +103,26 @@ function draw(){
       ${inner}
       ${d.url?`<a class="mini" href="${esc(d.url)}" target="_blank" rel="noopener">原帖 ↗</a>`:''}
     </div></article>`;
-  }).join('') : '<div class="empty">没有匹配的题面</div>';
 }
+let ROWS = [], SHOWN = 0, PAGE = 120, _moreT = 0;
+function paint(){
+  const body = ROWS.length
+    ? ROWS.slice(0, SHOWN).map((d, idx) => cardHtml(d, idx)).join('')
+      + (SHOWN < ROWS.length ? `<div class="more"><button id="more">载入更多（还有 ${ROWS.length - SHOWN} 条）</button></div>` : '')
+    : '<div class="empty">没有匹配的题面</div>';
+  $('list').innerHTML = body;
+}
+window.addEventListener('scroll', () => {
+  if (!ROWS.length || SHOWN >= ROWS.length) return;
+  const now = performance.now();
+  if (now - _moreT < 120) return;
+  if (window.innerHeight + window.scrollY < document.documentElement.scrollHeight - 700) return;
+  _moreT = now; SHOWN = Math.min(SHOWN + PAGE, ROWS.length); paint();
+}, { passive: true });
+document.addEventListener('click', e => {
+  if (e.target && e.target.id === 'more') { SHOWN = Math.min(SHOWN + PAGE, ROWS.length); paint(); }
+});
+
 ['q','co','job','round','sort','newonly','flow'].forEach(id=>$(id).addEventListener('input',draw));
 $('theme').onclick=()=>{ const d=document.documentElement.getAttribute('data-theme')==='dark';
   document.documentElement.setAttribute('data-theme', d?'light':'dark');
@@ -107,7 +130,7 @@ $('theme').onclick=()=>{ const d=document.documentElement.getAttribute('data-the
 let _ansLoading=false,_ansReady=false;
 function loadAns(cb){ if(_ansReady){cb();return;} if(window.EXP_ANS){_ansReady=true;cb();return;}
   if(_ansLoading){setTimeout(()=>loadAns(cb),150);return;} _ansLoading=true;
-  const sc=document.createElement('script'); sc.src='exp-answers.js?v=1796741904';
+  const sc=document.createElement('script'); sc.src='exp-answers.js?v=1796781106';
   sc.onload=()=>{_ansReady=true;_ansLoading=false;cb();};
   sc.onerror=()=>{_ansLoading=false;};
   document.head.appendChild(sc); }
