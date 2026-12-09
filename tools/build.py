@@ -350,7 +350,8 @@ input[type=search],select{
 input[type=search]{flex:1 1 240px;min-width:180px}
 input[type=search]:focus,select:focus{border-color:var(--blue)}
 #mod[multiple]{display:none}
-.modchips{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 100%}
+.modchips{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 100%;margin-top:6px}
+@media (max-width:700px){.modchips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch}.modchips .mchip{flex:0 0 auto}}
 .mchip{font:13px/1.1 inherit;color:var(--tx);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 11px;cursor:pointer}
 .mchip b{font-weight:600;opacity:.55;margin-left:2px}
 .mchip:hover{border-color:var(--blue)}
@@ -1250,13 +1251,13 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
     <button class="chip" data-c="wrong">错题</button>
     <button class="chip" data-c="real" title="只看真实面经与一手题，隐藏 S4 预测题">真实面经</button>
   </div>
+  <div class="modchips" id="modchips" aria-label="模块筛选"></div>
   <details class="moref" id="moref">
     <summary>更多筛选 <span class="fc" id="fcount" style="display:none">0</span></summary>
     <div class="fgrid">
       <select id="co"><option value="">全部公司</option>__COOPTS__</select>
       <select id="prof" title="岗位模板：按真实 JD 归纳的模块权重过滤题目，并可作为模拟面试题源"><option value="">岗位模板…</option>__PROFOPTS__</select>
       <select id="mod" multiple size="5" title="模块多选：可点选多个，不选=全部"><option value="">全部模块</option>__MODOPTS__</select>
-<div class="modchips" id="modchips" aria-label="模块筛选"></div>
       <select id="sub"><option value="">全部子方向</option></select>
       <select id="dif" title="难度"><option value="">全部难度</option>
         <option value="1">★ 简单</option><option value="2">★★ 中等</option><option value="3">★★★ 困难</option></select>
