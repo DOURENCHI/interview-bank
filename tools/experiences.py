@@ -139,6 +139,16 @@ html[data-theme=dark] .ans .txt{color:#cbd5e1;background:rgba(125,211,252,.08)}
 .hnav{display:flex;gap:8px;margin:0 0 10px}
 .hnav a{font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted);text-decoration:none;background:var(--soft)}
 .hnav a:hover{color:var(--fg);border-color:var(--accent)}
+.copybtn{margin-left:8px;font:11.5px inherit;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:6px;padding:1px 8px;cursor:pointer}
+.copybtn:hover{color:var(--fg);border-color:var(--acc)}
+@media(max-width:700px){
+  .wrap{padding:10px 10px 70px}
+  input[type=search]{min-width:0;flex:1 1 100%}
+  select{flex:1 1 calc(50% - 4px)}
+  .q{font-size:14px}
+  .card{padding:10px 12px}
+  #theme{padding:6px 10px;right:12px;bottom:12px}
+}
 </style></head><body>
 <header>
   <nav class="hnav"><a href="bank.html#home">🏠 首页</a><a href="bank.html#bank">📚 题库</a><a href="bank.html#jobs">💼 岗位</a><a href="experiences.html">🗂 面经</a></nav>
@@ -157,6 +167,7 @@ html[data-theme=dark] .ans .txt{color:#cbd5e1;background:rgba(125,211,252,.08)}
       <option value="q">按字面</option>
     </select>
     <label class="chk"><input type="checkbox" id="newonly"> 只看库里没有的</label>
+    <label class="chk"><input type="checkbox" id="hasans"> 只看有参考答案</label>
     <label class="chk"><input type="checkbox" id="flow"> 含流程题（自我介绍/反问/薪资）</label>
   </div>
   <div class="stat" id="stat"></div>
@@ -169,26 +180,28 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));function opt(id, key){ const vals=[...new Set(DATA.map(d=>d[key]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"zh"));
   const el=$(id); el.innerHTML='<option value="">'+el.options[0].textContent+'</option>'+vals.map(v=>`<option>${esc(v)}</option>`).join(''); }
 function draw(){
-  const kw=$('q').value.trim().toLowerCase(), co=$('co').value, job=$('job').value, round=$('round').value, sort=$('sort').value, newonly=$('newonly').checked, showFlow=$('flow').checked;
+  const kw=$('q').value.trim().toLowerCase(), co=$('co').value, job=$('job').value, round=$('round').value, sort=$('sort').value, newonly=$('newonly').checked, hasans=$('hasans').checked, showFlow=$('flow').checked;
   let rows=DATA.filter(d=>{
     if(!showFlow && d.kind==='flow') return false;
     if(co && d.co!==co) return false;
     if(job && d.job!==job) return false;
     if(round && d.round!==round) return false;
     if(newonly && d.sim>=0.9) return false;
+    if(hasans && !d.hasans) return false;
     if(kw){ const t=(d.q+' '+d.co+' '+d.job+' '+d.round+' '+d.t).toLowerCase(); if(!t.includes(kw)) return false; }
     return true;
   });
   if(sort==='n') rows.sort((a,b)=>b.n-a.n||b.sim-a.sim);
   else if(sort==='sim') rows.sort((a,b)=>b.sim-a.sim||b.n-a.n);
   else rows.sort((a,b)=>a.q.localeCompare(b.q,'zh'));
-  $('stat').textContent = `共 ${rows.length} 道题面（库内 ${DATA.length} 道，来源 ${new Set(DATA.map(d=>d.url)).size} 篇面经帖）`;
+  const na=DATA.filter(d=>d.hasans).length;
+  $('stat').textContent = `共 ${rows.length} 道题面（其中有参考答案 ${na} 道；库内 ${DATA.length} 道，来源 ${new Set(DATA.map(d=>d.url)).size} 篇面经帖）`;
   ROWS = rows; SHOWN = Math.min(PAGE, rows.length); paint();
 }
 function cardHtml(d, idx){
   const inner = d.refid ? `<a class="mini" data-card="${esc(d.refid)}" data-idx="${idx}" href="bank.html?v=__VER__&q=${esc(d.refid)}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
                       : (d.sim>=0.9 && d.ref ? `<span class="tag nt" title="${esc(d.ref)}">库里已有相似题</span>` : `<span class="tag nt">库里暂无</span>`);
-  return `<article class="card"><p class="q">${esc(d.q)}</p>${d.hasans?`<details class="ans" data-q="${esc(d.q)}"><summary>参考答案（模型整理 · 非面经原文）</summary><div class="txt">点开加载参考答案…</div></details>`:''}<div class="meta">
+  return `<article class="card"><p class="q">${esc(d.q)}</p>${d.hasans?`<details class="ans" data-q="${esc(d.q)}"><summary>参考答案（模型整理 · 非面经原文）<button class="copybtn" data-copy="${esc(d.q)}">复制</button></summary><div class="txt">点开加载参考答案…</div></details>`:''}<div class="meta">
       <span class="tag">出现 ${d.n} 次</span>
       ${d.sim?`<span class="tag">${d.sim>=0.9?'已覆盖':'相似 '+d.sim.toFixed(2)}</span>`:''}
       ${d.co?`<span class="tag co">${esc(d.co)}</span>`:''}
@@ -217,7 +230,7 @@ document.addEventListener('click', e => {
   if (e.target && e.target.id === 'more') { SHOWN = Math.min(SHOWN + PAGE, ROWS.length); paint(); }
 });
 
-['q','co','job','round','sort','newonly','flow'].forEach(id=>$(id).addEventListener('input',draw));
+['q','co','job','round','sort','newonly','hasans','flow'].forEach(id=>$(id).addEventListener('input',draw));
 $('theme').onclick=()=>{ const d=document.documentElement.getAttribute('data-theme')==='dark';
   document.documentElement.setAttribute('data-theme', d?'light':'dark');
   localStorage.setItem('exp_theme', d?'light':'dark'); $('theme').textContent = d?'🌙 深色':'☀️ 浅色'; };
@@ -228,6 +241,12 @@ function loadAns(cb){ if(_ansReady){cb();return;} if(window.EXP_ANS){_ansReady=t
   sc.onload=()=>{_ansReady=true;_ansLoading=false;cb();};
   sc.onerror=()=>{_ansLoading=false;};
   document.head.appendChild(sc); }
+document.addEventListener('click',e=>{ const b=e.target.closest('.copybtn'); if(!b) return;
+  e.preventDefault(); e.stopPropagation(); const q=b.getAttribute('data-copy');
+  loadAns(()=>{ const t=(window.EXP_ANS||{})[q]; if(!t) return;
+    const done=()=>{b.textContent='已复制';setTimeout(()=>{b.textContent='复制';},1200);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,done);}else done(); }); });
+document.addEventListener('keydown',e=>{ if(e.key==='/' && document.activeElement!==$('q')){e.preventDefault();$('q').focus();} else if(e.key==='Escape' && document.activeElement===$('q')){ $('q').value=''; $('q').blur(); draw(); } });
 document.addEventListener('toggle',e=>{ const d=e.target;
   if(!d||!d.classList||!d.classList.contains('ans')||!d.open) return;
   const q=d.getAttribute('data-q'); const box=d.querySelector('.txt');
