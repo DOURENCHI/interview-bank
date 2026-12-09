@@ -60,7 +60,7 @@ input[type=search]{flex:1 1 240px;min-width:180px}
 input[type=search]:focus,select:focus{border-color:var(--blue)}
 #mod[multiple]{display:none}
 .modchips{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 100%;margin-top:6px}
-@media (max-width:700px){.modchips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch}.modchips .mchip{flex:0 0 auto}}
+@media (max-width:700px){.modchips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(to right,#000 88%,transparent 100%);-webkit-mask-image:linear-gradient(to right,#000 88%,transparent 100%)}.modchips .mchip{flex:0 0 auto}}
 .mchip{font:13px/1.1 inherit;color:var(--tx);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 11px;cursor:pointer}
 .mchip b{font-weight:600;opacity:.55;margin-left:2px}
 .mchip:hover{border-color:var(--blue)}
