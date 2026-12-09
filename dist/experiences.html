@@ -92,7 +92,7 @@ function draw(){
   ROWS = rows; SHOWN = Math.min(PAGE, rows.length); paint();
 }
 function cardHtml(d, idx){
-  const inner = d.refid ? `<a class="mini" data-card="${esc(d.refid)}" data-idx="${idx}" href="bank.html?v=1796787973&q=${esc(d.refid)}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
+  const inner = d.refid ? `<a class="mini" data-card="${esc(d.refid)}" data-idx="${idx}" href="bank.html?v=1796789216&q=${esc(d.refid)}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
                       : (d.sim>=0.9 && d.ref ? `<span class="tag nt" title="${esc(d.ref)}">库里已有相似题</span>` : `<span class="tag nt">库里暂无</span>`);
   return `<article class="card"><p class="q">${esc(d.q)}</p>${d.hasans?`<details class="ans" data-q="${esc(d.q)}"><summary>参考答案（模型整理 · 非面经原文）</summary><div class="txt">点开加载参考答案…</div></details>`:''}<div class="meta">
       <span class="tag">出现 ${d.n} 次</span>
@@ -130,7 +130,7 @@ $('theme').onclick=()=>{ const d=document.documentElement.getAttribute('data-the
 let _ansLoading=false,_ansReady=false;
 function loadAns(cb){ if(_ansReady){cb();return;} if(window.EXP_ANS){_ansReady=true;cb();return;}
   if(_ansLoading){setTimeout(()=>loadAns(cb),150);return;} _ansLoading=true;
-  const sc=document.createElement('script'); sc.src='exp-answers.js?v=1796787973';
+  const sc=document.createElement('script'); sc.src='exp-answers.js?v=1796789216';
   sc.onload=()=>{_ansReady=true;_ansLoading=false;cb();};
   sc.onerror=()=>{_ansLoading=false;};
   document.head.appendChild(sc); }

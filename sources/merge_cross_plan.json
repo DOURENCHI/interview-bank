@@ -1,0 +1,671 @@
+[
+ {
+  "title": "以下说法正确的是（）？",
+  "ids": [
+   "Q-0864",
+   "Q-23183",
+   "Q-20256"
+  ],
+  "mods": [
+   "cpp",
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "cpp": 13,
+   "hardware": 21,
+   "mech_auto": 4
+  },
+  "owner": "hardware",
+  "top": 21,
+  "second": 13
+ },
+ {
+  "title": "以下叙述中正确的是（）？",
+  "ids": [
+   "Q-0882",
+   "Q-13135"
+  ],
+  "mods": [
+   "cpp",
+   "cs_basics"
+  ],
+  "sc": {
+   "cpp": 1,
+   "cs_basics": 34
+  },
+  "owner": "cs_basics",
+  "top": 34,
+  "second": 1
+ },
+ {
+  "title": "下列说法中正确的是？",
+  "ids": [
+   "Q-0949",
+   "Q-22445"
+  ],
+  "mods": [
+   "cpp",
+   "hardware"
+  ],
+  "sc": {
+   "cpp": 28,
+   "hardware": 11
+  },
+  "owner": "cpp",
+  "top": 28,
+  "second": 11
+ },
+ {
+  "title": "下列选项中属于面向对象程序设计语言特征的是（）？",
+  "ids": [
+   "Q-16298",
+   "Q-24555"
+  ],
+  "mods": [
+   "cpp",
+   "hardware"
+  ],
+  "sc": {
+   "cpp": 14,
+   "hardware": 7
+  },
+  "owner": "cpp",
+  "top": 14,
+  "second": 7
+ },
+ {
+  "title": "32位系统中，C 语言的长整型数值在计算机中占用的字节个数是()？",
+  "ids": [
+   "Q-16351",
+   "Q-10297"
+  ],
+  "mods": [
+   "cpp",
+   "cs_basics"
+  ],
+  "sc": {
+   "cpp": 0,
+   "cs_basics": 3
+  },
+  "owner": "cs_basics",
+  "top": 3,
+  "second": 0
+ },
+ {
+  "title": "下列说法正确的是？",
+  "ids": [
+   "Q-16517",
+   "Q-6357"
+  ],
+  "mods": [
+   "cpp",
+   "hardware"
+  ],
+  "sc": {
+   "cpp": 5,
+   "hardware": 0
+  },
+  "owner": "cpp",
+  "top": 5,
+  "second": 0
+ },
+ {
+  "title": "volatile类型在以下哪些情况下需要使用?（）？",
+  "ids": [
+   "Q-16568",
+   "Q-24552"
+  ],
+  "mods": [
+   "cpp",
+   "hardware"
+  ],
+  "sc": {
+   "cpp": 0,
+   "hardware": 10
+  },
+  "owner": "hardware",
+  "top": 10,
+  "second": 0
+ },
+ {
+  "title": "若处理器有32位地址，则它的虚拟地址空间为（）字节？",
+  "ids": [
+   "Q-12205",
+   "Q-24390"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 4,
+   "hardware": 0
+  },
+  "owner": "cs_basics",
+  "top": 4,
+  "second": 0
+ },
+ {
+  "title": "下列关于总线的说法中正确的是( )？",
+  "ids": [
+   "Q-12311",
+   "Q-24385"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 3,
+   "hardware": 4
+  },
+  "owner": "hardware",
+  "top": 4,
+  "second": 3
+ },
+ {
+  "title": "有n个进程共享一个临界资源，使用信号量机制实现资源的访问互斥，信号量的最小？",
+  "ids": [
+   "Q-12354",
+   "Q-24551"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 9,
+   "hardware": 0
+  },
+  "owner": "cs_basics",
+  "top": 9,
+  "second": 0
+ },
+ {
+  "title": "广域网覆盖的地方范围从几十公里到几千公里，它的通信子网主要使用（ ）.<br？",
+  "ids": [
+   "Q-12485",
+   "Q-24264"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 6,
+   "hardware": 0
+  },
+  "owner": "cs_basics",
+  "top": 6,
+  "second": 0
+ },
+ {
+  "title": "决定局域网特性的主要技术要素有：传输介质、网络拓扑结构和介质访问控制方法，其中最为重要的是（）？",
+  "ids": [
+   "Q-12507",
+   "Q-20602"
+  ],
+  "mods": [
+   "cs_basics",
+   "mech_auto"
+  ],
+  "sc": {
+   "cs_basics": 3,
+   "mech_auto": 4
+  },
+  "owner": "mech_auto",
+  "top": 4,
+  "second": 3
+ },
+ {
+  "title": "在规定的电源电压和温湿度范围内，450MHZ系统的发射频率误差不得超过多少 ， 900MHZ系 统的发射频率误差不得超过 多少？",
+  "ids": [
+   "Q-12526",
+   "Q-24150"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 1,
+   "hardware": 10
+  },
+  "owner": "hardware",
+  "top": 10,
+  "second": 1
+ },
+ {
+  "title": "可以在两个 LAN 之间选择最佳路由的网络连接设备是（ ）？",
+  "ids": [
+   "Q-12612",
+   "Q-24277"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 3,
+   "hardware": 1
+  },
+  "owner": "cs_basics",
+  "top": 3,
+  "second": 1
+ },
+ {
+  "title": "在一个信噪比为63:1、带宽为8kHz的信道上传输某个二进制信号，请问其最？",
+  "ids": [
+   "Q-12664",
+   "Q-24206"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 1,
+   "hardware": 0
+  },
+  "owner": null,
+  "top": 1,
+  "second": 0
+ },
+ {
+  "title": "如下描述正确的是（）？",
+  "ids": [
+   "Q-12665",
+   "Q-24221"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 1,
+   "hardware": 0
+  },
+  "owner": null,
+  "top": 1,
+  "second": 0
+ },
+ {
+  "title": "下列交换技术中，（ ）的传输迟延最小？",
+  "ids": [
+   "Q-12690",
+   "Q-24151"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 1,
+   "hardware": 0
+  },
+  "owner": null,
+  "top": 1,
+  "second": 0
+ },
+ {
+  "title": "企业 Intranet 要与 Internet 互联，必需的互联设备是（ ）？",
+  "ids": [
+   "Q-12867",
+   "Q-24245"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 1,
+   "hardware": 8
+  },
+  "owner": "hardware",
+  "top": 8,
+  "second": 1
+ },
+ {
+  "title": "OSI七层模型中,物理层，数据链路层，网络层，传输层的单位是什么（）？",
+  "ids": [
+   "Q-12915",
+   "Q-24171"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 8,
+   "hardware": 3
+  },
+  "owner": "cs_basics",
+  "top": 8,
+  "second": 3
+ },
+ {
+  "title": "中继器、以太网交换机、路由器分别工作于OSI模型的哪些层次上（）？",
+  "ids": [
+   "Q-12940",
+   "Q-24596"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 5,
+   "hardware": 7
+  },
+  "owner": "hardware",
+  "top": 7,
+  "second": 5
+ },
+ {
+  "title": "在不同的网络之间实现分组的存储和转发，并在网络层提供协议转换是( )&nb？",
+  "ids": [
+   "Q-13009",
+   "Q-24546"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 3,
+   "hardware": 0
+  },
+  "owner": "cs_basics",
+  "top": 3,
+  "second": 0
+ },
+ {
+  "title": "TCP/IP是一组( )？",
+  "ids": [
+   "Q-13102",
+   "Q-24193"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 11,
+   "hardware": 7
+  },
+  "owner": "cs_basics",
+  "top": 11,
+  "second": 7
+ },
+ {
+  "title": "下面关于Linux中的内存映射的说法错误的是？",
+  "ids": [
+   "Q-9844",
+   "Q-26227"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 24,
+   "hardware": 0
+  },
+  "owner": "cs_basics",
+  "top": 24,
+  "second": 0
+ },
+ {
+  "title": "依赖硬件的数据传送方式是( )？",
+  "ids": [
+   "Q-9855",
+   "Q-24389"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 1,
+   "hardware": 15
+  },
+  "owner": "hardware",
+  "top": 15,
+  "second": 1
+ },
+ {
+  "title": "PV操作与信号量处理有关，（）表示通过，（）表示释放？",
+  "ids": [
+   "Q-9909",
+   "Q-24553"
+  ],
+  "mods": [
+   "cs_basics",
+   "hardware"
+  ],
+  "sc": {
+   "cs_basics": 10,
+   "hardware": 0
+  },
+  "owner": "cs_basics",
+  "top": 10,
+  "second": 0
+ },
+ {
+  "title": "某AC-DC前端PFC电路的传导EMI测试显示共模噪声在高频段超标。最有效？",
+  "ids": [
+   "Q-22983",
+   "Q-20423"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 24,
+   "mech_auto": 4
+  },
+  "owner": "hardware",
+  "top": 24,
+  "second": 4
+ },
+ {
+  "title": "关于断态电压临界上升率 与通态电流临界上升率的内容，下列说法正确的是？",
+  "ids": [
+   "Q-22984",
+   "Q-20414"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 0,
+   "mech_auto": 4
+  },
+  "owner": "mech_auto",
+  "top": 4,
+  "second": 0
+ },
+ {
+  "title": "以下说法错误的是（）？",
+  "ids": [
+   "Q-22993",
+   "Q-20300"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 16,
+   "mech_auto": 24
+  },
+  "owner": "mech_auto",
+  "top": 24,
+  "second": 16
+ },
+ {
+  "title": "电力电子装置的传导电磁干扰（EMI）主要通过以下哪种路径传播？",
+  "ids": [
+   "Q-22999",
+   "Q-20393"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 20,
+   "mech_auto": 4
+  },
+  "owner": "hardware",
+  "top": 20,
+  "second": 4
+ },
+ {
+  "title": "以下关于GTO门极可关断晶闸管说法错误的是（）？",
+  "ids": [
+   "Q-23010",
+   "Q-20398"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 6,
+   "mech_auto": 4
+  },
+  "owner": "hardware",
+  "top": 6,
+  "second": 4
+ },
+ {
+  "title": "某电动汽车电机控制器的IGBT模块采用液冷散热，在设计时发现散热片与模块之？",
+  "ids": [
+   "Q-23013",
+   "Q-20435"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 0,
+   "mech_auto": 8
+  },
+  "owner": "mech_auto",
+  "top": 8,
+  "second": 0
+ },
+ {
+  "title": "某功率器件耗散功率为5 W，RθJC=1 ℃/W，RθCS=0.5 ℃/W？",
+  "ids": [
+   "Q-23024",
+   "Q-20413"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 0,
+   "mech_auto": 4
+  },
+  "owner": "mech_auto",
+  "top": 4,
+  "second": 0
+ },
+ {
+  "title": "反激式（Flyback）变换器中使用的变压器通常需要开一个气隙，其主要作用是？",
+  "ids": [
+   "Q-23030",
+   "Q-20426"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 0,
+   "mech_auto": 4
+  },
+  "owner": "mech_auto",
+  "top": 4,
+  "second": 0
+ },
+ {
+  "title": "关于单相全波，下列说法错误的是（）？",
+  "ids": [
+   "Q-23035",
+   "Q-20425"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 1,
+   "mech_auto": 7
+  },
+  "owner": "mech_auto",
+  "top": 7,
+  "second": 1
+ },
+ {
+  "title": "有两堆材料需要搬运。工人先搬了第一堆材料的一半，然后分出3/5的人手去搬第？",
+  "ids": [
+   "Q-24210",
+   "Q-20597"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 0,
+   "mech_auto": 11
+  },
+  "owner": "mech_auto",
+  "top": 11,
+  "second": 0
+ },
+ {
+  "title": "下列关于8051单片机的结构与功能，说法不正确的是（）？",
+  "ids": [
+   "Q-6393",
+   "Q-20604"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 0,
+   "mech_auto": 4
+  },
+  "owner": "mech_auto",
+  "top": 4,
+  "second": 0
+ },
+ {
+  "title": "一个完整的实际电路，由哪些基本部分组成？",
+  "ids": [
+   "Q-6422",
+   "Q-20644"
+  ],
+  "mods": [
+   "hardware",
+   "mech_auto"
+  ],
+  "sc": {
+   "hardware": 5,
+   "mech_auto": 8
+  },
+  "owner": "mech_auto",
+  "top": 8,
+  "second": 5
+ }
+]
