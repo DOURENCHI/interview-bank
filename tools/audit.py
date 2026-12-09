@@ -40,8 +40,22 @@ def dup_scan(qs, threshold=0.80):
     快速路径（V2.20 提速）：df≥2 bigram 二值矩阵 + 分块 BLAS 矩阵乘得共享计数
     （1792 题 ~0.5s，旧 O(n²) frozenset 版 ~11s），宽松阈值取候选后用同一
     精确公式复核，输出与旧版完全一致；numpy 不可用/异常时回退逐对交集。"""
-    items = [(q["id"], q["title"], bigrams(q["title"] + " " + q.get("plain", "")[:600]))
-             for q in qs]
+    def _norm(t):
+        # 牛客题干常带「题目来源于XX论坛」前缀，去掉后再比标题，否则同一道题会被算成不同题
+        t = re.sub(r"^题目来源于\S*?论坛\s*", "", t or "")
+        return re.sub(r"[\s？?（）()：:，,。.、'\"“”‘’…—\-]+", "", t).lower()
+
+    items = []
+    skipped_pending = 0
+    for q in qs:
+        plain = q.get("plain", "") or ""
+        # 待补充骨架卡没有真实正文，两两比对只会命中同一套骨架（实测占可疑对的大头）
+        if plain.count("待补充") >= 2:
+            skipped_pending += 1
+            continue
+        items.append((q["id"], q["title"], bigrams(_norm(q["title"]) + " " + plain[:600])))
+    if skipped_pending:
+        print(f"[audit] 跳过待补充骨架卡 {skipped_pending} 张（不参与相似比对）", file=sys.stderr)
     n = len(items)
     cand = None
     try:
@@ -131,7 +145,8 @@ def main() -> int:
     # ---- 3. 重复/相似 ----
     A("## 3. 相似/重复题扫描\n")
     pairs = dup_scan(qs)
-    A(f"可疑对 **{len(pairs)}** 组（阈值：dice≥0.80，标题+正文前 600 字字符 bigram）。TOP20：\n")
+    A(f"可疑对 **{len(pairs)}** 组（阈值：dice≥0.80，标题+正文前 600 字字符 bigram；"
+      "已跳过待补充骨架卡，标题去掉「题目来源于…论坛」前缀）。TOP20：\n")
     A("| 相似度 | 题A | 题B |")
     A("|---|---|---|")
     for s, ia, ta, ib, tb in pairs[:20]:
