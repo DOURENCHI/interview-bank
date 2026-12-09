@@ -192,6 +192,14 @@ def norm(s: str) -> str:
     return re.sub(r"[\s\W]+", "", clean(s))
 
 
+def dedupe_key(title: str) -> str:
+    """去重键：先去掉「判断：」类前缀，再取 18 字规范化窗口。
+    有的卷标题被截断成「……这句话是...」，同一个题在两张卡里前缀一致但 24 字窗口
+    会被前缀差异顶偏，因此固定去掉前缀后取更短的窗口。"""
+    t = re.sub(r"^\s*判断\s*[:：]?", "", clean(title))
+    return norm(t)[:18]
+
+
 def topic_of(text: str, rules) -> str:
     low = text.lower()
     for name, keys in rules:
@@ -322,7 +330,7 @@ def main() -> int:
         txt = p.read_text(encoding="utf-8")
         t = re.search(r"^title:\s*(.+)$", txt, re.M)
         if t:
-            existing.add(norm(t.group(1))[:24])
+            existing.add(dedupe_key(t.group(1)))
 
     picked: list[dict] = []
     per_topic: dict[str, int] = {}
@@ -335,7 +343,9 @@ def main() -> int:
             continue
         if "<img" in (r.get("title") or "") + (r.get("content") or ""):
             continue
-        key = norm(r["title"])[:24]
+        if re.search(r"根据上述材料|资料分析|以下说法(不)?正确|下列说法正确|同比|环比", clean(r["title"])):
+            continue  # 行测/资料分析混进技术卷，不算专业题
+        key = dedupe_key(r["title"])
         if key in existing:
             continue
         topic = a.topic or (topic_of(clean(r["title"]) + " " + clean(r.get("content") or "") + " " + clean(r["analysis"])[:500], cfg["topics"]) or cfg["fallback"])
@@ -345,6 +355,7 @@ def main() -> int:
         existing.add(key)
         per_topic[topic] = per_topic.get(topic, 0) + 1
         picked.append(r)
+        existing.add(key)  # 同一次导入里也要互相去重，否则同一道题会出现两张新卡
         if len(picked) >= a.limit:
             break
 
