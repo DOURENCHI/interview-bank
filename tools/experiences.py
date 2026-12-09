@@ -141,6 +141,13 @@ html[data-theme=dark] .ans .txt{color:#cbd5e1;background:rgba(125,211,252,.08)}
 .hnav a:hover{color:var(--fg);border-color:var(--accent)}
 .copybtn{margin-left:8px;font:11.5px inherit;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:6px;padding:1px 8px;cursor:pointer}
 .copybtn:hover{color:var(--fg);border-color:var(--acc)}
+#coagg{margin:8px 0}
+#coagg summary{cursor:pointer;font-size:13px;color:var(--muted)}
+.cogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:8px;margin:10px 0}
+.cobtn{display:flex;justify-content:space-between;gap:6px;font:13px inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);cursor:pointer}
+.cobtn.on{border-color:var(--acc);background:var(--chip)}
+.cobtn i{color:var(--muted);font-style:normal;font-size:12px}
+.cobtn em{color:var(--acc);font-style:normal;font-size:11px}
 @media(max-width:700px){
   .wrap{padding:10px 10px 70px}
   input[type=search]{min-width:0;flex:1 1 100%}
@@ -170,6 +177,7 @@ html[data-theme=dark] .ans .txt{color:#cbd5e1;background:rgba(125,211,252,.08)}
     <label class="chk"><input type="checkbox" id="hasans"> 只看有参考答案</label>
     <label class="chk"><input type="checkbox" id="flow"> 含流程题（自我介绍/反问/薪资）</label>
   </div>
+  <details id="coagg"></details>
   <div class="stat" id="stat"></div>
   <div id="list"></div>
 </div>
@@ -179,11 +187,21 @@ const DATA = __DATA__;
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));function opt(id, key){ const vals=[...new Set(DATA.map(d=>d[key]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"zh"));
   const el=$(id); el.innerHTML='<option value="">'+el.options[0].textContent+'</option>'+vals.map(v=>`<option>${esc(v)}</option>`).join(''); }
+let CO_ON='';
+function coAgg(){
+  const m=new Map();
+  DATA.forEach(d=>{ String(d.co||'').split(/[\/、,，]/).map(x=>x.trim()).filter(Boolean).forEach(c=>{
+    const o=m.get(c)||{n:0,a:0}; o.n++; if(d.hasans)o.a++; m.set(c,o); }); });
+  const arr=[...m.entries()].sort((a,b)=>b[1].n-a[1].n);
+  $('coagg').innerHTML=`<summary>🏢 按公司看（${arr.length} 家，点公司名筛选）</summary><div class="cogrid">`+
+    arr.slice(0,80).map(([c,o])=>`<button class="cobtn" data-co="${esc(c)}">${esc(c)} <i>${o.n}</i>${o.a?`<em>${o.a} 答案`+'</em>':''}</button>`).join('')+`</div>`;
+}
 function draw(){
   const kw=$('q').value.trim().toLowerCase(), co=$('co').value, job=$('job').value, round=$('round').value, sort=$('sort').value, newonly=$('newonly').checked, hasans=$('hasans').checked, showFlow=$('flow').checked;
   let rows=DATA.filter(d=>{
     if(!showFlow && d.kind==='flow') return false;
     if(co && d.co!==co) return false;
+    if(CO_ON && !String(d.co||'').includes(CO_ON)) return false;
     if(job && d.job!==job) return false;
     if(round && d.round!==round) return false;
     if(newonly && d.sim>=0.9) return false;
@@ -241,6 +259,8 @@ function loadAns(cb){ if(_ansReady){cb();return;} if(window.EXP_ANS){_ansReady=t
   sc.onload=()=>{_ansReady=true;_ansLoading=false;cb();};
   sc.onerror=()=>{_ansLoading=false;};
   document.head.appendChild(sc); }
+document.addEventListener('click',e=>{ const cb=e.target.closest('.cobtn'); if(cb){ const c=cb.dataset.co; CO_ON=(CO_ON===c?'':c);
+  document.querySelectorAll('.cobtn').forEach(x=>x.classList.toggle('on', x.dataset.co===CO_ON)); draw(); return; } });
 document.addEventListener('click',e=>{ const b=e.target.closest('.copybtn'); if(!b) return;
   e.preventDefault(); e.stopPropagation(); const q=b.getAttribute('data-copy');
   loadAns(()=>{ const t=(window.EXP_ANS||{})[q]; if(!t) return;
@@ -255,7 +275,7 @@ document.addEventListener('toggle',e=>{ const d=e.target;
   loadAns(()=>{ box.textContent=(window.EXP_ANS||{})[q]||'（暂无参考答案）'; box.dataset.filled='1'; });
 },true);
 const t0=localStorage.getItem('exp_theme'); if(t0!=='light'){document.documentElement.setAttribute('data-theme','dark');$('theme').textContent='☀️ 浅色';}
-opt('co','co');opt('job','job');opt('round','round');draw();
+opt('co','co');opt('job','job');opt('round','round');coAgg();draw();
 </script><div class="modal" id="cardmodal"><div class="mbox" id="cardbox"></div></div>
 <script>
 const CARDS = __CARDS__;

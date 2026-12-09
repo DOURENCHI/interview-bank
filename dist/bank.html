@@ -1524,7 +1524,14 @@ td,.rnum,.qstat b,.pbarw{font-variant-numeric:tabular-nums}
       <span id="m_conf"></span>
       <button class="mini" id="m_close">退出</button></div>
     <div id="m_setup">
-      <div class="mrow">题源：<b id="m_src"></b></div>
+      <div class="mrow">题源：<b id="m_src"></b> ｜ 抽题范围：
+        <select id="m_pool">
+          <option value="cur" selected>当前筛选结果</option>
+          <option value="wrong">错题本</option>
+          <option value="weak">薄弱题（自评≤待熟悉）</option>
+          <option value="all">全部题库</option>
+        </select>
+      </div>
       <div class="mrow">题数：
         <select id="m_n"><option>5</option><option selected>10</option><option>15</option></select>
         ／ 每题限时：
@@ -2939,14 +2946,24 @@ $('prof').addEventListener('input', () => {
   $('m_quick').addEventListener('click', openMock);
 });
 
+function mockPool(){
+  const mode = ($('m_pool') || {value: 'cur'}).value || 'cur';
+  if (mode === 'wrong') return DATA.filter(q => wrong.has(q.id));
+  if (mode === 'weak') return DATA.filter(q => { const r = review[q.id]; return r && r.g <= 2; });
+  if (mode === 'all') return DATA.filter(q => q.status !== 'indexed');
+  return LASTHIT;
+}
+const MOCK_POOL_NAME = {cur: '当前筛选结果', wrong: '错题本', weak: '薄弱题', all: '全部题库'};
 function openMock(){
   const prof = PROF_BY_ID[$('prof').value];
+  const src = mockPool();
   // 面试官不会问"这段代码输出什么"——读程序自测题默认排除，仅当池为空才兜底
-  const real = LASTHIT.filter(q => q.qtype !== 'coding');
+  const real = src.filter(q => q.qtype !== 'coding');
   const pool = real.length ? real
-    : (LASTHIT.length ? LASTHIT : DATA.filter(q => q.status !== 'indexed'));
-  $('m_ov_src') && 0;
-  $('m_src').textContent = (prof ? `岗位模板「${prof.name}」` : '当前筛选结果') + `，池 ${pool.length} 题`;
+    : (src.length ? src : DATA.filter(q => q.status !== 'indexed'));
+  const mode = ($('m_pool') || {value: 'cur'}).value || 'cur';
+  $('m_src').textContent = (prof ? `岗位模板「${prof.name}」 · ` : '')
+    + `${MOCK_POOL_NAME[mode] || ''}，池 ${pool.length} 题`;
   $('m_conf').textContent = '';
   $('m_setup').style.display = 'block';
   $('m_run').style.display = 'none';
@@ -2957,6 +2974,7 @@ function openMock(){
   MOCK.branchPool = null;
 }
 $('mock').addEventListener('click', openMock);
+$('m_pool').addEventListener('change', () => openMock());
 $('m_close').addEventListener('click', () => {
   clearInterval(MOCK.timer); MOCK.live = false; $('mockov').style.display = 'none';
   MOCK.mode = null; MOCK.branchPool = null;
@@ -3130,12 +3148,15 @@ function gradeMock(v){
   const q0 = MOCK.list[MOCK.i];
   if (isMainCard(q0)) markMain(q0.id);
   setGrade(q0.id, v);
+  // 错题联动：自评「待熟悉/完全不会」→ 自动进错题本；「已掌握」→ 移出错题本
+  if (v <= 2) wrong.add(q0.id); else wrong.delete(q0.id);
+  saveWrong();
   MOCK.graded.push(v);
   nextQ();
 }
 document.querySelectorAll('#m_run .gbtn').forEach(b =>
   b.addEventListener('click', () => gradeMock(+b.dataset.v)));
-$('m_skip').addEventListener('click', () => { MOCK.graded.push(1); nextQ(); });
+$('m_skip').addEventListener('click', () => { wrong.add(MOCK.list[MOCK.i].id); saveWrong(); MOCK.graded.push(1); nextQ(); });
 $('m_prev').addEventListener('click', () => prevQ());
 function prevQ(){
   if (MOCK.i <= 0) return;
