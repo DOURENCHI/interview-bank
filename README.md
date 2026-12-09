@@ -170,6 +170,11 @@ python tools/ui_test.py                  # Edge/Playwright 全视图回归
 - **投递决策中心（V2.1）**：「💼 岗位」顶部按 `资格 → 相关度 → 证据/掌握` 把收藏岗位分成
   **优先投递 / 持续关注 / 仅供学习 / 不符合** 四类，点卡片筛列表；下面还有**五大岗位族**的
   「在招 / 高相关 / 我的覆盖 / 我的掌握」对比，直接看出该主攻哪一族。
+- **投递记录与漏斗**（`applications.json` + `tools/applications.py`）：网页本身只给决策建议，真正投了谁要自己记账。
+  用命令行记：`python tools/applications.py add --company 华为 --role 嵌入式软件 --channel 官网`；
+  改状态：`update --id 1 --status interview --note "一面 12-12"`；看漏斗：`stats`（投递→进筛选→面试→录用转化率 + 渠道分布）；
+  批量录入：先 `template` 生成 `sources/applications_template.csv`，用 Excel 填完再 `import --csv ...`。
+  状态只有六个：`applied / screening / interview / offer / rejected / withdrawn`。
 - **训练闭环**：「📈 分析」给 7 天均值变化、P0 掌握率、连续两次低分、**跨 7 天复测通过率**、卡点模块；
   点「生成今日训练」按 到期 P0 → 未自测 P0 → 连续低分 → 薄弱 抽 12 题。
 - **项目证据链**：「📈 分析」里 6 个项目 × 技能栈 × 代码/指标/测试/文档四类证据，仓库没填就标「证据不完整」。
