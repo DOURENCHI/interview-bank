@@ -2,96 +2,108 @@
  "profile": [],
  "works": [
   {
+   "aweme_id": "7713850144541674787",
+   "desc": "#嵌入式 #单片机 #STM32 #物联网 #嵌入式学习资料",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/d6bb20b1747f4d0c976743af095c62c5~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=Nsf48o3goT6jM3WM2DPTi1oIIvY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101732FCDCD2C84267F6282B47"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/d6bb20b1747f4d0c976743af095c62c5~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=A3%2FWMlr8AEvTVbc6h7PMrRAJ4p8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101732FCDCD2C84267F6282B47",
+   "create_time": 1796020703,
+   "date": "2026-11-30",
+   "url": "https://www.douyin.com/note/7713850144541674787"
+  },
+  {
    "aweme_id": "7712380242232429851",
    "desc": "嵌入式这行人和人的差距比人和狗的差距都大。这个差距不是慢慢熬出来的，是你还没入行，做的几个决定就已经定好了的为什么这么说呢？因为嵌入式这行，起步的那几个选择特别关键。你选什么方向学、第一份工作去哪、项目做到什么程度，这几个决定做对了，后面就",
    "type": "note",
    "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/ac6d7cf4b0a6499ea17291f4e34d4902~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=X9kBSyA33B8dlpijofKT2KqDv2k%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=2026120415063403494F371A620EE1146E"
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/ac6d7cf4b0a6499ea17291f4e34d4902~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=ZFd3ff4qTxOsYdP5%2FPDYRD9yP1g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101732FCDCD2C84267F6282B47"
    ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/ac6d7cf4b0a6499ea17291f4e34d4902~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=DS4egqiWb%2B0OtMZ6TkIjAV9NhTQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=2026120415063403494F371A620EE1146E",
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/ac6d7cf4b0a6499ea17291f4e34d4902~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=WXdWNmjaXCfObJf1Wom9I7%2B9rvg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101732FCDCD2C84267F6282B47",
    "create_time": 1795678475,
    "date": "2026-11-26",
    "url": "https://www.douyin.com/note/7712380242232429851"
   },
   {
-   "aweme_id": "7715023116262962922",
+   "aweme_id": "7717073264389127050",
    "desc": "",
-   "type": "video",
+   "type": "note",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7715023116262962922"
+   "url": "https://www.douyin.com/note/7717073264389127050"
   },
   {
-   "aweme_id": "7622947601318835122",
+   "aweme_id": "7581441307047939365",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7622947601318835122"
+   "url": "https://www.douyin.com/video/7581441307047939365"
   },
   {
-   "aweme_id": "7225030776398630200",
+   "aweme_id": "7393338604388355337",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7225030776398630200"
+   "url": "https://www.douyin.com/video/7393338604388355337"
   },
   {
-   "aweme_id": "7216140397750373667",
+   "aweme_id": "7394781555488607526",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7216140397750373667"
+   "url": "https://www.douyin.com/video/7394781555488607526"
   },
   {
-   "aweme_id": "7478221659405651215",
+   "aweme_id": "7558685803623238952",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7478221659405651215"
+   "url": "https://www.douyin.com/video/7558685803623238952"
   },
   {
-   "aweme_id": "7449709565207170362",
+   "aweme_id": "7508131173818699066",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7449709565207170362"
+   "url": "https://www.douyin.com/video/7508131173818699066"
   },
   {
-   "aweme_id": "7168845695753981192",
+   "aweme_id": "7110202929272868109",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7168845695753981192"
+   "url": "https://www.douyin.com/video/7110202929272868109"
   },
   {
-   "aweme_id": "7307463390610443570",
+   "aweme_id": "7515086785903414567",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7307463390610443570"
+   "url": "https://www.douyin.com/video/7515086785903414567"
   }
  ]
 }

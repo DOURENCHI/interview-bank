@@ -1,0 +1,7011 @@
+[
+ {
+  "title": "如何处理计数器溢出？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1857",
+    "计数器溢出"
+   ],
+   [
+    "Q-22404",
+    "计数器溢出"
+   ]
+  ],
+  "conf": 0.828,
+  "img": "_cache\\douyin_imgs\\7714701018576014715\\01.jpg",
+  "aweme_id": "7714701018576014715",
+  "url": "https://www.douyin.com/note/7714701018576014715",
+  "desc": "STM32不用中断，如何实现微秒级延时？#STM32 #SysTick #微秒延时 #毫秒延时 #嵌入式开发",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "毫秒延时怎么实现",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.825,
+  "img": "_cache\\douyin_imgs\\7714701018576014715\\02.jpg",
+  "aweme_id": "7714701018576014715",
+  "url": "https://www.douyin.com/note/7714701018576014715",
+  "desc": "STM32不用中断，如何实现微秒级延时？#STM32 #SysTick #微秒延时 #毫秒延时 #嵌入式开发",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "原理完全相同",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-13129",
+    "完全相同"
+   ],
+   [
+    "Q-20522",
+    "完全相同"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.825,
+  "img": "_cache\\douyin_imgs\\7714701018576014715\\02.jpg",
+  "aweme_id": "7714701018576014715",
+  "url": "https://www.douyin.com/note/7714701018576014715",
+  "desc": "STM32不用中断，如何实现微秒级延时？#STM32 #SysTick #微秒延时 #毫秒延时 #嵌入式开发",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "18:01 18:011551字ARMCC5和ARMCC6到底有什么区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1630",
+    "18"
+   ],
+   [
+    "Q-1636",
+    "18"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.821,
+  "img": "_cache\\douyin_imgs\\7714274215252137082\\01.jpg",
+  "aweme_id": "7714274215252137082",
+  "url": "https://www.douyin.com/note/7714274215252137082",
+  "desc": "ARMCC5和ARMCC6，选错有多坑？#STM32 #Keil #ARMCC5 #ARMCC6 #嵌入式开发",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "它们有什么区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.821,
+  "img": "_cache\\douyin_imgs\\7714274215252137082\\01.jpg",
+  "aweme_id": "7714274215252137082",
+  "url": "https://www.douyin.com/note/7714274215252137082",
+  "desc": "ARMCC5和ARMCC6，选错有多坑？#STM32 #Keil #ARMCC5 #ARMCC6 #嵌入式开发",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "实际项自又该怎么选",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.821,
+  "img": "_cache\\douyin_imgs\\7714274215252137082\\01.jpg",
+  "aweme_id": "7714274215252137082",
+  "url": "https://www.douyin.com/note/7714274215252137082",
+  "desc": "ARMCC5和ARMCC6，选错有多坑？#STM32 #Keil #ARMCC5 #ARMCC6 #嵌入式开发",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "应用场景怎么选",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-21511",
+    "应用"
+   ],
+   [
+    "Q-22188",
+    "应用"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.824,
+  "img": "_cache\\douyin_imgs\\7714274215252137082\\02.jpg",
+  "aweme_id": "7714274215252137082",
+  "url": "https://www.douyin.com/note/7714274215252137082",
+  "desc": "ARMCC5和ARMCC6，选错有多坑？#STM32 #Keil #ARMCC5 #ARMCC6 #嵌入式开发",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "切换注意什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.824,
+  "img": "_cache\\douyin_imgs\\7714274215252137082\\02.jpg",
+  "aweme_id": "7714274215252137082",
+  "url": "https://www.douyin.com/note/7714274215252137082",
+  "desc": "ARMCC5和ARMCC6，选错有多坑？#STM32 #Keil #ARMCC5 #ARMCC6 #嵌入式开发",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "①& HD 17:40 17:391539字STM32的ELF文件到底藏着什么",
+  "points": [],
+  "module": "hardware",
+  "sub": "嵌入式软件",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0131",
+    "40"
+   ],
+   [
+    "Q-0133",
+    "391539字STM32"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.819,
+  "img": "_cache\\douyin_imgs\\7713526735602610426\\01.jpg",
+  "aweme_id": "7713526735602610426",
+  "url": "https://www.douyin.com/note/7713526735602610426",
+  "desc": "STM32的ELF文件，究竟藏着什么秘密。#GCC #STM32 #ELF #嵌入式开发 #程序员",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "ELF是什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-24113",
+    "ELF"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.819,
+  "img": "_cache\\douyin_imgs\\7713526735602610426\\01.jpg",
+  "aweme_id": "7713526735602610426",
+  "url": "https://www.douyin.com/note/7713526735602610426",
+  "desc": "STM32的ELF文件，究竟藏着什么秘密。#GCC #STM32 #ELF #嵌入式开发 #程序员",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "ELF里面有什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.819,
+  "img": "_cache\\douyin_imgs\\7713526735602610426\\01.jpg",
+  "aweme_id": "7713526735602610426",
+  "url": "https://www.douyin.com/note/7713526735602610426",
+  "desc": "STM32的ELF文件，究竟藏着什么秘密。#GCC #STM32 #ELF #嵌入式开发 #程序员",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "ELF和BIN有什么区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-24113",
+    "ELF"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.812,
+  "img": "_cache\\douyin_imgs\\7713526735602610426\\02.jpg",
+  "aweme_id": "7713526735602610426",
+  "url": "https://www.douyin.com/note/7713526735602610426",
+  "desc": "STM32的ELF文件，究竟藏着什么秘密。#GCC #STM32 #ELF #嵌入式开发 #程序员",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "怎么查看ELF",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.812,
+  "img": "_cache\\douyin_imgs\\7713526735602610426\\02.jpg",
+  "aweme_id": "7713526735602610426",
+  "url": "https://www.douyin.com/note/7713526735602610426",
+  "desc": "STM32的ELF文件，究竟藏着什么秘密。#GCC #STM32 #ELF #嵌入式开发 #程序员",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "l HD 17:35 17:33423字STM32为什么Debug正常",
+  "points": [],
+  "module": "hardware",
+  "sub": "嵌入式软件",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0133",
+    "33423字STM32"
+   ],
+   [
+    "Q-0613",
+    "Debug正常"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.835,
+  "img": "_cache\\douyin_imgs\\7713154634576048826\\01.jpg",
+  "aweme_id": "7713154634576048826",
+  "url": "https://www.douyin.com/note/7713154634576048826",
+  "desc": "STM32一开优化程序就跑飞。#STM32 #Keil #编译优化 #C语言 #嵌入式开发",
+  "date": "2026-11-28"
+ },
+ {
+  "title": "这到底是为什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0776",
+    "到底"
+   ],
+   [
+    "Q-2616",
+    "到底"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.835,
+  "img": "_cache\\douyin_imgs\\7713154634576048826\\01.jpg",
+  "aweme_id": "7713154634576048826",
+  "url": "https://www.douyin.com/note/7713154634576048826",
+  "desc": "STM32一开优化程序就跑飞。#STM32 #Keil #编译优化 #C语言 #嵌入式开发",
+  "date": "2026-11-28"
+ },
+ {
+  "title": "两根线分别干什么？时钟线，由调试器提供，SWCLK: SWDIO：双向数据线，负责传输请求和返回",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0602",
+    "返回"
+   ],
+   [
+    "Q-0664",
+    "返回"
+   ]
+  ],
+  "conf": 0.806,
+  "img": "_cache\\douyin_imgs\\7712778975927851898\\01.jpg",
+  "aweme_id": "7712778975927851898",
+  "url": "https://www.douyin.com/note/7712778975927851898",
+  "desc": "STM32只用两根线，怎么实现程序下载？#STM32 #SWD协议#ARM架构 #嵌入式开发 #单片机",
+  "date": "2026-11-27"
+ },
+ {
+  "title": "SWD如何传输数据?一次正常的数据读写主要分为三个阶段：调试器发送8位请求包，包含",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-2327",
+    "阶段"
+   ],
+   [
+    "Q-22062",
+    "阶段"
+   ]
+  ],
+  "conf": 0.806,
+  "img": "_cache\\douyin_imgs\\7712778975927851898\\01.jpg",
+  "aweme_id": "7712778975927851898",
+  "url": "https://www.douyin.com/note/7712778975927851898",
+  "desc": "STM32只用两根线，怎么实现程序下载？#STM32 #SWD协议#ARM架构 #嵌入式开发 #单片机",
+  "date": "2026-11-27"
+ },
+ {
+  "title": "SWD如何实现程序下载",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.841,
+  "img": "_cache\\douyin_imgs\\7712778975927851898\\02.jpg",
+  "aweme_id": "7712778975927851898",
+  "url": "https://www.douyin.com/note/7712778975927851898",
+  "desc": "STM32只用两根线，怎么实现程序下载？#STM32 #SWD协议#ARM架构 #嵌入式开发 #单片机",
+  "date": "2026-11-27"
+ },
+ {
+  "title": "如何保证正常STM32的PA13默认是SWDIO",
+  "points": [],
+  "module": "hardware",
+  "sub": "嵌入式软件",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0133",
+    "保证正常STM32"
+   ],
+   [
+    "Q-4157",
+    "保证正常STM32"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.834,
+  "img": "_cache\\douyin_imgs\\7712413370577835429\\01.jpg",
+  "aweme_id": "7712413370577835429",
+  "url": "https://www.douyin.com/note/7712413370577835429",
+  "desc": "STM32释放SWD引脚后，如何正常烧录。#STM32 #SWDIO #SWCLK #GPIO复用 #嵌入式开发",
+  "date": "2026-11-26"
+ },
+ {
+  "title": "应该怎么处理",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0953",
+    "应该"
+   ],
+   [
+    "Q-16536",
+    "应该"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.834,
+  "img": "_cache\\douyin_imgs\\7712413370577835429\\01.jpg",
+  "aweme_id": "7712413370577835429",
+  "url": "https://www.douyin.com/note/7712413370577835429",
+  "desc": "STM32释放SWD引脚后，如何正常烧录。#STM32 #SWDIO #SWCLK #GPIO复用 #嵌入式开发",
+  "date": "2026-11-26"
+ },
+ {
+  "title": "后续如何重新下载",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.818,
+  "img": "_cache\\douyin_imgs\\7712413370577835429\\02.jpg",
+  "aweme_id": "7712413370577835429",
+  "url": "https://www.douyin.com/note/7712413370577835429",
+  "desc": "STM32释放SWD引脚后，如何正常烧录。#STM32 #SWDIO #SWCLK #GPIO复用 #嵌入式开发",
+  "date": "2026-11-26"
+ },
+ {
+  "title": "配置定时器为什么需要定时器？大为正弦波的输出频率取决于采样速度。定时器按照固定周期触发DAC，保证采样间隔均匀。",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-22702",
+    "定时器按照固定周期触发DAC"
+   ],
+   [
+    "Q-22948",
+    "输出频率取决于采样速度"
+   ]
+  ],
+  "conf": 0.819,
+  "img": "_cache\\douyin_imgs\\7711671908495950693\\02.jpg",
+  "aweme_id": "7711671908495950693",
+  "url": "https://www.douyin.com/note/7711671908495950693",
+  "desc": "STM32如何生成连续正弦波？#STM32 #DAC #定时器 #正弦波 #嵌入式开发",
+  "date": "2026-11-24"
+ },
+ {
+  "title": "到底有什么区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.823,
+  "img": "_cache\\douyin_imgs\\7711313268002761209\\01.jpg",
+  "aweme_id": "7711313268002761209",
+  "url": "https://www.douyin.com/note/7711313268002761209",
+  "desc": "Keil生成的HEX和BIN，有什么区别。#STM32 #Keil #嵌入式开发 #单片机 #固件烧录",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "它个们有什么区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.823,
+  "img": "_cache\\douyin_imgs\\7711313268002761209\\01.jpg",
+  "aweme_id": "7711313268002761209",
+  "url": "https://www.douyin.com/note/7711313268002761209",
+  "desc": "Keil生成的HEX和BIN，有什么区别。#STM32 #Keil #嵌入式开发 #单片机 #固件烧录",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "&?il HD 17:46 17:451558字为\"0x08000000\"数据记录还包含数据长度、实际数据和校验",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0132",
+    "数据/校验"
+   ],
+   [
+    "Q-0169",
+    "数据"
+   ]
+  ],
+  "conf": 0.832,
+  "img": "_cache\\douyin_imgs\\7711313268002761209\\02.jpg",
+  "aweme_id": "7711313268002761209",
+  "url": "https://www.douyin.com/note/7711313268002761209",
+  "desc": "Keil生成的HEX和BIN，有什么区别。#STM32 #Keil #嵌入式开发 #单片机 #固件烧录",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "&il HD 18:05 17:58483字STM32产品如何实现真正的低功耗",
+  "points": [],
+  "module": "hardware",
+  "sub": "嵌入式软件",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0133",
+    "58483字STM32产品"
+   ],
+   [
+    "Q-1619",
+    "05"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.832,
+  "img": "_cache\\douyin_imgs\\7710935328248544970\\01.jpg",
+  "aweme_id": "7710935328248544970",
+  "url": "https://www.douyin.com/note/7710935328248544970",
+  "desc": "STM32产品如何实现真正的低功耗。#STM32 #嵌入式开发 #低功耗设计 #单片机 #物联网",
+  "date": "2026-11-22"
+ },
+ {
+  "title": "工程上怎么设计",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0800",
+    "工程上"
+   ],
+   [
+    "Q-3605",
+    "工程上"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.832,
+  "img": "_cache\\douyin_imgs\\7710935328248544970\\01.jpg",
+  "aweme_id": "7710935328248544970",
+  "url": "https://www.douyin.com/note/7710935328248544970",
+  "desc": "STM32产品如何实现真正的低功耗。#STM32 #嵌入式开发 #低功耗设计 #单片机 #物联网",
+  "date": "2026-11-22"
+ },
+ {
+  "title": "因此栈底地址为\"0x2001FC00\"为什么要确定边界",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0152",
+    "因此栈底地址为\"0x2001FC00"
+   ],
+   [
+    "Q-23219",
+    "因此栈底地址为\"0x2001FC00"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.821,
+  "img": "_cache\\douyin_imgs\\7710396082471533945\\01.jpg",
+  "aweme_id": "7710396082471533945",
+  "url": "https://www.douyin.com/note/7710396082471533945",
+  "desc": "STM32栈溢出前，你能发现吗？#STM32 #嵌入式开发 #单片机 #C语言 #栈溢出",
+  "date": "2026-11-21"
+ },
+ {
+  "title": "因为它保存主栈当前的位为什么读取MSP",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-26070",
+    "因为"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.821,
+  "img": "_cache\\douyin_imgs\\7710396082471533945\\01.jpg",
+  "aweme_id": "7710396082471533945",
+  "url": "https://www.douyin.com/note/7710396082471533945",
+  "desc": "STM32栈溢出前，你能发现吗？#STM32 #嵌入式开发 #单片机 #C语言 #栈溢出",
+  "date": "2026-11-21"
+ },
+ {
+  "title": "17:25 17:221475字为什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1629",
+    "17"
+   ],
+   [
+    "Q-1635",
+    "17"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.83,
+  "img": "_cache\\douyin_imgs\\7710189731099866725\\02.jpg",
+  "aweme_id": "7710189731099866725",
+  "url": "https://www.douyin.com/note/7710189731099866725",
+  "desc": "GPS数据这么多，怎样筛出真正有效的定位。#STM32 #NMEA0183 #嵌入式开发 #单片机 #GPS模块",
+  "date": "2026-11-20"
+ },
+ {
+  "title": "再设置读指针和写因为接收数据和处理数据为什么要这样设计",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0132",
+    "数据"
+   ],
+   [
+    "Q-0169",
+    "数据"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.823,
+  "img": "_cache\\douyin_imgs\\7709808034408100081\\01.jpg",
+  "aweme_id": "7709808034408100081",
+  "url": "https://www.douyin.com/note/7709808034408100081",
+  "desc": "STM32串口连续收数据，为什么会丢包？#STM32 #串口通信 #环形缓冲区 #DMA #嵌入式开发",
+  "date": "2026-11-19"
+ },
+ {
+  "title": "①&il HD 17:16 17:151430字为什么这样设计",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1628",
+    "16"
+   ],
+   [
+    "Q-1629",
+    "17"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.805,
+  "img": "_cache\\douyin_imgs\\7709438451545081551\\02.jpg",
+  "aweme_id": "7709438451545081551",
+  "url": "https://www.douyin.com/note/7709438451545081551",
+  "desc": "一套STM32固件，如何适配多块Pcb.#STM32 #嵌入式开发 #硬件版本管理 #PCB设计  #单片机",
+  "date": "2026-11-18"
+ },
+ {
+  "title": "ADC误为什么使用范围判断",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0133",
+    "ADC误"
+   ],
+   [
+    "Q-21807",
+    "ADC误"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.805,
+  "img": "_cache\\douyin_imgs\\7709438451545081551\\02.jpg",
+  "aweme_id": "7709438451545081551",
+  "url": "https://www.douyin.com/note/7709438451545081551",
+  "desc": "一套STM32固件，如何适配多块Pcb.#STM32 #嵌入式开发 #硬件版本管理 #PCB设计  #单片机",
+  "date": "2026-11-18"
+ },
+ {
+  "title": "为什么捕获两次",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.819,
+  "img": "_cache\\douyin_imgs\\7709068073282318454\\01.jpg",
+  "aweme_id": "7709068073282318454",
+  "url": "https://www.douyin.com/note/7709068073282318454",
+  "desc": "STM32如何精准解码未知方波频率？#STM32 #方波频率 #定时器输入捕获 #滑动平均滤波 #嵌入式开发",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "为什么还要滤波",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.825,
+  "img": "_cache\\douyin_imgs\\7709068073282318454\\02.jpg",
+  "aweme_id": "7709068073282318454",
+  "url": "https://www.douyin.com/note/7709068073282318454",
+  "desc": "STM32如何精准解码未知方波频率？#STM32 #方波频率 #定时器输入捕获 #滑动平均滤波 #嵌入式开发",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "到底应该怎么写",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.816,
+  "img": "_cache\\douyin_imgs\\7708718589180897722\\01.jpg",
+  "aweme_id": "7708718589180897722",
+  "url": "https://www.douyin.com/note/7708718589180897722",
+  "desc": "不用定时器，STM32也能解码编码器！#STM32 #编码器 #四倍频解码 #外部中断 #嵌入式开发",
+  "date": "2026-11-16"
+ },
+ {
+  "title": "端侧AI还值得入吗",
+  "points": [],
+  "module": "deploy",
+  "sub": "部署工程化",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7713916173314691786\\01.jpg",
+  "aweme_id": "7713916173314691786",
+  "url": "https://www.douyin.com/note/7713916173314691786",
+  "desc": "端侧AI还值得入吗？看这三个信号。最近后台被问爆同一句话：端侧AI还能火多久，现在进去是不是接盘。\n我不打算回你一句\"前景很好\"——这话不值钱，也不负责任。\n我把判断这行的三个信号摊开讲，你看完可以自己判断，也可以拿这套方法去判断任何方向。",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "我更想把我判断这件事的方法摊开讲给你一一看哪些信号",
+  "points": [],
+  "module": "cpp",
+  "sub": "系统与进程",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1120",
+    "信号"
+   ],
+   [
+    "Q-0750",
+    "信号"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7713916173314691786\\01.jpg",
+  "aweme_id": "7713916173314691786",
+  "url": "https://www.douyin.com/note/7713916173314691786",
+  "desc": "端侧AI还值得入吗？看这三个信号。最近后台被问爆同一句话：端侧AI还能火多久，现在进去是不是接盘。\n我不打算回你一句\"前景很好\"——这话不值钱，也不负责任。\n我把判断这行的三个信号摊开讲，你看完可以自己判断，也可以拿这套方法去判断任何方向。",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "注意这两句的区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-23302",
+    "注意"
+   ],
+   [
+    "Q-4420",
+    "注意"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7713916173314691786\\01.jpg",
+  "aweme_id": "7713916173314691786",
+  "url": "https://www.douyin.com/note/7713916173314691786",
+  "desc": "端侧AI还值得入吗？看这三个信号。最近后台被问爆同一句话：端侧AI还能火多久，现在进去是不是接盘。\n我不打算回你一句\"前景很好\"——这话不值钱，也不负责任。\n我把判断这行的三个信号摊开讲，你看完可以自己判断，也可以拿这套方法去判断任何方向。",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "为什么补不上来",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.888,
+  "img": "_cache\\douyin_imgs\\7713916173314691786\\02.jpg",
+  "aweme_id": "7713916173314691786",
+  "url": "https://www.douyin.com/note/7713916173314691786",
+  "desc": "端侧AI还值得入吗？看这三个信号。最近后台被问爆同一句话：端侧AI还能火多久，现在进去是不是接盘。\n我不打算回你一句\"前景很好\"——这话不值钱，也不负责任。\n我把判断这行的三个信号摊开讲，你看完可以自己判断，也可以拿这套方法去判断任何方向。",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "补不上的才有溢价看头部公司在招什么人",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.886,
+  "img": "_cache\\douyin_imgs\\7713916173314691786\\03.jpg",
+  "aweme_id": "7713916173314691786",
+  "url": "https://www.douyin.com/note/7713916173314691786",
+  "desc": "端侧AI还值得入吗？看这三个信号。最近后台被问爆同一句话：端侧AI还能火多久，现在进去是不是接盘。\n我不打算回你一句\"前景很好\"——这话不值钱，也不负责任。\n我把判断这行的三个信号摊开讲，你看完可以自己判断，也可以拿这套方法去判断任何方向。",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "别再到处刷\"前景怎么样了",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.886,
+  "img": "_cache\\douyin_imgs\\7713916173314691786\\03.jpg",
+  "aweme_id": "7713916173314691786",
+  "url": "https://www.douyin.com/note/7713916173314691786",
+  "desc": "端侧AI还值得入吗？看这三个信号。最近后台被问爆同一句话：端侧AI还能火多久，现在进去是不是接盘。\n我不打算回你一句\"前景很好\"——这话不值钱，也不负责任。\n我把判断这行的三个信号摊开讲，你看完可以自己判断，也可以拿这套方法去判断任何方向。",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "对照自己缺什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.886,
+  "img": "_cache\\douyin_imgs\\7713916173314691786\\03.jpg",
+  "aweme_id": "7713916173314691786",
+  "url": "https://www.douyin.com/note/7713916173314691786",
+  "desc": "端侧AI还值得入吗？看这三个信号。最近后台被问爆同一句话：端侧AI还能火多久，现在进去是不是接盘。\n我不打算回你一句\"前景很好\"——这话不值钱，也不负责任。\n我把判断这行的三个信号摊开讲，你看完可以自己判断，也可以拿这套方法去判断任何方向。",
+  "date": "2026-11-30"
+ },
+ {
+  "title": "你的Harness有哪些模块？分别做什么？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0626",
+    "分别做"
+   ],
+   [
+    "Q-0808",
+    "模块"
+   ]
+  ],
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\01.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "为什么自己从零开发，而不用现有框架？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6113",
+    "而不用现有框架"
+   ]
+  ],
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\01.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "记忆模块的效果提升是怎么评测出来的？长期知识是怎么设计的？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0803",
+    "记忆模块"
+   ]
+  ],
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\01.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "长期记忆、短期记忆分别用什么形式存储？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1033",
+    "长期记忆"
+   ],
+   [
+    "Q-18406",
+    "长期记忆"
+   ]
+  ],
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\01.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "了解其他框架或产品（如ClaudeCode）的记忆是怎么做的吗？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0618",
+    "如ClaudeCode"
+   ],
+   [
+    "Q-0803",
+    "记忆"
+   ]
+  ],
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\01.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "了解 Agent 评测case 吗（包含输入输出、预期行为、需要的证据和评分规则）？透明，为什么不用？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0133",
+    "不用"
+   ],
+   [
+    "Q-0163",
+    "不用"
+   ]
+  ],
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\01.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "上下文压缩会不会破坏Agent的执行？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0769",
+    "上下文压缩会不会破坏Agent"
+   ],
+   [
+    "Q-0630",
+    "上下文压缩会不会破坏Agent"
+   ]
+  ],
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\01.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "压缩时怎么判断哪些信息需要保留？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0172",
+    "信息"
+   ],
+   [
+    "Q-0701",
+    "判断"
+   ]
+  ],
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\01.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "了解主流产品的上下文压缩宿机制吗？你的方案和它们有什么区别？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0801",
+    "上下文压缩宿"
+   ],
+   [
+    "Q-21674",
+    "上下文压缩宿"
+   ]
+  ],
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\01.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "有大量车辆质量问题记录调不制冷的问题变多了，能不能帮我找到相关案例，并辅助生成问题描述？“这个Agent怎么设计?",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent"
+   ],
+   [
+    "Q-0807",
+    "描述"
+   ]
+  ],
+  "conf": 0.856,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\02.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "数据查询之前的那一步要做什么？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "conf": 0.856,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\02.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Agent什么时候该调用工具？什么时候该停止？什么时候需要人工确认？",
+  "points": [],
+  "module": "agent",
+  "sub": "工具与协议",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent"
+   ],
+   [
+    "Q-0811",
+    "人工确认"
+   ]
+  ],
+  "conf": 0.856,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\02.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "temperature设为0能完全复现输出吗？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18018",
+    "temperature设为0能完全复"
+   ],
+   [
+    "Q-4667",
+    "temperature设为0能完全复"
+   ]
+  ],
+  "conf": 0.856,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\02.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "RAG中切块是越大越好吗？",
+  "points": [],
+  "module": "agent",
+  "sub": "RAG与检索",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18202",
+    "RAG中切块是越大越好"
+   ],
+   [
+    "Q-18220",
+    "RAG中切块是越大越好"
+   ]
+  ],
+  "conf": 0.856,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\02.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "关系型数据库和Redis分别适合存什么数据？",
+  "points": [],
+  "module": "backend",
+  "sub": "Redis与缓存",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0132",
+    "数据"
+   ],
+   [
+    "Q-0169",
+    "数据"
+   ]
+  ],
+  "conf": 0.856,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\02.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "为什么Agent不能简单地无限增加上下文？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent不能简单地无限增加上下文"
+   ],
+   [
+    "Q-21674",
+    "Agent不能简单地无限增加上下文"
+   ]
+  ],
+  "conf": 0.856,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\02.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Function Calling和MCP有什么区别?",
+  "points": [],
+  "module": "agent",
+  "sub": "工具与协议",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0869",
+    "Function"
+   ],
+   [
+    "Q-1014",
+    "Calling/Function/M"
+   ]
+  ],
+  "conf": 0.856,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\02.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Java篇说一下什么是面向对象",
+  "points": [],
+  "module": "backend",
+  "sub": "后端基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0920",
+    "面向对象"
+   ],
+   [
+    "Q-16003",
+    "面向对象"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.88,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\03.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "引用拷贝你知道有哪些线程安全的集合",
+  "points": [],
+  "module": "cpp",
+  "sub": "并发",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0669",
+    "线程安全"
+   ],
+   [
+    "Q-1213",
+    "线程安全"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.88,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\03.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "JUC篇说一下JUC里有哪些类",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\04.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "线程池常见参数有哪些",
+  "points": [],
+  "module": "cpp",
+  "sub": "并发",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1135",
+    "线程池"
+   ],
+   [
+    "Q-1136",
+    "线程池"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\04.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "阻塞队列有哪些",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\04.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "拒绝策略有哪些",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-5650",
+    "拒绝策略"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\04.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "说一下ThreadLocal的原理",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1064",
+    "说一下ThreadLocal"
+   ],
+   [
+    "Q-4263",
+    "说一下ThreadLocal"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\04.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "MySQL篇讲一下MySQL的索引实现事务的隔离级别有哪些",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4151",
+    "MySQL篇讲一下MySQL"
+   ],
+   [
+    "Q-6195",
+    "MySQL篇讲一下MySQL"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.872,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\05.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "什么是数据库事务",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-5611",
+    "数据库事务"
+   ],
+   [
+    "Q-12426",
+    "数据库事务"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.872,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\05.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "讲一讲MVCC实现原理redolog",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-16791",
+    "redolog"
+   ],
+   [
+    "Q-1887",
+    "redolog"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.872,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\05.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "MySQL的锁类型有哪些",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-22725",
+    "MySQL"
+   ],
+   [
+    "Q-6343",
+    "MySQL"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.872,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\05.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何合理设计联合索引",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-5692",
+    "联合索引"
+   ],
+   [
+    "Q-13273",
+    "联合索引"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.872,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\05.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "什么情况索引会失效",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.872,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\05.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "AB走索引吗",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.872,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\05.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "BC走索引吗",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.872,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\05.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "BAC走索引吗",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.872,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\05.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "AorB走索引吗",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.872,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\05.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "说一下b+树与b树的区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.872,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\05.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "介绍一下RedisIO多路复用模型什么是缓存击穿",
+  "points": [],
+  "module": "backend",
+  "sub": "Redis与缓存",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1536",
+    "RedisIO多路复用模型"
+   ],
+   [
+    "Q-1537",
+    "RedisIO多路复用模型"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.878,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\06.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Redis采用单线程为什么还这么快",
+  "points": [],
+  "module": "backend",
+  "sub": "Redis与缓存",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1536",
+    "Redis采用单线程"
+   ],
+   [
+    "Q-1537",
+    "Redis采用单线程"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.878,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\06.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "MySQL与Redis如何保证双写一致性",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0799",
+    "保证双写一致性"
+   ],
+   [
+    "Q-1536",
+    "Redis"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.878,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\06.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如果要删除这个大key该怎么办",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0611",
+    "大key该"
+   ],
+   [
+    "Q-16791",
+    "大key该"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.878,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\06.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "说一下Redis中Zset的底层实现使用过Redisson吗",
+  "points": [],
+  "module": "backend",
+  "sub": "Redis与缓存",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0748",
+    "底层"
+   ],
+   [
+    "Q-1143",
+    "底层"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.878,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\06.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "HTTP2内网优势是什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "网络编程",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1142",
+    "HTTP2内网优势"
+   ],
+   [
+    "Q-12588",
+    "HTTP2内网优势"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\07.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "作用及实现原理说一下页面置换算法说一下分页存储与分段存储的区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "系统与进程",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-10150",
+    "分段存储"
+   ],
+   [
+    "Q-9846",
+    "分段存储"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "段页式存储的原理agent篇说说什么是agent",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6654",
+    "agent"
+   ],
+   [
+    "Q-6655",
+    "agent/agent篇"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "agent 的基础框架是什么",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6654",
+    "agent"
+   ],
+   [
+    "Q-6655",
+    "agent"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Tools是什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18404",
+    "Tools"
+   ],
+   [
+    "Q-18418",
+    "Tools"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "agent记忆压缩通常有哪些方法",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6655",
+    "agent记忆压缩通常"
+   ],
+   [
+    "Q-6657",
+    "agent记忆压缩通常"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Agent三者之间有什么区别与联系",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent三者之间有"
+   ],
+   [
+    "Q-0810",
+    "联系"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "agent 的推理模式有哪些",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6654",
+    "agent"
+   ],
+   [
+    "Q-6655",
+    "agent"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "ToT等模式有什么区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18653",
+    "ToT等模式有"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何解决大模型在Agent任务中的幻觉和失控问题",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "解决大模型在Agent任务中"
+   ],
+   [
+    "Q-18009",
+    "解决大模型在Agent任务中"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Agent的记忆是如何设计的",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent"
+   ],
+   [
+    "Q-0803",
+    "记忆"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "短期记忆和长期记忆有什么区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18406",
+    "短期记忆"
+   ],
+   [
+    "Q-4993",
+    "短期记忆"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Agent的Planning有哪些常见方式",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent"
+   ],
+   [
+    "Q-18260",
+    "Agent"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何避免Agent陷入死循环",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "避免Agent陷入死循环"
+   ],
+   [
+    "Q-1877",
+    "避免Agent陷入死循环"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "Agent如何选择调用哪个",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent"
+   ],
+   [
+    "Q-18260",
+    "Agent"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "系统如何保证可靠性",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0822",
+    "系统"
+   ],
+   [
+    "Q-0823",
+    "系统"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何管理超长的对话历史",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0839",
+    "话历史"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何保证LLM调用的稳定性",
+  "points": [],
+  "module": "cv_pytorch",
+  "sub": "大模型与推理",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-21561",
+    "稳定性"
+   ],
+   [
+    "Q-21778",
+    "稳定性"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何设计异步响应架构",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何做调试和追踪",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何评估一个 Agent 系统的效果",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent"
+   ],
+   [
+    "Q-0822",
+    "系统"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何保证Agent的可靠性",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "保证Agent"
+   ],
+   [
+    "Q-26429",
+    "可靠性"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.889,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\08.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "RAG系统完整处理流程是什么",
+  "points": [],
+  "module": "agent",
+  "sub": "RAG与检索",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18202",
+    "RAG系统完整"
+   ],
+   [
+    "Q-18220",
+    "RAG系统完整"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "问题如何拆解",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "大模型负责什么",
+  "points": [],
+  "module": "cv_pytorch",
+  "sub": "大模型与推理",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4696",
+    "大模型负责"
+   ],
+   [
+    "Q-4708",
+    "大模型负责"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "RAG是怎么存文档的",
+  "points": [],
+  "module": "agent",
+  "sub": "RAG与检索",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18192",
+    "RAG"
+   ],
+   [
+    "Q-18193",
+    "RAG"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "HNSW核心区别是什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18242",
+    "HNSW"
+   ],
+   [
+    "Q-18355",
+    "HNSW"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "说说什么是向量数据库",
+  "points": [],
+  "module": "agent",
+  "sub": "RAG与检索",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18200",
+    "量数据库"
+   ],
+   [
+    "Q-18227",
+    "量数据库"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "该如何选择呢",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0189",
+    "选择"
+   ],
+   [
+    "Q-0823",
+    "选择"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "意图定向检索和全局向量检索的区别是什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6627",
+    "全局向量检索"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "说说向量检索和关键词检索的区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18224",
+    "量检索"
+   ],
+   [
+    "Q-18271",
+    "量检索"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "说说什么是多路召回",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何避免RAG系统中大模型的幻觉",
+  "points": [],
+  "module": "agent",
+  "sub": "RAG与检索",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-22124",
+    "避免RAG系统中大模型"
+   ],
+   [
+    "Q-22196",
+    "避免RAG系统中大模型"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何量化你的RAG效果",
+  "points": [],
+  "module": "agent",
+  "sub": "RAG与检索",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18202",
+    "RAG效果"
+   ],
+   [
+    "Q-18220",
+    "RAG效果"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "系统如何处理冲突",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0822",
+    "系统"
+   ],
+   [
+    "Q-0823",
+    "系统"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "应该如何排查和优化",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0674",
+    "排查"
+   ],
+   [
+    "Q-0805",
+    "排查"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "如何评估RAG的输出是来自知识库证据",
+  "points": [],
+  "module": "agent",
+  "sub": "RAG与检索",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18202",
+    "评估RAG"
+   ],
+   [
+    "Q-18220",
+    "评估RAG"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "说说什么是MCP",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1014",
+    "MCP"
+   ],
+   [
+    "Q-1031",
+    "MCP"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "说说什么是Skill",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4633",
+    "Skill"
+   ],
+   [
+    "Q-4638",
+    "Skill"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "说说Skills与MCP的区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1014",
+    "MCP"
+   ],
+   [
+    "Q-1031",
+    "MCP"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "MCP这三个的区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1014",
+    "MCP"
+   ],
+   [
+    "Q-1031",
+    "MCP"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "说说WebSocket和SSE的区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "网络编程",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4803",
+    "SSE"
+   ],
+   [
+    "Q-5693",
+    "SSE"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.877,
+  "img": "_cache\\douyin_imgs\\7714604376278448305\\09.jpg",
+  "aweme_id": "7714604376278448305",
+  "url": "https://www.douyin.com/note/7714604376278448305",
+  "desc": "蔚来Agent研发一面。这是蔚来日常实习的一面 总体面试难度适中 无手撕 主要是拷打项目 多复习复习项目和高频八股就差不多啦 场景题也不是很难 博主自己有整理高频八股笔记 需要八股文档的话直接丝我哈 无偿分享的 有什么不懂的地方都可以丝我 ",
+  "date": "2026-12-02"
+ },
+ {
+  "title": "你在自学Java的过程当中有没有遇到什么困难？",
+  "points": [],
+  "module": "backend",
+  "sub": "后端基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4243",
+    "当中有没有遇到"
+   ],
+   [
+    "Q-18425",
+    "困难"
+   ]
+  ],
+  "conf": 0.816,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\01.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "缓存和MySQL的数据一致性怎么保证？",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0177",
+    "保证"
+   ],
+   [
+    "Q-0797",
+    "保证"
+   ]
+  ],
+  "conf": 0.816,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\01.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "除了Cacheaside策略之外，还有什么写入策略？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0720",
+    "除了Cacheaside策略之外"
+   ],
+   [
+    "Q-1124",
+    "除了Cacheaside策略之外"
+   ]
+  ],
+  "conf": 0.816,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\01.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "Redis实现原子性预扣减的时候你的数据结构怎么设计的？",
+  "points": [],
+  "module": "backend",
+  "sub": "Redis与缓存",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1536",
+    "Redis"
+   ],
+   [
+    "Q-1537",
+    "Redis"
+   ]
+  ],
+  "conf": 0.816,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\01.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "你还了解哪些相关的中间件？技术原理上对比一下优缺点和区别？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-21505",
+    "技术"
+   ],
+   [
+    "Q-22082",
+    "技术"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "Session 和 Cookie 的区别是什么?怎么决定它是单例的还是什么？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0722",
+    "决定"
+   ],
+   [
+    "Q-0765",
+    "决定"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "你还有用到哪些设计模式？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-26487",
+    "模式"
+   ],
+   [
+    "Q-24615",
+    "模式"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "事务注解这块有什么需要注意的？",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-23302",
+    "注意"
+   ],
+   [
+    "Q-4420",
+    "注意"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "在定义bean 的时候有哪些需要注意的？多线程下需要注意些什么？",
+  "points": [],
+  "module": "cpp",
+  "sub": "并发",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1204",
+    "多线程下"
+   ],
+   [
+    "Q-1673",
+    "多线程下"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "讲一下ThreadLocal实现原理",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1064",
+    "讲一下ThreadLocal"
+   ],
+   [
+    "Q-4151",
+    "讲一下ThreadLocal"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "哈希表怎么实现？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1008",
+    "哈希表"
+   ],
+   [
+    "Q-1605",
+    "哈希表"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "你的数据库表都设计了些什么？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-5611",
+    "数据库表都"
+   ],
+   [
+    "Q-5618",
+    "数据库表都"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "表的索引怎么构建？",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4285",
+    "构建"
+   ],
+   [
+    "Q-18331",
+    "索引"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "truncate delete drop 区别?分别应用于哪些场景？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0182",
+    "truncate"
+   ],
+   [
+    "Q-0605",
+    "delete"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "react 和 plan excute replan 的区别?",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18742",
+    "replan"
+   ],
+   [
+    "Q-6601",
+    "plan"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "你在构建知识库的时候遇到的问题是什么？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4102",
+    "遇到"
+   ],
+   [
+    "Q-6602",
+    "你在构建知识库"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "你了解skills 吗?",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0862",
+    "你了解skills"
+   ],
+   [
+    "Q-6191",
+    "你了解skills"
+   ]
+  ],
+  "conf": 0.875,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\02.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "讲一下 HTTP 与 HTTPS 的区别?",
+  "points": [],
+  "module": "cpp",
+  "sub": "网络编程",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0843",
+    "讲一下"
+   ],
+   [
+    "Q-1142",
+    "HTTP/HTTPS"
+   ]
+  ],
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\03.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "了解MCP吗？为什么需要MCP？MCP主要解决什么场景和问题？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0179",
+    "解决"
+   ],
+   [
+    "Q-0647",
+    "解决"
+   ]
+  ],
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\03.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "MCP在Agent的生命周期中什么时候加载、发现并注册工具？",
+  "points": [],
+  "module": "agent",
+  "sub": "工具与协议",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0111",
+    "加载"
+   ],
+   [
+    "Q-0741",
+    "生命周期中"
+   ]
+  ],
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\03.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "MCP、Function Calling、A2A 有什么区别?",
+  "points": [],
+  "module": "agent",
+  "sub": "工具与协议",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0869",
+    "Function"
+   ],
+   [
+    "Q-1014",
+    "A2A/Calling/Functi"
+   ]
+  ],
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\03.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "SSE和WebSocket之间的区别是什么？",
+  "points": [],
+  "module": "cpp",
+  "sub": "网络编程",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4803",
+    "SSE"
+   ],
+   [
+    "Q-5693",
+    "SSE"
+   ]
+  ],
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\03.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "多个知识库怎么路由和合并召回结果？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18240",
+    "知识库"
+   ],
+   [
+    "Q-18340",
+    "知识库"
+   ]
+  ],
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\04.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "多轮追问时，检索Query怎么改写？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18035",
+    "检索Query"
+   ],
+   [
+    "Q-18210",
+    "检索Query"
+   ]
+  ],
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\04.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "RAG怎么做权限过滤？召回后再过滤有什么问题？",
+  "points": [],
+  "module": "agent",
+  "sub": "RAG与检索",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18192",
+    "RAG"
+   ],
+   [
+    "Q-18193",
+    "RAG"
+   ]
+  ],
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\04.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "检索结果超长时怎么压缩宿并保留出处？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18291",
+    "检索结果超长时"
+   ]
+  ],
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\04.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "RAG怎么评测？如何区分召回和生成问题？",
+  "points": [],
+  "module": "agent",
+  "sub": "RAG与检索",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "评测"
+   ],
+   [
+    "Q-16156",
+    "生成"
+   ]
+  ],
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\04.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "Memory删除后怎么同步清理摘要、向量索引和缓存？",
+  "points": [],
+  "module": "backend",
+  "sub": "MySQL",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1103",
+    "缓存"
+   ],
+   [
+    "Q-1850",
+    "缓存"
+   ]
+  ],
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\04.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "怎么防止Agent被外部内容里的提示注入带偏？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "防止Agent被外部"
+   ],
+   [
+    "Q-18391",
+    "防止Agent被外部"
+   ]
+  ],
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\04.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "Agent怎么限制调用次数和执行时长？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent"
+   ],
+   [
+    "Q-18260",
+    "Agent"
+   ]
+  ],
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\04.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "Agent 多步计划怎么校验前后依赖？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent"
+   ],
+   [
+    "Q-18260",
+    "Agent"
+   ]
+  ],
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\04.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "平时怎么用 Al Coding？主要用在哪些开发环节？?",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1565",
+    "用在"
+   ],
+   [
+    "Q-22460",
+    "Coding"
+   ]
+  ],
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\04.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "你平时的Al Coding流程是什么？怎么验证结果？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1053",
+    "你平时"
+   ],
+   [
+    "Q-22460",
+    "Coding"
+   ]
+  ],
+  "conf": 0.884,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\04.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "项目中Redis怎么用的?",
+  "points": [],
+  "module": "backend",
+  "sub": "Redis与缓存",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0798",
+    "项目中Redis"
+   ],
+   [
+    "Q-1536",
+    "项目中Redis"
+   ]
+  ],
+  "conf": 0.817,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\05.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "Canal同步500ms延迟怎么来的？怎么优化？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-24157",
+    "Canal同步500ms延迟"
+   ]
+  ],
+  "conf": 0.817,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\05.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "需要缓存的数据特别大怎么办？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1103",
+    "缓存"
+   ],
+   [
+    "Q-1850",
+    "缓存"
+   ]
+  ],
+  "conf": 0.817,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\05.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "创建订单耗时很长怎么办？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "conf": 0.817,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\05.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "下游接口无法降级怎么办？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "conf": 0.87,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\06.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "synchronized 和 ReentrantLock 的区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-5669",
+    "synchronized"
+   ],
+   [
+    "Q-12348",
+    "ReentrantLock"
+   ]
+  ],
+  "conf": 0.87,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\06.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "synchronized 能锁住 String 和 Long 对象吗?",
+  "points": [],
+  "module": "cpp",
+  "sub": "并发",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1092",
+    "String"
+   ],
+   [
+    "Q-26062",
+    "String"
+   ]
+  ],
+  "conf": 0.87,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\06.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "类加载的过程？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-5676",
+    "类加载"
+   ]
+  ],
+  "conf": 0.87,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\06.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "怎么计算一个对象的大小？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0908",
+    "大小"
+   ],
+   [
+    "Q-16663",
+    "大小"
+   ]
+  ],
+  "conf": 0.87,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\06.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "创建类有几种方法？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "conf": 0.87,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\06.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "怎么设计一个可靠的系统？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0822",
+    "系统"
+   ],
+   [
+    "Q-0823",
+    "系统"
+   ]
+  ],
+  "conf": 0.87,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\06.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "项自里怎么用熔断的，熔断时机和恢复时机",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-13205",
+    "恢复时机"
+   ]
+  ],
+  "conf": 0.87,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\06.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "redo log、undo log、binlog 各自作用?",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0927",
+    "各自"
+   ],
+   [
+    "Q-1520",
+    "各自"
+   ]
+  ],
+  "conf": 0.87,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\06.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "harness有几层，怎么构成的？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-22472",
+    "构成"
+   ],
+   [
+    "Q-4401",
+    "构成"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "你做的harness 和 deepseek harness 有什么区别，优势在哪，为什么做？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0744",
+    "优势在哪"
+   ],
+   [
+    "Q-3104",
+    "优势在哪"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "怎么判断一个任务是否完成？只是人工吗？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1121",
+    "任务"
+   ],
+   [
+    "Q-1136",
+    "任务"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "这个harness系统你用了哪些指标?",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4637",
+    "harness系统你用"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "长程任务是如何恢复的？如何数据一致？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0140",
+    "恢复"
+   ],
+   [
+    "Q-0152",
+    "恢复"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "你这个看着像workflow，agent有什么用?",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4638",
+    "看着像workflow"
+   ],
+   [
+    "Q-6655",
+    "agent有"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "你如何构建一个数据集来测试？怎么测试？观察哪些？怎么判断？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0701",
+    "判断"
+   ],
+   [
+    "Q-0825",
+    "判断"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "如果上线到云端，云端挂掉了，怎么继续任务？怎么状态一致？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6138",
+    "状态一致"
+   ],
+   [
+    "Q-18443",
+    "状态一致"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "具体说说各个阶段的延迟？如何降低延迟？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-2327",
+    "阶段"
+   ],
+   [
+    "Q-22062",
+    "阶段"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "假设系统gps是500，怎么设计agent系统提升到800？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-24157",
+    "假设系统gps是500"
+   ],
+   [
+    "Q-6655",
+    "agent系统提升到800"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "用户不愿意使用你提供的mcp工具，可能有哪些原因?",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-22610",
+    "可能"
+   ],
+   [
+    "Q-26297",
+    "可能"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "你做的是单机系统，假设有多个用户要来访问这个agent系统，应该怎么处理？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0953",
+    "应该"
+   ],
+   [
+    "Q-16536",
+    "应该"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "怎么提高 agent系统的并发数？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6627",
+    "提高"
+   ],
+   [
+    "Q-6655",
+    "agent系统"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "说说你做过的agent业务项目，你是怎么满足客户需求的？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6655",
+    "agent业务项目"
+   ],
+   [
+    "Q-6657",
+    "agent业务项目"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "说说你对agent 常用推理框架的认识？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-26435",
+    "认识"
+   ],
+   [
+    "Q-4361",
+    "认识"
+   ]
+  ],
+  "conf": 0.89,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\07.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "如何创建线程池？线程池常见参数有哪些？",
+  "points": [],
+  "module": "cpp",
+  "sub": "并发",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1135",
+    "创建线程池/线程池"
+   ],
+   [
+    "Q-1136",
+    "线程池"
+   ]
+  ],
+  "conf": 0.832,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\08.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "说一下 HTTP 1.0、1.1、2.0、3.0 的区别",
+  "points": [],
+  "module": "cpp",
+  "sub": "网络编程",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1142",
+    "HTTP"
+   ],
+   [
+    "Q-24192",
+    "HTTP"
+   ]
+  ],
+  "conf": 0.832,
+  "img": "_cache\\douyin_imgs\\7712015750374285233\\08.jpg",
+  "aweme_id": "7712015750374285233",
+  "url": "https://www.douyin.com/note/7712015750374285233",
+  "desc": "后端 + agent 面试高频问题大汇总。到目前为止 自己也面试过上百场面试啦 发现问的问题来来回回就也就那几个 于是自己做一个大汇总 把最高频的问题都整理到了一起 后端和agent都有包含 而且每个问题都是自己用口语化的方式进行回答的 可",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "Redis的底层数据结构是什么？",
+  "points": [],
+  "module": "backend",
+  "sub": "Redis与缓存",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1536",
+    "Redis"
+   ],
+   [
+    "Q-1537",
+    "Redis"
+   ]
+  ],
+  "conf": 0.836,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\01.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "请简单介绍一下AOF和RDB。",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "conf": 0.836,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\01.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "TCP如何保证可靠性？",
+  "points": [],
+  "module": "cpp",
+  "sub": "网络编程",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1518",
+    "TCP"
+   ],
+   [
+    "Q-1519",
+    "TCP"
+   ]
+  ],
+  "conf": 0.836,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\01.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "TCP有哪些重传机制?",
+  "points": [],
+  "module": "cpp",
+  "sub": "网络编程",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1518",
+    "TCP"
+   ],
+   [
+    "Q-1519",
+    "TCP"
+   ]
+  ],
+  "conf": 0.868,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\02.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "如果工具返回的结果非常大，Agent一般如何处理？",
+  "points": [],
+  "module": "agent",
+  "sub": "工具与协议",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent"
+   ],
+   [
+    "Q-18260",
+    "Agent"
+   ]
+  ],
+  "conf": 0.868,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\02.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "如何防止Agent陷入无限循环、反复调用工具？“停止？后，后端会发生哪些事情？请完",
+  "points": [],
+  "module": "agent",
+  "sub": "工具与协议",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1202",
+    "后端会发生"
+   ],
+   [
+    "Q-0630",
+    "防止Agent陷入无限循环"
+   ]
+  ],
+  "conf": 0.868,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\02.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "Agent中断后，具体如何恢复执行？",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent中断后"
+   ],
+   [
+    "Q-18391",
+    "Agent中断后"
+   ]
+  ],
+  "conf": 0.868,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\02.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "MCP和 Skill有什么区别？分别解决什么问题？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0992",
+    "分别解决"
+   ],
+   [
+    "Q-1014",
+    "MCP"
+   ]
+  ],
+  "conf": 0.868,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\02.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "Skill 和 Tool 有什么区别?",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-18382",
+    "Tool"
+   ],
+   [
+    "Q-18404",
+    "Tool"
+   ]
+  ],
+  "conf": 0.868,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\02.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "最近出现的这些Agent产品，你用过哪些？",
+  "points": [],
+  "module": "agent",
+  "sub": "Agent 设计",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0630",
+    "Agent产品"
+   ],
+   [
+    "Q-16802",
+    "最近"
+   ]
+  ],
+  "conf": 0.868,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\02.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "有没有阅读、分析过它们的源码？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4243",
+    "有没有阅读"
+   ]
+  ],
+  "conf": 0.868,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\02.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "最近有没有看过DSH和Codex?",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0618",
+    "Codex?"
+   ],
+   [
+    "Q-22289",
+    "Codex?"
+   ]
+  ],
+  "conf": 0.868,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\02.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "从架构角度看，你如何理解Harness？一般是如何分层的？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-3617",
+    "分层"
+   ],
+   [
+    "Q-6277",
+    "分层"
+   ]
+  ],
+  "conf": 0.868,
+  "img": "_cache\\douyin_imgs\\7709076636436655865\\02.jpg",
+  "aweme_id": "7709076636436655865",
+  "url": "https://www.douyin.com/note/7709076636436655865",
+  "desc": "百度 agent 研发一面。这是百度日常实习的一场面试 总体面试难度比较简单 八股主要还是后端问的比较多 都比较常规 算法题依旧hot100 直接秒撕 全程面试顺利 不烧心 博主自己有整理高频八股笔记 需要完整八股文档的话直接跟我说一下就好",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "求职·offer选择第一样：查岗位进去到底干什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-8112",
+    "求职·offer选择第"
+   ],
+   [
+    "Q-8136",
+    "求职·offer选择第"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.804,
+  "img": "_cache\\douyin_imgs\\7714348200170290675\\02.jpg",
+  "aweme_id": "7714348200170290675",
+  "url": "https://www.douyin.com/note/7714348200170290675",
+  "desc": "offer 到手别急着签，先查这四样。拿到第一个 offer，那种「终于有人要我」的冲动，最容易让人当场就签。可 embedded 这行，第一份工作差不多决定你后面两年长成什么样。签字前先查这四样，一点都不迟。\n① 查岗位：进去到底干什么。",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "问清技术栈用什么芯片",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-21853",
+    "芯片"
+   ],
+   [
+    "Q-21974",
+    "芯片"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.804,
+  "img": "_cache\\douyin_imgs\\7714348200170290675\\02.jpg",
+  "aweme_id": "7714348200170290675",
+  "url": "https://www.douyin.com/note/7714348200170290675",
+  "desc": "offer 到手别急着签，先查这四样。拿到第一个 offer，那种「终于有人要我」的冲动，最容易让人当场就签。可 embedded 这行，第一份工作差不多决定你后面两年长成什么样。签字前先查这四样，一点都不迟。\n① 查岗位：进去到底干什么。",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "算清公积金按什么比例",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-26320",
+    "比例"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.803,
+  "img": "_cache\\douyin_imgs\\7714348200170290675\\03.jpg",
+  "aweme_id": "7714348200170290675",
+  "url": "https://www.douyin.com/note/7714348200170290675",
+  "desc": "offer 到手别急着签，先查这四样。拿到第一个 offer，那种「终于有人要我」的冲动，最容易让人当场就签。可 embedded 这行，第一份工作差不多决定你后面两年长成什么样。签字前先查这四样，一点都不迟。\n① 查岗位：进去到底干什么。",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "这一项每个月都是真金白银绩效怎么发绩效占比多少",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.803,
+  "img": "_cache\\douyin_imgs\\7714348200170290675\\03.jpg",
+  "aweme_id": "7714348200170290675",
+  "url": "https://www.douyin.com/note/7714348200170290675",
+  "desc": "offer 到手别急着签，先查这四样。拿到第一个 offer，那种「终于有人要我」的冲动，最容易让人当场就签。可 embedded 这行，第一份工作差不多决定你后面两年长成什么样。签字前先查这四样，一点都不迟。\n① 查岗位：进去到底干什么。",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "问一句“这个岗位为什么在招“就知道了",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.796,
+  "img": "_cache\\douyin_imgs\\7714348200170290675\\04.jpg",
+  "aweme_id": "7714348200170290675",
+  "url": "https://www.douyin.com/note/7714348200170290675",
+  "desc": "offer 到手别急着签，先查这四样。拿到第一个 offer，那种「终于有人要我」的冲动，最容易让人当场就签。可 embedded 这行，第一份工作差不多决定你后面两年长成什么样。签字前先查这四样，一点都不迟。\n① 查岗位：进去到底干什么。",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "范围和补偿怎么定",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0160",
+    "范围"
+   ],
+   [
+    "Q-1096",
+    "范围"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.792,
+  "img": "_cache\\douyin_imgs\\7714348200170290675\\05.jpg",
+  "aweme_id": "7714348200170290675",
+  "url": "https://www.douyin.com/note/7714348200170290675",
+  "desc": "offer 到手别急着签，先查这四样。拿到第一个 offer，那种「终于有人要我」的冲动，最容易让人当场就签。可 embedded 这行，第一份工作差不多决定你后面两年长成什么样。签字前先查这四样，一点都不迟。\n① 查岗位：进去到底干什么。",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "社保和档案按什么基数缴",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.792,
+  "img": "_cache\\douyin_imgs\\7714348200170290675\\05.jpg",
+  "aweme_id": "7714348200170290675",
+  "url": "https://www.douyin.com/note/7714348200170290675",
+  "desc": "offer 到手别急着签，先查这四样。拿到第一个 offer，那种「终于有人要我」的冲动，最容易让人当场就签。可 embedded 这行，第一份工作差不多决定你后面两年长成什么样。签字前先查这四样，一点都不迟。\n① 查岗位：进去到底干什么。",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "什么时候起缴",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.792,
+  "img": "_cache\\douyin_imgs\\7714348200170290675\\05.jpg",
+  "aweme_id": "7714348200170290675",
+  "url": "https://www.douyin.com/note/7714348200170290675",
+  "desc": "offer 到手别急着签，先查这四样。拿到第一个 offer，那种「终于有人要我」的冲动，最容易让人当场就签。可 embedded 这行，第一份工作差不多决定你后面两年长成什么样。签字前先查这四样，一点都不迟。\n① 查岗位：进去到底干什么。",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "面试官多半会追问一句「你是怎么找到的」",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-7104",
+    "面试官多半会追问一句「你"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.816,
+  "img": "_cache\\douyin_imgs\\7713531144231035529\\02.jpg",
+  "aweme_id": "7713531144231035529",
+  "url": "https://www.douyin.com/note/7713531144231035529",
+  "desc": "面试官问「最难调的 bug」，别只讲结果。面试里有一道题几乎必考：讲讲你调过的最难的一个 bug。很多人答成流水账，或者只甩一句「最后修好了」。可惜。这道题考的从来不是 bug 本身，是你的排查方法和工程判断。\n按五段讲，一次翻车也能讲成实",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "验证一句话交代背景什么产品",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6143",
+    "产品"
+   ],
+   [
+    "Q-6166",
+    "产品"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.806,
+  "img": "_cache\\douyin_imgs\\7713531144231035529\\04.jpg",
+  "aweme_id": "7713531144231035529",
+  "url": "https://www.douyin.com/note/7713531144231035529",
+  "desc": "面试官问「最难调的 bug」，别只讲结果。面试里有一道题几乎必考：讲讲你调过的最难的一个 bug。很多人答成流水账，或者只甩一句「最后修好了」。可惜。这道题考的从来不是 bug 本身，是你的排查方法和工程判断。\n按五段讲，一次翻车也能讲成实",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "排查讲排除链先怀疑什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.806,
+  "img": "_cache\\douyin_imgs\\7713531144231035529\\04.jpg",
+  "aweme_id": "7713531144231035529",
+  "url": "https://www.douyin.com/note/7713531144231035529",
+  "desc": "面试官问「最难调的 bug」，别只讲结果。面试里有一道题几乎必考：讲讲你调过的最难的一个 bug。很多人答成流水账，或者只甩一句「最后修好了」。可惜。这道题考的从来不是 bug 本身，是你的排查方法和工程判断。\n按五段讲，一次翻车也能讲成实",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "用什么手段排除",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.806,
+  "img": "_cache\\douyin_imgs\\7713531144231035529\\04.jpg",
+  "aweme_id": "7713531144231035529",
+  "url": "https://www.douyin.com/note/7713531144231035529",
+  "desc": "面试官问「最难调的 bug」，别只讲结果。面试里有一道题几乎必考：讲讲你调过的最难的一个 bug。很多人答成流水账，或者只甩一句「最后修好了」。可惜。这道题考的从来不是 bug 本身，是你的排查方法和工程判断。\n按五段讲，一次翻车也能讲成实",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "讲清这个配置为什么会导致这个现象",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0732",
+    "会导致"
+   ],
+   [
+    "Q-0855",
+    "会导致"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.806,
+  "img": "_cache\\douyin_imgs\\7713531144231035529\\04.jpg",
+  "aweme_id": "7713531144231035529",
+  "url": "https://www.douyin.com/note/7713531144231035529",
+  "desc": "面试官问「最难调的 bug」，别只讲结果。面试里有一道题几乎必考：讲讲你调过的最难的一个 bug。很多人答成流水账，或者只甩一句「最后修好了」。可惜。这道题考的从来不是 bug 本身，是你的排查方法和工程判断。\n按五段讲，一次翻车也能讲成实",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "验证和收尾怎么复测",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0181",
+    "验证"
+   ],
+   [
+    "Q-0791",
+    "复测"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.806,
+  "img": "_cache\\douyin_imgs\\7713531144231035529\\04.jpg",
+  "aweme_id": "7713531144231035529",
+  "url": "https://www.douyin.com/note/7713531144231035529",
+  "desc": "面试官问「最难调的 bug」，别只讲结果。面试里有一道题几乎必考：讲讲你调过的最难的一个 bug。很多人答成流水账，或者只甩一句「最后修好了」。可惜。这道题考的从来不是 bug 本身，是你的排查方法和工程判断。\n按五段讲，一次翻车也能讲成实",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "加了什么防护",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-26029",
+    "防护"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.806,
+  "img": "_cache\\douyin_imgs\\7713531144231035529\\04.jpg",
+  "aweme_id": "7713531144231035529",
+  "url": "https://www.douyin.com/note/7713531144231035529",
+  "desc": "面试官问「最难调的 bug」，别只讲结果。面试里有一道题几乎必考：讲讲你调过的最难的一个 bug。很多人答成流水账，或者只甩一句「最后修好了」。可惜。这道题考的从来不是 bug 本身，是你的排查方法和工程判断。\n按五段讲，一次翻车也能讲成实",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "准备好反问结尾问一句「贵司的问题多在软硬件交界吗」",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.794,
+  "img": "_cache\\douyin_imgs\\7713531144231035529\\05.jpg",
+  "aweme_id": "7713531144231035529",
+  "url": "https://www.douyin.com/note/7713531144231035529",
+  "desc": "面试官问「最难调的 bug」，别只讲结果。面试里有一道题几乎必考：讲讲你调过的最难的一个 bug。很多人答成流水账，或者只甩一句「最后修好了」。可惜。这道题考的从来不是 bug 本身，是你的排查方法和工程判断。\n按五段讲，一次翻车也能讲成实",
+  "date": "2026-11-29"
+ },
+ {
+  "title": "记下复现条件什么操作触发",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.805,
+  "img": "_cache\\douyin_imgs\\7712843175790942409\\02.jpg",
+  "aweme_id": "7712843175790942409",
+  "url": "https://www.douyin.com/note/7712843175790942409",
+  "desc": "程序跑飞了别慌，HardFault 四步。程序跑飞，最忌讳的就是第一反应去改代码、加打印、复位。现场一旦被冲掉，后面全靠猜。我见过太多人调了一整晚，最后发现是自己把现场弄丢了。\nHardFault 其实已经把现场留在栈里了。按四步读，死机就",
+  "date": "2026-11-27"
+ },
+ {
+  "title": "求职·转正述职先搞懂它在考什么不是汇报工作量",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.807,
+  "img": "_cache\\douyin_imgs\\7712462253538353883\\02.jpg",
+  "aweme_id": "7712462253538353883",
+  "url": "https://www.douyin.com/note/7712462253538353883",
+  "desc": "述职不是汇报工作量，是证明你值得留下。试用期最后一个月，转正述职来了。评委只给你半小时，他们不听你多忙，只想知道值不值得留。\n今天按四件事讲：考什么、讲成果、讲问题、收好尾。\n① 先搞懂它在考什么。\n评委只关心三件事：能不能独立干活、靠不靠",
+  "date": "2026-11-26"
+ },
+ {
+  "title": "不知道考什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-5034",
+    "不知道考"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.807,
+  "img": "_cache\\douyin_imgs\\7712462253538353883\\02.jpg",
+  "aweme_id": "7712462253538353883",
+  "url": "https://www.douyin.com/note/7712462253538353883",
+  "desc": "述职不是汇报工作量，是证明你值得留下。试用期最后一个月，转正述职来了。评委只给你半小时，他们不听你多忙，只想知道值不值得留。\n今天按四件事讲：考什么、讲成果、讲问题、收好尾。\n① 先搞懂它在考什么。\n评委只关心三件事：能不能独立干活、靠不靠",
+  "date": "2026-11-26"
+ },
+ {
+  "title": "交付才是三句话讲完一个项目遇到什么问题",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.798,
+  "img": "_cache\\douyin_imgs\\7712462253538353883\\03.jpg",
+  "aweme_id": "7712462253538353883",
+  "url": "https://www.douyin.com/note/7712462253538353883",
+  "desc": "述职不是汇报工作量，是证明你值得留下。试用期最后一个月，转正述职来了。评委只给你半小时，他们不听你多忙，只想知道值不值得留。\n今天按四件事讲：考什么、讲成果、讲问题、收好尾。\n① 先搞懂它在考什么。\n评委只关心三件事：能不能独立干活、靠不靠",
+  "date": "2026-11-26"
+ },
+ {
+  "title": "说你怎么应对",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.804,
+  "img": "_cache\\douyin_imgs\\7712462253538353883\\04.jpg",
+  "aweme_id": "7712462253538353883",
+  "url": "https://www.douyin.com/note/7712462253538353883",
+  "desc": "述职不是汇报工作量，是证明你值得留下。试用期最后一个月，转正述职来了。评委只给你半小时，他们不听你多忙，只想知道值不值得留。\n今天按四件事讲：考什么、讲成果、讲问题、收好尾。\n① 先搞懂它在考什么。\n评委只关心三件事：能不能独立干活、靠不靠",
+  "date": "2026-11-26"
+ },
+ {
+  "title": "别说别人怎么坑你",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.804,
+  "img": "_cache\\douyin_imgs\\7712462253538353883\\04.jpg",
+  "aweme_id": "7712462253538353883",
+  "url": "https://www.douyin.com/note/7712462253538353883",
+  "desc": "述职不是汇报工作量，是证明你值得留下。试用期最后一个月，转正述职来了。评委只给你半小时，他们不听你多忙，只想知道值不值得留。\n今天按四件事讲：考什么、讲成果、讲问题、收好尾。\n① 先搞懂它在考什么。\n评委只关心三件事：能不能独立干活、靠不靠",
+  "date": "2026-11-26"
+ },
+ {
+  "title": "预演三个追问为什么这么做",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.804,
+  "img": "_cache\\douyin_imgs\\7712462253538353883\\04.jpg",
+  "aweme_id": "7712462253538353883",
+  "url": "https://www.douyin.com/note/7712462253538353883",
+  "desc": "述职不是汇报工作量，是证明你值得留下。试用期最后一个月，转正述职来了。评委只给你半小时，他们不听你多忙，只想知道值不值得留。\n今天按四件事讲：考什么、讲成果、讲问题、收好尾。\n① 先搞懂它在考什么。\n评委只关心三件事：能不能独立干活、靠不靠",
+  "date": "2026-11-26"
+ },
+ {
+  "title": "关了哪些外设",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-21534",
+    "外设"
+   ],
+   [
+    "Q-4534",
+    "外设"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.814,
+  "img": "_cache\\douyin_imgs\\7712107819285838246\\02.jpg",
+  "aweme_id": "7712107819285838246",
+  "url": "https://www.douyin.com/note/7712107819285838246",
+  "desc": "嵌入式低功耗调试：睡眠电流排查的完整思路。低功耗产品最容易翻车的环节：标称睡眠电流 2μA，实测 2mA，差一千倍。\n先别急着怀疑芯片，九成是没关干净。今天按顺序讲排查思路。\n① 第一步，先确认你测的是对的。\n电流表串进主供电，打 μA 档",
+  "date": "2026-11-25"
+ },
+ {
+  "title": "你已经试过什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.8,
+  "img": "_cache\\douyin_imgs\\7711691314228175283\\03.jpg",
+  "aweme_id": "7711691314228175283",
+  "url": "https://www.douyin.com/note/7711691314228175283",
+  "desc": "嵌入式新人入职第一个月，怎么快速站稳？拿到 offer 只是开始。入职第一个月，团队不会看你有多牛，只会看一件事：敢不敢把活交给你。\n这份信任不是靠加班时长堆出来的。今天就讲讲第一个月的实操清单。\n① 第一周，先把环境踩实。\n第一件事不是看",
+  "date": "2026-11-24"
+ },
+ {
+  "title": "求职·新人立足第一个任务怎么接小活干漂亮",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1121",
+    "任务"
+   ],
+   [
+    "Q-1136",
+    "任务"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.802,
+  "img": "_cache\\douyin_imgs\\7711691314228175283\\04.jpg",
+  "aweme_id": "7711691314228175283",
+  "url": "https://www.douyin.com/note/7711691314228175283",
+  "desc": "嵌入式新人入职第一个月，怎么快速站稳？拿到 offer 只是开始。入职第一个月，团队不会看你有多牛，只会看一件事：敢不敢把活交给你。\n这份信任不是靠加班时长堆出来的。今天就讲讲第一个月的实操清单。\n① 第一周，先把环境踩实。\n第一件事不是看",
+  "date": "2026-11-24"
+ },
+ {
+  "title": "才有大活先确认验收标准什么算做完",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.802,
+  "img": "_cache\\douyin_imgs\\7711691314228175283\\04.jpg",
+  "aweme_id": "7711691314228175283",
+  "url": "https://www.douyin.com/note/7711691314228175283",
+  "desc": "嵌入式新人入职第一个月，怎么快速站稳？拿到 offer 只是开始。入职第一个月，团队不会看你有多牛，只会看一件事：敢不敢把活交给你。\n这份信任不是靠加班时长堆出来的。今天就讲讲第一个月的实操清单。\n① 第一周，先把环境踩实。\n第一件事不是看",
+  "date": "2026-11-24"
+ },
+ {
+  "title": "求职·新人立足第一个月的隐形分决定团队怎么用你的",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.8,
+  "img": "_cache\\douyin_imgs\\7711691314228175283\\05.jpg",
+  "aweme_id": "7711691314228175283",
+  "url": "https://www.douyin.com/note/7711691314228175283",
+  "desc": "嵌入式新人入职第一个月，怎么快速站稳？拿到 offer 只是开始。入职第一个月，团队不会看你有多牛，只会看一件事：敢不敢把活交给你。\n这份信任不是靠加班时长堆出来的。今天就讲讲第一个月的实操清单。\n① 第一周，先把环境踩实。\n第一件事不是看",
+  "date": "2026-11-24"
+ },
+ {
+  "title": "是这些小事站会三十秒说清楚昨天做了什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.8,
+  "img": "_cache\\douyin_imgs\\7711691314228175283\\05.jpg",
+  "aweme_id": "7711691314228175283",
+  "url": "https://www.douyin.com/note/7711691314228175283",
+  "desc": "嵌入式新人入职第一个月，怎么快速站稳？拿到 offer 只是开始。入职第一个月，团队不会看你有多牛，只会看一件事：敢不敢把活交给你。\n这份信任不是靠加班时长堆出来的。今天就讲讲第一个月的实操清单。\n① 第一周，先把环境踩实。\n第一件事不是看",
+  "date": "2026-11-24"
+ },
+ {
+  "title": "先搞清楚它为什么长这样",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.8,
+  "img": "_cache\\douyin_imgs\\7711691314228175283\\05.jpg",
+  "aweme_id": "7711691314228175283",
+  "url": "https://www.douyin.com/note/7711691314228175283",
+  "desc": "嵌入式新人入职第一个月，怎么快速站稳？拿到 offer 只是开始。入职第一个月，团队不会看你有多牛，只会看一件事：敢不敢把活交给你。\n这份信任不是靠加班时长堆出来的。今天就讲讲第一个月的实操清单。\n① 第一周，先把环境踩实。\n第一件事不是看",
+  "date": "2026-11-24"
+ },
+ {
+  "title": "摸清谁懂什么谁管硬件",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.8,
+  "img": "_cache\\douyin_imgs\\7711691314228175283\\05.jpg",
+  "aweme_id": "7711691314228175283",
+  "url": "https://www.douyin.com/note/7711691314228175283",
+  "desc": "嵌入式新人入职第一个月，怎么快速站稳？拿到 offer 只是开始。入职第一个月，团队不会看你有多牛，只会看一件事：敢不敢把活交给你。\n这份信任不是靠加班时长堆出来的。今天就讲讲第一个月的实操清单。\n① 第一周，先把环境踩实。\n第一件事不是看",
+  "date": "2026-11-24"
+ },
+ {
+  "title": "下班前的十分钟记下今天做了什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.8,
+  "img": "_cache\\douyin_imgs\\7711691314228175283\\05.jpg",
+  "aweme_id": "7711691314228175283",
+  "url": "https://www.douyin.com/note/7711691314228175283",
+  "desc": "嵌入式新人入职第一个月，怎么快速站稳？拿到 offer 只是开始。入职第一个月，团队不会看你有多牛，只会看一件事：敢不敢把活交给你。\n这份信任不是靠加班时长堆出来的。今天就讲讲第一个月的实操清单。\n① 第一周，先把环境踩实。\n第一件事不是看",
+  "date": "2026-11-24"
+ },
+ {
+  "title": "算什么都不对",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.803,
+  "img": "_cache\\douyin_imgs\\7711361227863393766\\04.jpg",
+  "aweme_id": "7711361227863393766",
+  "url": "https://www.douyin.com/note/7711361227863393766",
+  "desc": "串口乱码、定时器不准？九成是时钟树的锅。调嵌入式的人，大概率都遇到过这种时刻：串口突然乱码，延时函数变得不准，PWM 频率飘得没边。\n第一反应往往是怀疑代码、怀疑串口芯片、甚至怀疑自己。但十次里有九次，问题出在时钟树上。\n今天这篇，把最常见",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "生成的代码和手写的做个diff",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0685",
+    "diff"
+   ],
+   [
+    "Q-0800",
+    "代码"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.802,
+  "img": "_cache\\douyin_imgs\\7711361227863393766\\05.jpg",
+  "aweme_id": "7711361227863393766",
+  "url": "https://www.douyin.com/note/7711361227863393766",
+  "desc": "串口乱码、定时器不准？九成是时钟树的锅。调嵌入式的人，大概率都遇到过这种时刻：串口突然乱码，延时函数变得不准，PWM 频率飘得没边。\n第一反应往往是怀疑代码、怀疑串口芯片、甚至怀疑自己。但十次里有九次，问题出在时钟树上。\n今天这篇，把最常见",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "别问能百度到的公司做什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.81,
+  "img": "_cache\\douyin_imgs\\7710965185033577098\\02.jpg",
+  "aweme_id": "7710965185033577098",
+  "url": "https://www.douyin.com/note/7710965185033577098",
+  "desc": "面试官问「有什么想问的」，别再说没问题。面试到最后，面试官会问：你有什么想问我的吗？\n很多人松一口气，回一句「没有了，谢谢」。就这一句，把前面聊得不错的分丢回去了。\n① 反问是加分项，不是走流程\n不少公司的面试评价表上，「候选人提问」单独占",
+  "date": "2026-11-22"
+ },
+ {
+  "title": "只问岗位相关的事入职后每天干什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.81,
+  "img": "_cache\\douyin_imgs\\7710965185033577098\\02.jpg",
+  "aweme_id": "7710965185033577098",
+  "url": "https://www.douyin.com/note/7710965185033577098",
+  "desc": "面试官问「有什么想问的」，别再说没问题。面试到最后，面试官会问：你有什么想问我的吗？\n很多人松一口气，回一句「没有了，谢谢」。就这一句，把前面聊得不错的分丢回去了。\n① 反问是加分项，不是走流程\n不少公司的面试评价表上，「候选人提问」单独占",
+  "date": "2026-11-22"
+ },
+ {
+  "title": "团队现在最头疼什么问技术难点",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.803,
+  "img": "_cache\\douyin_imgs\\7710965185033577098\\03.jpg",
+  "aweme_id": "7710965185033577098",
+  "url": "https://www.douyin.com/note/7710965185033577098",
+  "desc": "面试官问「有什么想问的」，别再说没问题。面试到最后，面试官会问：你有什么想问我的吗？\n很多人松一口气，回一句「没有了，谢谢」。就这一句，把前面聊得不错的分丢回去了。\n① 反问是加分项，不是走流程\n不少公司的面试评价表上，「候选人提问」单独占",
+  "date": "2026-11-22"
+ },
+ {
+  "title": "有没有硬件和测试同事一个人原理图",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4243",
+    "有没有硬件"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.803,
+  "img": "_cache\\douyin_imgs\\7710965185033577098\\03.jpg",
+  "aweme_id": "7710965185033577098",
+  "url": "https://www.douyin.com/note/7710965185033577098",
+  "desc": "面试官问「有什么想问的」，别再说没问题。面试到最后，面试官会问：你有什么想问我的吗？\n很多人松一口气，回一句「没有了，谢谢」。就这一句，把前面聊得不错的分丢回去了。\n① 反问是加分项，不是走流程\n不少公司的面试评价表上，「候选人提问」单独占",
+  "date": "2026-11-22"
+ },
+ {
+  "title": "想了解这边总线怎么规划",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0808",
+    "规划"
+   ],
+   [
+    "Q-3609",
+    "规划"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.794,
+  "img": "_cache\\douyin_imgs\\7710965185033577098\\05.jpg",
+  "aweme_id": "7710965185033577098",
+  "url": "https://www.douyin.com/note/7710965185033577098",
+  "desc": "面试官问「有什么想问的」，别再说没问题。面试到最后，面试官会问：你有什么想问我的吗？\n很多人松一口气，回一句「没有了，谢谢」。就这一句，把前面聊得不错的分丢回去了。\n① 反问是加分项，不是走流程\n不少公司的面试评价表上，「候选人提问」单独占",
+  "date": "2026-11-22"
+ },
+ {
+  "title": "别用考试的语气「你们为什么不用RTOS",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-26177",
+    "不用RTOS"
+   ],
+   [
+    "Q-4119",
+    "不用RTOS"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.794,
+  "img": "_cache\\douyin_imgs\\7710965185033577098\\05.jpg",
+  "aweme_id": "7710965185033577098",
+  "url": "https://www.douyin.com/note/7710965185033577098",
+  "desc": "面试官问「有什么想问的」，别再说没问题。面试到最后，面试官会问：你有什么想问我的吗？\n很多人松一口气，回一句「没有了，谢谢」。就这一句，把前面聊得不错的分丢回去了。\n① 反问是加分项，不是走流程\n不少公司的面试评价表上，「候选人提问」单独占",
+  "date": "2026-11-22"
+ },
+ {
+  "title": "换成「这边为什么选裸机』",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.794,
+  "img": "_cache\\douyin_imgs\\7710965185033577098\\05.jpg",
+  "aweme_id": "7710965185033577098",
+  "url": "https://www.douyin.com/note/7710965185033577098",
+  "desc": "面试官问「有什么想问的」，别再说没问题。面试到最后，面试官会问：你有什么想问我的吗？\n很多人松一口气，回一句「没有了，谢谢」。就这一句，把前面聊得不错的分丢回去了。\n① 反问是加分项，不是走流程\n不少公司的面试评价表上，「候选人提问」单独占",
+  "date": "2026-11-22"
+ },
+ {
+  "title": "问代码怎么管问规模",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.788,
+  "img": "_cache\\douyin_imgs\\7710965185033577098\\06.jpg",
+  "aweme_id": "7710965185033577098",
+  "url": "https://www.douyin.com/note/7710965185033577098",
+  "desc": "面试官问「有什么想问的」，别再说没问题。面试到最后，面试官会问：你有什么想问我的吗？\n很多人松一口气，回一句「没有了，谢谢」。就这一句，把前面聊得不错的分丢回去了。\n① 反问是加分项，不是走流程\n不少公司的面试评价表上，「候选人提问」单独占",
+  "date": "2026-11-22"
+ },
+ {
+  "title": "先扫一遍总线地址写个0x00到0x7F的扫描小程序",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.822,
+  "img": "_cache\\douyin_imgs\\7710611738072205414\\03.jpg",
+  "aweme_id": "7710611738072205414",
+  "url": "https://www.douyin.com/note/7710611738072205414",
+  "desc": "I2C 总线不通，先查这三个地方。传感器读不到，先别急着改代码。八成的 I2C 问题，出在你还没量过的地方。按这个顺序排查，当天下班前就能解决。\n① 先查硬件层\nSDA 和 SCL 有没有接反？听上去离谱，但这是新手第一大坑，逐脚对照丝印核",
+  "date": "2026-11-21"
+ },
+ {
+  "title": "再怀疑代码反问环节明日预告「有什么想问的」",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.79,
+  "img": "_cache\\douyin_imgs\\7710611738072205414\\06.jpg",
+  "aweme_id": "7710611738072205414",
+  "url": "https://www.douyin.com/note/7710611738072205414",
+  "desc": "I2C 总线不通，先查这三个地方。传感器读不到，先别急着改代码。八成的 I2C 问题，出在你还没量过的地方。按这个顺序排查，当天下班前就能解决。\n① 先查硬件层\nSDA 和 SCL 有没有接反？听上去离谱，但这是新手第一大坑，逐脚对照丝印核",
+  "date": "2026-11-21"
+ },
+ {
+  "title": "让HR3秒知道你会什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.799,
+  "img": "_cache\\douyin_imgs\\7710200762324621513\\02.jpg",
+  "aweme_id": "7710200762324621513",
+  "url": "https://www.douyin.com/note/7710200762324621513",
+  "desc": "HR 只看 6 秒：你的简历上半页写对了。HR 平均 6 秒扫一份简历，看的只有第一页上半部分。你把最硬的东西埋在第三页，在 HR 眼里就等于没有。\n① 首屏放什么\n个人信息一行搞定：姓名、电话、邮箱、意向岗位。头像、籍贯、政治面貌全删。求",
+  "date": "2026-11-20"
+ },
+ {
+  "title": "求职·简历写法项目经历怎么写每条都是一个论据三段式：背景·做法·结果为什么要做",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6157",
+    "要做"
+   ],
+   [
+    "Q-9108",
+    "要做"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.791,
+  "img": "_cache\\douyin_imgs\\7710200762324621513\\03.jpg",
+  "aweme_id": "7710200762324621513",
+  "url": "https://www.douyin.com/note/7710200762324621513",
+  "desc": "HR 只看 6 秒：你的简历上半页写对了。HR 平均 6 秒扫一份简历，看的只有第一页上半部分。你把最硬的东西埋在第三页，在 HR 眼里就等于没有。\n① 首屏放什么\n个人信息一行搞定：姓名、电话、邮箱、意向岗位。头像、籍贯、政治面貌全删。求",
+  "date": "2026-11-20"
+ },
+ {
+  "title": "写清楚用它做了什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.8,
+  "img": "_cache\\douyin_imgs\\7710200762324621513\\04.jpg",
+  "aweme_id": "7710200762324621513",
+  "url": "https://www.douyin.com/note/7710200762324621513",
+  "desc": "HR 只看 6 秒：你的简历上半页写对了。HR 平均 6 秒扫一份简历，看的只有第一页上半部分。你把最硬的东西埋在第三页，在 HR 眼里就等于没有。\n① 首屏放什么\n个人信息一行搞定：姓名、电话、邮箱、意向岗位。头像、籍贯、政治面貌全删。求",
+  "date": "2026-11-20"
+ },
+ {
+  "title": "优先级怎么定的",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0895",
+    "优先级"
+   ],
+   [
+    "Q-1041",
+    "优先级"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.8,
+  "img": "_cache\\douyin_imgs\\7710200762324621513\\04.jpg",
+  "aweme_id": "7710200762324621513",
+  "url": "https://www.douyin.com/note/7710200762324621513",
+  "desc": "HR 只看 6 秒：你的简历上半页写对了。HR 平均 6 秒扫一份简历，看的只有第一页上半部分。你把最硬的东西埋在第三页，在 HR 眼里就等于没有。\n① 首屏放什么\n个人信息一行搞定：姓名、电话、邮箱、意向岗位。头像、籍贯、政治面貌全删。求",
+  "date": "2026-11-20"
+ },
+ {
+  "title": "临界区怎么保护",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-26123",
+    "临界区"
+   ],
+   [
+    "Q-26169",
+    "临界区"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.8,
+  "img": "_cache\\douyin_imgs\\7710200762324621513\\04.jpg",
+  "aweme_id": "7710200762324621513",
+  "url": "https://www.douyin.com/note/7710200762324621513",
+  "desc": "HR 只看 6 秒：你的简历上半页写对了。HR 平均 6 秒扫一份简历，看的只有第一页上半部分。你把最硬的东西埋在第三页，在 HR 眼里就等于没有。\n① 首屏放什么\n个人信息一行搞定：姓名、电话、邮箱、意向岗位。头像、籍贯、政治面貌全删。求",
+  "date": "2026-11-20"
+ },
+ {
+  "title": "硬件能力如实写会看原理图",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.8,
+  "img": "_cache\\douyin_imgs\\7710200762324621513\\04.jpg",
+  "aweme_id": "7710200762324621513",
+  "url": "https://www.douyin.com/note/7710200762324621513",
+  "desc": "HR 只看 6 秒：你的简历上半页写对了。HR 平均 6 秒扫一份简历，看的只有第一页上半部分。你把最硬的东西埋在第三页，在 HR 眼里就等于没有。\n① 首屏放什么\n个人信息一行搞定：姓名、电话、邮箱、意向岗位。头像、籍贯、政治面貌全删。求",
+  "date": "2026-11-20"
+ },
+ {
+  "title": "找人反问一句让同学听完追一句「为什么」",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.796,
+  "img": "_cache\\douyin_imgs\\7709839116263106278\\03.jpg",
+  "aweme_id": "7709839116263106278",
+  "url": "https://www.douyin.com/note/7709839116263106278",
+  "desc": "30 分钟复盘，顶你刷三天八股。面完就关电脑，下次还是同一个地方卡住。\n① 面后 30 分钟，趁还记得\n把被问的题按顺序列出来，尤其是没准备到的那几道，过一夜就忘一半。\n要记的不是题目，是你卡在哪一句。他连追问三个细节，说明这是他的重点，下",
+  "date": "2026-11-19"
+ },
+ {
+  "title": "很早就问「你有什么想问的』要具体",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.794,
+  "img": "_cache\\douyin_imgs\\7709839116263106278\\04.jpg",
+  "aweme_id": "7709839116263106278",
+  "url": "https://www.douyin.com/note/7709839116263106278",
+  "desc": "30 分钟复盘，顶你刷三天八股。面完就关电脑，下次还是同一个地方卡住。\n① 面后 30 分钟，趁还记得\n把被问的题按顺序列出来，尤其是没准备到的那几道，过一夜就忘一半。\n要记的不是题目，是你卡在哪一句。他连追问三个细节，说明这是他的重点，下",
+  "date": "2026-11-19"
+ },
+ {
+  "title": "别过度解读表情单个反应说明不了什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.794,
+  "img": "_cache\\douyin_imgs\\7709839116263106278\\04.jpg",
+  "aweme_id": "7709839116263106278",
+  "url": "https://www.douyin.com/note/7709839116263106278",
+  "desc": "30 分钟复盘，顶你刷三天八股。面完就关电脑，下次还是同一个地方卡住。\n① 面后 30 分钟，趁还记得\n把被问的题按顺序列出来，尤其是没准备到的那几道，过一夜就忘一半。\n要记的不是题目，是你卡在哪一句。他连追问三个细节，说明这是他的重点，下",
+  "date": "2026-11-19"
+ },
+ {
+  "title": "才是谈判的开始怎么报价踩坑清单时机与结构还能谈什么往下翻",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.824,
+  "img": "_cache\\douyin_imgs\\7709477701677394378\\01.jpg",
+  "aweme_id": "7709477701677394378",
+  "url": "https://www.douyin.com/note/7709477701677394378",
+  "desc": "谈到钱这一步，这几句能多拿几千。不是你不敢谈，是时机全错了。\n① 时机与结构\n第一轮就报数字太早，先问「这个岗位的薪资结构和区间是怎样的」，问结构比问数字有用。\n真正的谈判点在 offer 发出之后，之前都是筛选。涨幅一定按总包算，只比月薪",
+  "date": "2026-11-18"
+ },
+ {
+  "title": "求职·薪资谈判怎么报价给区间",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-8111",
+    "求职·薪资谈判"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.771,
+  "img": "_cache\\douyin_imgs\\7709477701677394378\\03.jpg",
+  "aweme_id": "7709477701677394378",
+  "url": "https://www.douyin.com/note/7709477701677394378",
+  "desc": "谈到钱这一步，这几句能多拿几千。不是你不敢谈，是时机全错了。\n① 时机与结构\n第一轮就报数字太早，先问「这个岗位的薪资结构和区间是怎样的」，问结构比问数字有用。\n真正的谈判点在 offer 发出之后，之前都是筛选。涨幅一定按总包算，只比月薪",
+  "date": "2026-11-18"
+ },
+ {
+  "title": "求职·薪资谈判还能谈什么底薪之外",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-8111",
+    "求职·薪资谈判还能谈"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.777,
+  "img": "_cache\\douyin_imgs\\7709477701677394378\\04.jpg",
+  "aweme_id": "7709477701677394378",
+  "url": "https://www.douyin.com/note/7709477701677394378",
+  "desc": "谈到钱这一步，这几句能多拿几千。不是你不敢谈，是时机全错了。\n① 时机与结构\n第一轮就报数字太早，先问「这个岗位的薪资结构和区间是怎样的」，问结构比问数字有用。\n真正的谈判点在 offer 发出之后，之前都是筛选。涨幅一定按总包算，只比月薪",
+  "date": "2026-11-18"
+ },
+ {
+  "title": "求职·岗位选择选方向三标准别凭兴趣拍脑袋行业活得久吗工控",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.794,
+  "img": "_cache\\douyin_imgs\\7709084450940249562\\03.jpg",
+  "aweme_id": "7709084450940249562",
+  "url": "https://www.douyin.com/note/7709084450940249562",
+  "desc": "都叫嵌入式，干的活天差地别。都叫嵌入式，干的活天差地别。选错方向，三年时间就白填了。\n① 五个主流方向\n单片机/裸机：门槛最低、岗位最多，但天花板也低，要靠行业补。\nRTOS + 中间件：比裸机高一档，调度和协议栈是壁垒。\nLinux 驱动",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "裁得技术栈可迁移吗RTOS",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4526",
+    "RTOS"
+   ],
+   [
+    "Q-4528",
+    "RTOS"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.794,
+  "img": "_cache\\douyin_imgs\\7709084450940249562\\03.jpg",
+  "aweme_id": "7709084450940249562",
+  "url": "https://www.douyin.com/note/7709084450940249562",
+  "desc": "都叫嵌入式，干的活天差地别。都叫嵌入式，干的活天差地别。选错方向，三年时间就白填了。\n① 五个主流方向\n单片机/裸机：门槛最低、岗位最多，但天花板也低，要靠行业补。\nRTOS + 中间件：比裸机高一档，调度和协议栈是壁垒。\nLinux 驱动",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "杰想清楚两年后简历怎么写再签",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.791,
+  "img": "_cache\\douyin_imgs\\7709084450940249562\\04.jpg",
+  "aweme_id": "7709084450940249562",
+  "url": "https://www.douyin.com/note/7709084450940249562",
+  "desc": "都叫嵌入式，干的活天差地别。都叫嵌入式，干的活天差地别。选错方向，三年时间就白填了。\n① 五个主流方向\n单片机/裸机：门槛最低、岗位最多，但天花板也低，要靠行业补。\nRTOS + 中间件：比裸机高一档，调度和协议栈是壁垒。\nLinux 驱动",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "面试直接反问团队怎么分JD上的信号",
+  "points": [],
+  "module": "cpp",
+  "sub": "系统与进程",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-1120",
+    "信号"
+   ],
+   [
+    "Q-0750",
+    "信号"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.791,
+  "img": "_cache\\douyin_imgs\\7709084450940249562\\04.jpg",
+  "aweme_id": "7709084450940249562",
+  "url": "https://www.douyin.com/note/7709084450940249562",
+  "desc": "都叫嵌入式，干的活天差地别。都叫嵌入式，干的活天差地别。选错方向，三年时间就白填了。\n① 五个主流方向\n单片机/裸机：门槛最低、岗位最多，但天花板也低，要靠行业补。\nRTOS + 中间件：比裸机高一档，调度和协议栈是壁垒。\nLinux 驱动",
+  "date": "2026-11-17"
+ },
+ {
+  "title": "你就入门C语言要练到什么程度指针",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-24322",
+    "你就入门C语言要练到"
+   ],
+   [
+    "Q-24394",
+    "你就入门C语言要练到"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.791,
+  "img": "_cache\\douyin_imgs\\7708765248715580634\\02.jpg",
+  "aweme_id": "7708765248715580634",
+  "url": "https://www.douyin.com/note/7708765248715580634",
+  "desc": "嵌入式怎么学，顺序错了全白费。看了一堆视频，还是写不出一个能跑的程序。不是不努力，是顺序错了。\n① 先能跑起来\n第一个目标很小：点亮 LED、串口打印、定时器闪灯，跑通这三个就算入门。\nC 语言练到能写驱动：指针、结构体、位操作、回调。别背",
+  "date": "2026-11-16"
+ },
+ {
+  "title": "从零写一个串口收发",
+  "points": [],
+  "module": "hardware",
+  "sub": "嵌入式软件",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.791,
+  "img": "_cache\\douyin_imgs\\7708765248715580634\\02.jpg",
+  "aweme_id": "7708765248715580634",
+  "url": "https://www.douyin.com/note/7708765248715580634",
+  "desc": "嵌入式怎么学，顺序错了全白费。看了一堆视频，还是写不出一个能跑的程序。不是不努力，是顺序错了。\n① 先能跑起来\n第一个目标很小：点亮 LED、串口打印、定时器闪灯，跑通这三个就算入门。\nC 语言练到能写驱动：指针、结构体、位操作、回调。别背",
+  "date": "2026-11-16"
+ },
+ {
+  "title": "最大的弯路是什么视频看十套",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.791,
+  "img": "_cache\\douyin_imgs\\7708765248715580634\\02.jpg",
+  "aweme_id": "7708765248715580634",
+  "url": "https://www.douyin.com/note/7708765248715580634",
+  "desc": "嵌入式怎么学，顺序错了全白费。看了一堆视频，还是写不出一个能跑的程序。不是不努力，是顺序错了。\n① 先能跑起来\n第一个目标很小：点亮 LED、串口打印、定时器闪灯，跑通这三个就算入门。\nC 语言练到能写驱动：指针、结构体、位操作、回调。别背",
+  "date": "2026-11-16"
+ },
+ {
+  "title": "入门·学习路线阶段二·外设与调试拉开差距的其实是调试能力必须吃透哪些外设GPIO",
+  "points": [],
+  "module": "hardware",
+  "sub": "嵌入式软件",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0134",
+    "外设GPIO"
+   ],
+   [
+    "Q-4153",
+    "外设GPIO"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.789,
+  "img": "_cache\\douyin_imgs\\7708765248715580634\\03.jpg",
+  "aweme_id": "7708765248715580634",
+  "url": "https://www.douyin.com/note/7708765248715580634",
+  "desc": "嵌入式怎么学，顺序错了全白费。看了一堆视频，还是写不出一个能跑的程序。不是不努力，是顺序错了。\n① 先能跑起来\n第一个目标很小：点亮 LED、串口打印、定时器闪灯，跑通这三个就算入门。\nC 语言练到能写驱动：指针、结构体、位操作、回调。别背",
+  "date": "2026-11-16"
+ },
+ {
+  "title": "只调库不懂寄存器行吗入门可以",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4503",
+    "只调库不懂寄存器行"
+   ],
+   [
+    "Q-22620",
+    "只调库不懂寄存器行"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.789,
+  "img": "_cache\\douyin_imgs\\7708765248715580634\\03.jpg",
+  "aweme_id": "7708765248715580634",
+  "url": "https://www.douyin.com/note/7708765248715580634",
+  "desc": "嵌入式怎么学，顺序错了全白费。看了一堆视频，还是写不出一个能跑的程序。不是不努力，是顺序错了。\n① 先能跑起来\n第一个目标很小：点亮 LED、串口打印、定时器闪灯，跑通这三个就算入门。\nC 语言练到能写驱动：指针、结构体、位操作、回调。别背",
+  "date": "2026-11-16"
+ },
+ {
+  "title": "胜过五个demo项目怎么选选能拆成采集",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.787,
+  "img": "_cache\\douyin_imgs\\7708765248715580634\\04.jpg",
+  "aweme_id": "7708765248715580634",
+  "url": "https://www.douyin.com/note/7708765248715580634",
+  "desc": "嵌入式怎么学，顺序错了全白费。看了一堆视频，还是写不出一个能跑的程序。不是不努力，是顺序错了。\n① 先能跑起来\n第一个目标很小：点亮 LED、串口打印、定时器闪灯，跑通这三个就算入门。\nC 语言练到能写驱动：指针、结构体、位操作、回调。别背",
+  "date": "2026-11-16"
+ },
+ {
+  "title": "别本末第一份工作怎么选看有没有人带",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4243",
+    "选看有没有人带"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.781,
+  "img": "_cache\\douyin_imgs\\7708765248715580634\\05.jpg",
+  "aweme_id": "7708765248715580634",
+  "url": "https://www.douyin.com/note/7708765248715580634",
+  "desc": "嵌入式怎么学，顺序错了全白费。看了一堆视频，还是写不出一个能跑的程序。不是不努力，是顺序错了。\n① 先能跑起来\n第一个目标很小：点亮 LED、串口打印、定时器闪灯，跑通这三个就算入门。\nC 语言练到能写驱动：指针、结构体、位操作、回调。别背",
+  "date": "2026-11-16"
+ },
+ {
+  "title": "再决定跳应用还是留升级模跳转前要准备什么关中断",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4545",
+    "关中断"
+   ],
+   [
+    "Q-24611",
+    "关中断"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.81,
+  "img": "_cache\\douyin_imgs\\7708324602427536778\\02.jpg",
+  "aweme_id": "7708324602427536778",
+  "url": "https://www.douyin.com/note/7708324602427536778",
+  "desc": "Bootloader 和 OTA.八股背得再熟，问到升级就露底。量产项目一定会碰，答得上就是加分。\n① 启动与跳转\nBootloader 上电先跑：自检、校验应用，再决定跳应用还是留升级模式。\n跳转前要关中断、关外设、取应用栈顶设 MSP、",
+  "date": "2026-11-15"
+ },
+ {
+  "title": "跳过去不跑怎么查查三条：栈顶值是否合法",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0972",
+    "合法"
+   ],
+   [
+    "Q-16286",
+    "合法"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.81,
+  "img": "_cache\\douyin_imgs\\7708324602427536778\\02.jpg",
+  "aweme_id": "7708324602427536778",
+  "url": "https://www.douyin.com/note/7708324602427536778",
+  "desc": "Bootloader 和 OTA.八股背得再熟，问到升级就露底。量产项目一定会碰，答得上就是加分。\n① 启动与跳转\nBootloader 上电先跑：自检、校验应用，再决定跳应用还是留升级模式。\n跳转前要关中断、关外设、取应用栈顶设 MSP、",
+  "date": "2026-11-15"
+ },
+ {
+  "title": "掉电也有退量产怎么保证一致序列号",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.782,
+  "img": "_cache\\douyin_imgs\\7708324602427536778\\03.jpg",
+  "aweme_id": "7708324602427536778",
+  "url": "https://www.douyin.com/note/7708324602427536778",
+  "desc": "Bootloader 和 OTA.八股背得再熟，问到升级就露底。量产项目一定会碰，答得上就是加分。\n① 启动与跳转\nBootloader 上电先跑：自检、校验应用，再决定跳应用还是留升级模式。\n跳转前要关中断、关外设、取应用栈顶设 MSP、",
+  "date": "2026-11-15"
+ },
+ {
+  "title": "升级中途掉电会变砖吗会",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.781,
+  "img": "_cache\\douyin_imgs\\7708324602427536778\\04.jpg",
+  "aweme_id": "7708324602427536778",
+  "url": "https://www.douyin.com/note/7708324602427536778",
+  "desc": "Bootloader 和 OTA.八股背得再熟，问到升级就露底。量产项目一定会碰，答得上就是加分。\n① 启动与跳转\nBootloader 上电先跑：自检、校验应用，再决定跳应用还是留升级模式。\n跳转前要关中断、关外设、取应用栈顶设 MSP、",
+  "date": "2026-11-15"
+ },
+ {
+  "title": "别让它静OTA要防什么防篡改",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-6117",
+    "静OTA要防"
+   ],
+   [
+    "Q-8131",
+    "静OTA要防"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.796,
+  "img": "_cache\\douyin_imgs\\7708324602427536778\\05.jpg",
+  "aweme_id": "7708324602427536778",
+  "url": "https://www.douyin.com/note/7708324602427536778",
+  "desc": "Bootloader 和 OTA.八股背得再熟，问到升级就露底。量产项目一定会碰，答得上就是加分。\n① 启动与跳转\nBootloader 上电先跑：自检、校验应用，再决定跳应用还是留升级模式。\n跳转前要关中断、关外设、取应用栈顶设 MSP、",
+  "date": "2026-11-15"
+ },
+ {
+  "title": "三句说这题怎么答得漂亮分区",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.796,
+  "img": "_cache\\douyin_imgs\\7708324602427536778\\05.jpg",
+  "aweme_id": "7708324602427536778",
+  "url": "https://www.douyin.com/note/7708324602427536778",
+  "desc": "Bootloader 和 OTA.八股背得再熟，问到升级就露底。量产项目一定会碰，答得上就是加分。\n① 启动与跳转\nBootloader 上电先跑：自检、校验应用，再决定跳应用还是留升级模式。\n跳转前要关中断、关外设、取应用栈顶设 MSP、",
+  "date": "2026-11-15"
+ },
+ {
+  "title": "别中途表驱动状态机是什么状态乘事件查表",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0629",
+    "别中途表驱动状态机"
+   ],
+   [
+    "Q-1673",
+    "别中途表驱动状态机"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.794,
+  "img": "_cache\\douyin_imgs\\7708323737023802035\\03.jpg",
+  "aweme_id": "7708323737023802035",
+  "url": "https://www.douyin.com/note/7708323737023802035",
+  "desc": "代码乱，不是你不会写。主循环里堆了一百个 if，加个功能就怕改坏。不是手速问题，是架构没定。\n① 前后台：主循环 + 中断\n中断只做搬运和置标志，处理放主循环。中断里干重活，必然丢事件。中断里也不能延时，一阻塞主循环就停摆。\n中断和主循环共",
+  "date": "2026-11-15"
+ },
+ {
+  "title": "适合按键和协议解状态机里能阻塞吗不能",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0629",
+    "协议解状态机里能阻塞"
+   ],
+   [
+    "Q-0754",
+    "不能"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.794,
+  "img": "_cache\\douyin_imgs\\7708323737023802035\\03.jpg",
+  "aweme_id": "7708323737023802035",
+  "url": "https://www.douyin.com/note/7708323737023802035",
+  "desc": "代码乱，不是你不会写。主循环里堆了一百个 if，加个功能就怕改坏。不是手速问题，是架构没定。\n① 前后台：主循环 + 中断\n中断只做搬运和置标志，处理放主循环。中断里干重活，必然丢事件。中断里也不能延时，一阻塞主循环就停摆。\n中断和主循环共",
+  "date": "2026-11-15"
+ },
+ {
+  "title": "代码评审看什么看资源上限",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-9245",
+    "看资源上限"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.798,
+  "img": "_cache\\douyin_imgs\\7708323737023802035\\05.jpg",
+  "aweme_id": "7708323737023802035",
+  "url": "https://www.douyin.com/note/7708323737023802035",
+  "desc": "代码乱，不是你不会写。主循环里堆了一百个 if，加个功能就怕改坏。不是手速问题，是架构没定。\n① 前后台：主循环 + 中断\n中断只做搬运和置标志，处理放主循环。中断里干重活，必然丢事件。中断里也不能延时，一阻塞主循环就停摆。\n中断和主循环共",
+  "date": "2026-11-15"
+ },
+ {
+  "title": "超时与重启一一这三样决定能不能上面试官问「你的代码怎么组织」",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0800",
+    "代码"
+   ],
+   [
+    "Q-0850",
+    "代码"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.798,
+  "img": "_cache\\douyin_imgs\\7708323737023802035\\05.jpg",
+  "aweme_id": "7708323737023802035",
+  "url": "https://www.douyin.com/note/7708323737023802035",
+  "desc": "代码乱，不是你不会写。主循环里堆了一百个 if，加个功能就怕改坏。不是手速问题，是架构没定。\n① 前后台：主循环 + 中断\n中断只做搬运和置标志，处理放主循环。中断里干重活，必然丢事件。中断里也不能延时，一阻塞主循环就停摆。\n中断和主循环共",
+  "date": "2026-11-15"
+ },
+ {
+  "title": "一般的小厂通常不会让你写力扣找实习阶段日常实习的面试问题往往比较简单",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-21988",
+    "小厂通常不会让你写力扣找实习阶段日常"
+   ],
+   [
+    "Q-23311",
+    "小厂通常不会让你写力扣找实习阶段日常"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.883,
+  "img": "_cache\\douyin_imgs\\7714169743997500337\\01.jpg",
+  "aweme_id": "7714169743997500337",
+  "url": "https://www.douyin.com/note/7714169743997500337",
+  "desc": "嵌入式软件实习秋招 面试问什么。首先看你有没有实习经历，以及实习含金量高不高。含金量不高的话，面试官就会花更多时间考八股和力扣。然后秋招和找实习的面试，其实不太一样。 \n秋招阶段：\n1. 纯八股厂（卓驭、小米、中科曙光）：很少问实习和项目，",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "你的项目组背景是什么？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7714169743997500337\\02.jpg",
+  "aweme_id": "7714169743997500337",
+  "url": "https://www.douyin.com/note/7714169743997500337",
+  "desc": "嵌入式软件实习秋招 面试问什么。首先看你有没有实习经历，以及实习含金量高不高。含金量不高的话，面试官就会花更多时间考八股和力扣。然后秋招和找实习的面试，其实不太一样。 \n秋招阶段：\n1. 纯八股厂（卓驭、小米、中科曙光）：很少问实习和项目，",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "在实习过程中遇到了哪些困难？",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4558",
+    "中遇到"
+   ],
+   [
+    "Q-18425",
+    "困难"
+   ]
+  ],
+  "conf": 0.881,
+  "img": "_cache\\douyin_imgs\\7714169743997500337\\02.jpg",
+  "aweme_id": "7714169743997500337",
+  "url": "https://www.douyin.com/note/7714169743997500337",
+  "desc": "嵌入式软件实习秋招 面试问什么。首先看你有没有实习经历，以及实习含金量高不高。含金量不高的话，面试官就会花更多时间考八股和力扣。然后秋招和找实习的面试，其实不太一样。 \n秋招阶段：\n1. 纯八股厂（卓驭、小米、中科曙光）：很少问实习和项目，",
+  "date": "2026-12-01"
+ },
+ {
+  "title": "Linux中断处理的完整流程是什么",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0754",
+    "Linux中断"
+   ],
+   [
+    "Q-0958",
+    "Linux中断"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7711215133615968953\\01.jpg",
+  "aweme_id": "7711215133615968953",
+  "url": "https://www.douyin.com/note/7711215133615968953",
+  "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "保护现场保存哪些内容",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7711215133615968953\\01.jpg",
+  "aweme_id": "7711215133615968953",
+  "url": "https://www.douyin.com/note/7711215133615968953",
+  "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "可能发生什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-23203",
+    "可能发生"
+   ],
+   [
+    "Q-4887",
+    "可能发生"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.869,
+  "img": "_cache\\douyin_imgs\\7711215133615968953\\01.jpg",
+  "aweme_id": "7711215133615968953",
+  "url": "https://www.douyin.com/note/7711215133615968953",
+  "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "Linux中断上下半部如何划分",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0754",
+    "Linux中断上下半部"
+   ],
+   [
+    "Q-0958",
+    "Linux中断上下半部"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.851,
+  "img": "_cache\\douyin_imgs\\7711215133615968953\\02.jpg",
+  "aweme_id": "7711215133615968953",
+  "url": "https://www.douyin.com/note/7711215133615968953",
+  "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "二工作队列和线程化中断有什么区别",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.851,
+  "img": "_cache\\douyin_imgs\\7711215133615968953\\02.jpg",
+  "aweme_id": "7711215133615968953",
+  "url": "https://www.douyin.com/note/7711215133615968953",
+  "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "如何从中断机制角度缩短上半部响应时间",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-26124",
+    "中断"
+   ],
+   [
+    "Q-26185",
+    "中断"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.851,
+  "img": "_cache\\douyin_imgs\\7711215133615968953\\02.jpg",
+  "aweme_id": "7711215133615968953",
+  "url": "https://www.douyin.com/note/7711215133615968953",
+  "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "追问二：在硬中断中使用printk输出大量字符会发生什么",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0686",
+    "printk输出大量字符会发生"
+   ],
+   [
+    "Q-1202",
+    "printk输出大量字符会发生"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.851,
+  "img": "_cache\\douyin_imgs\\7711215133615968953\\02.jpg",
+  "aweme_id": "7711215133615968953",
+  "url": "https://www.douyin.com/note/7711215133615968953",
+  "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "Linux中异常和中断的区别及特点",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0754",
+    "Linux中异常"
+   ],
+   [
+    "Q-0958",
+    "Linux中异常"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.853,
+  "img": "_cache\\douyin_imgs\\7711215133615968953\\03.jpg",
+  "aweme_id": "7711215133615968953",
+  "url": "https://www.douyin.com/note/7711215133615968953",
+  "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "中断嵌套是如何实现的",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-4591",
+    "中断嵌套"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.828,
+  "img": "_cache\\douyin_imgs\\7711215133615968953\\04.jpg",
+  "aweme_id": "7711215133615968953",
+  "url": "https://www.douyin.com/note/7711215133615968953",
+  "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "中断和DMA三种接收方式如何选择",
+  "points": [],
+  "module": "hardware",
+  "sub": "内核与驱动",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0189",
+    "选择"
+   ],
+   [
+    "Q-0823",
+    "选择"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.828,
+  "img": "_cache\\douyin_imgs\\7711215133615968953\\04.jpg",
+  "aweme_id": "7711215133615968953",
+  "url": "https://www.douyin.com/note/7711215133615968953",
+  "desc": "嵌入式软件八股分享-中断 65w总包。分享一下之前秋招整理的  中断相关的八股，感觉中断这部分不算难，就是有一些小细节。\n中断的本质：是一种异步事件通知机制。外设不需要 CPU 一直轮询状态，而是在事件发生时主动通知 CPU 处理。\n完整流",
+  "date": "2026-11-23"
+ },
+ {
+  "title": "至少我们要能看得懂AI写出来的东西是在干什么",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0.898,
+  "img": "_cache\\douyin_imgs\\7709792589877455680\\01.jpg",
+  "aweme_id": "7709792589877455680",
+  "url": "https://www.douyin.com/note/7709792589877455680",
+  "desc": "ai时代下嵌入式软件已死 ？嵌入式，真说细分方向有十几二十个，有一些方向，例如裸机开发、上位机、 QT 永远没有以前好找工作了\n至于未来的话，我认为内卷会加剧，但岗位需求不会像Agent一样死得那么快。毕竟生活中所有只要和电子设备相关的都需",
+  "date": "2026-11-19"
+ },
+ {
+  "title": "Linux应用和之前的MCU+RTOS又没什么关系",
+  "points": [],
+  "module": "cpp",
+  "sub": "系统与进程",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [
+   [
+    "Q-0711",
+    "MCU+RTOS又没"
+   ],
+   [
+    "Q-0754",
+    "Linux应用"
+   ]
+  ],
+  "origin": "prose",
+  "conf": 0.892,
+  "img": "_cache\\douyin_imgs\\7708641720502997425\\01.jpg",
+  "aweme_id": "7708641720502997425",
+  "url": "https://www.douyin.com/note/7708641720502997425",
+  "desc": "嵌入式技术方向推荐 65w校招大包经验。常见的组合：\n- MCU+RTOS + linux驱动开发：偏底层,一般适合 MCU+RTOS学完之后.想要补 Linux的朋友。应用的话只需要简单学学。然后详细补一下驱动开发的知识就行\n- MCU+",
+  "date": "2026-11-16"
+ },
+ {
+  "title": "上一個講如何面對別人貶低打壓的視頻中",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0,
+  "img": "",
+  "aweme_id": "7523880330329263419",
+  "url": "https://www.douyin.com/video/7523880330329263419",
+  "desc": "",
+  "date": ""
+ },
+ {
+  "title": "還有如何以這種人腳的存在形式",
+  "points": [],
+  "module": "cpp",
+  "sub": "语言基础",
+  "priority": "P1",
+  "near": "",
+  "sim": 0.0,
+  "dup_by": "",
+  "topic_near": [],
+  "origin": "prose",
+  "conf": 0,
+  "img": "",
+  "aweme_id": "7523880330329263419",
+  "url": "https://www.douyin.com/video/7523880330329263419",
+  "desc": "",
+  "date": ""
+ }
+]

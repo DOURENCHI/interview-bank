@@ -1,416 +1,623 @@
-{
- "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA_yMAnlPUPMmTWSw-5R2ZlN19DmtRNzAP-LxWgnokHOHXbGL19rt-GLaA5WLE4ff_",
- "sec_user_id": "MS4wLjABAAAA_yMAnlPUPMmTWSw-5R2ZlN19DmtRNzAP-LxWgnokHOHXbGL19rt-GLaA5WLE4ff_",
- "fetched_at": "2026-11-29 10:11:07",
- "count": 27,
- "note_count": 20,
- "image_total": 117,
- "works": [
-  {
-   "aweme_id": "7710965185033577098",
-   "desc": "面试官问「有什么想问的」，别再说没问题。面试到最后，面试官会问：你有什么想问我的吗？\n很多人松一口气，回一句「没有了，谢谢」。就这一句，把前面聊得不错的分丢回去了。\n① 反问是加分项，不是走流程\n不少公司的面试评价表上，「候选人提问」单独占",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okiP1E2BnIMaAAqAzRAZHA9iBwRLaA2dih4PC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=lV5AFn8r%2Bt%2FCLSSzFPw29iOOhUM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEBiqgI2A1AEwBzniA2qhaCkAZIMRdPPAALA4~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=K6LnRFvRg8QkjeeBbt0ePNrspHk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0PAAIMz21BZLAnqbAAjAEaJ2KC4cBRidhiwP~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=CoPzQK8qUY%2ByvsvZ5bJCFqHRzxU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAdIhiPVaA2MRG4ELK1qAoPBAAAzwChn2ZAiB~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=mVhywZ%2B%2B%2BHPxlpvLgBEcbA7fWdk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owaAAiwAL1BaidtEAZCnRBzLP42IAPiMsqh2A~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=bPgQvBQiE3ov4tx26x9P2b0jQL8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oknRiq2AiAAZbBCAMPABz1a4LAIhPTMh2EdZw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=pSLV3mLqqSs8quNIOTegME5m8wQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okiP1E2BnIMaAAqAzRAZHA9iBwRLaA2dih4PC~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=4BQEroKdapl326qos2UJ8MGXXbk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1795348987,
-   "date": "2026-11-22",
-   "url": "https://www.douyin.com/note/7710965185033577098"
-  },
-  {
-   "aweme_id": "7710611738072205414",
-   "desc": "I2C 总线不通，先查这三个地方。传感器读不到，先别急着改代码。八成的 I2C 问题，出在你还没量过的地方。按这个顺序排查，当天下班前就能解决。\n① 先查硬件层\nSDA 和 SCL 有没有接反？听上去离谱，但这是新手第一大坑，逐脚对照丝印核",
-   "type": "note",
-   "images": [
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogAAAefPGJAWLAhBdBImznEEAFQIneXg4677CA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=JaKLWvZuUD1jcem4bv6w8eVkOz4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okAIgI4A7ChEWAmeBAfAAzE9Pf7GBFLdQn6J2X~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=6uvClfa8Xiy%2Bo0UnUW4RLk5pZMY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocZAzAAAJFWAACoA4reO9IwAhEEmfEADIBmE5v~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=YQJvq3npwf6S57c%2FYq3T3JDWFew%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oATryahwAAA8A90fwIFCAMoDOfnAsJZEEACADQ~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=yrQb7jZswXpL8jBkfxMAxgyz%2B7g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocAEhJD1FAAOAMDeA9HEACsAT8wIQoAfwrZniE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=bZMaaaciQLF089hYELUB3rXb%2FP4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIEADfZBWw69DcAIA4eEAOComEAFEYQzrAhJAA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=kCU7ErWvVRH7nj7tBmfKGgp8NKw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogAAAefPGJAWLAhBdBImznEEAFQIneXg4677CA~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=IQITcu8cR0W2UTwWOdwbn9toIGk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1795266694,
-   "date": "2026-11-21",
-   "url": "https://www.douyin.com/note/7710611738072205414"
-  },
-  {
-   "aweme_id": "7710200762324621513",
-   "desc": "HR 只看 6 秒：你的简历上半页写对了。HR 平均 6 秒扫一份简历，看的只有第一页上半部分。你把最硬的东西埋在第三页，在 HR 眼里就等于没有。\n① 首屏放什么\n个人信息一行搞定：姓名、电话、邮箱、意向岗位。头像、籍贯、政治面貌全删。求",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osApimB6nAEwpi6AwvbjmMAInPI1bxAAAiAva~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=9A7UUPachZaIH1lhZErNybotCrI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMxip4xnAjAEwB6biAIwvaA3AiIMmpPvAAAwb~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=E%2B1J9uux4d4cMXWJcT2uzrEqid4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8AAApk9EixAbAjyW6iipAnIPAaIMAvBvmbw6~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=gvNX55iDVi6qY94iev9k%2BN1CkvA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogaAA7wAAjBWipMEAiAbmx6zPbIIAviMzpvnA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=jF87LEjKPjrfMkFk8Hyhl1Y1fbI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osIwAMI5a0vjAbppAAmAxAZLPnbiivAEBA6iI~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=2vgpBH4ikCCVks4M4C%2B6sp78fSk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUAvw6maAiAInX1bB6ERAxpAbIvpijWAMAPAi~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ZfMST%2Fbe%2Fx7JW7TA1J%2BBbmxT4%2Fo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osApimB6nAEwpi6AwvbjmMAInPI1bxAAAiAva~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=aFuQz6BN8FeZRXmBhDS77E%2FPHho%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1795171006,
-   "date": "2026-11-20",
-   "url": "https://www.douyin.com/note/7710200762324621513"
-  },
-  {
-   "aweme_id": "7709839116263106278",
-   "desc": "30 分钟复盘，顶你刷三天八股。面完就关电脑，下次还是同一个地方卡住。\n① 面后 30 分钟，趁还记得\n把被问的题按顺序列出来，尤其是没准备到的那几道，过一夜就忘一半。\n要记的不是题目，是你卡在哪一句。他连追问三个细节，说明这是他的重点，下",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okAQZbfxMgPtQ7eNAFWAcC2vVK8frATQQWAqDf~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=hlvZ%2FYw%2BKIYyR4xg7pImbgEgsek%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oc1s2AAqVHJNeqI9FvFEgmD3BfA704AQIYfCOt~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=AvwZAqqnQowOzO8QxC61883swo8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYI9QAJA7sIfAeDVYFHqfqw1smvB3EAgOCt2Fm~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=zOPJnYPincA9mPE%2BvFhj9VV0%2Bbc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAq93YmEA17IAQfI7FFVAsHDguOdAJ52ftfBCv~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=gqdonobzO6V7bk1NmlKWnn7jdEE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oA2CIwF6A1O3tqe9JADAQmfv7YVgsFHBAtEIfC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=6w%2F7j5KZbtAQWU8CwLRrQ0DoB8U%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMBIK3IgOaAFyEt2Hc7qvff1AmDsJFAQCAbVYe~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=yH4%2Bh3v1BSwK0G2%2BUGPtesrQLN8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okAQZbfxMgPtQ7eNAFWAcC2vVK8frATQQWAqDf~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=MxbHkvHJnKegP423iTVbColc8uA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1795086804,
-   "date": "2026-11-19",
-   "url": "https://www.douyin.com/note/7709839116263106278"
-  },
-  {
-   "aweme_id": "7709477701677394378",
-   "desc": "谈到钱这一步，这几句能多拿几千。不是你不敢谈，是时机全错了。\n① 时机与结构\n第一轮就报数字太早，先问「这个岗位的薪资结构和区间是怎样的」，问结构比问数字有用。\n真正的谈判点在 offer 发出之后，之前都是筛选。涨幅一定按总包算，只比月薪",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owyDOeAHWLleAKgAzrSD2fAAIII0eTvGQ7IgKz~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Gc2jXVrYfO8kxVVuYdWLk6w%2B8q4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMjQ9A5psoAEsiIqDfifECw3ckHAiAEl9AB0AA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=18MxKw7YNsSWHhhSgnVz6TYKz%2FQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8Bi4AoBqCk0cj5iiAAs4AElAEs9ffHwj9IQDA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=3tMyit8YGL28iZeu%2FUkmu6DUJA4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okCiDAoBqCk0c95iiAAsJAElAEs9ffGwj9IQDA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=A8HosX2FClVXLfEZTe8sJKW6aHY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYD9BiwsElqA5nAQIC9AcoiAjfDFkEfs0GAGiA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=xRD5mxQP7dAx51DsJFpFeeC7FAo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okwKfABfEkDEQi9sqlcAiAoAwEm9CjHIAA0si5~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=IyWUl4UiJ4u%2F8wgqOJyGR%2BaQGRI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owyDOeAHWLleAKgAzrSD2fAAIII0eTvGQ7IgKz~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=EW8FGoeLjvsQn%2BwQlSFxd7mabGg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1795002656,
-   "date": "2026-11-18",
-   "url": "https://www.douyin.com/note/7709477701677394378"
-  },
-  {
-   "aweme_id": "7709084450940249562",
-   "desc": "都叫嵌入式，干的活天差地别。都叫嵌入式，干的活天差地别。选错方向，三年时间就白填了。\n① 五个主流方向\n单片机/裸机：门槛最低、岗位最多，但天花板也低，要靠行业补。\nRTOS + 中间件：比裸机高一档，调度和协议栈是壁垒。\nLinux 驱动",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0DEoIKxwAWqEq329ifMhqBCXAfVViAa1A2qA8~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=u0fsWv%2B2dhAFuX64IoZ6qHzKFIA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4eJfADfsVHJqF7sVUsVtAQBgIH4FZuQAAvCE1~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=IqlCrWNP4bMzcjwchosPCh1HLj8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYBq81fWA22hqiAAPb3CAqoXifIEKEMw9aDAUO~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=MyMRuKi31nufenSjhwD5yXYXQtg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4oCfMMADh2BWq3pAAA91qfWA2Ei8KiqwEYIaX~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=c1eyhYOTrxkROW%2F5ygSYSGMhOX8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8sUADtIyAFCJeVfBgv4ZQVqVH71fAwwEQsFAp~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=URVqnU2CN130MCIZjey85wV4lLg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocqAoT8qqC2EhAi93EaIM1UAAfA2w6fDQWKBia~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=f3kQ5uqlbilEQGALWBsZotq2D4A%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0DEoIKxwAWqEq329ifMhqBCXAfVViAa1A2qA8~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=dVqM2EAM6df07%2BFgTckfKp1wg9g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1794911095,
-   "date": "2026-11-17",
-   "url": "https://www.douyin.com/note/7709084450940249562"
-  },
-  {
-   "aweme_id": "7708765248715580634",
-   "desc": "嵌入式怎么学，顺序错了全白费。看了一堆视频，还是写不出一个能跑的程序。不是不努力，是顺序错了。\n① 先能跑起来\n第一个目标很小：点亮 LED、串口打印、定时器闪灯，跑通这三个就算入门。\nC 语言练到能写驱动：指针、结构体、位操作、回调。别背",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8AAbMiIEEwqRmffnCio7EDUwSSN3AAPBCY9A0~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=G1BjDSA1FYXoPdVUd%2BC%2FudhiAUw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEANCYOPBIDSx70SAUiAoh9RbCf6qAEEi3wnAf~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=xEkD2Y1IC5L%2FgY2VABU0e5qrN0w%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMfRAbSDYqnbEwiOCNUiPAsBCEAyfI97S0oAAE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=XsICgGMrzdqVPovULvn9fPBfS0E%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIb79YzPqEoAAAE0CCfiaDSiINBAPMAURwfUSn~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=n0hq0C%2BtsdTMk8kF6%2B0mQKAoIRM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMANzREwoOAi0iYCDN9b0ffnASBwECAIUASqP7~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=acgg6QaCexa%2Bv%2BRxYrdqMAEOnOc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0I9SoqAYq5POR17BEEUbfiDOAACNwf0iCAAnS~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=FYgf6pk16eZX%2F06EhwgE5gzBwtk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8AAbMiIEEwqRmffnCio7EDUwSSN3AAPBCY9A0~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=snyM3gTNfSizSHFmILxtswBVTmk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1794836775,
-   "date": "2026-11-16",
-   "url": "https://www.douyin.com/note/7708765248715580634"
-  },
-  {
-   "aweme_id": "7708324602427536778",
-   "desc": "Bootloader 和 OTA.八股背得再熟，问到升级就露底。量产项目一定会碰，答得上就是加分。\n① 启动与跳转\nBootloader 上电先跑：自检、校验应用，再决定跳应用还是留升级模式。\n跳转前要关中断、关外设、取应用栈顶设 MSP、",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMHJhEDkFA7Jeey1A7ssAFAB7iUIQQAfgVX2qE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=MSiA5zOzuSFTfV5NpHwsVIqKCJ8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocyA7AyB7Q7AEQkfiHIA2UDVAnuFEJJXFg9hee~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ruEUQsXSR8csU2r9N9fmNXuE6ck%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0Q7hQVAXRe7PJwyDJIA7eFHCAAFUgfiE8BA2J~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=XKW3eQkf7QduLeF3CNgZOKm%2BfTI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/og7JhiAyIE7UkDAJXeVByDEFeQb2QAAfgA7FH7~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=spiAgstypocxdP%2Bgw6gy8sp0PS0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMAyAf72DJHVFAUBJyEeXVIEeFQQ70Agin7MhA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=rts9pfRO99z%2BVDfkl22HFX8qbx0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okgAAEXUVJAme7JiADF4HIreFAhIQQf7EB27y2~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=WgwtW1%2F2VqWXFklpeENB2QtfoEA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMHJhEDkFA7Jeey1A7ssAFAB7iUIQQAfgVX2qE~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=NMrZu2twY%2B8SXi93jr4yQydWnvw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1794734179,
-   "date": "2026-11-15",
-   "url": "https://www.douyin.com/note/7708324602427536778"
-  },
-  {
-   "aweme_id": "7708323737023802035",
-   "desc": "代码乱，不是你不会写。主循环里堆了一百个 if，加个功能就怕改坏。不是手速问题，是架构没定。\n① 前后台：主循环 + 中断\n中断只做搬运和置标志，处理放主循环。中断里干重活，必然丢事件。中断里也不能延时，一阻塞主循环就停摆。\n中断和主循环共",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4EQs7FVCe5ddFH8uFDD3gABQeJfA75AOIAFEX~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Uq3c2oOe%2FSqHssr6KwEnYByueA4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEAjAfeFDJDVFAOB75EdX9E3eFQI5GHgut7IdA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=3yiRwDuV%2F0Up35dueEgqhnkSAa4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQ7DYJ7OAuAIeA3VHXQFEdHeEFFfoAv5ogDdB5~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=90DO4mjwMqvTQ%2FzBJgL0%2Fkp1D1A%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osE7OLI5uDHFAkDHFgfIF5AQAdEe3As7JXeVdB~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=uGIOiWfl74wDAZr9OIGyBcLZ%2Flg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/os7DYJ7OAuAIeA3VJXQFEdHeEFFfVAt5tgDdB5~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=kS3vmsGAyAZpkUzpqxAitXpbgsU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0FeA78eXFHA5BXAIVEDuvfUQAa3gdOFJQy7H7~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=XUf4C4pRSKCDljIrn%2BXS%2Fcn5Gxc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4EQs7FVCe5ddFH8uFDD3gABQeJfA75AOIAFEX~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=jmVuULi0hxmOd544TdbBgdRUgik%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1794733977,
-   "date": "2026-11-15",
-   "url": "https://www.douyin.com/note/7708323737023802035"
-  },
-  {
-   "aweme_id": "7707578425166538907",
-   "desc": "查了三天代码，最后是电源的问题。随机复位、ADC 跳变、总线偶发错——查三天代码，最后是电源的锅。\n① 电源\nLDO 干净但发热，DCDC 效率高但纹波大，模拟供电用 LDO、主电用 DCDC。纹波会直接写进你的采样结果里。\n去耦电容每个电",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocijaAWqeAAREgQAiw42D90CoE2fIt9AADQwEB~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Lo5Iy9x4tuBqZyrPx%2Biv1C5CPaA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooBD2afjA9g2qiAALkwCAQoRieIE0E4w9RDAGt~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=3FWcV8e6%2BfqFfLGLac6064sh9Lk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEDEa5g4EB0e9oR27SiDwjIi9AwGAcQfAACqA2~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=j3snqTZb%2FsHugoIi16RITL7ocXk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oE6AAAtE9oxfjGHmowAtNQA9IAHq6gDfzh0EFC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=%2BdX48SSoP4hXpygf8rPEQiJ6rxE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o00AhiUBwgAC9jRifAq9EAAwED24aeIX2QFDCo~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=O%2BQUsjUM73vpwAkn2bADlVOLknM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEiG9A9AEEAfaID2AqAw4VDRoCijg0eB2qjQiw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ZEGRCtN74YiroiH%2FxwsjFLSeJ%2Bw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocijaAWqeAAREgQAiw42D90CoE2fIt9AADQwEB~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=zzblKhD7k%2BThhftnVF1KAquM9o0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1794560446,
-   "date": "2026-11-13",
-   "url": "https://www.douyin.com/note/7707578425166538907"
-  },
-  {
-   "aweme_id": "7707218911175715034",
-   "desc": "外设这 20 个追问，调库的人当场答不上。调库谁都会，时序才是分水岭。\n① I2C\n起始条件：SCL 为高时把 SDA 拉低。它靠开漏输出，只会拉低不会拉高，所以必须上拉。第 9 个时钟由从机拉低 SDA 应答。\n从机把 SCL 拉死怎么办",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okDpEnEDA6fEo0NAiqY1AxZInAFPf9A9JzCPLw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=MTc44gesNFUoOqo285OQaK1%2BRoM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4zUE629wp09AEJnqAIDfMFZAoE1nYfiCxAaDA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=G2hbwQ6iztekjD4%2B1Pf9onYK6Mc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8DfAE0ApIi9zFDAxnPfDJbncoAbC9w61qEYAE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=mUdjzgtcaA%2FeGcU4UlU7NkNLNyE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMD9nEzIDJZpYCixwEfnAOAAoF6fAqEAw0c9V1~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=0U1wolqa%2BjefIzgGMxpmPU2ITEE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIE1IAEA9iJ9ANDq6FDkfxrfdp0AzEAwnoYnCg~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=9mRZN1fykpac8Cvy8G2Q9874QZs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ose7p6IDTA1UN1OnBeTniGgEGeAVLJAiRFAVxI~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=LYKebw%2BaLWEwhZ%2FV1%2FwOApZlnbs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okDpEnEDA6fEo0NAiqY1AxZInAFPf9A9JzCPLw~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=dPYA5iLhtXt3JQPCmc7Qt39X%2Byc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1794476740,
-   "date": "2026-11-12",
-   "url": "https://www.douyin.com/note/7707218911175715034"
-  },
-  {
-   "aweme_id": "7706876351269062874",
-   "desc": "这几道 C 语言题，一行代码就能问倒你。这几类题他不让你背，当场在白板上写。\n① 指针声明：从右往左读\nconst int *p 是值不能改，int *const p 是指针不能改。void (*f)(void) 是函数指针，void *f",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osPA3iTIABA0izFuWCPxDaMUw2AvERAqRBLRE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=7dUUPdXZodOjbkhflRqU6CMo3aM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owDAvBAAXLiArI2wPRBbFA7Ca0EPRMTxRUiqu~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=wyrgbUD%2FdfSf2fVVy%2FoLiSDwWiY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owuYNRFAMRPALBBBDATC4Ii2qaix0wvAEUQAP~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=oM7MNtwpcQvjTKoCH8VdGQ0qoUk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooIoQAEA9pW9AhDqdFHJfENgyMtAUEAwoiFiCf~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Zp590OOKzxGeakIHJ2QKrYeTbjs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUAeAeJAGJPVLAtBpRITKfQF6FQg7oEgaN7GYA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=CjWbRMUgBHTNpXRopTpdz5fpdFA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQoACPvinTBFEw2DuaAABTRLUxA0iIqRYbMPA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=7pVd%2F%2F5%2FylYd4dSw8Fac%2FShjPKU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osPA3iTIABA0izFuWCPxDaMUw2AvERAqRBLRE~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=y2nvjSqM%2F8Kw8C%2F6KmjDMX4KrzA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1794396981,
-   "date": "2026-11-11",
-   "url": "https://www.douyin.com/note/7706876351269062874"
-  },
-  {
-   "aweme_id": "7706506215035684467",
-   "desc": "简历上这 4 类项目，面试官会追着。项目不是写得越漂亮越好。写得越漂亮，他追得越狠。\n我把简历上最常见的 4 类嵌入式项目，按「他会从哪问」拆了一遍，每类 5 个点。对着自己的简历看，能答顺的留下，答不上的赶紧补。\n① 智能小车 · 循迹避",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQAwqEIiJADgwkAiELDAEsjzoeFm98eEKAzNfA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ZIEyCQDWgeva41DCWE4j1Zb1Hss%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUIAmqgA1EwAew9jikQAHFEEJBDp98ARNfSiMe~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Ef27hjy2D3Rhu41Sx77BZHpi4r4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocNqWkJkAAAiA9ekwIFU8BeDifj9gMwEEAEHmQ~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=20p8B%2FqJ%2BX3dxX9yheU8ix%2FVe%2FI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogNEmoejEDA8kegzZrFDwJIE9AiJAIifAAEqAw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=TRJHCyr4SCE%2FwOzUUaLYorjdXIQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEIAmFqNwEA9EkDSQffVAeAwEHBjY8iigHJA9M~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=FrUK9No9Naiwg4FAQ47HIMtJ0uo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMAAwIAiziqAt2IAjxEjEF8A9EmDNwJekEfDge~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=vdl0tR2X5sV6ds%2B4UH6LNqLXllA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQAwqEIiJADgwkAiELDAEsjzoeFm98eEKAzNfA~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=29y2biGjXXAuebEIU%2Fa8ORG3iVI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1794310803,
-   "date": "2026-11-10",
-   "url": "https://www.douyin.com/note/7706506215035684467"
-  },
-  {
-   "aweme_id": "7706139970290263706",
-   "desc": "嵌入式面试挂掉，有一半不是技术不过关。嵌入式面试挂掉，有一半不是技术不过关。\n技术题你能背，能画，能手推时序；但面试官问「为什么离职」，你一开口就把自己卖了。\n这 5 类题，我按「他想听什么」拆了一遍。\n① 为什么离职 ← 考的是稳定性\n别",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4aAJEfi3weRqOre6IEq9RAFA6E1izAABwDNtx~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=05wWJH6kgcNdZoF7tjnVWmfxuTg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQAEzqq6At9JiO6AiNAD8EIBxwseeAREs2fDRw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=lMklp7NT4fPLTIGKeOqC%2BYrROWQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ow0BiEz6NAwAJDqxEAARiftOete3qIA60ER9wP~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=5CyM6zFxvIJ%2FbdLcp1rRdS9fRH4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMJxO6qiA69zAI3EpEiqAtDBwue9AExRfNeARw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=E6%2BDojrTezbWOxrsw4y9KEU4%2ByM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0xRJAqA9I6ARe3fwDEA6zBqAVviiEONEwIqte~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=m6I0QJCPDTWnY3F64IEFj0gvnbs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUBxAeDOIERezEiCRf9tA2wEpqNwNwJ6A6AAiq~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=etTtsj0U2V00FhXXRS36HqdBzAw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4aAJEfi3weRqOre6IEq9RAFA6E1izAABwDNtx~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=O9%2Bxpa%2FQJXBIqhuFou9KBwsRSMs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1794225530,
-   "date": "2026-11-09",
-   "url": "https://www.douyin.com/note/7706139970290263706"
-  },
-  {
-   "aweme_id": "7705725674132371419",
-   "desc": "面试现场答错的 5 个 STM32 问题。这 5 题都不难，难在你只答了前半句。 \n面试前 3 分钟扫一遍最后一页的速记卡，比刷十道选择题有用。  \n📌 明日预告：不是技术问题的那些题 —— 为什么离职、项目难点怎么说 \n（每天一条，关注不",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMMAfpAweAQfyCP5AG2rpFJUeIT4LDAGIPAgrF~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=rCYyDiAY68PF9eDhpOsbMQIq5K8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUeMAffATAJIAGAIFhGp4rgFwQACEe24PLYDPp~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=WaQgCfx8uhcZD3RA3UEb5FNYARM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIATPB9SBIDCXwx4ABiAeX9XqEfuqAEEi4wKAe~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=3TQOQA30fKVrdNRw2q%2BfFot8QYc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEgCpA4GrJeFpjGLIAAPdAQIDTMAeweAp2gFPf~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=RNkJ7ETni8iIEE4kVaPIRqwrCI4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYwAkJIPFlGA2IApCIAGLfATeF4APrgDeMQfpb~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=E8FP%2BylyYr6LKwBGDIHxbFlCZhY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocFGQoLeAp4fjpaATAGAgCwF2IrAeJPDAPIMe8~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=0akRoRz3tzX1Ec16TkO%2FVGn6Fcs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMMAfpAweAQfyCP5AG2rpFJUeIT4LDAGIPAgrF~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=aL3oCgmiADLpwI0EBsWhA%2FlEUF8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1794129069,
-   "date": "2026-11-08",
-   "url": "https://www.douyin.com/note/7705725674132371419"
-  },
-  {
-   "aweme_id": "7705288227011304586",
-   "desc": "面试官：「中断嵌套」再讲讲？——他。面试被问「什么是中断嵌套」，你答：高优先级打断低优先级。\n面试官点点头，然后问：所以嵌套的代价是什么？\n—— 这一问，才是分水岭。\n这是我整理的 4 层追问链，从及格线一直讲到寄存器级：\n1｜为什么这题能",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIXA3v1uHw4eB4AIA84iAfEerEdiEGJA1oabAD~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=5Uh2vMjJUK0%2BGsQHhnzvREa8RcE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMtMvABd4rDEXie81bofaAeAwEjuEA5IAA41iH~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=YZHZIg50AOTYlNNXfIpd2NiELFU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUiaXAC1dAwHEofAi4A1DerEe7uvIw8AAb5wEB~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=1HJjn7ncbDlO2Xx99%2BKB3LKC3yU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAHpI6eeAA61bDBHEAwiodXKEvr81fiEAAa4uA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=bp1X4OjLMf3i7hNk7o%2BCS8dhaeI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0RF2BEPIz78HrAe6fw2dQV4VvAWBDze3AEgAJ~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=X5Tb5L%2F6uAwh%2B2DA6%2BMxnk9YHCc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYRCI8eeAA41bDBHEAwiodXvEvr81fiEAAa4uA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=idKrZjx1p937iOCuxdpSeeMFbT8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIXA3v1uHw4eB4AIA84iAfEerEdiEGJA1oabAD~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=aaWjlTet99Rrtmi4KuVv6n%2BG%2B1o%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1794027218,
-   "date": "2026-11-07",
-   "url": "https://www.douyin.com/note/7705288227011304586"
-  },
-  {
-   "aweme_id": "7704699919650907529",
-   "desc": "嵌入式面试被问最多的 50 道题。面了 8 家公司，回来把这 50 道题按考点重新排了一遍#嵌入式开发 #硬件工程师 #嵌入式学习",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oghnXQuskKAABI8V7ovAalAYPiMDHiAEFnyuy~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=JxHvlUWcZF6D0T0x4ZLIQ4XaGHc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIkOAZeES6II2A3VAUAQ7LPFHfHdeSB8JDiEgr~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=gkBF%2FZJqFEfz9uMCsrNLfDzcxqA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8ilDpKiA7uVXsaAEnSMubvkyAIBAyhsNnPHA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=%2FPjAKZ%2FmyhXLcgZvZjQeC2tx4qw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMaEWAsP7nIVAuAhnkilDyiX6yAAToKHMvmBu~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=sjPMBWIqTCnewHxa7Aq6AMGLMck%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/og7KPV0kXBUhpAAypnAsvtEAiAuiaIlunMyDH~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=9k%2BJJiyjhjeKEGZoVb8x6iAPvhQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4MnvkKIh7EiDXyyPltuuAaViAHVsHArBEnAA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=nwkuHXYgtZOgjZn64AQiqULxZ%2Bw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQMWiAalBHAOXrsyu7nnPAiIAkuvVKdEAyDrh~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=qy1dqoIIpukUHxp2bWw98khkQl4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMuvnDX7EAnuskX4iIMAnyalBPEAHhKVriAAy~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ZKKPliVwBOUoztbMk5cDXgL%2FwYQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQviaAAMBHiAAyDsAYPEIVgnhKkLluXq7yunk~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=YS4bfp1UR9CH64sxsHC%2FmJBJvNs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oABOt6Ig8pAFyESLHV7Ik2fPAeDeJEAQrA3VUZ~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Bxl%2FktbobWYhDsk17%2FwTRf%2FKL5E%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEAJF9V6AL7DEfKBFSAHbIQDZgE82A0E49fe3j~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=22rm0Y%2BejZEcA9eIyRAIGITSXSw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQEfFA7BIJAf3QHZAVAg66K08EF9DL2DSRpfFj~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=v6cErFx32wnICAaC06rbMvzD8RQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oghnXQuskKAABI8V7ovAalAYPiMDHiAEFnyuy~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=De2%2BkGu9mKbqc2uX5khUVEmqwEA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1793890242,
-   "date": "2026-11-05",
-   "url": "https://www.douyin.com/note/7704699919650907529"
-  },
-  {
-   "aweme_id": "7704298308373751946",
-   "desc": "来刷题啦。#嵌入式",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYEAr1qANCZAaweMxrIADiiEUKBGwdAcafYzmn~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ARORTr%2BmxEjuEgS8zzqZEAyydnQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIB6IZneAAdZaDBqEAwiwdmLEfKr1ziCMAUxrA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ObQe0cxzl7ZWDNwC7V65eT2ULd4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYCAqDidwEBNzxAAUaAwfMia1rIdeDrEnAmZKC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=K4vYfx8Qu4eJqeweaxtD1ewFQjI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYEAr1qANCZAaweMxrIADiiEUKBGwdAcafYzmn~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=gOxwdakon9nVCxBNLp%2B2rPWyrTk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
-   "create_time": 1793796734,
-   "date": "2026-11-04",
-   "url": "https://www.douyin.com/note/7704298308373751946"
-  },
-  {
-   "aweme_id": "7701186916981635826",
-   "desc": "找了好久的嵌入式宝藏题库✨。我对比了全网好多嵌入式笔试题库，这个性价比真的很高😭\n✅ 考点全覆盖\nC语言、单片机、RTOS、Linux、通信协议全部包含\n✅ 真题持续更新\n大厂笔试回忆真题会不断上新\n✅ 功能很实用\n有错题本、专项训练、全真",
-   "type": "note",
-   "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/ocfqCGeGIIuO2erDPOhyHg6HAIVA2IKALAAfQA~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=MdFTQ0t9qxr1Fg4xS2IIMpEIO58%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oYeqCGeGIIu02erDPOs0Hg6HAIVABIKALAAfQA~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=dPtEJU0rx5eGSWJtX50T8sWMY5Q%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oYEAgi1jACAdAhB8IfI1ACAgi5H6bc7XvD5AeK~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Jon5rwK3wzM%2FUh4xbBoWwkflHzI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oIAAAAK1CiXAAeDI5cgfCiHcDBq8jAE7dgvh6g~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=v6e9H%2FTMl%2B8tedXs5DNnjMvqvaQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/okAAHQAfAurA6XfOqrIFILgD2CVGPAKIGIeHe6~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=V49x3MnRxreO5DYKOUZm1uQtNC4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o8IAIIPeHK6EGtD2fHgrPALKeALGqDACAeu8gI~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=hvpELWqY0YAKKhSykMPvG9A%2FJPI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A"
-   ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/ocfqCGeGIIuO2erDPOhyHg6HAIVA2IKALAAfQA~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=6XfxgYxc%2Fvv4LuDW%2Ffj1sIoJ13c%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010574FB61C5E69704C6F956A",
-   "create_time": 1793072307,
-   "date": "2026-10-27",
-   "url": "https://www.douyin.com/note/7701186916981635826"
-  },
-  {
-   "aweme_id": "7713058840020056950",
-   "desc": "",
-   "type": "note",
-   "images": [],
-   "cover": "",
-   "create_time": 0,
-   "date": "",
-   "url": "https://www.douyin.com/note/7713058840020056950"
-  },
-  {
-   "aweme_id": "7651678594128677755",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "",
-   "create_time": 0,
-   "date": "",
-   "url": "https://www.douyin.com/video/7651678594128677755"
-  },
-  {
-   "aweme_id": "7342504780574575872",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "",
-   "create_time": 0,
-   "date": "",
-   "url": "https://www.douyin.com/video/7342504780574575872"
-  },
-  {
-   "aweme_id": "7346041635580431668",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "",
-   "create_time": 0,
-   "date": "",
-   "url": "https://www.douyin.com/video/7346041635580431668"
-  },
-  {
-   "aweme_id": "7584856217240800549",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "",
-   "create_time": 0,
-   "date": "",
-   "url": "https://www.douyin.com/video/7584856217240800549"
-  },
-  {
-   "aweme_id": "7562061835000745275",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "",
-   "create_time": 0,
-   "date": "",
-   "url": "https://www.douyin.com/video/7562061835000745275"
-  },
-  {
-   "aweme_id": "7369934083599633716",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "",
-   "create_time": 0,
-   "date": "",
-   "url": "https://www.douyin.com/video/7369934083599633716"
-  },
-  {
-   "aweme_id": "7563598244955393339",
-   "desc": "",
-   "type": "video",
-   "images": [],
-   "cover": "",
-   "create_time": 0,
-   "date": "",
-   "url": "https://www.douyin.com/video/7563598244955393339"
-  }
- ]
-}
+[
+ {
+  "aweme_id": "7710965185033577098",
+  "desc": "面试官问「有什么想问的」，别再说没问题。面试到最后，面试官会问：你有什么想问我的吗？\n很多人松一口气，回一句「没有了，谢谢」。就这一句，把前面聊得不错的分丢回去了。\n① 反问是加分项，不是走流程\n不少公司的面试评价表上，「候选人提问」单独占",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okiP1E2BnIMaAAqAzRAZHA9iBwRLaA2dih4PC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=lV5AFn8r%2Bt%2FCLSSzFPw29iOOhUM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEBiqgI2A1AEwBzniA2qhaCkAZIMRdPPAALA4~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=K6LnRFvRg8QkjeeBbt0ePNrspHk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0PAAIMz21BZLAnqbAAjAEaJ2KC4cBRidhiwP~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=CoPzQK8qUY%2ByvsvZ5bJCFqHRzxU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAdIhiPVaA2MRG4ELK1qAoPBAAAzwChn2ZAiB~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=mVhywZ%2B%2B%2BHPxlpvLgBEcbA7fWdk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owaAAiwAL1BaidtEAZCnRBzLP42IAPiMsqh2A~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=bPgQvBQiE3ov4tx26x9P2b0jQL8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oknRiq2AiAAZbBCAMPABz1a4LAIhPTMh2EdZw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=pSLV3mLqqSs8quNIOTegME5m8wQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okiP1E2BnIMaAAqAzRAZHA9iBwRLaA2dih4PC~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=4BQEroKdapl326qos2UJ8MGXXbk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1795348987,
+  "date": "2026-11-22",
+  "url": "https://www.douyin.com/note/7710965185033577098"
+ },
+ {
+  "aweme_id": "7710611738072205414",
+  "desc": "I2C 总线不通，先查这三个地方。传感器读不到，先别急着改代码。八成的 I2C 问题，出在你还没量过的地方。按这个顺序排查，当天下班前就能解决。\n① 先查硬件层\nSDA 和 SCL 有没有接反？听上去离谱，但这是新手第一大坑，逐脚对照丝印核",
+  "type": "note",
+  "images": [
+   "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogAAAefPGJAWLAhBdBImznEEAFQIneXg4677CA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=JaKLWvZuUD1jcem4bv6w8eVkOz4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okAIgI4A7ChEWAmeBAfAAzE9Pf7GBFLdQn6J2X~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=6uvClfa8Xiy%2Bo0UnUW4RLk5pZMY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocZAzAAAJFWAACoA4reO9IwAhEEmfEADIBmE5v~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=YQJvq3npwf6S57c%2FYq3T3JDWFew%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oATryahwAAA8A90fwIFCAMoDOfnAsJZEEACADQ~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=yrQb7jZswXpL8jBkfxMAxgyz%2B7g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocAEhJD1FAAOAMDeA9HEACsAT8wIQoAfwrZniE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=bZMaaaciQLF089hYELUB3rXb%2FP4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIEADfZBWw69DcAIA4eEAOComEAFEYQzrAhJAA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=kCU7ErWvVRH7nj7tBmfKGgp8NKw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogAAAefPGJAWLAhBdBImznEEAFQIneXg4677CA~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=IQITcu8cR0W2UTwWOdwbn9toIGk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1795266694,
+  "date": "2026-11-21",
+  "url": "https://www.douyin.com/note/7710611738072205414"
+ },
+ {
+  "aweme_id": "7710200762324621513",
+  "desc": "HR 只看 6 秒：你的简历上半页写对了。HR 平均 6 秒扫一份简历，看的只有第一页上半部分。你把最硬的东西埋在第三页，在 HR 眼里就等于没有。\n① 首屏放什么\n个人信息一行搞定：姓名、电话、邮箱、意向岗位。头像、籍贯、政治面貌全删。求",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osApimB6nAEwpi6AwvbjmMAInPI1bxAAAiAva~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=9A7UUPachZaIH1lhZErNybotCrI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMxip4xnAjAEwB6biAIwvaA3AiIMmpPvAAAwb~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=E%2B1J9uux4d4cMXWJcT2uzrEqid4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8AAApk9EixAbAjyW6iipAnIPAaIMAvBvmbw6~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=gvNX55iDVi6qY94iev9k%2BN1CkvA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogaAA7wAAjBWipMEAiAbmx6zPbIIAviMzpvnA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=jF87LEjKPjrfMkFk8Hyhl1Y1fbI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osIwAMI5a0vjAbppAAmAxAZLPnbiivAEBA6iI~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=2vgpBH4ikCCVks4M4C%2B6sp78fSk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUAvw6maAiAInX1bB6ERAxpAbIvpijWAMAPAi~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ZfMST%2Fbe%2Fx7JW7TA1J%2BBbmxT4%2Fo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osApimB6nAEwpi6AwvbjmMAInPI1bxAAAiAva~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=aFuQz6BN8FeZRXmBhDS77E%2FPHho%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1795171006,
+  "date": "2026-11-20",
+  "url": "https://www.douyin.com/note/7710200762324621513"
+ },
+ {
+  "aweme_id": "7709839116263106278",
+  "desc": "30 分钟复盘，顶你刷三天八股。面完就关电脑，下次还是同一个地方卡住。\n① 面后 30 分钟，趁还记得\n把被问的题按顺序列出来，尤其是没准备到的那几道，过一夜就忘一半。\n要记的不是题目，是你卡在哪一句。他连追问三个细节，说明这是他的重点，下",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okAQZbfxMgPtQ7eNAFWAcC2vVK8frATQQWAqDf~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=hlvZ%2FYw%2BKIYyR4xg7pImbgEgsek%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oc1s2AAqVHJNeqI9FvFEgmD3BfA704AQIYfCOt~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=AvwZAqqnQowOzO8QxC61883swo8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYI9QAJA7sIfAeDVYFHqfqw1smvB3EAgOCt2Fm~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=zOPJnYPincA9mPE%2BvFhj9VV0%2Bbc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAq93YmEA17IAQfI7FFVAsHDguOdAJ52ftfBCv~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=gqdonobzO6V7bk1NmlKWnn7jdEE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oA2CIwF6A1O3tqe9JADAQmfv7YVgsFHBAtEIfC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=6w%2F7j5KZbtAQWU8CwLRrQ0DoB8U%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMBIK3IgOaAFyEt2Hc7qvff1AmDsJFAQCAbVYe~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=yH4%2Bh3v1BSwK0G2%2BUGPtesrQLN8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okAQZbfxMgPtQ7eNAFWAcC2vVK8frATQQWAqDf~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=MxbHkvHJnKegP423iTVbColc8uA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1795086804,
+  "date": "2026-11-19",
+  "url": "https://www.douyin.com/note/7709839116263106278"
+ },
+ {
+  "aweme_id": "7709477701677394378",
+  "desc": "谈到钱这一步，这几句能多拿几千。不是你不敢谈，是时机全错了。\n① 时机与结构\n第一轮就报数字太早，先问「这个岗位的薪资结构和区间是怎样的」，问结构比问数字有用。\n真正的谈判点在 offer 发出之后，之前都是筛选。涨幅一定按总包算，只比月薪",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owyDOeAHWLleAKgAzrSD2fAAIII0eTvGQ7IgKz~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Gc2jXVrYfO8kxVVuYdWLk6w%2B8q4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMjQ9A5psoAEsiIqDfifECw3ckHAiAEl9AB0AA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=18MxKw7YNsSWHhhSgnVz6TYKz%2FQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8Bi4AoBqCk0cj5iiAAs4AElAEs9ffHwj9IQDA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=3tMyit8YGL28iZeu%2FUkmu6DUJA4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okCiDAoBqCk0c95iiAAsJAElAEs9ffGwj9IQDA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=A8HosX2FClVXLfEZTe8sJKW6aHY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYD9BiwsElqA5nAQIC9AcoiAjfDFkEfs0GAGiA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=xRD5mxQP7dAx51DsJFpFeeC7FAo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okwKfABfEkDEQi9sqlcAiAoAwEm9CjHIAA0si5~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=IyWUl4UiJ4u%2F8wgqOJyGR%2BaQGRI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owyDOeAHWLleAKgAzrSD2fAAIII0eTvGQ7IgKz~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=EW8FGoeLjvsQn%2BwQlSFxd7mabGg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1795002656,
+  "date": "2026-11-18",
+  "url": "https://www.douyin.com/note/7709477701677394378"
+ },
+ {
+  "aweme_id": "7709084450940249562",
+  "desc": "都叫嵌入式，干的活天差地别。都叫嵌入式，干的活天差地别。选错方向，三年时间就白填了。\n① 五个主流方向\n单片机/裸机：门槛最低、岗位最多，但天花板也低，要靠行业补。\nRTOS + 中间件：比裸机高一档，调度和协议栈是壁垒。\nLinux 驱动",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0DEoIKxwAWqEq329ifMhqBCXAfVViAa1A2qA8~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=u0fsWv%2B2dhAFuX64IoZ6qHzKFIA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4eJfADfsVHJqF7sVUsVtAQBgIH4FZuQAAvCE1~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=IqlCrWNP4bMzcjwchosPCh1HLj8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYBq81fWA22hqiAAPb3CAqoXifIEKEMw9aDAUO~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=MyMRuKi31nufenSjhwD5yXYXQtg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4oCfMMADh2BWq3pAAA91qfWA2Ei8KiqwEYIaX~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=c1eyhYOTrxkROW%2F5ygSYSGMhOX8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8sUADtIyAFCJeVfBgv4ZQVqVH71fAwwEQsFAp~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=URVqnU2CN130MCIZjey85wV4lLg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocqAoT8qqC2EhAi93EaIM1UAAfA2w6fDQWKBia~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=f3kQ5uqlbilEQGALWBsZotq2D4A%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0DEoIKxwAWqEq329ifMhqBCXAfVViAa1A2qA8~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=dVqM2EAM6df07%2BFgTckfKp1wg9g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1794911095,
+  "date": "2026-11-17",
+  "url": "https://www.douyin.com/note/7709084450940249562"
+ },
+ {
+  "aweme_id": "7708765248715580634",
+  "desc": "嵌入式怎么学，顺序错了全白费。看了一堆视频，还是写不出一个能跑的程序。不是不努力，是顺序错了。\n① 先能跑起来\n第一个目标很小：点亮 LED、串口打印、定时器闪灯，跑通这三个就算入门。\nC 语言练到能写驱动：指针、结构体、位操作、回调。别背",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8AAbMiIEEwqRmffnCio7EDUwSSN3AAPBCY9A0~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=G1BjDSA1FYXoPdVUd%2BC%2FudhiAUw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEANCYOPBIDSx70SAUiAoh9RbCf6qAEEi3wnAf~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=xEkD2Y1IC5L%2FgY2VABU0e5qrN0w%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMfRAbSDYqnbEwiOCNUiPAsBCEAyfI97S0oAAE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=XsICgGMrzdqVPovULvn9fPBfS0E%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIb79YzPqEoAAAE0CCfiaDSiINBAPMAURwfUSn~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=n0hq0C%2BtsdTMk8kF6%2B0mQKAoIRM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMANzREwoOAi0iYCDN9b0ffnASBwECAIUASqP7~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=acgg6QaCexa%2Bv%2BRxYrdqMAEOnOc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0I9SoqAYq5POR17BEEUbfiDOAACNwf0iCAAnS~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=FYgf6pk16eZX%2F06EhwgE5gzBwtk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8AAbMiIEEwqRmffnCio7EDUwSSN3AAPBCY9A0~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=snyM3gTNfSizSHFmILxtswBVTmk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1794836775,
+  "date": "2026-11-16",
+  "url": "https://www.douyin.com/note/7708765248715580634"
+ },
+ {
+  "aweme_id": "7708324602427536778",
+  "desc": "Bootloader 和 OTA.八股背得再熟，问到升级就露底。量产项目一定会碰，答得上就是加分。\n① 启动与跳转\nBootloader 上电先跑：自检、校验应用，再决定跳应用还是留升级模式。\n跳转前要关中断、关外设、取应用栈顶设 MSP、",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMHJhEDkFA7Jeey1A7ssAFAB7iUIQQAfgVX2qE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=MSiA5zOzuSFTfV5NpHwsVIqKCJ8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocyA7AyB7Q7AEQkfiHIA2UDVAnuFEJJXFg9hee~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ruEUQsXSR8csU2r9N9fmNXuE6ck%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0Q7hQVAXRe7PJwyDJIA7eFHCAAFUgfiE8BA2J~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=XKW3eQkf7QduLeF3CNgZOKm%2BfTI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/og7JhiAyIE7UkDAJXeVByDEFeQb2QAAfgA7FH7~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=spiAgstypocxdP%2Bgw6gy8sp0PS0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMAyAf72DJHVFAUBJyEeXVIEeFQQ70Agin7MhA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=rts9pfRO99z%2BVDfkl22HFX8qbx0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okgAAEXUVJAme7JiADF4HIreFAhIQQf7EB27y2~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=WgwtW1%2F2VqWXFklpeENB2QtfoEA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMHJhEDkFA7Jeey1A7ssAFAB7iUIQQAfgVX2qE~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=NMrZu2twY%2B8SXi93jr4yQydWnvw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1794734179,
+  "date": "2026-11-15",
+  "url": "https://www.douyin.com/note/7708324602427536778"
+ },
+ {
+  "aweme_id": "7708323737023802035",
+  "desc": "代码乱，不是你不会写。主循环里堆了一百个 if，加个功能就怕改坏。不是手速问题，是架构没定。\n① 前后台：主循环 + 中断\n中断只做搬运和置标志，处理放主循环。中断里干重活，必然丢事件。中断里也不能延时，一阻塞主循环就停摆。\n中断和主循环共",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4EQs7FVCe5ddFH8uFDD3gABQeJfA75AOIAFEX~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Uq3c2oOe%2FSqHssr6KwEnYByueA4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEAjAfeFDJDVFAOB75EdX9E3eFQI5GHgut7IdA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=3yiRwDuV%2F0Up35dueEgqhnkSAa4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQ7DYJ7OAuAIeA3VHXQFEdHeEFFfoAv5ogDdB5~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=90DO4mjwMqvTQ%2FzBJgL0%2Fkp1D1A%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osE7OLI5uDHFAkDHFgfIF5AQAdEe3As7JXeVdB~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=uGIOiWfl74wDAZr9OIGyBcLZ%2Flg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/os7DYJ7OAuAIeA3VJXQFEdHeEFFfVAt5tgDdB5~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=kS3vmsGAyAZpkUzpqxAitXpbgsU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0FeA78eXFHA5BXAIVEDuvfUQAa3gdOFJQy7H7~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=XUf4C4pRSKCDljIrn%2BXS%2Fcn5Gxc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4EQs7FVCe5ddFH8uFDD3gABQeJfA75AOIAFEX~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=jmVuULi0hxmOd544TdbBgdRUgik%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1794733977,
+  "date": "2026-11-15",
+  "url": "https://www.douyin.com/note/7708323737023802035"
+ },
+ {
+  "aweme_id": "7707578425166538907",
+  "desc": "查了三天代码，最后是电源的问题。随机复位、ADC 跳变、总线偶发错——查三天代码，最后是电源的锅。\n① 电源\nLDO 干净但发热，DCDC 效率高但纹波大，模拟供电用 LDO、主电用 DCDC。纹波会直接写进你的采样结果里。\n去耦电容每个电",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocijaAWqeAAREgQAiw42D90CoE2fIt9AADQwEB~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Lo5Iy9x4tuBqZyrPx%2Biv1C5CPaA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooBD2afjA9g2qiAALkwCAQoRieIE0E4w9RDAGt~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=3FWcV8e6%2BfqFfLGLac6064sh9Lk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEDEa5g4EB0e9oR27SiDwjIi9AwGAcQfAACqA2~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=j3snqTZb%2FsHugoIi16RITL7ocXk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oE6AAAtE9oxfjGHmowAtNQA9IAHq6gDfzh0EFC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=%2BdX48SSoP4hXpygf8rPEQiJ6rxE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o00AhiUBwgAC9jRifAq9EAAwED24aeIX2QFDCo~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=O%2BQUsjUM73vpwAkn2bADlVOLknM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEiG9A9AEEAfaID2AqAw4VDRoCijg0eB2qjQiw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ZEGRCtN74YiroiH%2FxwsjFLSeJ%2Bw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocijaAWqeAAREgQAiw42D90CoE2fIt9AADQwEB~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=zzblKhD7k%2BThhftnVF1KAquM9o0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1794560446,
+  "date": "2026-11-13",
+  "url": "https://www.douyin.com/note/7707578425166538907"
+ },
+ {
+  "aweme_id": "7707218911175715034",
+  "desc": "外设这 20 个追问，调库的人当场答不上。调库谁都会，时序才是分水岭。\n① I2C\n起始条件：SCL 为高时把 SDA 拉低。它靠开漏输出，只会拉低不会拉高，所以必须上拉。第 9 个时钟由从机拉低 SDA 应答。\n从机把 SCL 拉死怎么办",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okDpEnEDA6fEo0NAiqY1AxZInAFPf9A9JzCPLw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=MTc44gesNFUoOqo285OQaK1%2BRoM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4zUE629wp09AEJnqAIDfMFZAoE1nYfiCxAaDA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=G2hbwQ6iztekjD4%2B1Pf9onYK6Mc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8DfAE0ApIi9zFDAxnPfDJbncoAbC9w61qEYAE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=mUdjzgtcaA%2FeGcU4UlU7NkNLNyE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMD9nEzIDJZpYCixwEfnAOAAoF6fAqEAw0c9V1~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=0U1wolqa%2BjefIzgGMxpmPU2ITEE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIE1IAEA9iJ9ANDq6FDkfxrfdp0AzEAwnoYnCg~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=9mRZN1fykpac8Cvy8G2Q9874QZs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ose7p6IDTA1UN1OnBeTniGgEGeAVLJAiRFAVxI~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=LYKebw%2BaLWEwhZ%2FV1%2FwOApZlnbs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okDpEnEDA6fEo0NAiqY1AxZInAFPf9A9JzCPLw~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=dPYA5iLhtXt3JQPCmc7Qt39X%2Byc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1794476740,
+  "date": "2026-11-12",
+  "url": "https://www.douyin.com/note/7707218911175715034"
+ },
+ {
+  "aweme_id": "7706876351269062874",
+  "desc": "这几道 C 语言题，一行代码就能问倒你。这几类题他不让你背，当场在白板上写。\n① 指针声明：从右往左读\nconst int *p 是值不能改，int *const p 是指针不能改。void (*f)(void) 是函数指针，void *f",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osPA3iTIABA0izFuWCPxDaMUw2AvERAqRBLRE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=7dUUPdXZodOjbkhflRqU6CMo3aM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owDAvBAAXLiArI2wPRBbFA7Ca0EPRMTxRUiqu~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=wyrgbUD%2FdfSf2fVVy%2FoLiSDwWiY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owuYNRFAMRPALBBBDATC4Ii2qaix0wvAEUQAP~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=oM7MNtwpcQvjTKoCH8VdGQ0qoUk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooIoQAEA9pW9AhDqdFHJfENgyMtAUEAwoiFiCf~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Zp590OOKzxGeakIHJ2QKrYeTbjs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUAeAeJAGJPVLAtBpRITKfQF6FQg7oEgaN7GYA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=CjWbRMUgBHTNpXRopTpdz5fpdFA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQoACPvinTBFEw2DuaAABTRLUxA0iIqRYbMPA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=7pVd%2F%2F5%2FylYd4dSw8Fac%2FShjPKU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osPA3iTIABA0izFuWCPxDaMUw2AvERAqRBLRE~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=y2nvjSqM%2F8Kw8C%2F6KmjDMX4KrzA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1794396981,
+  "date": "2026-11-11",
+  "url": "https://www.douyin.com/note/7706876351269062874"
+ },
+ {
+  "aweme_id": "7706506215035684467",
+  "desc": "简历上这 4 类项目，面试官会追着。项目不是写得越漂亮越好。写得越漂亮，他追得越狠。\n我把简历上最常见的 4 类嵌入式项目，按「他会从哪问」拆了一遍，每类 5 个点。对着自己的简历看，能答顺的留下，答不上的赶紧补。\n① 智能小车 · 循迹避",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQAwqEIiJADgwkAiELDAEsjzoeFm98eEKAzNfA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ZIEyCQDWgeva41DCWE4j1Zb1Hss%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUIAmqgA1EwAew9jikQAHFEEJBDp98ARNfSiMe~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Ef27hjy2D3Rhu41Sx77BZHpi4r4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocNqWkJkAAAiA9ekwIFU8BeDifj9gMwEEAEHmQ~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=20p8B%2FqJ%2BX3dxX9yheU8ix%2FVe%2FI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogNEmoejEDA8kegzZrFDwJIE9AiJAIifAAEqAw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=TRJHCyr4SCE%2FwOzUUaLYorjdXIQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEIAmFqNwEA9EkDSQffVAeAwEHBjY8iigHJA9M~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=FrUK9No9Naiwg4FAQ47HIMtJ0uo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMAAwIAiziqAt2IAjxEjEF8A9EmDNwJekEfDge~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=vdl0tR2X5sV6ds%2B4UH6LNqLXllA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQAwqEIiJADgwkAiELDAEsjzoeFm98eEKAzNfA~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=29y2biGjXXAuebEIU%2Fa8ORG3iVI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1794310803,
+  "date": "2026-11-10",
+  "url": "https://www.douyin.com/note/7706506215035684467"
+ },
+ {
+  "aweme_id": "7706139970290263706",
+  "desc": "嵌入式面试挂掉，有一半不是技术不过关。嵌入式面试挂掉，有一半不是技术不过关。\n技术题你能背，能画，能手推时序；但面试官问「为什么离职」，你一开口就把自己卖了。\n这 5 类题，我按「他想听什么」拆了一遍。\n① 为什么离职 ← 考的是稳定性\n别",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4aAJEfi3weRqOre6IEq9RAFA6E1izAABwDNtx~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=05wWJH6kgcNdZoF7tjnVWmfxuTg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQAEzqq6At9JiO6AiNAD8EIBxwseeAREs2fDRw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=lMklp7NT4fPLTIGKeOqC%2BYrROWQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ow0BiEz6NAwAJDqxEAARiftOete3qIA60ER9wP~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=5CyM6zFxvIJ%2FbdLcp1rRdS9fRH4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMJxO6qiA69zAI3EpEiqAtDBwue9AExRfNeARw~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=E6%2BDojrTezbWOxrsw4y9KEU4%2ByM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0xRJAqA9I6ARe3fwDEA6zBqAVviiEONEwIqte~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=m6I0QJCPDTWnY3F64IEFj0gvnbs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUBxAeDOIERezEiCRf9tA2wEpqNwNwJ6A6AAiq~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=etTtsj0U2V00FhXXRS36HqdBzAw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4aAJEfi3weRqOre6IEq9RAFA6E1izAABwDNtx~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=O9%2Bxpa%2FQJXBIqhuFou9KBwsRSMs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1794225530,
+  "date": "2026-11-09",
+  "url": "https://www.douyin.com/note/7706139970290263706"
+ },
+ {
+  "aweme_id": "7705725674132371419",
+  "desc": "面试现场答错的 5 个 STM32 问题。这 5 题都不难，难在你只答了前半句。 \n面试前 3 分钟扫一遍最后一页的速记卡，比刷十道选择题有用。  \n📌 明日预告：不是技术问题的那些题 —— 为什么离职、项目难点怎么说 \n（每天一条，关注不",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMMAfpAweAQfyCP5AG2rpFJUeIT4LDAGIPAgrF~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=rCYyDiAY68PF9eDhpOsbMQIq5K8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUeMAffATAJIAGAIFhGp4rgFwQACEe24PLYDPp~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=WaQgCfx8uhcZD3RA3UEb5FNYARM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIATPB9SBIDCXwx4ABiAeX9XqEfuqAEEi4wKAe~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=3TQOQA30fKVrdNRw2q%2BfFot8QYc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEgCpA4GrJeFpjGLIAAPdAQIDTMAeweAp2gFPf~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=RNkJ7ETni8iIEE4kVaPIRqwrCI4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYwAkJIPFlGA2IApCIAGLfATeF4APrgDeMQfpb~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=E8FP%2BylyYr6LKwBGDIHxbFlCZhY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocFGQoLeAp4fjpaATAGAgCwF2IrAeJPDAPIMe8~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=0akRoRz3tzX1Ec16TkO%2FVGn6Fcs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMMAfpAweAQfyCP5AG2rpFJUeIT4LDAGIPAgrF~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=aL3oCgmiADLpwI0EBsWhA%2FlEUF8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1794129069,
+  "date": "2026-11-08",
+  "url": "https://www.douyin.com/note/7705725674132371419"
+ },
+ {
+  "aweme_id": "7705288227011304586",
+  "desc": "面试官：「中断嵌套」再讲讲？——他。面试被问「什么是中断嵌套」，你答：高优先级打断低优先级。\n面试官点点头，然后问：所以嵌套的代价是什么？\n—— 这一问，才是分水岭。\n这是我整理的 4 层追问链，从及格线一直讲到寄存器级：\n1｜为什么这题能",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIXA3v1uHw4eB4AIA84iAfEerEdiEGJA1oabAD~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=5Uh2vMjJUK0%2BGsQHhnzvREa8RcE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMtMvABd4rDEXie81bofaAeAwEjuEA5IAA41iH~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=YZHZIg50AOTYlNNXfIpd2NiELFU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUiaXAC1dAwHEofAi4A1DerEe7uvIw8AAb5wEB~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=1HJjn7ncbDlO2Xx99%2BKB3LKC3yU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAHpI6eeAA61bDBHEAwiodXKEvr81fiEAAa4uA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=bp1X4OjLMf3i7hNk7o%2BCS8dhaeI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0RF2BEPIz78HrAe6fw2dQV4VvAWBDze3AEgAJ~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=X5Tb5L%2F6uAwh%2B2DA6%2BMxnk9YHCc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYRCI8eeAA41bDBHEAwiodXvEvr81fiEAAa4uA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=idKrZjx1p937iOCuxdpSeeMFbT8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIXA3v1uHw4eB4AIA84iAfEerEdiEGJA1oabAD~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=aaWjlTet99Rrtmi4KuVv6n%2BG%2B1o%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1794027218,
+  "date": "2026-11-07",
+  "url": "https://www.douyin.com/note/7705288227011304586"
+ },
+ {
+  "aweme_id": "7704699919650907529",
+  "desc": "嵌入式面试被问最多的 50 道题。面了 8 家公司，回来把这 50 道题按考点重新排了一遍#嵌入式开发 #硬件工程师 #嵌入式学习",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oghnXQuskKAABI8V7ovAalAYPiMDHiAEFnyuy~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=JxHvlUWcZF6D0T0x4ZLIQ4XaGHc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIkOAZeES6II2A3VAUAQ7LPFHfHdeSB8JDiEgr~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=gkBF%2FZJqFEfz9uMCsrNLfDzcxqA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8ilDpKiA7uVXsaAEnSMubvkyAIBAyhsNnPHA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=%2FPjAKZ%2FmyhXLcgZvZjQeC2tx4qw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMaEWAsP7nIVAuAhnkilDyiX6yAAToKHMvmBu~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=sjPMBWIqTCnewHxa7Aq6AMGLMck%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/og7KPV0kXBUhpAAypnAsvtEAiAuiaIlunMyDH~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=9k%2BJJiyjhjeKEGZoVb8x6iAPvhQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4MnvkKIh7EiDXyyPltuuAaViAHVsHArBEnAA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=nwkuHXYgtZOgjZn64AQiqULxZ%2Bw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQMWiAalBHAOXrsyu7nnPAiIAkuvVKdEAyDrh~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=qy1dqoIIpukUHxp2bWw98khkQl4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMuvnDX7EAnuskX4iIMAnyalBPEAHhKVriAAy~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ZKKPliVwBOUoztbMk5cDXgL%2FwYQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQviaAAMBHiAAyDsAYPEIVgnhKkLluXq7yunk~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=YS4bfp1UR9CH64sxsHC%2FmJBJvNs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oABOt6Ig8pAFyESLHV7Ik2fPAeDeJEAQrA3VUZ~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Bxl%2FktbobWYhDsk17%2FwTRf%2FKL5E%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEAJF9V6AL7DEfKBFSAHbIQDZgE82A0E49fe3j~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=22rm0Y%2BejZEcA9eIyRAIGITSXSw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQEfFA7BIJAf3QHZAVAg66K08EF9DL2DSRpfFj~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=v6cErFx32wnICAaC06rbMvzD8RQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oghnXQuskKAABI8V7ovAalAYPiMDHiAEFnyuy~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=De2%2BkGu9mKbqc2uX5khUVEmqwEA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1793890242,
+  "date": "2026-11-05",
+  "url": "https://www.douyin.com/note/7704699919650907529"
+ },
+ {
+  "aweme_id": "7704298308373751946",
+  "desc": "来刷题啦。#嵌入式",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYEAr1qANCZAaweMxrIADiiEUKBGwdAcafYzmn~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ARORTr%2BmxEjuEgS8zzqZEAyydnQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIB6IZneAAdZaDBqEAwiwdmLEfKr1ziCMAUxrA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=ObQe0cxzl7ZWDNwC7V65eT2ULd4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYCAqDidwEBNzxAAUaAwfMia1rIdeDrEnAmZKC~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=K4vYfx8Qu4eJqeweaxtD1ewFQjI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010560EF96BB368B65233630D"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYEAr1qANCZAaweMxrIADiiEUKBGwdAcafYzmn~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=gOxwdakon9nVCxBNLp%2B2rPWyrTk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010560EF96BB368B65233630D",
+  "create_time": 1793796734,
+  "date": "2026-11-04",
+  "url": "https://www.douyin.com/note/7704298308373751946"
+ },
+ {
+  "aweme_id": "7701186916981635826",
+  "desc": "找了好久的嵌入式宝藏题库✨。我对比了全网好多嵌入式笔试题库，这个性价比真的很高😭\n✅ 考点全覆盖\nC语言、单片机、RTOS、Linux、通信协议全部包含\n✅ 真题持续更新\n大厂笔试回忆真题会不断上新\n✅ 功能很实用\n有错题本、专项训练、全真",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/ocfqCGeGIIuO2erDPOhyHg6HAIVA2IKALAAfQA~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=MdFTQ0t9qxr1Fg4xS2IIMpEIO58%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oYeqCGeGIIu02erDPOs0Hg6HAIVABIKALAAfQA~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=dPtEJU0rx5eGSWJtX50T8sWMY5Q%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oYEAgi1jACAdAhB8IfI1ACAgi5H6bc7XvD5AeK~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=Jon5rwK3wzM%2FUh4xbBoWwkflHzI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oIAAAAK1CiXAAeDI5cgfCiHcDBq8jAE7dgvh6g~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=v6e9H%2FTMl%2B8tedXs5DNnjMvqvaQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/okAAHQAfAurA6XfOqrIFILgD2CVGPAKIGIeHe6~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=V49x3MnRxreO5DYKOUZm1uQtNC4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/o8IAIIPeHK6EGtD2fHgrPALKeALGqDACAeu8gI~tplv-dy-aweme-images-v2:1440:1920:q75.webp?lk3s=138a59ce&x-expires=1798509600&x-signature=hvpELWqY0YAKKhSykMPvG9A%2FJPI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202611291010574FB61C5E69704C6F956A"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/ocfqCGeGIIuO2erDPOhyHg6HAIVA2IKALAAfQA~noop.jpeg?lk3s=138a59ce&x-expires=1797127200&x-signature=6XfxgYxc%2Fvv4LuDW%2Ffj1sIoJ13c%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202611291010574FB61C5E69704C6F956A",
+  "create_time": 1793072307,
+  "date": "2026-10-27",
+  "url": "https://www.douyin.com/note/7701186916981635826"
+ },
+ {
+  "aweme_id": "7713058840020056950",
+  "desc": "",
+  "type": "note",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/note/7713058840020056950"
+ },
+ {
+  "aweme_id": "7651678594128677755",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7651678594128677755"
+ },
+ {
+  "aweme_id": "7342504780574575872",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7342504780574575872"
+ },
+ {
+  "aweme_id": "7346041635580431668",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7346041635580431668"
+ },
+ {
+  "aweme_id": "7584856217240800549",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7584856217240800549"
+ },
+ {
+  "aweme_id": "7562061835000745275",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7562061835000745275"
+ },
+ {
+  "aweme_id": "7369934083599633716",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7369934083599633716"
+ },
+ {
+  "aweme_id": "7563598244955393339",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7563598244955393339"
+ },
+ {
+  "aweme_id": "7714348200170290675",
+  "desc": "offer 到手别急着签，先查这四样。拿到第一个 offer，那种「终于有人要我」的冲动，最容易让人当场就签。可 embedded 这行，第一份工作差不多决定你后面两年长成什么样。签字前先查这四样，一点都不迟。\n① 查岗位：进去到底干什么。",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o42MniBseAElSIAU9OiEC9CA3AOwqzADh1fZtA~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=%2BFDeo1R96WYgfoX009A768o7fEw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owAhnEUIBDN92C3twifqAkAAOiMCA1EAPzae4O~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=t541363b01ChOzNz5VMsbk1Lthw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osbezhiADAMJnOnqAC9U3JwEBfAQiEAtOCA12I~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=4FflxJejyzx6JjI06kZfvSF9%2Bag%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUAA2IAUOz1Ac0n3CAiFCihAeEqBMw9nDEfAOt~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=gpMFgiZG5E0Zegvxk6J%2B2gc1fYc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oo21CONAiUqiOA3AkwWEhdMAe9CDBEAzAflItn~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=hH8Cl97sPgWPVazT0zvdIhWgH9A%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogEvl9CrrDO36FdhmeADqwAAnaEfApYAGIAEEt~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=O7bapo4e%2BvPcPsQv2%2FC%2FQjtIu0I%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o42MniBseAElSIAU9OiEC9CA3AOwqzADh1fZtA~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=TShrdsSEcPdNb%2F8bF3u4wY00Ktg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101716A619793713C598206271",
+  "create_time": 1796136657,
+  "date": "2026-12-01",
+  "url": "https://www.douyin.com/note/7714348200170290675"
+ },
+ {
+  "aweme_id": "7713949309444031078",
+  "desc": "DMA 收数据总丢，先查这三个坑。串口收数据总丢几截，配置查了又查都没问题，只能归咎于玄学？DMA 收包丢数据极少是玄学，绝大多数落在这三个坑里。按顺序查，十有八九能命中。\n① 先确认丢在哪，别急着改代码。\n丢法会说话：每包固定丢最后几个字",
+  "type": "note",
+  "images": [
+   "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okRIQhDNAfe2AIr9sAQAhGWeDmTa4c85JPAeMA~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=Gt7ucl8fl50r3edjcp2bvaJHfAY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/og1aoIwDfAIh9PAVAD9rweEA5EEeFAAzQXAQnv~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=fwtCI88IUZ8zw9yM4XXaRYU%2FaIk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAzQwwDIQ1A5E0rCwFXoAQEAaDvefiAI9AEPAe~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=7fhQLKJlfM2DekzcDjwam46lYmQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osiwE1fDeIvT9zrAQ5yEADIXaEeAPEPAFAAoQw~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=2QbvbVN0cLeIc4psIEXCCf1rXuc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYIAarzAFEXAWw9wv1QAAFEEP5DMIDAjQfGoee~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=tvRjiLV9n%2BQHHlW7W5xL6GOTUUE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osAQDAeQQWAhNNAAg2fM4RrmcQzAfes1mTh8J6~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=pK3TfhCskCiCe0Objjy50TLHAug%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okRIQhDNAfe2AIr9sAQAhGWeDmTa4c85JPAeMA~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=yCb344qG9zKgxH8Z4sI4PYrkezE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101716A619793713C598206271",
+  "create_time": 1796043783,
+  "date": "2026-11-30",
+  "url": "https://www.douyin.com/note/7713949309444031078"
+ },
+ {
+  "aweme_id": "7713531144231035529",
+  "desc": "面试官问「最难调的 bug」，别只讲结果。面试里有一道题几乎必考：讲讲你调过的最难的一个 bug。很多人答成流水账，或者只甩一句「最后修好了」。可惜。这道题考的从来不是 bug 本身，是你的排查方法和工程判断。\n按五段讲，一次翻车也能讲成实",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o49dV3PZiMkwAlIAvmA3iAJYnL5vAIlEhaBAw~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=d3%2B4BKNpK8P8fS8dfSdFZlLcEwM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0AAwBAAmdiApIw3PYhjlADIaLEvmM35v9inJ~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=%2BtWp35E4F%2Bohxl1hDjO8oUZKgjk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owWDMAFLRIDrWgAAeOAAfuETsXQw2e7T4Aye7J~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=l8vjHFTGkNqAMOcXNgbkIzbrSbU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooWAIPwir3BlE3wAJaAAhbmd95ALiInvxoMvA~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=T%2FYVSy16RjQkFEFLQJbrjB4aA%2Fs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owAAwp9AhiI5AaJLlaB3Mnv3XPwwAvmQAiIEd~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=vEim8LbDNVBIXiXFm32y%2BnrjxM0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0AwavqAIiwAhMA9vv5JALBnBAlPdI3a3EEmi~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=ZZXWRoCX8QmmQpll%2BYtSxAYP%2FXI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o49dV3PZiMkwAlIAvmA3iAJYnL5vAIlEhaBAw~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=qy1JEYyzbqUkroo5BjF3sKwdLO0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101716A619793713C598206271",
+  "create_time": 1795946421,
+  "date": "2026-11-29",
+  "url": "https://www.douyin.com/note/7713531144231035529"
+ },
+ {
+  "aweme_id": "7712843175790942409",
+  "desc": "程序跑飞了别慌，HardFault 四步。程序跑飞，最忌讳的就是第一反应去改代码、加打印、复位。现场一旦被冲掉，后面全靠猜。我见过太多人调了一整晚，最后发现是自己把现场弄丢了。\nHardFault 其实已经把现场留在栈里了。按四步读，死机就",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocAYAtse7WIRA8JfE3GTVuLwA6LEgAfIZwCAQB~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=5nSITIaOa%2F%2F3g%2Fqi26KGiS7g16Q%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ow9EXFEbAgWfAfCsdrVuAXeJoAEAIAqbDYhsEw~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=wnnmiRn9qJIm2vcyhll%2BZFxrpck%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oosJ9YYDrEeAAAEfhECFZAXEIbDAsYAqWwfKdg~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=9GYMfzV5y%2BV3QIP3gt%2FaIQDXYi4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o81rIZe9AAaYsADqEAwFsCd9EfhbrWEEgAXfJA~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=bYNF5daqdkLqgnFdWkrWbZnlg%2Bk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osXsfAfgeCIAah9AAWwbEqFEwZAsArJdDAEYEV~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=JNDvVDus0OHepyjSlAZpmpareJw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocAYAtse7WIRA8JfE3GTVuLwA6LEgAfIZwCAQB~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=hEwXQRI%2B3cIjR6XOt2h0rrm%2FN4U%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101716A619793713C598206271",
+  "create_time": 1795786241,
+  "date": "2026-11-27",
+  "url": "https://www.douyin.com/note/7712843175790942409"
+ },
+ {
+  "aweme_id": "7712462253538353883",
+  "desc": "述职不是汇报工作量，是证明你值得留下。试用期最后一个月，转正述职来了。评委只给你半小时，他们不听你多忙，只想知道值不值得留。\n今天按四件事讲：考什么、讲成果、讲问题、收好尾。\n① 先搞懂它在考什么。\n评委只关心三件事：能不能独立干活、靠不靠",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocPAuirIAhAIiBdh0zP3AaMKd3AwEQAnRBpgi~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=TkczEgxngMltACfBI%2FbrHHRPsYw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o03hPRhzrB1hQAA34pAIPMEAiAwiaIKdnMgAd~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=KadwrNbFyrUE37dxWQv6I6lfXnA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oohpinKAiAA5whIAMPAB3daRgAITPa2zdE3rw~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=Bh1H4w0Lqmi8%2FJP9zlKIB8eMwx0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYaAASwAgdBki38EArIhph33PRKIAPiM2nzdA~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=88Hn34BZpUB3FBve1e2Vnh6HlXU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0OhzIw3PAdAAAiKiRCEhIdgMPAaBnru3pS4A~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=ZYhIVEUsvUwjUBhxXrm8TWxctzQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owiSPKpwgAAPBAMArhA2aR5Gn3zIqEAhIdi3d~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=5booz%2BtjalpFIZvOZnc9QKxWvQA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271"
+  ],
+  "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocPAuirIAhAIiBdh0zP3AaMKd3AwEQAnRBpgi~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=emSP7a1MeOg8BqLId5f%2BIzngSDU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101716A619793713C598206271",
+  "create_time": 1795697551,
+  "date": "2026-11-26",
+  "url": "https://www.douyin.com/note/7712462253538353883"
+ },
+ {
+  "aweme_id": "7712107819285838246",
+  "desc": "嵌入式低功耗调试：睡眠电流排查的完整思路。低功耗产品最容易翻车的环节：标称睡眠电流 2μA，实测 2mA，差一千倍。\n先别急着怀疑芯片，九成是没关干净。今天按顺序讲排查思路。\n① 第一步，先确认你测的是对的。\n电流表串进主供电，打 μA 档",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQABnIRQDw7kuC04wEfiANAAtFbgArEAfmQ90N~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=Oyzb%2BQKdttThMWA8omPFGMHbMBo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocEGIAEAe6YgAHB1NiA3f8KwJSzAIiAwnW3RCa~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=outPAcSsf49FxWlETjVzX2YQQwM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQYAiEAiWEAzAeAwNGAg8SI3TK6IBfOCnRz1wG~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=nrTnBsanKbtBFGKkaDNPKPKxg2Q%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oETEAS1IGw8BdCY6wInR3fiViAAeAAgzFLWNAE~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=Kwi34xKYwEzj4E0W%2B%2BdrLosq7Xk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4w1gABWEECiAAzXfAAwIFAiY3GIXM8SRhNen6~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=vkbdj92xi1G2b7DN%2Bxx3j25%2BNRc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQAANFtRkBbiD0fA9fgCuNAmwnE1EAAQ4rLwIa~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=zcPZYWTNBG1%2BB50iSkbZ6P%2Bysm0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQABnIRQDw7kuC04wEfiANAAtFbgArEAfmQ90N~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=wKEQ%2BcqHFsG4zVdJRr3ZFaKOhOc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101716A619793713C598206271",
+  "create_time": 1795615028,
+  "date": "2026-11-25",
+  "url": "https://www.douyin.com/note/7712107819285838246"
+ },
+ {
+  "aweme_id": "7711691314228175283",
+  "desc": "嵌入式新人入职第一个月，怎么快速站稳？拿到 offer 只是开始。入职第一个月，团队不会看你有多牛，只会看一件事：敢不敢把活交给你。\n这份信任不是靠加班时长堆出来的。今天就讲讲第一个月的实操清单。\n① 第一周，先把环境踩实。\n第一件事不是看",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4FjFAXPWoAI2EIrABFfECw2wbmA4DEq9ADfAy~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=zXegdO46m4MWqHrjfmM%2Fgh7VCBA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okAAEAjroEyAA9rI4EFfCFbBADCKqWEfwSX2Fw~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=QgETQzFQLKb6Oxyzvi5uwjYnxbg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEDFAoAyICXB2EE4jf9bAIfEh4pFWwwFAqAAFr~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=H9QmvZc7fPlXqU5tRNQn9%2FtIehU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8OAXAFBwEDKyfAA4GAwfFEqrFIJ9i2EoAjWbC~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=zftGVgKMnH5xiX%2FwhFplhqOUe%2Bs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0oXBHL9wEq2AbFEErWwE4DfFyfAACjAAI8FAZ~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=%2FxiQoDdAgja%2BqzLWVsG3Gc0Flpc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogXIwHBEq2AbEbrIFFWyA2EAFDfjfIAw9AC4Ao~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=wY%2BSoBEVqFP7OJyHma7mulq8dq4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271"
+  ],
+  "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4FjFAXPWoAI2EIrABFfECw2wbmA4DEq9ADfAy~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=hS8vfxdD5n2UIVeKd8tkeJ6NZBI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101716A619793713C598206271",
+  "create_time": 1795518052,
+  "date": "2026-11-24",
+  "url": "https://www.douyin.com/note/7711691314228175283"
+ },
+ {
+  "aweme_id": "7711361227863393766",
+  "desc": "串口乱码、定时器不准？九成是时钟树的锅。调嵌入式的人，大概率都遇到过这种时刻：串口突然乱码，延时函数变得不准，PWM 频率飘得没边。\n第一反应往往是怀疑代码、怀疑串口芯片、甚至怀疑自己。但十次里有九次，问题出在时钟树上。\n今天这篇，把最常见",
+  "type": "note",
+  "images": [
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oopIJAoDrCQv1weFEAAEZAEkAE8EfBSw79IhAU~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=hzbDHPWMJF4UhFK6p%2FTGKszOjo8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIrIUkIEA798AQgIeCFrAhADwUomAEHCfEBA9v~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=SYetkV1P%2B%2F%2F8I9ZbQ9gcPyTcXFo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okCL9ADQBAEfIAw8Eky7oQUEArvFEAreEIwAh1~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=N1pc3Db5F%2Bd%2FElcRQRa4UZd2xQs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owrAoyEkUC1EEAF9vEeI7hTAABA8wJfAEIQDEs~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=41xmWXNMs0pLr6q65rmj%2BA6rZ7I%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQhEaDB2IAoUk1AAvEQEaeIAQEA9wAF8rEC7tf~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=AusS6h8f6060hslNQR51tM%2BRfko%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271",
+   "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEE7wBDAAIrAFAeICofC9kUjhv1TQEA8AEEuJE~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=xJjuBp8sRzSl7leabNZ84n8lNUg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101716A619793713C598206271"
+  ],
+  "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oopIJAoDrCQv1weFEAAEZAEkAE8EfBSw79IhAU~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=kpuoB5PirhQSXb6xDsbI8l%2BsVGA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101716A619793713C598206271",
+  "create_time": 1795441199,
+  "date": "2026-11-23",
+  "url": "https://www.douyin.com/note/7711361227863393766"
+ },
+ {
+  "aweme_id": "7716762868430933283",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7716762868430933283"
+ },
+ {
+  "aweme_id": "7622676385659988721",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7622676385659988721"
+ },
+ {
+  "aweme_id": "7201418093208407354",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7201418093208407354"
+ },
+ {
+  "aweme_id": "7171058516650691892",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7171058516650691892"
+ },
+ {
+  "aweme_id": "7584677727015390518",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7584677727015390518"
+ },
+ {
+  "aweme_id": "7207024772239117627",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7207024772239117627"
+ },
+ {
+  "aweme_id": "7433724423959563561",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7433724423959563561"
+ },
+ {
+  "aweme_id": "7447857959213862156",
+  "desc": "",
+  "type": "video",
+  "images": [],
+  "cover": "",
+  "create_time": 0,
+  "date": "",
+  "url": "https://www.douyin.com/video/7447857959213862156"
+ }
+]

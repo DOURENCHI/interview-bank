@@ -2,14 +2,79 @@
  "profile": [],
  "works": [
   {
+   "aweme_id": "7714701018576014715",
+   "desc": "STM32不用中断，如何实现微秒级延时？#STM32 #SysTick #微秒延时 #毫秒延时 #嵌入式开发",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oo1QeW6eEI9DAFWATA8EAgJHzyAIELDgBI7f7U~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=OHK3sZfvcTZtkPLMLN6GX1UiIjE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooQMgFE78DWAI1BeHgA6AY7TEfUyeIJEu6IADA~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=Q8Ir81jaKp9B7sjGvanVAmpLTjY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oo1QeW6eEI9DAFWATA8EAgJHzyAIELDgBI7f7U~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=Tj8JDOZn23oNeBBKuyypRztWOiA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101747D2D25B94836640D75899",
+   "create_time": 1796218804,
+   "date": "2026-12-02",
+   "url": "https://www.douyin.com/note/7714701018576014715"
+  },
+  {
+   "aweme_id": "7714274215252137082",
+   "desc": "ARMCC5和ARMCC6，选错有多坑？#STM32 #Keil #ARMCC5 #ARMCC6 #嵌入式开发",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMN5WFAAEQAIweD2pdftGA2A9AN0rDemEApuEv~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=PDHbmPt%2Bj7nv26L3HVDbxddpjlM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMdvnAE3oAzwOLb7iIMAu8amBPEAGhgbbiAA6~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=TC8kYa1nIWObqzDxqQULflVFWWg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMN5WFAAEQAIweD2pdftGA2A9AN0rDemEApuEv~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=e%2BLyc6NXZPuI%2FdF%2F4gRF6aCiFO0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101747D2D25B94836640D75899",
+   "create_time": 1796119431,
+   "date": "2026-12-01",
+   "url": "https://www.douyin.com/note/7714274215252137082"
+  },
+  {
+   "aweme_id": "7713896771441698169",
+   "desc": "客户拿到升级包，如何防止固件被抄？#STM32 #Bootloader #固件加密 #AES #嵌入式开发",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMNPIMAw3A5h0DCimQ0aXnATA9YAB1i4PAEza~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=KVwR9%2BD0r5WU8tpMua6MAdvALlE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/os0YY03AM1PA5BhuAADCxIi4nai9NmwAEQwAP~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=wxyLz7rKfzrhYTVp8n%2B9LeQiPpc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMNPIMAw3A5h0DCimQ0aXnATA9YAB1i4PAEza~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=i9to3bEwX3vpyBhi1hx%2FJQWko%2FU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101747D2D25B94836640D75899",
+   "create_time": 1796031551,
+   "date": "2026-11-30",
+   "url": "https://www.douyin.com/note/7713896771441698169"
+  },
+  {
+   "aweme_id": "7713526735602610426",
+   "desc": "STM32的ELF文件，究竟藏着什么秘密。#GCC #STM32 #ELF #嵌入式开发 #程序员",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQAib8r3EM7B8KFE7L0BfJc7NeAiAAfgA83WI3~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=%2FmDcgLGmkn28p4utTXXwgCYteV0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899",
+    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4AAJB3W8ieAA7RINdLfEi8FABU2MfE77yrb3g~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=AbcA%2BzDApJC%2FaMyVfcAuAHC9KWg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQAib8r3EM7B8KFE7L0BfJc7NeAiAAfgA83WI3~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=d5Qv86%2BDpoR8CD%2Bsct1awfjGtTA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101747D2D25B94836640D75899",
+   "create_time": 1795945395,
+   "date": "2026-11-29",
+   "url": "https://www.douyin.com/note/7713526735602610426"
+  },
+  {
+   "aweme_id": "7713154634576048826",
+   "desc": "STM32一开优化程序就跑飞。#STM32 #Keil #编译优化 #C语言 #嵌入式开发",
+   "type": "note",
+   "images": [
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8AAFoIIEJgW1BFejoL8KUAdWRIerBAXGEU7Ae~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=qVAdu%2FKmM3envaN78ePgrK5q5O8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0AIgIeA7IeEWAoeKAXFAURbjFwGBEL18XrJEd~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=GSH3U1sU4uNKsJqskvjSpTWAJhM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899"
+   ],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8AAFoIIEJgW1BFejoL8KUAdWRIerBAXGEU7Ae~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=Kb2x2%2Fs4Ktf%2FBcR9RvtLSVEIA%2BI%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101747D2D25B94836640D75899",
+   "create_time": 1795858759,
+   "date": "2026-11-28",
+   "url": "https://www.douyin.com/note/7713154634576048826"
+  },
+  {
    "aweme_id": "7712778975927851898",
    "desc": "STM32只用两根线，怎么实现程序下载？#STM32 #SWD协议#ARM架构 #嵌入式开发 #单片机",
    "type": "note",
    "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4ZloAAeWAJ6VxdSEmLIgaGHBEA7edAQIye88p~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=sPmnN%2BsTk03na3rF%2BxLlfYOhsro%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041506491D7F2DF36416240503D1",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oI0AgfUJfwN9DPAIAuzEADEeSECFE0AMrMtZAA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=xUgiDhUylPVMmhfGlUO2CeYI3ZA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041506491D7F2DF36416240503D1"
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4ZloAAeWAJ6VxdSEmLIgaGHBEA7edAQIye88p~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=ofrTJOh4Vz9DUpreZiybJjPpwcA%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oI0AgfUJfwN9DPAIAuzEADEeSECFE0AMrMtZAA~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=wYgu8cSDVD%2BisXQCojfql1wwD2g%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899"
    ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4ZloAAeWAJ6VxdSEmLIgaGHBEA7edAQIye88p~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=PGBnU%2FEBQlugN4slOhQSG6u3QDw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041506491D7F2DF36416240503D1",
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4ZloAAeWAJ6VxdSEmLIgaGHBEA7edAQIye88p~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=anLvkrr4frxGDyVcgGWGeXBBJTg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101747D2D25B94836640D75899",
    "create_time": 1795771293,
    "date": "2026-11-27",
    "url": "https://www.douyin.com/note/7712778975927851898"
@@ -19,10 +84,10 @@
    "desc": "STM32释放SWD引脚后，如何正常烧录。#STM32 #SWDIO #SWCLK #GPIO复用 #嵌入式开发",
    "type": "note",
    "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooDkPuf7AxWfWFABdduFAlOGEDQJfI8g7XAAX3~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=bxJQ8Ekgsy8Ey9okSIGOPc5rIyM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041506491D7F2DF36416240503D1",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o88uPAXYfOAVxEQWADFfJFgpWfcA7IIk7ADuBl~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=Pj6iTbKNIHfzcGOlI%2FznjI2z%2Flo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041506491D7F2DF36416240503D1"
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooDkPuf7AxWfWFABdduFAlOGEDQJfI8g7XAAX3~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=gqSrZbuSUlpQYvgnltbzEWqD0Og%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o88uPAXYfOAVxEQWADFfJFgpWfcA7IIk7ADuBl~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=nsdaU8nQwbFPLeSzk5xpk8ukHkk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899"
    ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooDkPuf7AxWfWFABdduFAlOGEDQJfI8g7XAAX3~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=mcwwbdKXZZa6PwaD6B7lO1i4rz8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041506491D7F2DF36416240503D1",
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooDkPuf7AxWfWFABdduFAlOGEDQJfI8g7XAAX3~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=0Gl%2FKRtER7j%2BdX8Z%2Fusn1usziBs%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101747D2D25B94836640D75899",
    "create_time": 1795686170,
    "date": "2026-11-26",
    "url": "https://www.douyin.com/note/7712413370577835429"
@@ -32,10 +97,10 @@
    "desc": "标准库、HAL、LL到底怎么选？#STM32 #标准库 #HAL库 #LL库 #单片机",
    "type": "note",
    "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooEGIAEAer5gANB1hiAjf6dpQZyAhiAwnt1MCp~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=WFANn8SqKf1VOqiWgld7XcEWYcw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041506491D7F2DF36416240503D1",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oE1ZEnRhhBAMrpANA1iyEe1AAAtw6CGgI5f0Gi~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=THAsyY%2B6Q6zClV3BiLXK5J7wmmQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041506491D7F2DF36416240503D1"
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooEGIAEAer5gANB1hiAjf6dpQZyAhiAwnt1MCp~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=Oqbqu%2B%2FNElTNXZWZP%2B829rfWBMk%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oE1ZEnRhhBAMrpANA1iyEe1AAAtw6CGgI5f0Gi~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=WTg2FkGWjZr6iaJ0IoK%2BvqpgRKg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899"
    ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooEGIAEAer5gANB1hiAjf6dpQZyAhiAwnt1MCp~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=y5IRDU0OFQ2N9cIDUEjOuOYY7MM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041506491D7F2DF36416240503D1",
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooEGIAEAer5gANB1hiAjf6dpQZyAhiAwnt1MCp~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=IPQmH2v046drApTbrlPeuOutTtg%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101747D2D25B94836640D75899",
    "create_time": 1795599730,
    "date": "2026-11-25",
    "url": "https://www.douyin.com/note/7712042117442864762"
@@ -45,10 +110,10 @@
    "desc": "STM32如何生成连续正弦波？#STM32 #DAC #定时器 #正弦波 #嵌入式开发",
    "type": "note",
    "images": [
-    "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okvKFEAcp7AAA0VBAMBIXiqBtZFhbaoPGcwAi~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=wXk%2Fb6XNZWI0lnHXeRoMyqxNTgE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041506491D7F2DF36416240503D1",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owAFAA7bMqvPpwjiVoKHBhMXBAIaBitcLAYAE~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=y%2BsxlFTwQI4HuTU%2FgM5ooAcOUzo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041506491D7F2DF36416240503D1"
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okvKFEAcp7AAA0VBAMBIXiqBtZFhbaoPGcwAi~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=FEMjTP%2BVF%2BcZ9PZgbA2wsRvW6Wo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owAFAA7bMqvPpwjiVoKHBhMXBAIaBitcLAYAE~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=zJhLTV3fQif7%2Bg7NImFVwvspUJo%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899"
    ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okvKFEAcp7AAA0VBAMBIXiqBtZFhbaoPGcwAi~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=iOmtfEBzTrmFSO%2FtlZJR0vjqheY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041506491D7F2DF36416240503D1",
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/okvKFEAcp7AAA0VBAMBIXiqBtZFhbaoPGcwAi~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=%2Bh%2BTKU9%2F5DPIQZyVl0jSwviHPLw%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101747D2D25B94836640D75899",
    "create_time": 1795513534,
    "date": "2026-11-24",
    "url": "https://www.douyin.com/note/7711671908495950693"
@@ -58,93 +123,93 @@
    "desc": "Keil生成的HEX和BIN，有什么区别。#STM32 #Keil #嵌入式开发 #单片机 #固件烧录",
    "type": "note",
    "images": [
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4Q9ZerABufQzWqIDEIPOBFAuAAEZwfgELAAYK~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=agIPKL1zxqZ0TtkQksqzqY7Fe6E%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041506491D7F2DF36416240503D1",
-    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooiFAYIiAlwnWraAEnWMV0vnwAIBAQhE4MPMA~tplv-dy-aweme-images-v2:3000:3000:q75.webp?lk3s=138a59ce&x-expires=1798959600&x-signature=5QE6oWZJzoTaVANTKMBFv%2FPb7yQ%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=202612041506491D7F2DF36416240503D1"
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4Q9ZerABufQzWqIDEIPOBFAuAAEZwfgELAAYK~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=xtE9RKDh79LfjkhUZsPnAOMnVvc%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899",
+    "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooiFAYIiAlwnWraAEnWMV0vnwAIBAQhE4MPMA~tplv-dy-aweme-images:q75.webp?lk3s=138a59ce&x-expires=1799373600&x-signature=YA7XRAMbTMJDbRA0PFzXweHk3Z0%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=image&biz_tag=aweme_images&l=20261209101747D2D25B94836640D75899"
    ],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4Q9ZerABufQzWqIDEIPOBFAuAAEZwfgELAAYK~noop.jpeg?lk3s=138a59ce&x-expires=1797577200&x-signature=5m3dLZbwgO3KP1VJpT8REDNuLCU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=202612041506491D7F2DF36416240503D1",
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4Q9ZerABufQzWqIDEIPOBFAuAAEZwfgELAAYK~noop.jpeg?lk3s=138a59ce&x-expires=1797991200&x-signature=bb3xLheNEDMstySFXPV%2BIFSZIvE%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&biz_tag=pcweb_cover&l=20261209101747D2D25B94836640D75899",
    "create_time": 1795430032,
    "date": "2026-11-23",
    "url": "https://www.douyin.com/note/7711313268002761209"
   },
   {
-   "aweme_id": "7715327868699433359",
+   "aweme_id": "7716874403296445158",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7715327868699433359"
+   "url": "https://www.douyin.com/video/7716874403296445158"
   },
   {
-   "aweme_id": "7643754296730750234",
+   "aweme_id": "7609690402397129654",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7643754296730750234"
+   "url": "https://www.douyin.com/video/7609690402397129654"
   },
   {
-   "aweme_id": "7230443306386263357",
+   "aweme_id": "7358611012674751807",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7230443306386263357"
+   "url": "https://www.douyin.com/video/7358611012674751807"
   },
   {
-   "aweme_id": "7227735934731701562",
+   "aweme_id": "7363537002706292031",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7227735934731701562"
+   "url": "https://www.douyin.com/video/7363537002706292031"
   },
   {
-   "aweme_id": "7582971663726710053",
+   "aweme_id": "7584003168237882643",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7582971663726710053"
+   "url": "https://www.douyin.com/video/7584003168237882643"
   },
   {
-   "aweme_id": "7308380590519242047",
+   "aweme_id": "7205803774760242436",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7308380590519242047"
+   "url": "https://www.douyin.com/video/7205803774760242436"
   },
   {
-   "aweme_id": "7505312228344139066",
+   "aweme_id": "7340523339720445193",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7505312228344139066"
+   "url": "https://www.douyin.com/video/7340523339720445193"
   },
   {
-   "aweme_id": "7251522264171056436",
+   "aweme_id": "7559777854330768691",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7251522264171056436"
+   "url": "https://www.douyin.com/video/7559777854330768691"
   }
  ]
 }

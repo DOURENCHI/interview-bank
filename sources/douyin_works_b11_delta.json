@@ -2,11 +2,21 @@
  "profile": [],
  "works": [
   {
+   "aweme_id": "7713970452615548196",
+   "desc": "Robotic Agent 详解 GPT-6 Astra 发布第二天，Robocurve 只给它一个 move_to 工具，放方块 20 次就成了 19 次，用通用大模型直接控制机器人这条路一下火了，两个月冒出了几百个工作。这期按「机械臂的",
+   "type": "video",
+   "images": [],
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/3aa82ebaf228498ba39b8b49fe410544~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2112141600&x-signature=MDHLThWO6cQZaTYSRXZV4g9DMnU%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261209101803EF85C10633F610C8628D",
+   "create_time": 1796048724,
+   "date": "2026-11-30",
+   "url": "https://www.douyin.com/video/7713970452615548196"
+  },
+  {
    "aweme_id": "7712867362483047722",
    "desc": "技术的本质居然是A+B 《技术的本质》是复杂经济学开创者之一布莱恩·阿瑟写的书，观点很干脆：所有技术都是其他技术的组合，一层层往下拆，最底下是对自然现象的利用，说白了就是科研人审稿最看不上的 A 加 B。这期拿电脑和 Transformer",
    "type": "video",
    "images": [],
-   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-dy/282838a402034b64b07263d1852d7ef3~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111727600&x-signature=mcty3qWsdQJsDJjxhLPsyAPpEmY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026120415070571954C5CC5EAB396C696",
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/282838a402034b64b07263d1852d7ef3~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2112141600&x-signature=Dqw5aznTEEG0ZeNfu1ZukLlzgHM%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261209101803EF85C10633F610C8628D",
    "create_time": 1795791898,
    "date": "2026-11-27",
    "url": "https://www.douyin.com/video/7712867362483047722"
@@ -16,7 +26,7 @@
    "desc": "拆解自变量WALL-OSS-1.0具身基础模型 自变量机器人发布新一代具身基础模型 WALL-OSS-1.0：在 312 项自测真机任务中不看示范、不做微调，零样本成功率做到 55.1%。模型把动作提前到预训练阶段和视觉语言从头联合训练，配",
    "type": "video",
    "images": [],
-   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/6dddcd40f1e241cd926272d99d0ee848~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111727600&x-signature=8L4%2F3EJEW4tZn6%2Fn%2F06NDbUysI8%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026120415070571954C5CC5EAB396C696",
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/6dddcd40f1e241cd926272d99d0ee848~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2112141600&x-signature=IMFSDg%2Bkehoe93aLkGbfsooJNXY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261209101803EF85C10633F610C8628D",
    "create_time": 1795602145,
    "date": "2026-11-25",
    "url": "https://www.douyin.com/video/7712052141623348514"
@@ -26,90 +36,90 @@
    "desc": "真机部署方法总结（下） 这一集是真机部署方法总结的下集，讲开训之前和数据这一侧要定下来的事：动作写成相对动作、按分位数归一化、关节做滑窗平均；输入少喂状态、腕部装广角相机、部署时修掉干扰物；采完数据先对齐各路延迟、去掉静止帧，再用八条标准看",
    "type": "video",
    "images": [],
-   "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-i-dy/e763c5b7b46c4f5b82318577d3879ecb~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2111727600&x-signature=rl1TdF6arN5xDpKoq%2BvQ%2BOPmtss%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=2026120415070571954C5CC5EAB396C696",
+   "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/e763c5b7b46c4f5b82318577d3879ecb~tplv-dy-cropcenter:323:430.jpeg?lk3s=138a59ce&x-expires=2112141600&x-signature=zFqdHilD4PbA3sQp4KLVNsgHlWY%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=true&sh=323_430&sc=cover&biz_tag=pcweb_cover&l=20261209101803EF85C10633F610C8628D",
    "create_time": 1795439831,
    "date": "2026-11-23",
    "url": "https://www.douyin.com/video/7711355318051163419"
   },
   {
-   "aweme_id": "7715337938268291658",
+   "aweme_id": "7716825075399809152",
    "desc": "",
    "type": "note",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/note/7715337938268291658"
+   "url": "https://www.douyin.com/note/7716825075399809152"
   },
   {
-   "aweme_id": "7620681614053428514",
+   "aweme_id": "7656343887561663887",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7620681614053428514"
+   "url": "https://www.douyin.com/video/7656343887561663887"
   },
   {
-   "aweme_id": "7251868226232094012",
+   "aweme_id": "7368954157845253411",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7251868226232094012"
+   "url": "https://www.douyin.com/video/7368954157845253411"
   },
   {
-   "aweme_id": "7266591767493987584",
+   "aweme_id": "7369418501489954088",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7266591767493987584"
+   "url": "https://www.douyin.com/video/7369418501489954088"
   },
   {
-   "aweme_id": "7563700663612919081",
+   "aweme_id": "7412159236219686184",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7563700663612919081"
+   "url": "https://www.douyin.com/video/7412159236219686184"
   },
   {
-   "aweme_id": "7082719151734705448",
+   "aweme_id": "7572977328902760057",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7082719151734705448"
+   "url": "https://www.douyin.com/video/7572977328902760057"
   },
   {
-   "aweme_id": "7376536079819754767",
+   "aweme_id": "7257094508205133075",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7376536079819754767"
+   "url": "https://www.douyin.com/video/7257094508205133075"
   },
   {
-   "aweme_id": "7289628044451384631",
+   "aweme_id": "7461929698134641955",
    "desc": "",
    "type": "video",
    "images": [],
    "cover": "",
    "create_time": 0,
    "date": "",
-   "url": "https://www.douyin.com/video/7289628044451384631"
+   "url": "https://www.douyin.com/video/7461929698134641955"
   }
  ]
 }
