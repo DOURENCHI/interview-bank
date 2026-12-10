@@ -1,5 +1,5 @@
-// 由 tools/build.py 生成，勿手改；版本 bank-f09c0525
-const V = "bank-f09c0525";
+// 由 tools/build.py 生成，勿手改；版本 bank-7408c067
+const V = "bank-7408c067";
 self.addEventListener("install", e => {
   const META = ["bank-meta-agent.js", "bank-meta-ai_infra.js", "bank-meta-ai_native.js", "bank-meta-algo.js", "bank-meta-backend.js", "bank-meta-career.js", "bank-meta-cpp.js", "bank-meta-cs_basics.js", "bank-meta-cv_pytorch.js", "bank-meta-deploy.js", "bank-meta-embodied.js", "bank-meta-hardware.js", "bank-meta-imaging.js", "bank-meta-mech_auto.js", "bank-meta-project.js", "bank-meta-python.js", "bank-meta-robot.js", "bank-meta-ros2.js", "bank-meta-scene.js", "bank-meta-stm32h747.js"];
   e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./fsrs-5.4.2.umd.js"].concat(META))));

@@ -25,17 +25,25 @@ MODULE_NAME = {
     "career": "薪资和路线分享", "embodied": "具身智能",
     "ai_infra": "AI Infra", "stm32h747": "车载中控", "cs_basics": "计算机基础",
     "mech_auto": "机械与汽车",
+    "gongkao": "公务员考试",
 }
 BASE = {"project": 100, "cpp": 600, "algo": 1600,
         "deploy": 2100, "ros2": 2600, "imaging": 3100, "robot": 3600,
         "hardware": 4100, "cv_pytorch": 4600, "python": 5100, "backend": 5600,
-        "agent": 6600, "scene": 7100, "ai_native": 7600, "career": 8100, "mech_auto": 20000,
+        "agent": 6600, "scene": 7100, "ai_native": 7600, "career": 8100, "mech_auto": 20000, "gongkao": 33000,
         "embodied": 8600, "ai_infra": 9100, "stm32h747": 9600, "cs_basics": 9800,
         "nc_cpp": 10200, "nc_os": 12200, "nc_net": 12700, "nc_db": 13200,
         "nc_dl": 13700, "nc_llm": 14200}
 # cpp 吸收了旧 linux(1100) 号段；hardware 合并了旧 09_hardware(4100) 与 13_hardware2(6100) 两段，
 # 且原 linux 的内核驱动题（11xx/15xx 段）并入 hardware 时保留原编号（2026-11-24 补）
-EXTRA_BASES = {"hardware": (6100, 1100), "cpp": (1100,)}
+# 2026-12-10 与 validate.ID_EXTRA_BASES 同步（另一会话扩段：cpp 16xxx、hardware 21xxx~27xxx、cv_pytorch 18xxx/19xxx/30xxx）
+EXTRA_BASES = {"hardware": (6100, 1100, 21500, 22000, 22500, 23000, 24000, 24500,
+                            25000, 25500, 26000, 26500, 27000, 27500),
+               "cpp": (1100, 16000, 16500, 17000, 17500),
+               "cv_pytorch": (18000, 18500, 19000, 19500, 30000, 30500),
+               "cs_basics": (12200, 12700, 13200, 13700, 14200, 14700),
+               "mech_auto": (20500, 21000),
+               "gongkao": (33500, 34000, 34500)}
 
 
 def main() -> int:
