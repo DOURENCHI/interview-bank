@@ -42,7 +42,7 @@ def key():
     return m.group(1).strip()
 
 
-def load_gaps(limit=None):
+def load_gaps(limit=None, all_gaps=False, include_flow=False):
     rows, seen = [], set()
     with io.open(SRC, encoding="utf-8-sig", newline="") as f:
         for r in csv.DictReader(f):
@@ -54,19 +54,32 @@ def load_gaps(limit=None):
                 sim = float(r.get("与库内最高相似") or 0)
             except ValueError:
                 sim = 0.0
-            if sim >= 0.9:
+            if not all_gaps and sim >= 0.9:
                 continue
-            if any(k in q for k in FLOW_KW):
+            is_flow = any(k in q for k in FLOW_KW)
+            if is_flow and not include_flow:
                 continue
             rows.append({"q": q, "co": (r.get("公司") or "").strip(),
                          "job": (r.get("岗位") or "").strip(),
-                         "n": int(r.get("出现次数") or 0)})
+                         "n": int(r.get("出现次数") or 0),
+                         "kind": "flow" if is_flow else "tech"})
             if limit and len(rows) >= limit:
                 break
     return rows
 
 
 def prompt(item):
+    if item.get("kind") == "flow":
+        return f"""你是资深校招面试教练，为下面这道**流程/HR 类面试题**写一段**简明参考回答**（中文，150-300 字）。
+
+题目：{item['q']}
+场景：{item['co']} · {item['job']} 面经里的真实提问
+
+要求：
+1. 给一个可直接口述的回答框架：先给结论/立场，再给 2-3 个支撑点，结尾一句收束；
+2. 通用校招口径，用「我」的第一人称示例句式，但不编造具体公司、数字、经历细节，用「（可替换成你的真实经历）」标注需要本人填空的位置；
+3. 避免空话套话堆砌，实用、真诚、简洁；
+4. 只输出答案正文，不要标题、不要「答案：」前缀、不要 Markdown 代码块。"""
     return f"""你是资深技术面试官，为下面这道真实面试题写一段**简明参考答案**（中文，150-350 字）。
 
 题目：{item['q']}
@@ -100,11 +113,17 @@ def ask(item, k, retries=6):
 
 def main():
     limit = None
-    for a in sys.argv[1:]:
+    all_gaps = include_flow = False
+    argv = sys.argv[1:]
+    for i, a in enumerate(argv):
         if a.startswith("--limit"):
-            limit = int(a.split("=")[1] if "=" in a else sys.argv[sys.argv.index(a) + 1])
+            limit = int(a.split("=")[1] if "=" in a else argv[i + 1])
+        if a == "--all-gaps":
+            all_gaps = True
+        if a == "--flow":
+            include_flow = True
     k = key()
-    gaps = load_gaps(limit)
+    gaps = load_gaps(limit, all_gaps=all_gaps, include_flow=include_flow)
     done = set()
     if OUT.exists():
         for line in io.open(OUT, encoding="utf-8"):
@@ -131,6 +150,7 @@ def main():
             with lock:
                 io.open(OUT, "a", encoding="utf-8", newline="\n").write(
                     json.dumps({"q": g["q"], "co": g["co"], "job": g["job"], "n": g["n"],
+                                "kind": g.get("kind", "tech"),
                                 "ans": a, "src": "model:" + MODEL}, ensure_ascii=False) + "\n")
                 ok += 1
                 if ok % 10 == 0:
