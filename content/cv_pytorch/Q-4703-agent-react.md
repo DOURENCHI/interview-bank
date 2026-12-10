@@ -2,7 +2,7 @@
 id: Q-4703
 title: "Agent 范式 ReAct 的名字是哪两个英文单词拼起来的？"
 module: cv_pytorch
-sub: Agent 与工具调用
+sub: 工具调用
 priority: P1
 difficulty: 1
 roles: []

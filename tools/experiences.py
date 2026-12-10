@@ -78,17 +78,21 @@ def load():
             })
     # 模型整理的参考答案（_scratch/exp_answers.jsonl，按题面原文匹配）
     amap = {}
+    srcmap = {}
     ansfile = ROOT / "sources" / "exp_answers.jsonl"
     if ansfile.exists():
         for line in io.open(ansfile, encoding="utf-8"):
             try:
                 a = json.loads(line)
                 amap[a["q"]] = a.get("ans", "")
+                srcmap[a["q"]] = a.get("src", "model")
             except Exception:
                 pass
     load.ANSWERS = amap
+    load.ANS_SRC = srcmap
     for r in rows:
         r["hasans"] = r["q"] in amap
+        r["asrc"] = srcmap.get(r["q"], "")
     return rows
 
 
@@ -219,7 +223,7 @@ function draw(){
 function cardHtml(d, idx){
   const inner = d.refid ? `<a class="mini" data-card="${esc(d.refid)}" data-idx="${idx}" href="bank.html?v=__VER__&q=${esc(d.refid)}">库内 ${esc(d.refid)} · ${esc(d.ref.length>24?d.ref.slice(0,24)+'…':d.ref)}</a>`
                       : (d.sim>=0.9 && d.ref ? `<span class="tag nt" title="${esc(d.ref)}">库里已有相似题</span>` : `<span class="tag nt">库里暂无</span>`);
-  return `<article class="card"><p class="q">${esc(d.q)}</p>${d.hasans?`<details class="ans" data-q="${esc(d.q)}"><summary>参考答案（模型整理 · 非面经原文）<button class="copybtn" data-copy="${esc(d.q)}">复制</button></summary><div class="txt">点开加载参考答案…</div></details>`:''}<div class="meta">
+  return `<article class="card"><p class="q">${esc(d.q)}</p>${d.hasans?`<details class="ans" data-q="${esc(d.q)}" data-src="${d.asrc||'model'}"><summary>参考答案（${d.asrc==='card'?'题库卡解析整理':'模型整理'} · 非面经原文）<button class="copybtn" data-copy="${esc(d.q)}">复制</button></summary><div class="txt">点开加载参考答案…</div></details>`:''}<div class="meta">
       <span class="tag">出现 ${d.n} 次</span>
       ${d.sim?`<span class="tag">${d.sim>=0.9?'已覆盖':'相似 '+d.sim.toFixed(2)}</span>`:''}
       ${d.co?`<span class="tag co">${esc(d.co)}</span>`:''}
@@ -326,8 +330,11 @@ def gen():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     import time as _t
     AA = getattr(load, "ANSWERS", {})
+    SS = getattr(load, "ANS_SRC", {})
     ansj = json.dumps(AA, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    io.open(OUT.parent / "exp-answers.js", "w", encoding="utf-8", newline="\n").write("window.EXP_ANS=" + ansj + ";")
+    srcj = json.dumps(SS, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    io.open(OUT.parent / "exp-answers.js", "w", encoding="utf-8", newline="\n").write(
+        "window.EXP_ANS=" + ansj + ";window.EXP_SRC=" + srcj + ";")
     io.open(OUT, "w", encoding="utf-8", newline="\n").write(PAGE.replace("__DATA__", data).replace("__CARDS__", cardsj).replace("__VER__", str(int(_t.time()))))
     print(f"生成 {OUT.name}  ({OUT.stat().st_size/1024:.0f} KB, {len(rows)} 条)")
     return 0

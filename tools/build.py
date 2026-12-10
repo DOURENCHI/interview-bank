@@ -32,6 +32,7 @@ MODULE_NAME = {
     "career": "薪资和路线分享", "embodied": "具身智能",
     "ai_infra": "AI Infra", "stm32h747": "车载中控", "cs_basics": "计算机基础",
     "mech_auto": "机械与汽车",
+    "gongkao": "公务员考试",
 }
 MODULE_ORDER = list(MODULE_NAME)
 PRI_ORDER = {"P0": 0, "P1": 1, "P2": 2}

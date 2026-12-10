@@ -2,7 +2,7 @@
 id: Q-9816
 title: 端口、socket 与 TCP 连接的关系
 module: cs_basics
-sub: TCP/IP
+sub: TCP 机制
 priority: P2
 difficulty: 2
 status: answered

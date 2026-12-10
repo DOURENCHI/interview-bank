@@ -2,7 +2,7 @@
 id: Q-4702
 title: "向量 v = Mu 中，矩阵 M 在这里起什么作用？"
 module: cv_pytorch
-sub: 基础
+sub: CNN 与卷积
 priority: P1
 difficulty: 2
 roles: []

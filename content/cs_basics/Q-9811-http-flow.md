@@ -2,7 +2,7 @@
 id: Q-9811
 title: 浏览器输入网址到页面出现发生了什么
 module: cs_basics
-sub: TCP/IP
+sub: UDP 与端口
 priority: P1
 difficulty: 2
 status: answered

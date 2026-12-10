@@ -2,7 +2,7 @@
 id: Q-9809
 title: TCP 为什么三次握手、四次挥手
 module: cs_basics
-sub: TCP/IP
+sub: TCP 机制
 priority: P1
 difficulty: 2
 status: answered

@@ -2,7 +2,7 @@
 id: Q-9815
 title: 子网掩码怎么算、CIDR 是什么
 module: cs_basics
-sub: TCP/IP
+sub: UDP 与端口
 priority: P2
 difficulty: 2
 status: answered

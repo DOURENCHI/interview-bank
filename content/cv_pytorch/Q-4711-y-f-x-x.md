@@ -2,7 +2,7 @@
 id: Q-4711
 title: "残差块写成 y = F(x) + x，缓解退化的核心逻辑是什么？"
 module: cv_pytorch
-sub: 基础
+sub: CNN 与卷积
 priority: P0
 difficulty: 2
 roles: []
