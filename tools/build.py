@@ -2155,6 +2155,7 @@ $('drill10').addEventListener('click', () => {
 
 var _hitCache = {sig: null, hit: null};
 function render(){
+  syncModNames();
   paintModChips();
   const kw = $('q').value.trim().toLowerCase();
   SEARCHKW = kw;
@@ -3057,7 +3058,12 @@ const _jdFam = $('jd_fam'); if (_jdFam) _jdFam.addEventListener('change', render
 $('mod').addEventListener('input', () => { refreshSubs(); render(); });
 
 // ---- 模拟面试：抽题 → 逐题计时 → 揭示追问 → 自评 → 总结 ----
-const MODNAME = {}; DATA.forEach(q => MODNAME[q.module] = q.moduleName);
+const MODNAME = {};
+function syncModNames(){ // 懒加载：meta 分批 push 完成后再构建，否则首屏时 DATA 还是空的
+  if (MODNAME.__done || !DATA.length) return;
+  DATA.forEach(q => { if (!(q.module in MODNAME)) MODNAME[q.module] = q.moduleName; });
+  MODNAME.__done = true;
+}
 const MOCK = { list: [], i: 0, left: 0, timer: null, secs: 300, live: false, notes: {} };
 
 $('prof').addEventListener('input', () => {
