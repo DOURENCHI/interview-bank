@@ -5905,11 +5905,14 @@ def _write_pwa(out: str, target, data_js: str, qs: list, radar) -> str:
     (DIST / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     meta_list = ", ".join('"%s"' % p.name for p in sorted(DIST.glob("bank-meta-*.js")))
+    # 正文分片也预缓存：否则首次离线访问时，没看过的卡正文拿不到（fetch 只有运行时缓存）
+    cards_list = ", ".join('"%s"' % p.name for p in sorted(DIST.glob("bank-cards-*.js")))
     sw = f"""// 由 tools/build.py 生成，勿手改；版本 {ver}
 const V = "{ver}";
 self.addEventListener("install", e => {{
   const META = [{meta_list}];
-  e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./fsrs-5.4.2.umd.js"].concat(META))));
+  const CARDS = [{cards_list}];
+  e.waitUntil(caches.open(V).then(c => c.addAll(["./bank.html", "./bank-data.js", "./fsrs-5.4.2.umd.js"].concat(META).concat(CARDS))));
   self.skipWaiting();
 }});
 self.addEventListener("activate", e => {{
