@@ -79,7 +79,8 @@ def prompt(item):
 1. 给一个可直接口述的回答框架：先给结论/立场，再给 2-3 个支撑点，结尾一句收束；
 2. 通用校招口径，用「我」的第一人称示例句式，但不编造具体公司、数字、经历细节，用「（可替换成你的真实经历）」标注需要本人填空的位置；
 3. 避免空话套话堆砌，实用、真诚、简洁；
-4. 只输出答案正文，不要标题、不要「答案：」前缀、不要 Markdown 代码块。"""
+4. 如需表格，只能用不超过 3 行 × 3 列的小表，且表格后必须再写一句完整收束；
+5. 只输出答案正文，不要标题、不要「答案：」前缀、不要 Markdown 代码块；全文以完整句子结尾，绝不许写到一半被截断。"""
     return f"""你是资深技术面试官，为下面这道真实面试题写一段**简明参考答案**（中文，150-350 字）。
 
 题目：{item['q']}
@@ -89,11 +90,13 @@ def prompt(item):
 1. 直接回答，先给结论/要点，再补 1-2 条关键原理或工程注意点；
 2. 面试口径，可背诵，避免空话；
 3. 不要编造具体数字、版本号或公司内部信息；不确定的地方用「通用做法是…」；
-4. 只输出答案正文，不要标题、不要「答案：」前缀、不要 Markdown 代码块。"""
+4. 如需表格，只能用不超过 3 行 × 3 列的小表，且表格后必须再写一句完整收束；
+5. 只输出答案正文，不要标题、不要「答案：」前缀、不要 Markdown 代码块；全文以完整句子结尾，绝不许写到一半被截断。"""
 
 
 def ask(item, k, retries=6):
     body = json.dumps({"model": MODEL, "temperature": 0.2,
+                       "max_tokens": 2048,
                        "messages": [{"role": "user", "content": prompt(item)}]}).encode()
     req = urllib.request.Request(BASE + "/chat/completions", data=body,
                                  headers={"Content-Type": "application/json",
@@ -102,7 +105,10 @@ def ask(item, k, retries=6):
         try:
             with urllib.request.urlopen(req, timeout=90) as resp:
                 d = json.loads(resp.read().decode())
-            txt = d["choices"][0]["message"]["content"].strip()
+            msg = d["choices"][0].get("message") or {}
+            txt = (msg.get("content") or "").strip()
+            if not txt:
+                raise RuntimeError(f"empty content (finish={d['choices'][0].get('finish_reason')})")
             txt = re.sub(r"^```.*?\n|```$", "", txt).strip()
             return txt
         except Exception as e:
