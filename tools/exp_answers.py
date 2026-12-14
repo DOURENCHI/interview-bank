@@ -96,7 +96,7 @@ def prompt(item):
 
 def ask(item, k, retries=6):
     body = json.dumps({"model": MODEL, "temperature": 0.2,
-                       "max_tokens": 2048,
+                       "max_tokens": 4096,
                        "messages": [{"role": "user", "content": prompt(item)}]}).encode()
     req = urllib.request.Request(BASE + "/chat/completions", data=body,
                                  headers={"Content-Type": "application/json",

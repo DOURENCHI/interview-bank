@@ -17,9 +17,9 @@ function run(label, args, timeoutMs = 900_000) {
 let added = 0, err = 0, none = 0, gitMsg = "";
 try {
   // 1. 面经增量抓取（feed 2 页 + 渲染 10 篇新帖 + 重建索引）
-  run("面经抓取", [PY, "tools/nc_collect.py", "--feed", "2", "--fetch", "10", "--build"]);
-  // 2. 缺口答案（只补新题，断点续跑）
-  const ansOut = run("答案增补", [PY, "tools/exp_answers.py", "--all-gaps", "--flow"]);
+  run("面经抓取", [PY, "tools/nc_collect.py", "--feed", "2", "--fetch", "10", "--build"], 1800_000);
+  // 2. 缺口答案（只补新题，断点续跑；量大时可超 30 分钟）
+  const ansOut = run("答案增补", [PY, "tools/exp_answers.py", "--all-gaps", "--flow"], 3600_000);
   const m = ansOut.match(/完成 ok=(\d+) err=(\d+)/);
   added = m ? +m[1] : 0; err = m ? +m[2] : 0;
   // 3. 合口径 + 构建 + 校验
