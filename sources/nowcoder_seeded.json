@@ -2441,7 +2441,7 @@
   "url": "https://www.nowcoder.com/discuss/960852309251059712",
   "cards": [],
   "seeded_at": "2026-12-14",
-  "note": "复核3张全删（正文缺失侧栏噪音）"
+  "note": "真实公司为上海可镭（company=百度系正文噪音误配，未注册：3条全闲聊噪音0实质题）；3张骨架复核已删，补记账防重入队"
  },
  "960856452887867392": {
   "company": "地平线",
@@ -2512,5 +2512,61 @@
   "cards": [],
   "seeded_at": "2026-12-14",
   "note": "笔试/机考真题解析帖，合规红线跳过"
+ },
+ "961963101765509120": {
+  "company": "华为",
+  "url": "https://www.nowcoder.com/discuss/961963101765509120",
+  "cards": [],
+  "seeded_at": "2026-12-14",
+  "note": "华为OD机考真题帖，合规红线跳过（不抓取企业试卷内题干/解析）"
+ },
+ "961962429984808960": {
+  "company": "华为",
+  "url": "https://www.nowcoder.com/discuss/961962429984808960",
+  "cards": [],
+  "seeded_at": "2026-12-14",
+  "note": "华为OD机考真题帖，合规红线跳过"
+ },
+ "961962020851544064": {
+  "company": "华为",
+  "url": "https://www.nowcoder.com/discuss/961962020851544064",
+  "cards": [],
+  "seeded_at": "2026-12-14",
+  "note": "华为OD机考真题帖，合规红线跳过"
+ },
+ "961934634655162368": {
+  "company": "华为",
+  "url": "https://www.nowcoder.com/discuss/961934634655162368",
+  "cards": [],
+  "seeded_at": "2026-12-14",
+  "note": "华为OD机考真题帖，合规红线跳过"
+ },
+ "961934039194136576": {
+  "company": "华为",
+  "url": "https://www.nowcoder.com/discuss/961934039194136576",
+  "cards": [],
+  "seeded_at": "2026-12-14",
+  "note": "华为OD机考真题帖，合规红线跳过"
+ },
+ "961947793298419712": {
+  "company": "博世",
+  "url": "https://www.nowcoder.com/discuss/961947793298419712",
+  "cards": [],
+  "seeded_at": "2026-12-14",
+  "note": "苏州博世AI工程师学员帖：10条全为候选人金融RAG/Agent项目盘问+既有考点（Checkpointer/记忆压缩/FAISS vs ES/召回评估均有库内卡），0独立新增题，补记账防重入队"
+ },
+ "961940412623613952": {
+  "company": "阿里巴巴",
+  "url": "https://www.nowcoder.com/discuss/961940412623613952",
+  "cards": [],
+  "seeded_at": "2026-12-14",
+  "note": "Java AI面试200题收藏帖：与字节前端收藏帖同题单系列（Q-9270优先级队列等原题已从字节帖入库），299题重叠+Java场景扩展，重复+低质跳过，补记账防重入队"
+ },
+ "960173527213129728": {
+  "company": "腾讯",
+  "url": "https://www.nowcoder.com/discuss/960173527213129728",
+  "cards": [],
+  "seeded_at": "2026-12-14",
+  "note": "订阅专刊引流帖（本期解析面试题），1题低于门槛；GRPO std考点已有库内卡，12-10遗留未记账本周期补记"
  }
 }
