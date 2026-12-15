@@ -1,10 +1,24 @@
 // 面经周增补：抓新面经 → 补缺口答案 → 合口径重建 → 提交推送 → 弹卡汇报
 // 由中台脚本执行器每周一 09:40 调用（rules.json: 面经周增补 → expscript）
 import { spawnSync } from "node:child_process";
+import fs from "node:fs";
 
 const ROOT = "D:\\工程\\面试题库";
 const PY = "D:\\Miniconda\\python.exe";
 const ENV = { ...process.env, PYTHONIOENCODING: "utf-8" };
+
+// 并发锁：同一时刻只允许一个周增补在跑（防止 cron 与手动跑、或上一轮未退干净的重叠）
+const LOCK = ROOT + "\\_scratch\\exp_weekly.lock";
+if (fs.existsSync(LOCK)) {
+  const age = Date.now() - fs.statSync(LOCK).mtimeMs;
+  if (age < 2 * 3600_000) {
+    console.log(`[skip] 已有周增补在跑（锁龄 ${Math.round(age / 60000)} 分钟），本轮退出`);
+    process.exit(0);
+  }
+  console.log(`[warn] 发现陈旧锁（${Math.round(age / 60000)} 分钟），强制接管`);
+}
+fs.writeFileSync(LOCK, String(process.pid), "utf8");
+process.on("exit", () => { try { fs.unlinkSync(LOCK); } catch {} });
 
 function run(label, args, timeoutMs = 900_000) {
   const r = spawnSync(args[0], args.slice(1), { cwd: ROOT, env: ENV, encoding: "utf8", timeout: timeoutMs });
