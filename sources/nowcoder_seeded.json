@@ -2568,5 +2568,60 @@
   "cards": [],
   "seeded_at": "2026-12-14",
   "note": "订阅专刊引流帖（本期解析面试题），1题低于门槛；GRPO std考点已有库内卡，12-10遗留未记账本周期补记"
+ },
+ "961987312127057920": {
+  "company": "腾讯",
+  "url": "https://www.nowcoder.com/discuss/961987312127057920",
+  "cards": [],
+  "seeded_at": "2026-12-15"
+ },
+ "962058256526946304": {
+  "company": "快手",
+  "url": "https://www.nowcoder.com/discuss/962058256526946304",
+  "cards": [
+   "Q-5695"
+  ],
+  "seeded_at": "2026-12-15"
+ },
+ "962278479012044800": {
+  "company": "",
+  "url": "https://www.nowcoder.com/discuss/962278479012044800",
+  "cards": [],
+  "seeded_at": "2026-12-15",
+  "note": "笔试/机考真题解析帖，合规红线跳过"
+ },
+ "962279618143068160": {
+  "company": "",
+  "url": "https://www.nowcoder.com/discuss/962279618143068160",
+  "cards": [],
+  "seeded_at": "2026-12-15",
+  "note": "笔试/机考真题解析帖，合规红线跳过"
+ },
+ "962293342870446080": {
+  "company": "智元机器人",
+  "url": "https://www.nowcoder.com/discuss/962293342870446080",
+  "cards": [],
+  "seeded_at": "2026-12-15"
+ },
+ "962295413644587008": {
+  "company": "京东",
+  "url": "https://www.nowcoder.com/discuss/962295413644587008",
+  "cards": [
+   "Q-1123",
+   "Q-1129",
+   "Q-1137",
+   "Q-1138"
+  ],
+  "seeded_at": "2026-12-15"
+ },
+ "962295572742877184": {
+  "company": "京东",
+  "url": "https://www.nowcoder.com/discuss/962295572742877184",
+  "cards": [
+   "Q-5704",
+   "Q-5705",
+   "Q-5697"
+  ],
+  "seeded_at": "2026-12-15"
  }
 }
