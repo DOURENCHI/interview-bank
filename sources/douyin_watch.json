@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-20",
   "schedule": "weekly-sunday",
   "route_note": "route=image → douyin_works.py 枚举 + douyin_ocr.py OCR + douyin_seed.py 切题判重；route=article → douyin_article.py --enum（枚举 aweme_type）+ --fetch（抓文字笔记正文）+ 转换 douyin_ocr_<id>.jsonl + douyin_seed.py。视频作品未登录只能拿 60s 预览音轨，完整视频需登录（douyin_login.py 扫码）或 ASR 路线。未登录主页枚举可能只拿到部分作品（如 b4 首页标 30 实际只返回 18-26），缺的条目需登录后枚举或用户补单条链接。",
   "bloggers": [
@@ -10,7 +10,7 @@
       "route": "image",
       "works_file": "sources/douyin_works.json",
       "added": "2026-11-23",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-20"
     },
     {
       "id": "b2",
@@ -19,7 +19,7 @@
       "route": "image",
       "works_file": "sources/douyin_works_b2.json",
       "added": "2026-11-23",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-20"
     },
     {
       "id": "b3",
@@ -28,7 +28,7 @@
       "route": "image",
       "works_file": "sources/douyin_works_b3.json",
       "added": "2026-11-23",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-20"
     },
     {
       "id": "b4",
@@ -37,7 +37,7 @@
       "route": "article",
       "works_file": "sources/douyin_works_b4.json",
       "added": "2026-11-24",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-20",
       "text_file": "sources/douyin_text_b4.jsonl",
       "note": "登录态下已枚举全量 38 条(article 20/video 10/post 8)；后续周检可直接带登录态枚举"
     },
@@ -48,7 +48,7 @@
       "route": "video_asr",
       "works_file": "sources/douyin_works_b5.json",
       "added": "2026-11-24",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-20",
       "transcript_file": "sources/douyin_transcript_b5.jsonl",
       "note": "27 条视频转写 25 成功(36650 字)；技术候选 0，全部走 career 模块存档卡(要点速览/展开讲讲/对我的适用/来源 四节 share 卡，Q-8101..)"
     },
@@ -59,7 +59,7 @@
       "route": "article",
       "works_file": "sources/douyin_works_b6.json",
       "added": "2026-11-24",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-20",
       "transcript_file": "sources/douyin_transcript_b6.jsonl",
       "note": "2026-11-24 定性：长视频为蹭流搬运(佛教/法律/vlog)，图文为情绪贴，无可提取干货，未写卡；保留观察，若后续发干货再处理"
     },
@@ -90,7 +90,7 @@
       "route": "image",
       "works_file": "sources/douyin_works_b9.json",
       "added": "2026-11-25",
-      "last_checked": "2026-11-25",
+      "last_checked": "2026-12-20",
       "note": "3 图文+8 视频；seed 候选 56=经典八股重述，2026-11-25 甄别 A=41/B=9/C=6：写 3 新卡（Q-6163 Buddy/Q-6164 可重入/Q-1570 fd）+3 追问合并（Q-4553 IAP/Q-4120 硬件消抖/Q-4542 防护链），51 簇与 OS 概述放弃（目标岗位无 51 平台）；营销号非面经不挂出现记录"
     },
     {
@@ -100,7 +100,7 @@
       "route": "image",
       "works_file": "sources/douyin_works_b10.json",
       "added": "2026-11-25",
-      "last_checked": "2026-11-25",
+      "last_checked": "2026-12-20",
       "note": "18 图文+8 视频；3 候选全命中已有卡(Q-6152 协议帧/Q-6117 OTA)，无需写卡"
     },
     {
@@ -110,7 +110,7 @@
       "route": "video_asr",
       "works_file": "sources/douyin_works_b11.json",
       "added": "2026-11-25",
-      "last_checked": "2026-11-25",
+      "last_checked": "2026-12-20",
       "transcript_file": "sources/douyin_transcript_b11.jsonl",
       "note": "28 作品=27 视频+1 图文；核心系列：具身强化学习三弹/VLA 模型盘点/VLN/世界模型 Genie 4/真机 π*0.6；另产出 D:\\工程\\具身智能 汇总 HTML"
     }
