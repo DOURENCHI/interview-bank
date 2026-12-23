@@ -2070,6 +2070,24 @@
       ],
       "main": "E · 嵌入式",
       "extra": []
+    },
+    {
+      "name": "原力灵机",
+      "tier": "watch",
+      "nc_keywords": [
+        "原力灵机",
+        "Dexmal"
+      ],
+      "roles": [
+        "F",
+        "E"
+      ],
+      "main": "F · 机器人软件",
+      "extra": [
+        "ROS2",
+        "机械臂",
+        "具身智能"
+      ]
     }
   ],
   "universal": [
