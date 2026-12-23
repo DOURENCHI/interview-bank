@@ -5,6 +5,7 @@
 // 用法：node tools/weekly_delta.mjs [--dry]   （--dry 跳过采集/答案/git，只算看板并弹卡，用于验证）
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
+import net from "node:net";
 
 const ROOT = "D:\\工程\\面试题库";
 const PY = "D:\\Miniconda\\python.exe";
@@ -23,6 +24,20 @@ if (fs.existsSync(LOCK)) {
 }
 fs.writeFileSync(LOCK, String(process.pid), "utf8");
 process.on("exit", () => { try { fs.unlinkSync(LOCK); } catch {} });
+
+// USTC 网关（api.llm.ustc.edu.cn）只在校内/校园网可达；校外直连 TCP 443 超时。
+// 先探测再调答案生成，避免 4 线程 × 6 次重试空转几小时。
+function canReachUstc(host = "api.llm.ustc.edu.cn", port = 443, timeoutMs = 5000) {
+  return new Promise((resolve) => {
+    const s = net.connect({ host, port });
+    let done = false;
+    const fin = (ok) => { if (done) return; done = true; try { s.destroy(); } catch {} resolve(ok); };
+    s.setTimeout(timeoutMs);
+    s.once("connect", () => fin(true));
+    s.once("timeout", () => fin(false));
+    s.once("error", () => fin(false));
+  });
+}
 
 function run(label, args, timeoutMs = 900_000) {
   const r = spawnSync(args[0], args.slice(1), { cwd: ROOT, env: ENV, encoding: "utf8", timeout: timeoutMs });
@@ -74,14 +89,26 @@ function board() {
 }
 
 let added = 0, err = 0, none = 0, gitMsg = DRY ? "（dry 试跑，未动 git）" : "";
+let ansNote = "";
 try {
   if (!DRY) {
     // 1. 面经增量抓取（feed 2 页 + 渲染 10 篇新帖 + 重建索引）
     run("面经抓取", [PY, "tools/nc_collect.py", "--feed", "2", "--fetch", "10", "--build"], 1800_000);
     // 2. 缺口答案（只补新题，断点续跑；量大时可超 30 分钟）
-    const ansOut = run("答案增补", [PY, "tools/exp_answers.py", "--all-gaps", "--flow"], 3600_000);
-    const m = ansOut.match(/完成 ok=(\d+) err=(\d+)/);
-    added = m ? +m[1] : 0; err = m ? +m[2] : 0;
+    //    USTC 网关校外不可达 → 跳过这一步，不阻断周更（题面增量照样入库）
+    if (await canReachUstc()) {
+      try {
+        const ansOut = run("答案增补", [PY, "tools/exp_answers.py", "--all-gaps", "--flow"], 3600_000);
+        const m = ansOut.match(/完成 ok=(\d+) err=(\d+)/);
+        added = m ? +m[1] : 0; err = m ? +m[2] : 0;
+      } catch (e) {
+        ansNote = "（答案增补失败：" + String(e.message).slice(0, 120) + "）";
+        err = -1;
+      }
+    } else {
+      ansNote = "（USTC 网关不可达，本轮跳过答案增补；连校园网后重跑即可补）";
+      err = -1;
+    }
     // 3. 合口径 + 构建 + 校验
     const fuseOut = run("合口径", [PY, "tools/exp_fuse.py"]);
     const f = fuseOut.match(/none (\d+)/);
@@ -92,7 +119,7 @@ try {
     gitMsg = gitSync(["sources/", "dist/experiences.html", "dist/exp-answers.js"],
       "chore(exp): 面经周增补（新面经题面 + 缺口参考答案）");
   }
-  const text = `本周面经增补完成：新增参考答案 ${added} 条（失败 ${err}），合口径缺口 none=${none}，git ${gitMsg}。\n【增量看板】\n${board()}`;
+  const text = `本周面经增补完成：新增参考答案 ${added} 条（失败 ${err}）${ansNote || ''}，合口径缺口 none=${none}，git ${gitMsg}。\n【增量看板】\n${board()}`;
   console.log(JSON.stringify({ notice: [{ title: "周增量流水线", text }] }));
 } catch (e) {
   console.log(JSON.stringify({ notice: [{ title: "周增量流水线", text: `失败：${String(e.message).slice(0, 200)}` }] }));
