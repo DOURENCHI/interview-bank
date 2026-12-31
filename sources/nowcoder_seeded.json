@@ -2674,5 +2674,296 @@
   ],
   "seeded_at": "2026-12-23",
   "note": "题集帖（Flink 面试题集锦 35 题非真实面经记录），按先例题单可用；seed 3 张技术题，复核保留全部并已补答案"
+ },
+ "962793795165200384": {
+  "company": "阿里巴巴",
+  "url": "https://www.nowcoder.com/discuss/962793795165200384",
+  "cards": [],
+  "seeded_at": "2026-12-30"
+ },
+ "963024773141766144": {
+  "company": "美团",
+  "url": "https://www.nowcoder.com/discuss/963024773141766144",
+  "cards": [],
+  "seeded_at": "2026-12-30"
+ },
+ "963096348490731520": {
+  "company": "字节跳动",
+  "url": "https://www.nowcoder.com/discuss/963096348490731520",
+  "cards": [],
+  "seeded_at": "2026-12-30"
+ },
+ "963127022853558272": {
+  "company": "海康威视",
+  "url": "https://www.nowcoder.com/discuss/963127022853558272",
+  "cards": [],
+  "seeded_at": "2026-12-30"
+ },
+ "963127588279296000": {
+  "company": "滴滴",
+  "url": "https://www.nowcoder.com/discuss/963127588279296000",
+  "cards": [],
+  "seeded_at": "2026-12-30",
+  "note": "滴滴帖抽到4张全是模板占位符残句（{user_request}）与互动句，全删"
+ },
+ "963386935089598464": {
+  "company": "快手",
+  "url": "https://www.nowcoder.com/discuss/963386935089598464",
+  "cards": [
+   "Q-9271"
+  ],
+  "seeded_at": "2026-12-30"
+ },
+ "963749322758037504": {
+  "company": "阿里巴巴",
+  "url": "https://www.nowcoder.com/discuss/963749322758037504",
+  "cards": [
+   "Q-6672",
+   "Q-6703"
+  ],
+  "seeded_at": "2026-12-30"
+ },
+ "964150901864767488": {
+  "company": "百度",
+  "url": "https://www.nowcoder.com/discuss/964150901864767488",
+  "cards": [
+   "Q-19311"
+  ],
+  "seeded_at": "2026-12-30",
+  "note": "百度AI Infra长上下文项目深挖帖，追问链碎片多帖内重复多，保留MTP/Ring机制题"
+ },
+ "964154737593425920": {
+  "company": "字节跳动",
+  "url": "https://www.nowcoder.com/discuss/964154737593425920",
+  "cards": [],
+  "seeded_at": "2026-12-30"
+ },
+ "964156857969385472": {
+  "company": "字节跳动",
+  "url": "https://www.nowcoder.com/discuss/964156857969385472",
+  "cards": [],
+  "seeded_at": "2026-12-30"
+ },
+ "964464396212670464": {
+  "company": "阿里巴巴",
+  "url": "https://www.nowcoder.com/discuss/964464396212670464",
+  "cards": [],
+  "seeded_at": "2026-12-30"
+ },
+ "964473850345852928": {
+  "company": "腾讯",
+  "url": "https://www.nowcoder.com/discuss/964473850345852928",
+  "cards": [
+   "Q-6681",
+   "Q-5718",
+   "Q-5719"
+  ],
+  "seeded_at": "2026-12-30"
+ },
+ "964622818304331776": {
+  "company": "华为",
+  "url": "https://www.nowcoder.com/discuss/964622818304331776",
+  "cards": [],
+  "seeded_at": "2026-12-30",
+  "note": "面经观察汇编帖（10篇公开面经总结非真实面经），8张全是罗列/方法论清单，复核全删"
+ },
+ "964710595675037696": {
+  "company": "",
+  "url": "https://www.nowcoder.com/discuss/964710595675037696",
+  "cards": [],
+  "seeded_at": "2026-12-30",
+  "note": "笔试/机考真题解析帖，合规红线跳过"
+ },
+ "964711137876938752": {
+  "company": "",
+  "url": "https://www.nowcoder.com/discuss/964711137876938752",
+  "cards": [],
+  "seeded_at": "2026-12-30",
+  "note": "笔试/机考真题解析帖，合规红线跳过"
+ },
+ "964717076541607936": {
+  "company": "",
+  "url": "https://www.nowcoder.com/discuss/964717076541607936",
+  "cards": [],
+  "seeded_at": "2026-12-30",
+  "note": "笔试/机考真题解析帖，合规红线跳过"
+ },
+ "964904204810690560": {
+  "company": "原力灵机",
+  "url": "https://www.nowcoder.com/discuss/964904204810690560",
+  "cards": [
+   "Q-2649"
+  ],
+  "seeded_at": "2026-12-30"
+ },
+ "964999682000719872": {
+  "company": "美团",
+  "url": "https://www.nowcoder.com/discuss/964999682000719872",
+  "cards": [],
+  "seeded_at": "2026-12-30"
+ },
+ "965056067262517248": {
+  "company": "",
+  "url": "https://www.nowcoder.com/discuss/965056067262517248",
+  "cards": [],
+  "seeded_at": "2026-12-30",
+  "note": "笔试/机考真题解析帖，合规红线跳过"
+ },
+ "965056590040567808": {
+  "company": "",
+  "url": "https://www.nowcoder.com/discuss/965056590040567808",
+  "cards": [],
+  "seeded_at": "2026-12-30",
+  "note": "笔试/机考真题解析帖，合规红线跳过"
+ },
+ "965056935940694016": {
+  "company": "",
+  "url": "https://www.nowcoder.com/discuss/965056935940694016",
+  "cards": [],
+  "seeded_at": "2026-12-30",
+  "note": "笔试/机考真题解析帖，合规红线跳过"
+ },
+ "965059824524304384": {
+  "company": "",
+  "url": "https://www.nowcoder.com/discuss/965059824524304384",
+  "cards": [],
+  "seeded_at": "2026-12-30",
+  "note": "笔试/机考真题解析帖，合规红线跳过"
+ },
+ "965198481117679616": {
+  "company": "地平线",
+  "url": "https://www.nowcoder.com/discuss/965198481117679616",
+  "cards": [
+   "Q-26510"
+  ],
+  "seeded_at": "2026-12-30"
+ },
+ "965198977836519424": {
+  "company": "美团",
+  "url": "https://www.nowcoder.com/discuss/965198977836519424",
+  "cards": [],
+  "seeded_at": "2026-12-30"
+ },
+ "965213099370221568": {
+  "company": "智元机器人",
+  "url": "https://www.nowcoder.com/discuss/965213099370221568",
+  "cards": [],
+  "seeded_at": "2026-12-30"
+ },
+ "965269634142179328": {
+  "company": "百度",
+  "url": "https://www.nowcoder.com/discuss/965269634142179328",
+  "cards": [],
+  "seeded_at": "2026-12-30",
+  "note": "百度AI Infra帖（超长版）与964150高度重合（同帖变体），碎片全删"
+ },
+ "965352819639226368": {
+  "company": "阿里巴巴",
+  "url": "https://www.nowcoder.com/discuss/965352819639226368",
+  "cards": [
+   "Q-19326"
+  ],
+  "seeded_at": "2026-12-30"
+ },
+ "965561258944503808": {
+  "company": "快手",
+  "url": "https://www.nowcoder.com/discuss/965561258944503808",
+  "cards": [
+   "Q-6684",
+   "Q-6685"
+  ],
+  "seeded_at": "2026-12-30"
+ },
+ "965566644783259648": {
+  "company": "中兴通讯",
+  "url": "https://www.nowcoder.com/discuss/965566644783259648",
+  "cards": [],
+  "seeded_at": "2026-12-30"
+ },
+ "965570329059790848": {
+  "company": "智元机器人",
+  "url": "https://www.nowcoder.com/discuss/965570329059790848",
+  "cards": [],
+  "seeded_at": "2026-12-31",
+  "note": "智元嵌入式帖与12-15智元帖同型（中断/波特率/heap_4/PID等基础题库内饱和），10张复核全删"
+ },
+ "965749202691035136": {
+  "company": "微软",
+  "url": "https://www.nowcoder.com/discuss/965749202691035136",
+  "cards": [],
+  "seeded_at": "2026-12-31"
+ },
+ "966079862832107520": {
+  "company": "百度",
+  "url": "https://www.nowcoder.com/discuss/966079862832107520",
+  "cards": [
+   "Q-9272",
+   "Q-9275",
+   "Q-9273",
+   "Q-9274"
+  ],
+  "seeded_at": "2026-12-31"
+ },
+ "966102910348070912": {
+  "company": "腾讯",
+  "url": "https://www.nowcoder.com/discuss/966102910348070912",
+  "cards": [],
+  "seeded_at": "2026-12-31",
+  "note": "正文缺失只抓到侧栏热榜噪音12张（国企/职场闲谈，失效模式同11-16），技术题4张属腾讯CDG帖"
+ },
+ "966289687511863296": {
+  "company": "美团",
+  "url": "https://www.nowcoder.com/discuss/966289687511863296",
+  "cards": [],
+  "seeded_at": "2026-12-31"
+ },
+ "966841501504245760": {
+  "company": "美团",
+  "url": "https://www.nowcoder.com/discuss/966841501504245760",
+  "cards": [],
+  "seeded_at": "2026-12-31"
+ },
+ "966872283518111744": {
+  "company": "腾讯",
+  "url": "https://www.nowcoder.com/discuss/966872283518111744",
+  "cards": [],
+  "seeded_at": "2026-12-31",
+  "note": "备考笔记帖形态（面试官皱眉教学体标题），按先例题单可用；4张技术题撞agent/Q-6640工具调用失败重试，全删"
+ },
+ "966899831564148736": {
+  "company": "",
+  "url": "https://www.nowcoder.com/discuss/966899831564148736",
+  "cards": [],
+  "seeded_at": "2026-12-31",
+  "note": "笔试/机考真题解析帖，合规红线跳过"
+ },
+ "967451586433683456": {
+  "company": "阿里巴巴",
+  "url": "https://www.nowcoder.com/discuss/967451586433683456",
+  "cards": [],
+  "seeded_at": "2026-12-31",
+  "note": "同类题对比汇编帖（脱敏非真实面经），46题多为方法论叙述句与追问碎片，seed 20张复核删19留0"
+ },
+ "967479547245400064": {
+  "company": "华为",
+  "url": "https://www.nowcoder.com/discuss/967479547245400064",
+  "cards": [],
+  "seeded_at": "2026-12-31",
+  "note": "华为OD复盘帖5题（HashMap/线程池/CHM/缓存三兄弟/HR面）seed dice去重全跳过，cards空"
+ },
+ "967557406706110464": {
+  "company": "快手",
+  "url": "https://www.nowcoder.com/discuss/967557406706110464",
+  "cards": [],
+  "seeded_at": "2026-12-31"
+ },
+ "967878563514814464": {
+  "company": "蔚来",
+  "url": "https://www.nowcoder.com/discuss/967878563514814464",
+  "cards": [
+   "Q-6695",
+   "Q-6702"
+  ],
+  "seeded_at": "2026-12-31"
  }
 }
