@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
-TODAY = "2026-12-31"
+TODAY = "2027-01-01"
 
 
 def _find(qid: str) -> Path:
